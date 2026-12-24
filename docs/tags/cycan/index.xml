@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>CYCAN on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/cycan/</link>
-    <description>Recent content in CYCAN on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Sun, 08 Jun 2014 14:37:51 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/cycan/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>第六届国际青年能源与气候变化峰会｜CAPE 特约观察员开始招募啦！</title>
-      <link>http://www.capechina.org/2014/06/cape-iysecc/</link>
-      <pubDate>Sun, 08 Jun 2014 14:37:51 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/06/cape-iysecc/</guid>
-      <description>CAPE从诞生到不断成长的三年里，向小伙伴们展示了许多国家的风土人情，为小伙伴带来了青年实践好故事，传递了很多正能量，跟青年组织一起合作，给大家分享很多有为青年们正在做的有趣项目。正值三周年之际，CAPE也为大家准备了系列福利，而今天将推出第一份福利： &amp;nbsp; CAPE 特约观察员项目 CAPE将通过社会化招募方式，选出强烈渴望进入某一细分领域的青年，为其提供优质活动参与机会，提供顾问指导，进行报道培训，同时提供团队与社会网络资源等，鼓励青年通过活动报道记录的方式更加深入的了解某一专业领域。特</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>CYCAN on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/cycan/</link>
+		<description>Recent content in CYCAN on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Jun 2014 14:37:51 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/cycan/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>第六届国际青年能源与气候变化峰会｜CAPE 特约观察员开始招募啦！</title>
+				<link>https://capechina.org/2014/06/cape-iysecc/</link>
+				<pubDate>Sun, 08 Jun 2014 14:37:51 +0000</pubDate>
+				<guid>https://capechina.org/2014/06/cape-iysecc/</guid>
+				<description>&lt;p style=&#34;color: #3e3e3e;&#34;&gt;&#xD;&#xA;  &lt;img class=&#34;alignnone wp-image-9187&#34; src=&#34;http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员.jpg&#34; alt=&#34;CAPE特约观察员&#34; width=&#34;734&#34; height=&#34;372&#34; srcset=&#34;http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员.jpg 898w, http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员-300x152.jpg 300w&#34; sizes=&#34;(max-width: 734px) 100vw, 734px&#34; /&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p style=&#34;color: #3e3e3e;&#34;&gt;&#xD;&#xA;  CAPE从诞生到不断成长的三年里，向小伙伴们展示了许多国家的风土人情，为小伙伴带来了青年实践好故事，传递了很多正能量，跟青年组织一起合作，给大家分享很多有为青年们正在做的有趣项目。正值三周年之际，CAPE也为大家准备了系列福利，而今天将推出第一份福利：&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;color: #3e3e3e;&#34;&gt;&#xD;&#xA;  &lt;span style=&#34;color: #008000;&#34;&gt;CAPE 特约观察员项目&lt;/span&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p style=&#34;color: #3e3e3e;&#34;&gt;&#xD;&#xA;  CAPE将通过社会化招募方式，选出强烈渴望进入某一细分领域的青年，为其提供优质活动参与机会，提供顾问指导，进行报道培训，同时提供团队与社会网络资源等，鼓励青年通过活动报道记录的方式更加深入的了解某一专业领域。特约观察员将就其参与活动期间的经历收获及观察思考进行记录和分享，并在CAPE平台进行传播。&#xD;&#xA;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

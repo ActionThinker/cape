@@ -1,33 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>CAPE on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/cape/</link>
-    <description>Recent content in CAPE on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Wed, 31 Aug 2011 11:06:03 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/cape/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>爱GYPN，我们更爱CAPE</title>
-      <link>http://www.capechina.org/2011/08/we-love-cape/</link>
-      <pubDate>Wed, 31 Aug 2011 11:06:03 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2011/08/we-love-cape/</guid>
-      <description>@CAPEchina：#什么是CAPE?# C-C—collective，这是一个集体，我们为梦想携手同行，我们互相合作和支持；#CAPE# collective！GYPN采用线上协作的工作模式，以官网为核心，以多个社会化媒体为传播渠道，通过Googlegroup进行团队沟通和讨论，并采用维基开放式任务列表进行任务分配，同时使用多媒体形式进行组织动态播报。 #什么是CAPE?#A—adventure，这是一次冒险之旅，我们敢于走出舒适区，去探索和创造可能性，去发现未知的自己；#CA</description>
-    </item>
-    
-    <item>
-      <title>GYPN改名字为CAPE啦！</title>
-      <link>http://www.capechina.org/2011/08/from-gypn-to-cape/</link>
-      <pubDate>Thu, 25 Aug 2011 04:13:05 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2011/08/from-gypn-to-cape/</guid>
-      <description>此刻，北京时间是3:52，我要在此刻向大家，向GYPNer们公布一个重要的决定，GYPN改名字为CAPE啦。 &amp;nbsp; 从6月13日注册hicape.com到今日，一共是2个月零12天，我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享者超过20多名社区成员，邮件讨论组接近600封邮件。 &amp;nbsp; 在这两个多月的时间里面，我和我的teammates熬过了多少过夜晚，发过了多少封邮件，分享了多少篇博客和微博，上传了多少张相片，传递了多少快乐和微笑，体会了多少次感动，这一切我都无从统计和注</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>CAPE on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/cape/</link>
+		<description>Recent content in CAPE on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 31 Aug 2011 11:06:03 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/cape/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>爱GYPN，我们更爱CAPE</title>
+				<link>https://capechina.org/2011/08/we-love-cape/</link>
+				<pubDate>Wed, 31 Aug 2011 11:06:03 +0000</pubDate>
+				<guid>https://capechina.org/2011/08/we-love-cape/</guid>
+				<description>&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  &lt;span style=&#34;color: #0000ff;&#34;&gt;&lt;strong&gt;@CAPEchina&lt;/strong&gt;&lt;/span&gt;：#什么是CAPE?# C-C—collective，这是一个集体，我们为梦想携手同行，我们互相合作和支持；#CAPE#&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  collective！GYPN采用线上协作的工作模式，以官网为核心，以多个社会化媒体为传播渠道，通过Googlegroup进行团队沟通和讨论，并采用维基开放式任务列表进行任务分配，同时使用多媒体形式进行组织动态播报。&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt;&lt;span style=&#34;color: #0000ff;&#34;&gt;&lt;strong&gt;#什么是CAPE?#&lt;/strong&gt;&lt;/span&gt;A—adventure，这是一次冒险之旅，我们敢于走出舒适区，去探索和创造可能性，去发现未知的自己；&lt;a href=&#34;http://weibo.com/k/CAPE&amp;amp;refer=miniblog_jing&#34;&gt;#CAPE#&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GYPN改名字为CAPE啦！</title>
+				<link>https://capechina.org/2011/08/from-gypn-to-cape/</link>
+				<pubDate>Thu, 25 Aug 2011 04:13:05 +0000</pubDate>
+				<guid>https://capechina.org/2011/08/from-gypn-to-cape/</guid>
+				<description>&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  此刻，北京时间是3:52，我要在此刻向大家，&lt;wbr&gt;向GYPNer们公布一个重要的决定，GYPN改名字为CAPE啦。&lt;/wbr&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  从6月13日注册&lt;a href=&#34;http:// hicape.com/&#34; target=&#34;_blank&#34;&gt; hicape.com&lt;/a&gt;到今日，&lt;wbr&gt;一共是2个月零12天，&lt;wbr&gt;我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享&lt;wbr&gt;者超过20多名社区成员，邮件讨论组接近600封邮件。&lt;/wbr&gt;&lt;/wbr&gt;&lt;/wbr&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  在这两个多月的时间里面，&lt;wbr&gt;我和我的teammates熬过了多少过夜晚，&lt;wbr&gt;发过了多少封邮件，分享了多少篇博客和微博，上传了多少张相片，&lt;wbr&gt;传递了多少快乐和微笑，体会了多少次感动，&lt;wbr&gt;这一切我都无从统计和注意。&lt;/wbr&gt;&lt;/wbr&gt;&lt;/wbr&gt;&lt;/wbr&gt;&#xD;&#xA;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

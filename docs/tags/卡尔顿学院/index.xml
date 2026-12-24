@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>卡尔顿学院 on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/%E5%8D%A1%E5%B0%94%E9%A1%BF%E5%AD%A6%E9%99%A2/</link>
-    <description>Recent content in 卡尔顿学院 on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Tue, 13 Mar 2012 04:35:13 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/%E5%8D%A1%E5%B0%94%E9%A1%BF%E5%AD%A6%E9%99%A2/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>人生是对冒险和爱的追寻——卡尔顿学院</title>
-      <link>http://www.capechina.org/2012/03/carleton-college/</link>
-      <pubDate>Tue, 13 Mar 2012 04:35:13 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2012/03/carleton-college/</guid>
-      <description>作者：管琯 公立/私立：私立 地理位置：明尼苏达州 校园环境：乡村 卡尔顿学院（Carleton College）坐落于明尼苏达首府：双子城明尼阿波利斯和圣保罗（Minneapolis and St. Paul）南边七十公里的一个小镇上。中西部的文化塑造了学校整体的氛围：友好、随和、踏实，再加上小镇上平和、淳朴而慵懒的气息，不免让人有种世外桃源的感觉。这倒不是说Carls (对Carleton学生的称呼) “两耳不闻窗外事，一心只读圣贤书”——美国人对常识（包括历史、经济、政治、科学等等）的通晓在这里只</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>卡尔顿学院 on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/%E5%8D%A1%E5%B0%94%E9%A1%BF%E5%AD%A6%E9%99%A2/</link>
+		<description>Recent content in 卡尔顿学院 on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Mar 2012 04:35:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/%E5%8D%A1%E5%B0%94%E9%A1%BF%E5%AD%A6%E9%99%A2/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>人生是对冒险和爱的追寻——卡尔顿学院</title>
+				<link>https://capechina.org/2012/03/carleton-college/</link>
+				<pubDate>Tue, 13 Mar 2012 04:35:13 +0000</pubDate>
+				<guid>https://capechina.org/2012/03/carleton-college/</guid>
+				<description>&lt;p style=&#34;text-align: left;&#34; align=&#34;center&#34;&gt;&#xD;&#xA;  &lt;strong style=&#34;text-align: -webkit-auto;&#34;&gt;作者：管琯&lt;/strong&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt;**公立/**&lt;strong&gt;私立：私立&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;地理位置：明尼苏达州&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;校园环境：乡村&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  &lt;p&gt;&#xD;&#xA;    &lt;a href=&#34;http://www.carleton.edu/&#34; target=&#34;_blank&#34;&gt;卡尔顿学院&lt;/a&gt;（Carleton College）坐落于明尼苏达首府：双子城明尼阿波利斯和圣保罗（Minneapolis and St. Paul）南边七十公里的一个小镇上。中西部的文化塑造了学校整体的氛围：友好、随和、踏实，再加上小镇上平和、淳朴而慵懒的气息，不免让人有种世外桃源的感觉。这倒不是说Carls (对Carleton学生的称呼) “两耳不闻窗外事，一心只读圣贤书”——美国人对常识（包括历史、经济、政治、科学等等）的通晓在这里只会有过之而无不及。&#xD;&#xA;  &lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -1,60 +1,52 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Tony Yet on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/tony-yet/</link>
-    <description>Recent content in Tony Yet on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Thu, 23 Jan 2014 13:35:27 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/tony-yet/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>MaD2014年会侧记（四）：广义艺术</title>
-      <link>http://www.capechina.org/2014/01/mad2014-4/</link>
-      <pubDate>Thu, 23 Jan 2014 13:35:27 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/01/mad2014-4/</guid>
-      <description>文/Tony Yet 艺术无界限 程理高@MaD 2014 什么是艺术？我觉得任何能够触动我心灵的东西都是艺术。 学习音乐，对很多人而言，为的是考取证书，丰富个人履历。但对程理高来说，音乐是另一回事。他认为音乐是无价的，凭此简单信念，他成立了Music Is Free Foundation，期望使世界上所有人都可以接触音乐，享受音乐和分享音乐。 很多人会怀疑自己是否有音乐或者其他艺术方面的天赋，但是，假如你这样问，那就完全错了。 程理高认为，正确的问题应该是：我是否真的非常喜欢某个东西，以至于假如我的生活中缺乏了那</description>
-    </item>
-    
-    <item>
-      <title>MaD2014年会侧记（三）：开放数据</title>
-      <link>http://www.capechina.org/2014/01/mad2014-3/</link>
-      <pubDate>Thu, 23 Jan 2014 13:31:21 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/01/mad2014-3/</guid>
-      <description>文/Tony Yet 地图汇聚群衆智慧 拓宽灾难救援思路 @dkobia at MaD 2014 「在灾难时刻，数据是一个杀手级应用。」 2008年，肯尼亚大选，被发现有舞弊嫌疑。许多民衆因为对选举结果不满而走上街头，结果非常不幸地发生了暴力事件。当时有一班程式设计师看到那样的情景就感到应该做点什么。他们开始敲代码，用了不到一个星期的时间，就做出了一个叫“Ushahidi”（这是斯瓦希里语的一个词，意思是「见证」）的网站，使得人们可以在街头直接利用手机将现场的情况以图文等方式上传到 Ushahidi 的网站，如此一来，所有人皆可在一个标有</description>
-    </item>
-    
-    <item>
-      <title>MaD2014年会侧记（二）：元素学习</title>
-      <link>http://www.capechina.org/2014/01/mad2014-2/</link>
-      <pubDate>Thu, 23 Jan 2014 13:27:07 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/01/mad2014-2/</guid>
-      <description>文/ Tony Yet 假如学生没有认真学习 是因为挑战太少了 每个社会都会有一些「边缘青年」，他们可能学习成绩不是很好，但往往他们有某些方面的才能，例如艺术、例如动手创作。在主流的价值体系里，这样一些学生的特长往往不会被发掘，更不用说重视。但是，丹麦的有一所叫「「野性创意学院Akademiet for Utaemmet Kreativitet」的高中则反其道而行之，专门招收这类学生，并且安排了诸如戏剧、舞蹈、杂技等课程——更准确的说是创作项目，而他们的教学方法就是边做边学。 Finn Bernholm Nielsen是这个学校的一名教师，他这</description>
-    </item>
-    
-    <item>
-      <title>MaD2014年会侧记（一）：开幕式</title>
-      <link>http://www.capechina.org/2014/01/mad2014-1/</link>
-      <pubDate>Thu, 23 Jan 2014 13:16:56 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/01/mad2014-1/</guid>
-      <description>文/ Tony Yet MaD全会是由香港当代文化中心主办的一个面向亚洲地区的年轻人的创新交流活动。每一年都有不同的主题，回应当下不同的议题。 今年MaD的主题是『第五方向』，借用MaD召集人Ada Wong的话来讲，就是： 从「缺乏想像，有太多的划地为牢；缺乏行动力，有太多的抱怨；缺乏同理心，有太多的自私；还有那要不得的旁观者心态；认为改变不关我的事」 走向「有公平正义，自由民主；有大同大爱，尊重差异；有珍惜资源，重视共享；支持你们创不同……的地方」。 1月10日周五晚的开幕典礼邀请了香港特别行政区</description>
-    </item>
-    
-    <item>
-      <title>CAPE Talk：Tony Yet</title>
-      <link>http://www.capechina.org/2012/10/cape-talktony-yet/</link>
-      <pubDate>Tue, 23 Oct 2012 15:53:14 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2012/10/cape-talktony-yet/</guid>
-      <description>Tony Yet 开发&amp;amp;参与的项目：TEDtoChina， TEDxGuangzhou，猫头鹰工作室 &amp;nbsp; 印象中的Tony： 从知晓名字算起，知道Tony已有两年，但真正认识并且有过一些交流的话，是从去年夏天开始的。许是因为同院师兄的关系，再加上都是TED的粉丝，因此第一次交流并不觉得陌生，也没有太大的距离感。印象中的Tony很普通，衬衫、卡基裤、大背包——标准的学生打扮，在人海中极其容易被淹没。唯独不能淹没的是眼镜下那双犀利的眼睛。 &amp;nbsp; 有人说眼睛是心灵的窗户。他的眼里流露出来的是对世界的好</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Tony Yet on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/tony-yet/</link>
+		<description>Recent content in Tony Yet on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 23 Jan 2014 13:35:27 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/tony-yet/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>MaD2014年会侧记（四）：广义艺术</title>
+				<link>https://capechina.org/2014/01/mad2014-4/</link>
+				<pubDate>Thu, 23 Jan 2014 13:35:27 +0000</pubDate>
+				<guid>https://capechina.org/2014/01/mad2014-4/</guid>
+				<description>&lt;p align=&#34;center&#34;&gt;&#xD;&#xA;  &lt;span style=&#34;line-height: 1.5em;&#34;&gt;文/Tony Yet&lt;/span&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;h4 id=&#34;艺术无界限&#34;&gt;&lt;strong&gt;艺术无界限&lt;/strong&gt;&lt;/h4&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hicape.com/wp-content/uploads/2014/01/%E8%97%9D%E8%A1%93%E7%84%A1%E7%95%8C%E9%99%90.jpg&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-8228&#34; alt=&#34;藝術無界限&#34; src=&#34;http://hicape.com/wp-content/uploads/2014/01/藝術無界限-300x201.jpg&#34; width=&#34;300&#34; height=&#34;201&#34; srcset=&#34;http://hicape.com/wp-content/uploads/2014/01/藝術無界限-300x201.jpg 300w, http://hicape.com/wp-content/uploads/2014/01/藝術無界限.jpg 500w&#34; sizes=&#34;(max-width: 300px) 100vw, 300px&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;程理高@MaD 2014&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;什么是艺术？我觉得任何能够触动我心灵的东西都是艺术。&lt;/p&gt;&#xA;&lt;p&gt;学习音乐，对很多人而言，为的是考取证书，丰富个人履历。但对&lt;a href=&#34;http://www.adriantsing.blogspot.hk/&#34; target=&#34;_blank&#34;&gt;程理高&lt;/a&gt;来说，音乐是另一回事。他认为音乐是无价的，凭此简单信念，他成立了&lt;a href=&#34;http://www.miff.hk/&#34; target=&#34;_blank&#34;&gt;Music Is Free Foundation&lt;/a&gt;，期望使世界上所有人都可以接触音乐，享受音乐和分享音乐。&lt;/p&gt;&#xA;&lt;p&gt;很多人会怀疑自己是否有音乐或者其他艺术方面的天赋，但是，假如你这样问，那就完全错了。&lt;/p&gt;&#xA;&lt;p&gt;程理高认为，正确的问题应该是：我是否真的非常喜欢某个东西，以至于假如我的生活中缺乏了那个东西的话，我会痛苦欲绝。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MaD2014年会侧记（三）：开放数据</title>
+				<link>https://capechina.org/2014/01/mad2014-3/</link>
+				<pubDate>Thu, 23 Jan 2014 13:31:21 +0000</pubDate>
+				<guid>https://capechina.org/2014/01/mad2014-3/</guid>
+				<description>&lt;p align=&#34;center&#34;&gt;&#xD;&#xA;  文/Tony Yet&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;h4 id=&#34;地图汇聚群衆智慧-拓宽灾难救援思路&#34;&gt;&lt;strong&gt;地图汇聚群衆智慧 拓宽灾难救援思路&lt;/strong&gt;&lt;/h4&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hicape.com/wp-content/uploads/2014/01/%E5%9C%B0%E5%9C%96%E5%8C%AF%E8%81%9A%E7%BE%A3%E8%A1%86%E6%99%BA%E6%85%A7-%E6%8B%93%E5%AF%AC%E7%81%BD%E9%9B%A3%E6%95%91%E6%8F%B4%E6%80%9D%E8%B7%AF.png&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-8222&#34; alt=&#34;地圖匯聚羣衆智慧 拓寬災難救援思路&#34; src=&#34;http://hicape.com/wp-content/uploads/2014/01/地圖匯聚羣衆智慧-拓寬災難救援思路-300x182.png&#34; width=&#34;300&#34; height=&#34;182&#34; srcset=&#34;http://hicape.com/wp-content/uploads/2014/01/地圖匯聚羣衆智慧-拓寬災難救援思路-300x182.png 300w, http://hicape.com/wp-content/uploads/2014/01/地圖匯聚羣衆智慧-拓寬災難救援思路.png 500w&#34; sizes=&#34;(max-width: 300px) 100vw, 300px&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;@dkobia at MaD 2014&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;「在灾难时刻，数据是一个杀手级应用。」&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;2008年，肯尼亚大选，被发现有舞弊嫌疑。许多民衆因为对选举结果不满而走上街头，结果非常不幸地发生了暴力事件。当时有一班程式设计师看到那样的情景就感到应该做点什么。他们开始敲代码，用了不到一个星期的时间，就做出了一个叫“&lt;a href=&#34;http://www.ushahidi.com/&#34;&gt;Ushahidi&lt;/a&gt;”（这是斯瓦希里语的一个词，意思是「见证」）的网站，使得人们可以在街头直接利用手机将现场的情况以图文等方式上传到 Ushahidi 的网站，如此一来，所有人皆可在一个标有不同标记的地图上轻易找到所需的资讯。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MaD2014年会侧记（二）：元素学习</title>
+				<link>https://capechina.org/2014/01/mad2014-2/</link>
+				<pubDate>Thu, 23 Jan 2014 13:27:07 +0000</pubDate>
+				<guid>https://capechina.org/2014/01/mad2014-2/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;  文/ Tony Yet&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;h4 id=&#34;假如学生没有认真学习-是因为挑战太少了&#34;&gt;&lt;strong&gt;假如学生没有认真学习 是因为挑战太少了&lt;/strong&gt;&lt;/h4&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hicape.com/wp-content/uploads/2014/01/%E5%81%87%E5%A6%82%E5%AD%B8%E7%94%9F%E6%B2%92%E6%9C%89%E8%AA%8D%E7%9C%9F%E5%AD%B8%E7%BF%92-%E6%98%AF%E5%9B%A0%E7%88%B2%E6%8C%91%E6%88%B0%E5%A4%AA%E5%B0%91%E4%BA%86.png&#34;&gt;&lt;img class=&#34;alignnone size-medium wp-image-8224&#34; alt=&#34;假如學生沒有認真學習 是因爲挑戰太少了&#34; src=&#34;http://hicape.com/wp-content/uploads/2014/01/假如學生沒有認真學習-是因爲挑戰太少了-300x163.png&#34; width=&#34;300&#34; height=&#34;163&#34; srcset=&#34;http://hicape.com/wp-content/uploads/2014/01/假如學生沒有認真學習-是因爲挑戰太少了-300x163.png 300w, http://hicape.com/wp-content/uploads/2014/01/假如學生沒有認真學習-是因爲挑戰太少了.png 500w&#34; sizes=&#34;(max-width: 300px) 100vw, 300px&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;每个社会都会有一些「边缘青年」，他们可能学习成绩不是很好，但往往他们有某些方面的才能，例如艺术、例如动手创作。在主流的价值体系里，这样一些学生的特长往往不会被发掘，更不用说重视。但是，丹麦的有一所叫「&lt;a href=&#34;http://afuk.dk/&#34;&gt;&lt;span&gt;「野性创意学院Akademiet for Utaemmet Kreativitet&lt;/span&gt;&lt;/a&gt;」的高中则反其道而行之，专门招收这类学生，并且安排了诸如戏剧、舞蹈、杂技等课程——更准确的说是创作项目，而他们的教学方法就是边做边学。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>MaD2014年会侧记（一）：开幕式</title>
+				<link>https://capechina.org/2014/01/mad2014-1/</link>
+				<pubDate>Thu, 23 Jan 2014 13:16:56 +0000</pubDate>
+				<guid>https://capechina.org/2014/01/mad2014-1/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;  &lt;span style=&#34;line-height: 1.5em;&#34;&gt;文/ Tony Yet&lt;/span&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt;MaD全会是由&lt;a href=&#34;http://www.hk-icc.org/&#34;&gt;&lt;span&gt;香港当代文化中心&lt;/span&gt;&lt;/a&gt;主办的一个面向亚洲地区的年轻人的创新交流活动。每一年都有不同的主题，回应当下不同的议题。&lt;/p&gt;&#xA;&lt;p&gt;今年MaD的主题是『第五方向』，借用MaD召集人Ada Wong的话来讲，就是：&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;从「缺乏想像，有太多的划地为牢；缺乏行动力，有太多的抱怨；缺乏同理心，有太多的自私；还有那要不得的旁观者心态；认为改变不关我的事」&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;走向「有公平正义，自由民主；有大同大爱，尊重差异；有珍惜资源，重视共享；支持你们创不同……的地方」。&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;1月10日周五晚的开幕典礼邀请了香港特别行政区政务司司长林郑月娥作为主礼嘉宾，并且邀请了十多位MaDees参与了一个即兴的开幕舞蹈演出（据说他们当中有一半是在演出开始之前半个小时才见面）。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>CAPE Talk：Tony Yet</title>
+				<link>https://capechina.org/2012/10/cape-talk%EF%BC%9Atony-yet/</link>
+				<pubDate>Tue, 23 Oct 2012 15:53:14 +0000</pubDate>
+				<guid>https://capechina.org/2012/10/cape-talk%EF%BC%9Atony-yet/</guid>
+				<description>&lt;h3 id=&#34;tony-yet&#34;&gt;&lt;strong&gt;Tony Yet&lt;/strong&gt;&lt;/h3&gt;&#xA;&lt;p&gt;&lt;strong&gt;开发&lt;/strong&gt;**&amp;amp;****参与的项目：**&lt;a title=&#34;TEDtoChina&#34; href=&#34;http://www.tedtochina.com/&#34; target=&#34;_blank&#34;&gt;TEDtoChina&lt;/a&gt;， &lt;a title=&#34;TEDxGuangzhou&#34; href=&#34;http://tedxguangzhou.com/&#34; target=&#34;_blank&#34;&gt;TEDxGuangzhou&lt;/a&gt;，&lt;a title=&#34;猫头鹰工作室&#34; href=&#34;http://maotouying.net/&#34; target=&#34;_blank&#34;&gt;猫头鹰工作室&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;http://hicape.com/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg&#34;&gt;&lt;img class=&#34;alignnone size-full wp-image-6554&#34; alt=&#34;7093993813_2a4d626e68-300x199&#34; src=&#34;http://hicape.com/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg&#34; width=&#34;300&#34; height=&#34;199&#34; /&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h4 id=&#34;印象中的tony&#34;&gt;&lt;strong&gt;印象中的&lt;strong&gt;&lt;strong&gt;Tony&lt;/strong&gt;&lt;/strong&gt;：&lt;/strong&gt;&lt;/h4&gt;&#xA;&lt;p&gt;从知晓名字算起，知道Tony已有两年，但真正认识并且有过一些交流的话，是从去年夏天开始的。许是因为同院师兄的关系，再加上都是TED的粉丝，因此第一次交流并不觉得陌生，也没有太大的距离感。印象中的Tony很普通，衬衫、卡基裤、大背包——标准的学生打扮，在人海中极其容易被淹没。唯独不能淹没的是眼镜下那双犀利的眼睛。&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt;有人说眼睛是心灵的窗户。他的眼里流露出来的是对世界的好奇与探索。&lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;                                                                                                                                                                                                                                                                                                                                                 采访人/&lt;a href=&#34;http://weibo.com/emiliaxie&#34;&gt;小昱&lt;/a&gt;&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;h4 id=&#34;打开世界的那些钥匙&#34;&gt;&lt;strong&gt;打开世界的那些钥匙&lt;/strong&gt;&lt;/h4&gt;&#xA;&lt;p&gt;乔布斯在斯坦福大学毕业典礼上分享的第一个故事便是connecting the dots（即人生中的点点滴滴是如何连接在一起的）。偶然中存在一定的必然，当许多偶然事件连接在一起便成就了今天的一切。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

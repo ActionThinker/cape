@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>齐林 on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/%E9%BD%90%E6%9E%97/</link>
-    <description>Recent content in 齐林 on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Jul 2014 07:02:46 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/%E9%BD%90%E6%9E%97/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>镜头下看非洲的生态保护  ——专访摄影师齐林</title>
-      <link>http://www.capechina.org/2014/07/cape-talk-qilin/</link>
-      <pubDate>Sun, 13 Jul 2014 07:02:46 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2014/07/cape-talk-qilin/</guid>
-      <description>文/庄巧祎 之前在策划CAPE走出去专题的时候，我本打算采访齐林，碰上他休假，时间没有约上。但当时一眼看到他照片中的草原、动物、湖泊、部落，那些极具异域风情的人、物、景，我就觉得他是一个对非洲这片土地有感情，而且是个有很多故事的人。这次CAPE帮小高策划“携手拯救非洲象“的系列Meetup，因为深圳场的场地支持伙伴是色界艺廊，中南屋的小伙伴建议说可以给齐林同时办个摄影展，让活动参加者同时可以有视觉感受。 后来由于时间和展览筹资的关系，展览没做成。我精选了他作品中与大象相关的系列照</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>齐林 on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/%E9%BD%90%E6%9E%97/</link>
+		<description>Recent content in 齐林 on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Jul 2014 07:02:46 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/%E9%BD%90%E6%9E%97/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>镜头下看非洲的生态保护  ——专访摄影师齐林</title>
+				<link>https://capechina.org/2014/07/cape-talk-qilin/</link>
+				<pubDate>Sun, 13 Jul 2014 07:02:46 +0000</pubDate>
+				<guid>https://capechina.org/2014/07/cape-talk-qilin/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;  文/庄巧祎&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;img class=&#34;alignnone wp-image-9382&#34; src=&#34;http://hicape.com/wp-content/uploads/2014/07/1.png&#34; alt=&#34;1&#34; width=&#34;657&#34; height=&#34;438&#34; srcset=&#34;http://hicape.com/wp-content/uploads/2014/07/1.png 871w, http://hicape.com/wp-content/uploads/2014/07/1-300x200.png 300w&#34; sizes=&#34;(max-width: 657px) 100vw, 657px&#34; /&gt; &#xD;&#xA;&lt;p&gt;之前在策划CAPE走出去专题的时候，我本打算采访齐林，碰上他休假，时间没有约上。但当时一眼看到他照片中的草原、动物、湖泊、部落，那些极具异域风情的人、物、景，我就觉得他是一个对非洲这片土地有感情，而且是个有很多故事的人。这次CAPE帮小高策划“携手拯救非洲象“的系列Meetup，因为深圳场的场地支持伙伴是色界艺廊，中南屋的小伙伴建议说可以给齐林同时办个摄影展，让活动参加者同时可以有视觉感受。&lt;/p&gt;&#xA;&lt;p&gt;后来由于时间和展览筹资的关系，展览没做成。我精选了他作品中与大象相关的系列照片制作了一个幻灯片，在meetup活动上展示。这个幻灯片讲述了察沃的大象孤儿院、乌干达的堪培拉动物园的小象Charlie，还有汉密尔顿博士夫妻俩与大象观察营（Elephant Watch Camp）等故事。在Meetup中，这些照片拉近了听众与肯尼亚这片土地的距离。它们有的诉说了大象、黑犀牛等动物因为人类行为而改变的命运，有的折射了非洲大陆面临着的人口膨胀、城市化急速扩张的挑战，和当地土著文化受国际化潮流侵蚀的现象。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

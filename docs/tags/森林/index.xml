@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>森林 on CAPE|全球青年实践网络</title>
-    <link>http://www.capechina.org/tags/%E6%A3%AE%E6%9E%97/</link>
-    <description>Recent content in 森林 on CAPE|全球青年实践网络</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 May 2012 17:38:13 +0000</lastBuildDate>
-    
-	<atom:link href="http://www.capechina.org/tags/%E6%A3%AE%E6%9E%97/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>台中森林——我的第一次沙发经历</title>
-      <link>http://www.capechina.org/2012/05/first-cs-experience/</link>
-      <pubDate>Wed, 30 May 2012 17:38:13 +0000</pubDate>
-      
-      <guid>http://www.capechina.org/2012/05/first-cs-experience/</guid>
-      <description>文/董弈 Couchsurfing，what a great idea! 第一次接触couchsurfing是从一个很酷的朋友嘴里。一个拉脱维亚人在高雄带着她度过了疯狂又愉快的几天。于是这次去台中，本着挖掘生活更多可能性的精神，我选择了一个住在山上的Host，也是我这次旅行中遇到的最不可思议的人，積丹尼。 &amp;nbsp; 我把自己的旅行计划发在沙发旅行的主页上，很快就收到了他的邀请。第一次见他，是在这之后台北大安森林公园的一个potluck上，他捧着一个巨大的木瓜， 像孩子一样直接用手收剥着吃。他马上认出我来，把我介绍</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>森林 on CAPE|全球青年实践网络</title>
+		<link>https://capechina.org/tags/%E6%A3%AE%E6%9E%97/</link>
+		<description>Recent content in 森林 on CAPE|全球青年实践网络</description>
+		<generator>Hugo</generator>
+		<language>zh-CN</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 30 May 2012 17:38:13 +0000</lastBuildDate>
+		
+			<atom:link href="https://capechina.org/tags/%E6%A3%AE%E6%9E%97/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>台中森林——我的第一次沙发经历</title>
+				<link>https://capechina.org/2012/05/first-cs-experience/</link>
+				<pubDate>Wed, 30 May 2012 17:38:13 +0000</pubDate>
+				<guid>https://capechina.org/2012/05/first-cs-experience/</guid>
+				<description>&lt;p style=&#34;text-align: center;&#34;&gt;&#xD;&#xA;  文/董弈&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;strong style=&#34;text-align: -webkit-left;&#34;&gt; &lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h3 align=&#34;left&#34;&gt;&#xD;&#xA;  &lt;strong&gt;Couchsurfing&lt;/strong&gt;&lt;strong&gt;，what a great idea!&lt;/strong&gt;&#xD;&#xA;&lt;/h3&gt;&#xD;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  第一次接触couchsurfing是从一个很酷的朋友嘴里。一个拉脱维亚人在高雄带着她度过了疯狂又愉快的几天。于是这次去台中，本着挖掘生活更多可能性的精神，我选择了一个住在山上的Host，也是我这次旅行中遇到的最不可思议的人，&lt;span style=&#34;text-decoration: underline;&#34;&gt;&lt;a href=&#34;http://jidanni.org/&#34;&gt;積丹尼&lt;/a&gt;&lt;/span&gt;。&#xD;&#xA;&lt;/p&gt;&#xD;&#xA;&lt;p&gt; &lt;/p&gt;&#xA;&lt;p align=&#34;left&#34;&gt;&#xD;&#xA;  我把自己的旅行计划发在沙发旅行的主页上，很快就收到了他的邀请。第一次见他，是在这之后台北大安森林公园的一个potluck上，他捧着一个巨大的木瓜， 像孩子一样直接用手收剥着吃。他马上认出我来，把我介绍给大家，说这是下周要来我家住的surfer。那时他坐在草地上和各种肤色的人聊天，常常手舞足蹈。&#xD;&#xA;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
