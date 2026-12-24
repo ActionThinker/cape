@@ -1,0 +1,244 @@
+{{- $d := hugo.Data.archive_home -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPE 全球青年实践网络 · 2011–2019 数字档案 | 让青年发展成为社会议题</title>
+<meta name="description" content="CAPE 全球青年实践网络，2011 年 6 月由一群年轻人发起。收录 2011–2019 年 {{ $d.stats.posts }} 篇文章与 {{ $d.stats.images_fmt }} 张影像：海外实习、留学、间隔年、志愿服务与社会创新。">
+<meta name="keywords" content="青年发展,社会创新,返乡青年,中国走出去,环球游学,留学,海外实习,世界公民,公益,国际志愿者,大学生,青年">
+<meta property="og:title" content="CAPE 全球青年实践网络 · 十五周年数字档案">
+<meta property="og:description" content="2011–2019，{{ $d.stats.posts }} 篇文章，{{ $d.stats.images_fmt }} 张照片。一个全球青年实践网络的九年记录。">
+<meta property="og:type" content="website">
+<meta name="author" content="CAPE">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CAPE 全球青年实践网络",
+  "alternateName": "CAPE",
+  "url": "https://capechina.org/",
+  "description": "CAPE 是一个全球青年实践网络，2011 年 6 月由青年和学生发起，记录中国青年在海外的实践与观察。",
+  "inLanguage": "zh-CN"
+}
+</script>
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="#timeline">年代</a>
+      <a href="#themes">主题</a>
+      <a href="#featured">精选</a>
+      <a href="#authors">作者</a>
+      <a href="#gallery">影像</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="kicker">VOL. 01 · 2011—2026 · 十五周年特辑</p>
+      <h1 class="hero-title">让青年发展成为<br><em>社会议题</em></h1>
+      <p class="lead">2011 年 6 月，一群年轻人开始记录中国青年走向世界的现场。他们把实习、留学、间隔年与志愿服务的见闻，写成 {{ $d.stats.posts }} 篇文章，留下 {{ $d.stats.images_fmt }} 张照片。</p>
+      <div class="hero-cta">
+        <a class="btn" href="{{ "/why/" | relURL }}">从缘起读起 <span aria-hidden="true">→</span></a>
+        <a class="link-under" href="{{ "/archives/" | relURL }}">浏览全部文章</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="n">{{ $d.stats.posts }}</span><span class="l">篇文章</span></div>
+        <div class="stat"><span class="n">{{ $d.stats.images_fmt }}</span><span class="l">张影像</span></div>
+        <div class="stat"><span class="n">{{ $d.stats.authors }}</span><span class="l">位署名作者</span></div>
+        <div class="stat"><span class="n">{{ $d.stats.years }}</span><span class="l">个年份</span></div>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      {{ range $i, $p := first 3 $d.gallery }}
+      <figure class="polaroid p{{ add $i 1 }}">
+        <img src="{{ $p.image }}" alt="">
+        <figcaption>{{ $p.title }}</figcaption>
+      </figure>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="origin" id="origin">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">01</span>
+        <h2>卷首语</h2>
+        <span class="sec-en">Preface</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <blockquote class="quot">
+        <p>从孤岛，到开放，有网络但仍极为松散，开放和网络的价值还没有充分体现。</p>
+        <cite>陈露 · CAPE 创办人 ·《创办初衷》2016</cite>
+      </blockquote>
+      <a class="link-arrow" href="{{ "/why/" | relURL }}">阅读《创办初衷》全文 <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="timeline" id="timeline">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">02</span>
+        <h2>年代</h2>
+        <span class="sec-en">By Year</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">2011 年 7 月 12 日，第一篇文章发出。往后九年，{{ $d.stats.posts }} 篇文章按年份排开。</p>
+      <div class="years">
+        {{ range $d.years }}
+        <div class="year{{ if eq .bar 150 }} is-max{{ end }}">
+          <span class="yc">{{ .count }}</span>
+          <span class="yb" style="height:{{ .bar }}px"></span>
+          <span class="yy">{{ .year }}</span>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="themes" id="themes">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">03</span>
+        <h2>主题</h2>
+        <span class="sec-en">By Theme</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <div class="theme-grid">
+        {{ range $i, $t := $d.themes }}
+        <a class="theme" href="{{ $t.url }}">
+          <span class="t-num">{{ printf "%02d" (add $i 1) }}</span>
+          <h3>{{ $t.name }}</h3>
+          <p>{{ $t.desc }}</p>
+          <span class="t-count">{{ $t.count }} 篇</span>
+        </a>
+        {{ end }}
+      </div>
+      <nav class="more-themes" aria-label="更多主题">
+        <span class="mt-label">更多主题</span>
+        {{ range $d.more_themes }}<a href="{{ .url }}">{{ .name }} <i>{{ .count }}</i></a>{{ end }}
+      </nav>
+    </div>
+  </section>
+
+  <section class="featured" id="featured">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">04</span>
+        <h2>精选</h2>
+        <span class="sec-en">Editor's Picks</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">当年编辑们挑出来的好文章，从 2013 到 2018。</p>
+      {{ with $d.featured }}
+      {{ $main := index . 0 }}
+      <div class="feature-grid">
+        <article class="f-main">
+          <a href="{{ $main.url }}">
+            <figure><img src="{{ $main.image }}" alt="{{ $main.title }}" loading="lazy"></figure>
+            <p class="meta"><span>{{ $main.date }}</span><span>{{ $main.author }}</span></p>
+            <h3>{{ $main.title }}</h3>
+            <p class="excerpt">{{ $main.excerpt }}</p>
+            <span class="link-arrow">阅读全文 →</span>
+          </a>
+        </article>
+        <div class="f-list">
+          {{ range $i, $p := . }}{{ if gt $i 0 }}
+          <a class="f-item" href="{{ $p.url }}">
+            <div class="f-item-text">
+              <p class="meta">{{ $p.date }} · {{ $p.author }}</p>
+              <h3>{{ $p.title }}</h3>
+              <p class="excerpt">{{ $p.excerpt }}</p>
+            </div>
+            {{ if $p.image }}<img src="{{ $p.image }}" alt="" loading="lazy">{{ end }}
+          </a>
+          {{ end }}{{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="authors" id="authors">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">05</span>
+        <h2>作者</h2>
+        <span class="sec-en">Writers</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">写下这些字的人。</p>
+      <div class="author-grid">
+        {{ range $d.authors }}
+        <div class="author">
+          <span class="a-name">{{ .name }}</span>
+          <span class="a-count">{{ .count }} 篇</span>
+        </div>
+        {{ end }}
+      </div>
+      <p class="authors-note">另有署名 CAPE 的编辑部文章 {{ $d.cape_org }} 篇。</p>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">06</span>
+        <h2>影像</h2>
+        <span class="sec-en">From the Archive</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <div class="gallery-grid">
+        {{ range $d.gallery }}
+        <a class="shot" href="{{ .url }}">
+          <img src="{{ .image }}" alt="{{ .title }}" loading="lazy">
+          <span class="shot-cap"><i>{{ substr .date 0 4 }}</i>{{ .title }}</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="{{ "/about-cape/" | relURL }}">关于</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,176 @@
+# -*- coding: utf-8 -*-
+"""生成首页 data/archive_home.json —— CAPE 十五周年档案馆首页数据。
+用法: python tools/build_archive_data.py
+"""
+import os, io, re, json, urllib.parse
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+POSTS = os.path.join(ROOT, "content", "post")
+OUT = os.path.join(ROOT, "data", "archive_home.json")
+
+THEMES = [
+    ("海外行者分享", "在世界各地的实习、留学与旅行现场"),
+    ("CAPE随笔", "观察、思考与日常书写"),
+    ("CAPE专栏", "专栏作者的长期书写"),
+    ("CAPE Meetup", "线下见面，一起做事"),
+    ("编辑推荐", "当年编辑们挑出来的好文章"),
+    ("CAPE TALK", "与青年行动者对话"),
+    ("探访世界高校", "校园、课堂与教育的另一种可能"),
+    ("环球社会创新观察", "社会企业与社会创新的全球现场"),
+]
+
+MORE_THEMES = ["中国走出去", "间隔年", "返乡青年", "支教", "环保青年", "创意空间", "CAPE专题", "星星的孩子"]
+
+FEATURED = [
+    "/2013/09/talk-with-first-gap-year-man/",
+    "/2014/05/haforenzaifeizhou/",
+    "/2017/03/the-letter-form-fiji-1/",
+    "/2017/12/from-berkeley-to-minerva/",
+    "/2018/09/chinese-young-people-and-young-china-an-observation-of-the-united-states-after-90s/",
+    "/2018/11/latin-america-startup-opp/",
+]
+
+GALLERY = [
+    "/2017/03/the-letter-form-fiji-1/",
+    "/2013/09/talk-with-first-gap-year-man/",
+    "/2014/05/haforenzaifeizhou/",
+    "/2013/12/jiaqians-story/",
+    "/2013/11/buring-man/",
+    "/2014/06/open-a-window-build-a-bridge/",
+    "/2017/12/from-berkeley-to-minerva/",
+    "/2018/09/chinese-young-people-and-young-china-an-observation-of-the-united-states-after-90s/",
+    "/2018/11/latin-america-startup-opp/",
+    "/2018/03/the-story-of-gengxin-rural-community-innovation/",
+    "/2014/03/in-israel/",
+    "/2014/04/hangwei-in-ghana/",
+]
+
+
+def cat_url(name):
+    """Hugo 的分类 term URL：小写 + 空格转连字符，再 percent-encode。"""
+    slug = name.lower().replace(" ", "-")
+    return "/categories/" + urllib.parse.quote(slug)
+
+
+def read(fn):
+    with io.open(fn, encoding="utf-8", errors="ignore") as f:
+        return f.read()
+
+
+def fm(text):
+    m = re.match(r"^---\s*\n(.*?)\n---", text, re.S)
+    return m.group(1) if m else ""
+
+
+def field(head, name):
+    m = re.search(r"^" + name + r":\s*(.*)$", head, re.M)
+    if not m:
+        return ""
+    v = m.group(1).strip()
+    if len(v) >= 2 and v[0] == v[-1] and v[0] in "'\"":
+        v = v[1:-1]
+    return v
+
+
+def list_field(head, name):
+    m = re.search(r"^" + name + r":\s*\n((?:\s+-\s*.+\n?)+)", head, re.M)
+    if not m:
+        return []
+    return [x.strip().strip("'\"") for x in re.findall(r"-\s*(.+)", m.group(1))]
+
+
+def img_exists(image):
+    if not image:
+        return False
+    p = image.lstrip("/")
+    return os.path.exists(os.path.join(ROOT, "content", p)) or os.path.exists(os.path.join(ROOT, "static", p))
+
+
+posts = []
+for fn in os.listdir(POSTS):
+    if not fn.endswith(".md"):
+        continue
+    text = read(os.path.join(POSTS, fn))
+    head = fm(text)
+    posts.append({
+        "title": field(head, "title"),
+        "date": field(head, "date")[:10],
+        "author": field(head, "author"),
+        "url": field(head, "url"),
+        "image": field(head, "featured_image"),
+        "excerpt": field(head, "excerpt"),
+        "cats": list_field(head, "categories"),
+    })
+
+by_url = {p["url"]: p for p in posts}
+years = Counter(p["date"][:4] for p in posts if p["date"])
+authors = Counter(p["author"] for p in posts if p["author"])
+cats = Counter(c for p in posts for c in p["cats"])
+
+# images under wp-content/uploads
+img_count = 0
+for r, _, fs in os.walk(os.path.join(ROOT, "content", "wp-content", "uploads")):
+    img_count += len(fs)
+
+def clean_excerpt(s, n=92):
+    s = re.sub(r"<[^>]+>", "", s or "")
+    s = re.sub(r"\s+", " ", s).strip()
+    return (s[:n] + "…") if len(s) > n else s
+
+themes = [
+    {"name": n, "desc": d, "count": cats.get(n, 0),
+     "url": cat_url(n)}
+    for n, d in THEMES
+]
+more = [{"name": n, "count": cats.get(n, 0), "url": cat_url(n)} for n in MORE_THEMES if cats.get(n, 0)]
+
+author_rows = [{"name": a, "count": c} for a, c in authors.most_common() if a not in ("CAPE", "CAPE Meetup")]
+cape_org = authors.get("CAPE", 0)
+
+featured = []
+for u in FEATURED:
+    p = by_url.get(u)
+    if not p:
+        print("missing featured:", u)
+        continue
+    featured.append({
+        "title": p["title"], "url": p["url"], "date": p["date"], "author": p["author"],
+        "image": p["image"] if img_exists(p["image"]) else "",
+        "excerpt": clean_excerpt(p["excerpt"]),
+    })
+
+gallery = []
+for u in GALLERY:
+    p = by_url.get(u)
+    if not p or not img_exists(p["image"]):
+        print("missing gallery:", u)
+        continue
+    gallery.append({"title": p["title"], "url": p["url"], "date": p["date"], "image": p["image"]})
+
+data = {
+    "stats": {
+        "posts": len(posts),
+        "authors": len(authors),
+        "images": img_count,
+        "images_fmt": format(img_count, ","),
+        "years": len(years),
+        "first": min(p["date"] for p in posts if p["date"]),
+        "last": max(p["date"] for p in posts if p["date"]),
+    },
+    "years": [{"year": y, "count": years[y], "bar": max(6, round(years[y] / max(years.values()) * 150))} for y in sorted(years)],
+    "themes": themes,
+    "more_themes": more,
+    "authors": author_rows,
+    "cape_org": cape_org,
+    "featured": featured,
+    "gallery": gallery,
+}
+os.makedirs(os.path.dirname(OUT), exist_ok=True)
+with io.open(OUT, "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False, indent=1)
+print("wrote", OUT)
+print("stats:", data["stats"])
+print("themes:", [(t["name"], t["count"]) for t in themes])
+print("authors:", author_rows[:12])
+print("featured:", len(featured), "gallery:", len(gallery))
