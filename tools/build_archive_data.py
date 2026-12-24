@@ -80,6 +80,35 @@ def list_field(head, name):
     return [x.strip().strip("'\"") for x in re.findall(r"-\s*(.+)", m.group(1))]
 
 
+# --- 正文里的真实作者署名（front matter 的 author 是 WP 编辑账号，不是作者）---
+# 支持：文/xxx、文：xxx、作者：xxx、xxx / 文、by xxx
+def clean_byline(raw):
+    s = raw.replace("&nbsp;", " ").replace(" ", " ")
+    s = re.sub(r"<[^>]*>", " ", s).strip()
+    for _ in range(2):
+        s = re.sub(r"^(文|图|文字|摄影|图片)\s*[/／|]\s*", "", s).strip()
+        s = re.sub(r"^(文|图)\s*[:：]\s*", "", s).strip()
+    s = re.split(r"[，,。;；:：|\n]", s)[0]
+    s = re.split(r"\s+(?:编辑|图|文字|摄影|来自|现为|现就读|就读|是)\b", s)[0]
+    s = re.split(r"[（(]", s)[0]
+    s = s.strip().strip("*").strip().strip("[]").strip("*").strip()
+    s = re.sub(r"\s*\]\[\d+\]\s*$", "", s)
+    return re.sub(r"\s+", " ", s)
+
+
+def extract_byline(body):
+    top = body[:1500].replace("&nbsp;", " ").replace(" ", " ")
+    top = re.sub(r"<[^>]*>", " ", top)
+    m = (re.search(r"文\s*[/／|]\s*([^\n]+)", top)
+         or re.search(r"(?:作者|文)\s*[:：]\s*([^\n]+)", top)
+         or re.search(r"^\s*([^\n]{2,14})\s*[/／]\s*文\s*$", top, re.M)
+         or re.search(r"^\s*by\s+([^\n]+)", top, re.I | re.M))
+    if not m:
+        return ""
+    nm = clean_byline(m.group(1))
+    return nm if 1 <= len(nm) <= 16 else ""
+
+
 def img_exists(image):
     if not image:
         return False
@@ -93,10 +122,13 @@ for fn in os.listdir(POSTS):
         continue
     text = read(os.path.join(POSTS, fn))
     head = fm(text)
+    parts = text.split("---", 2)
+    body = parts[2] if len(parts) > 2 else text
     posts.append({
         "title": field(head, "title"),
         "date": field(head, "date")[:10],
         "author": field(head, "author"),
+        "byline": extract_byline(body),
         "url": field(head, "url"),
         "image": field(head, "featured_image"),
         "excerpt": field(head, "excerpt"),
@@ -105,7 +137,8 @@ for fn in os.listdir(POSTS):
 
 by_url = {p["url"]: p for p in posts}
 years = Counter(p["date"][:4] for p in posts if p["date"])
-authors = Counter(p["author"] for p in posts if p["author"])
+authors = Counter(p["byline"] for p in posts if p["byline"])  # 正文署名，不是 WP 编辑账号
+no_byline = sum(1 for p in posts if not p["byline"])
 cats = Counter(c for p in posts for c in p["cats"])
 
 # images under wp-content/uploads
@@ -125,8 +158,7 @@ themes = [
 ]
 more = [{"name": n, "count": cats.get(n, 0), "url": cat_url(n)} for n in MORE_THEMES if cats.get(n, 0)]
 
-author_rows = [{"name": a, "count": c} for a, c in authors.most_common() if a not in ("CAPE", "CAPE Meetup")]
-cape_org = authors.get("CAPE", 0)
+author_rows = [{"name": a, "count": c} for a, c in authors.most_common(12)]
 
 featured = []
 for u in FEATURED:
@@ -162,7 +194,7 @@ data = {
     "themes": themes,
     "more_themes": more,
     "authors": author_rows,
-    "cape_org": cape_org,
+    "no_byline": no_byline,
     "featured": featured,
     "gallery": gallery,
 }

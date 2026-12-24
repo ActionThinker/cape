@@ -1,4 +1,5 @@
 {{- $d := hugo.Data.archive_home -}}
+{{- $w := hugo.Data.world_footprint -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -40,6 +41,7 @@
     <nav class="nav" aria-label="主导航">
       <a href="{{ "/why/" | relURL }}">缘起</a>
       <a href="#timeline">年代</a>
+      <a href="#world">足迹</a>
       <a href="#themes">主题</a>
       <a href="#featured">精选</a>
       <a href="#authors">作者</a>
@@ -63,7 +65,7 @@
       <div class="stats">
         <div class="stat"><span class="n">{{ $d.stats.posts }}</span><span class="l">篇文章</span></div>
         <div class="stat"><span class="n">{{ $d.stats.images_fmt }}</span><span class="l">张影像</span></div>
-        <div class="stat"><span class="n">{{ $d.stats.authors }}</span><span class="l">位署名作者</span></div>
+        <div class="stat"><span class="n">{{ $d.stats.authors }}</span><span class="l">位作者</span></div>
         <div class="stat"><span class="n">{{ $d.stats.years }}</span><span class="l">个年份</span></div>
       </div>
     </div>
@@ -114,10 +116,50 @@
     </div>
   </section>
 
-  <section class="themes" id="themes">
+  <section class="world" id="world">
     <div class="wrap">
       <header class="sec-head">
         <span class="sec-num">03</span>
+        <h2>世界足迹</h2>
+        <span class="sec-en">Footprints</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">{{ $w.total_posts }} 篇文章写到 {{ $w.total_countries }} 个国家、{{ $w.total_mentions }} 次提及。地图上颜色越深、圆圈越大，被写得越多。</p>
+      <figure class="world-map">
+        {{ os.ReadFile "static/img/world-footprint.svg" | safeHTML }}
+      </figure>
+      <div class="world-legend">
+        <span><i class="lg-fill"></i>国界颜色越深 = 被提及越多</span>
+        <span><i class="lg-dot"></i>圆圈大小 = 提及次数（前 14 国）</span>
+        <span>中国为起点，不计入</span>
+      </div>
+      <div class="world-lists">
+        <div class="continents">
+          {{ range $w.continents }}
+          <div class="cont">
+            <span class="c-name">{{ .name }}</span>
+            <span class="c-sub">{{ .countries }} 国 · {{ .posts }} 篇</span>
+            <span class="c-num">{{ .mentions }} 次</span>
+          </div>
+          {{ end }}
+        </div>
+        <ol class="country-rank">
+          {{ range $i, $c := first 12 $w.countries }}
+          <li>
+            <span class="rk">{{ printf "%02d" (add $i 1) }}</span>
+            <span class="cn">{{ $c.name }}</span>
+            <span class="cm">{{ $c.mentions }} 次</span>
+          </li>
+          {{ end }}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="themes" id="themes">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">04</span>
         <h2>主题</h2>
         <span class="sec-en">By Theme</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -142,7 +184,7 @@
   <section class="featured" id="featured">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">04</span>
+        <span class="sec-num">05</span>
         <h2>精选</h2>
         <span class="sec-en">Editor's Picks</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -180,7 +222,7 @@
   <section class="authors" id="authors">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">05</span>
+        <span class="sec-num">06</span>
         <h2>作者</h2>
         <span class="sec-en">Writers</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -194,14 +236,14 @@
         </div>
         {{ end }}
       </div>
-      <p class="authors-note">另有署名 CAPE 的编辑部文章 {{ $d.cape_org }} 篇。</p>
+      <p class="authors-note">按正文署名「文 / xxx」统计，共 {{ $d.stats.authors }} 位。另有 {{ $d.no_byline }} 篇正文未标署名。</p>
     </div>
   </section>
 
   <section class="gallery" id="gallery">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">06</span>
+        <span class="sec-num">07</span>
         <h2>影像</h2>
         <span class="sec-en">From the Archive</span>
         <span class="sec-rule" aria-hidden="true"></span>

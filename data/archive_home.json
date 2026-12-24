@@ -1,7 +1,7 @@
 {
  "stats": {
   "posts": 716,
-  "authors": 13,
+  "authors": 237,
   "images": 8567,
   "images_fmt": "8,567",
   "years": 9,
@@ -149,51 +149,55 @@
  ],
  "authors": [
   {
-   "name": "Joy",
-   "count": 69
+   "name": "庄巧祎",
+   "count": 33
   },
   {
-   "name": "Sizzy",
-   "count": 64
-  },
-  {
-   "name": "deanzuo",
-   "count": 22
-  },
-  {
-   "name": "邱不苑",
-   "count": 16
-  },
-  {
-   "name": "kk",
-   "count": 16
-  },
-  {
-   "name": "tccool",
-   "count": 11
-  },
-  {
-   "name": "不靠谱仔",
-   "count": 5
-  },
-  {
-   "name": "沙发客徐大",
-   "count": 5
-  },
-  {
-   "name": "dawaxu",
-   "count": 4
-  },
-  {
-   "name": "xguozi",
-   "count": 3
+   "name": "黄泓翔",
+   "count": 30
   },
   {
    "name": "赵轩",
-   "count": 1
+   "count": 26
+  },
+  {
+   "name": "吴孟霖",
+   "count": 25
+  },
+  {
+   "name": "周舒",
+   "count": 16
+  },
+  {
+   "name": "郑清之",
+   "count": 14
+  },
+  {
+   "name": "La Isla Bonita",
+   "count": 13
+  },
+  {
+   "name": "李莹莹",
+   "count": 11
+  },
+  {
+   "name": "潘文颖",
+   "count": 10
+  },
+  {
+   "name": "陈婉怡",
+   "count": 9
+  },
+  {
+   "name": "董弈",
+   "count": 6
+  },
+  {
+   "name": "Rebecca Chen",
+   "count": 5
   }
  ],
- "cape_org": 467,
+ "no_byline": 184,
  "featured": [
   {
    "title": "专访中国间隔年第一人：你或许想错了间隔年",
