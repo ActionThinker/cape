@@ -282,7 +282,7 @@ tags:
  [10]: http://weibo.com/1855590651 "shinnkyou"
  [11]: http://weibo.com/1752462751 "疯子锴"
  [12]: http://weibo.com/jinyingshu82 "靳颖姝"
- [13]: http://www.weare.sg%0D/
+ [13]: http://www.weare.sg/
  [14]: http://weibo.com/n/OliverDing
  [15]: http://s.weibo.com/weibo/%25E4%25BA%2591%25E6%2599%25BA%25E6%2585%25A7
  [16]: http://s.weibo.com/weibo/TED

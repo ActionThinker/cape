@@ -2,7 +2,7 @@
 title: 社群特点
 author: CAPE
 type: page
-date: -001-11-30T00:00:00+00:00
+date: 2016-01-01T00:00:00+00:00
 draft: true
 posturl_add_url:
   - 'yes'

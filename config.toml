@@ -1,5 +1,5 @@
-baseURL = "http://www.capechina.org"
-languageCode = "zh-CN"
+baseURL = "https://capechina.org/"
+locale = "zh-CN"
 title = "CAPE|全球青年实践网络"
 publishdir = "docs"
 theme="maupassant-hugo"
@@ -7,6 +7,9 @@ theme="maupassant-hugo"
 hasCJKLanguage = true
 
 summaryLength = 240
+
+[markup.goldmark.renderer]
+  unsafe = true
 
 [menu]
 
