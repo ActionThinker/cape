@@ -204,6 +204,7 @@
    "url": "/2013/09/talk-with-first-gap-year-man/",
    "date": "2013-09-16",
    "author": "CAPE",
+   "byline": "荷兰在线",
    "image": "/wp-content/uploads/2013/09/sun1_fu_ben_.jpg",
    "excerpt": "“间隔年”的概念是孙东纯最早引入中国的，这个辞去工作踏上长途旅行的男子，在途中遇见自己的爱情并定居日本。然而多年后回看间隔年时，孙东纯却感觉如今人们选择间隔年的初衷有些变味儿：“一次间…"
   },
@@ -212,6 +213,7 @@
    "url": "/2014/05/haforenzaifeizhou/",
    "date": "2014-05-13",
    "author": "deanzuo",
+   "byline": "",
    "image": "/wp-content/uploads/2014/05/image.jpg",
    "excerpt": "一份探索世界的心，外加一张单程机票，哈佛毕业的王媛从波士顿来到肯尼亚，决心在这里度过两年的时光；从世界经合组织到联合国再到欧盟，最终落脚一个NGO，她目前在做中国企业在非洲发展的研究；…"
   },
@@ -220,6 +222,7 @@
    "url": "/2017/03/the-letter-form-fiji-1/",
    "date": "2017-03-02",
    "author": "CAPE",
+   "byline": "",
    "image": "/wp-content/uploads/2017/03/Fiji-991x470.jpg",
    "excerpt": "这两年以来，因为做CAPE的原因，我鼓励了很多在留学海外或者到国外做社会实践的朋友分享他们的海外观察和经历故事，一定程度上开阔了部分大陆青年的国际视野，而我的女朋友也是其中的一位。"
   },
@@ -228,6 +231,7 @@
    "url": "/2017/12/from-berkeley-to-minerva/",
    "date": "2017-12-19",
    "author": "CAPE",
+   "byline": "梁晓帆",
    "image": "/wp-content/uploads/2017/12/ben-all-company.width-3000.jpg",
    "excerpt": "对于晓帆来说，教育是一件很个性化的事情。没有所谓最好的教育，从来都是这个教育方式适不适合你。相信有一天，晓帆对于教育的思考和行动能对教育这个行业注入新鲜血液。"
   },
@@ -236,6 +240,7 @@
    "url": "/2018/09/chinese-young-people-and-young-china-an-observation-of-the-united-states-after-90s/",
    "date": "2018-09-18",
    "author": "CAPE",
+   "byline": "戴三才",
    "image": "/wp-content/uploads/2018/09/zak.jpg",
    "excerpt": "这一代年轻人是中国现代史上第一代可以权衡“想要什么”与“需要什么”的人。他们是有身份意识的、不安分的一代，也是将决定在现代世界中，作为中国人意味着什么的一代。"
   },
@@ -244,6 +249,7 @@
    "url": "/2018/11/latin-america-startup-opp/",
    "date": "2018-11-14",
    "author": "CAPE",
+   "byline": "",
    "image": "/wp-content/uploads/2018/11/82090040-640x427.jpg",
    "excerpt": "提到拉美，大概人们脑海中联想到的关键词，可以总结为这么几个：毒枭、腐败、游击队，足球、狂欢、高通胀。事实上，这些词代表的现象确实存在。"
   }
@@ -320,6 +326,72 @@
    "url": "/2014/04/hangwei-in-ghana/",
    "date": "2014-04-01",
    "image": "/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg"
+  }
+ ],
+ "seeds": [
+  {
+   "quote": "当你在积极为别人搭桥的时候，别人也会为你搭桥。",
+   "author": "陈露",
+   "role": "CAPE 创办人",
+   "year": "2011",
+   "title": "世界之美 其实触手可及",
+   "url": "/2011/07/its-easy-to-touch-the-world/"
+  },
+  {
+   "quote": "当你为一件事情坚持到一定的时候，很多人很多事都会为你坚持。",
+   "author": "徐广佳",
+   "role": "CAPE 联合发起人",
+   "year": "2011",
+   "title": "旅行本身，已是意义",
+   "url": "/2011/07/the-meaning-of-journey/"
+  },
+  {
+   "quote": "世界很大，可当走出去了，其实也很小。",
+   "author": "Sizzy",
+   "role": "CAPE 联合发起人",
+   "year": "2011",
+   "title": "在路上",
+   "url": "/2011/07/on-the-road/"
+  },
+  {
+   "quote": "自己之外，有一个很大的世界；中国之内，并不缺乏精彩的故事。",
+   "author": "Erica",
+   "role": "CAPE 成员",
+   "year": "2011",
+   "title": "自己之外，有一个很大的世界",
+   "url": "/2011/07/there-is-a-big-world-near-us/"
+  },
+  {
+   "quote": "有趣的人一多，自然就有好故事。",
+   "author": "庄巧祎",
+   "role": "CAPE 主编",
+   "year": "2014",
+   "title": "三周年命题作文：开一扇窗，搭一座桥",
+   "url": "/2014/06/open-a-window-build-a-bridge/"
+  },
+  {
+   "quote": "任何人的成长都不是一个孤立的故事，而是一群人的相互影响。",
+   "author": "陈露",
+   "role": "CAPE 创办人",
+   "year": "2015",
+   "title": "让「青年发展」成为重要的社会议题",
+   "url": "/2015/03/youth-development/"
+  },
+  {
+   "quote": "重要的不是问题，而是我们面对问题时所采取的行动。",
+   "author": "陈露",
+   "role": "CAPE 创办人",
+   "year": "2015",
+   "title": "CAPE 2.0：写在 CAPE 四周年",
+   "url": "/2015/06/cape-4-anniversary/"
+  },
+  {
+   "quote": "看到的是一个不断积累的自己，和一个不断扩大的世界。",
+   "author": "陈柯如",
+   "role": "CAPExSG 发起人",
+   "year": "2014",
+   "title": "从 CAPE 到 CAPExSG：连结中国大陆与新加坡",
+   "url": "/2014/06/from-cape-to-capexsg/"
   }
  ]
 }

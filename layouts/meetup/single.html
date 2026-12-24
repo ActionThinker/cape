@@ -1,0 +1,207 @@
+{{- $m := hugo.Data.meetup -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPE Meetup · 一座城市，一场对话 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE Meetup 遵循 Meetup with Purpose 的聚会理念，2012 年 6 月第一场，2013 年覆盖全球 31 个城市 102 场。68 篇现场记录、26 座城市、7 类主题。">
+<meta property="og:title" content="CAPE Meetup · 一座城市，一场对话">
+<meta property="og:description" content="2012—2015，68 篇现场记录，26 座城市。每个参加者既是分享者，也是行动者。">
+<meta property="og:type" content="website">
+<meta name="author" content="CAPE">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "CAPE Meetup · 一座城市，一场对话",
+  "url": "https://capechina.org/meetup/",
+  "inLanguage": "zh-CN",
+  "isPartOf": { "@type": "WebSite", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" }
+}
+</script>
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/#timeline" | relURL }}">年代</a>
+      <a href="{{ "/#world" | relURL }}">足迹</a>
+      <a href="{{ "/#themes" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}" class="is-current">Meetup</a>
+      <a href="{{ "/#featured" | relURL }}">精选</a>
+      <a href="{{ "/#authors" | relURL }}">作者</a>
+      <a href="{{ "/#gallery" | relURL }}">影像</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="mp-hero wrap">
+    <p class="kicker">CAPE MEETUP · 2012—2015 · MEETUP WITH PURPOSE</p>
+    <h1 class="hero-title">一座城市，<br><em>一场对话</em></h1>
+    <p class="lead">2012 年 6 月，第一场 CAPE Meetup 开始。遵循 <strong>Meetup with Purpose</strong> 的聚会理念，青年人在一座城市里发起一场主题式聚会——分享彼此的故事和经历，相互启发，推动跨界合作与行动创造。</p>
+    <p class="mp-quote">「每个参加者即是分享者和行动者。」</p>
+    <div class="hero-cta">
+      <a class="btn" href="{{ "/2014/05/cape-meetup-program-2013-annual-report/" | relURL }}">看 2013 年度报告 <span aria-hidden="true">→</span></a>
+      <a class="link-under" href="{{ "/cape-meetup/" | relURL }}">Meetup 介绍 &amp; 发起须知</a>
+    </div>
+  </section>
+
+  <section class="mp-stats-band">
+    <div class="wrap">
+      <div class="mp-stats">
+        <div><b>31</b><span>座城市</span></div>
+        <div><b>102</b><span>场 Meetup</span></div>
+        <div><b>2000+</b><span>位参与者</span></div>
+        <div><b>200+</b><span>位发起人</span></div>
+      </div>
+      <p class="mp-note">2013 年度报告 · 2012 年 6 月，第一场 CAPE Meetup 举办</p>
+    </div>
+  </section>
+
+  <section class="mp-photos" aria-label="CAPE Meetup 现场照片">
+    {{ $half := div (len $m.photos) 2 }}
+    <div class="mp-marquee">
+      <div class="mm-track">
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+      </div>
+    </div>
+    <div class="mp-marquee">
+      <div class="mm-track mm-rev">
+        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-cities wrap">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>城市</h2>
+      <span class="sec-en">Cities</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    <p class="sec-lead">档案里留下聚会记录的 {{ $m.city_count }} 座城市——从深圳、西安、北京、南宁，到香港、新加坡、纽约。</p>
+    <div class="city-wall">
+      {{ range $m.cities }}<span class="city-chip">{{ .name }}<i>{{ .count }}</i></span>{{ end }}
+    </div>
+    <p class="mp-note">2013 年报还提到：波士顿、旧金山、芝加哥、伦敦、剑桥、休斯顿，以及厦门、青岛、南京、郑州、苏州、宁波、扬州、河源、台湾等。</p>
+  </section>
+
+  <section class="mp-timeline wrap">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>一场场</h2>
+      <span class="sec-en">Timeline</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    <p class="sec-lead">{{ $m.posts }} 篇现场回顾、总结与年报，按时间排开。</p>
+    <ol class="mp-tl">
+      {{ range $m.timeline }}
+      <li>
+        <span class="tl-date">{{ replace .date "-" "." }}</span>
+        <span class="tl-city">{{ .city }}</span>
+        <a class="tl-title" href="{{ .url }}">{{ .title }}</a>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+
+  <section class="mp-topics">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">03</span>
+        <h2>聊过的话题</h2>
+        <span class="sec-en">Topics</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">2013 年度报告把那年 102 场 Meetup 的主题归为七类。</p>
+      <div class="topic-grid">
+        {{ range $m.topic_groups }}
+        <div class="topic-card">
+          <h3>{{ .name }}</h3>
+          <div class="topic-items">{{ range .items }}<span>{{ . }}</span>{{ end }}</div>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="mp-forms wrap">
+    <header class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>四种形式</h2>
+      <span class="sec-en">Formats</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    <div class="form-grid">
+      {{ range $m.formats }}
+      <div class="form-card">
+        <h3>{{ .name }}</h3>
+        <p>{{ .desc }}</p>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="mp-how wrap">
+    <header class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>如何发起</h2>
+      <span class="sec-en">How to</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    <p class="sec-lead">CAPE Meetup 是一个开放的品牌与框架——任何人都可以在一座城市发起一场。发起五步：</p>
+    <ol class="how-list">
+      <li><b>定主题</b>确定主题、时间、地点，至少提前 10 天填写《CAPE Meetup 发起申请表》</li>
+      <li><b>写召集</b>参照模板写一篇召集文稿，附一张有城市特色的照片做海报</li>
+      <li><b>自组织</b>活动设计、场地联络、招募参与者由发起人全权张罗（可邀 1–3 位共同发起人）</li>
+      <li><b>现场</b>介绍 CAPE；每个参加者既是分享者，也是行动者，最后落到 Call to Action</li>
+      <li><b>留记录</b>活动后写一篇回顾，提交合照与花絮</li>
+    </ol>
+    <p class="mp-rules">一次 Meetup 一般 2–3 小时、不超过 30 人；发起人不得盈利，费用由参加者 AA 分摊。</p>
+    <a class="link-arrow" href="{{ "/cape-meetup/" | relURL }}">阅读《CAPE Meetup 介绍 &amp; 发起须知》全文 <span aria-hidden="true">→</span></a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="{{ "/about-cape/" | relURL }}">关于</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

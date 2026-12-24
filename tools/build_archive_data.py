@@ -46,6 +46,34 @@ GALLERY = [
     "/2014/04/hangwei-in-ghana/",
 ]
 
+# 「CAPE 视角」—— 2011 年最初的几位 + 运营团队的思考与故事记录（金句摘自原文）
+SEEDS = [
+    {"quote": "当你在积极为别人搭桥的时候，别人也会为你搭桥。",
+     "author": "陈露", "role": "CAPE 创办人", "year": "2011",
+     "title": "世界之美 其实触手可及", "url": "/2011/07/its-easy-to-touch-the-world/"},
+    {"quote": "当你为一件事情坚持到一定的时候，很多人很多事都会为你坚持。",
+     "author": "徐广佳", "role": "CAPE 联合发起人", "year": "2011",
+     "title": "旅行本身，已是意义", "url": "/2011/07/the-meaning-of-journey/"},
+    {"quote": "世界很大，可当走出去了，其实也很小。",
+     "author": "Sizzy", "role": "CAPE 联合发起人", "year": "2011",
+     "title": "在路上", "url": "/2011/07/on-the-road/"},
+    {"quote": "自己之外，有一个很大的世界；中国之内，并不缺乏精彩的故事。",
+     "author": "Erica", "role": "CAPE 成员", "year": "2011",
+     "title": "自己之外，有一个很大的世界", "url": "/2011/07/there-is-a-big-world-near-us/"},
+    {"quote": "有趣的人一多，自然就有好故事。",
+     "author": "庄巧祎", "role": "CAPE 主编", "year": "2014",
+     "title": "三周年命题作文：开一扇窗，搭一座桥", "url": "/2014/06/open-a-window-build-a-bridge/"},
+    {"quote": "任何人的成长都不是一个孤立的故事，而是一群人的相互影响。",
+     "author": "陈露", "role": "CAPE 创办人", "year": "2015",
+     "title": "让「青年发展」成为重要的社会议题", "url": "/2015/03/youth-development/"},
+    {"quote": "重要的不是问题，而是我们面对问题时所采取的行动。",
+     "author": "陈露", "role": "CAPE 创办人", "year": "2015",
+     "title": "CAPE 2.0：写在 CAPE 四周年", "url": "/2015/06/cape-4-anniversary/"},
+    {"quote": "看到的是一个不断积累的自己，和一个不断扩大的世界。",
+     "author": "陈柯如", "role": "CAPExSG 发起人", "year": "2014",
+     "title": "从 CAPE 到 CAPExSG：连结中国大陆与新加坡", "url": "/2014/06/from-cape-to-capexsg/"},
+]
+
 
 def cat_url(name):
     """Hugo 的分类 term URL：小写 + 空格转连字符，再 percent-encode。"""
@@ -168,6 +196,7 @@ for u in FEATURED:
         continue
     featured.append({
         "title": p["title"], "url": p["url"], "date": p["date"], "author": p["author"],
+        "byline": p.get("byline", ""),
         "image": p["image"] if img_exists(p["image"]) else "",
         "excerpt": clean_excerpt(p["excerpt"]),
     })
@@ -197,6 +226,7 @@ data = {
     "no_byline": no_byline,
     "featured": featured,
     "gallery": gallery,
+    "seeds": SEEDS,
 }
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with io.open(OUT, "w", encoding="utf-8") as f:

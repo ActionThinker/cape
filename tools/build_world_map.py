@@ -201,12 +201,11 @@ def main():
         rows.append({"name": name, "ne": zh, "continent": cont, "posts": pcount, "mentions": mcount,
                      "feature": f})
 
-    rows.sort(key=lambda r: (-r["mentions"], r["name"]))
+    rows.sort(key=lambda r: (-r["posts"], r["name"]))
     continents = {}
     for r in rows:
-        c = continents.setdefault(r["continent"], {"name": r["continent"], "countries": 0, "mentions": 0, "posts": 0})
+        c = continents.setdefault(r["continent"], {"name": r["continent"], "countries": 0, "posts": 0})
         c["countries"] += 1
-        c["mentions"] += r["mentions"]
     for cname in continents:
         pats = [pat for (name, pat, cont, ne) in COMPILED if cont == cname]
         n = sum(1 for fn, body in posts if any(p.search(body) for p in pats))
@@ -262,7 +261,7 @@ def main():
                 best = (cx / (6 * a), cy / (6 * a)) if a else pts[0]
         return best
 
-    maxm = max(r["mentions"] for r in rows)
+    maxp = max(r["posts"] for r in rows)
     hit = {r["ne"]: r for r in rows}
 
     def color(t):
@@ -282,9 +281,9 @@ def main():
             continue
         r = hit.get(zh)
         if r:
-            t = (r["mentions"] / maxm) ** 0.5
-            paths.append('<path class="hit" fill="%s" d="%s"><title>%s · %d 次</title></path>'
-                         % (color(t), d, r["name"], r["mentions"]))
+            t = (r["posts"] / maxp) ** 0.5
+            paths.append('<path class="hit" fill="%s" d="%s"><title>%s · %d 篇</title></path>'
+                         % (color(t), d, r["name"], r["posts"]))
         else:
             paths.append('<path class="land" d="%s"/>' % d)
 
@@ -296,22 +295,23 @@ def main():
             cx, cy = proj(lon, lat)
         else:
             cx, cy = centroid(r["feature"])
-        rr = 3.2 + 14.0 * math.sqrt(r["mentions"] / maxm)
-        bub.append('<circle cx="%.1f" cy="%.1f" r="%.1f" class="bub"><title>%s · %d 次 · %d 篇</title></circle>'
-                   % (cx, cy, rr, r["name"], r["mentions"], r["posts"]))
+        rr = 3.2 + 14.0 * math.sqrt(r["posts"] / maxp)
+        bub.append('<circle cx="%.1f" cy="%.1f" r="%.1f" class="bub"><title>%s · %d 篇</title></circle>'
+                   % (cx, cy, rr, r["name"], r["posts"]))
 
-    # 地图标签：前 10 个国家（anchor, dx, dy）
+    # 地图标签（anchor, dx, dy）—— 欧洲气泡挤，把标签错开摆放
     LABELS = {
         "美国": ("start", 21, 5),
         "印度": ("end", -14, 5),
         "巴西": ("start", 15, 5),
         "日本": ("end", -14, 5),
-        "土耳其": ("middle", 0, -15),
-        "以色列": ("end", -12, 5),
-        "肯尼亚": ("start", 13, 5),
         "英国": ("end", -11, 4),
+        "法国": ("end", -30, 12),
+        "德国": ("start", 13, -5),
+        "土耳其": ("middle", 0, -15),
         "新加坡": ("middle", 3, 23),
-        "新西兰": ("end", -11, 4),
+        "意大利": ("middle", 0, 25),
+        "肯尼亚": ("start", 13, 5),
     }
     labels = []
     for r in rows[:14]:
@@ -323,8 +323,8 @@ def main():
         else:
             cx, cy = centroid(r["feature"])
         anchor, dx, dy = LABELS[r["name"]]
-        labels.append('<text x="%.1f" y="%.1f" text-anchor="%s" class="bl">%s %s</text>'
-                      % (cx + dx, cy + dy, anchor, r["name"], format(r["mentions"], ",")))
+        labels.append('<text x="%.1f" y="%.1f" text-anchor="%s" class="bl">%s %d 篇</text>'
+                      % (cx + dx, cy + dy, anchor, r["name"], r["posts"]))
 
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" role="img" '
            'aria-label="CAPE 文章提及国家分布地图">'
@@ -342,19 +342,18 @@ def main():
 
     out = {
         "total_countries": len(rows),
-        "total_mentions": sum(r["mentions"] for r in rows),
         "total_posts": len(posts_with_any),
-        "continents": sorted(continents.values(), key=lambda c: -c["mentions"]),
+        "continents": sorted(continents.values(), key=lambda c: -c["posts"]),
         "countries": [
-            {"name": r["name"], "continent": r["continent"], "posts": r["posts"], "mentions": r["mentions"]}
+            {"name": r["name"], "continent": r["continent"], "posts": r["posts"]}
             for r in rows
         ],
     }
     json.dump(out, io.open(OUT_JSON, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("countries:", len(rows), "mentions:", out["total_mentions"])
+    print("countries:", len(rows), "posts_with_any:", len(posts_with_any))
     for r in rows[:20]:
-        print("  %-10s %-4s posts=%4d mentions=%5d" % (r["name"], r["continent"], r["posts"], r["mentions"]))
-    print("continents:", [(c["name"], c["countries"], c["posts"], c["mentions"]) for c in out["continents"]])
+        print("  %-10s %-4s posts=%4d" % (r["name"], r["continent"], r["posts"]))
+    print("continents:", [(c["name"], c["countries"], c["posts"]) for c in out["continents"]])
     print("svg bytes:", len(svg))
 
 

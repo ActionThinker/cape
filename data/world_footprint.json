@@ -1,42 +1,35 @@
 {
  "total_countries": 119,
- "total_mentions": 7498,
  "total_posts": 592,
  "continents": [
   {
-   "name": "亚洲",
-   "countries": 31,
-   "mentions": 2661,
-   "posts": 314
-  },
-  {
    "name": "北美洲",
    "countries": 12,
-   "mentions": 1603,
    "posts": 351
+  },
+  {
+   "name": "亚洲",
+   "countries": 31,
+   "posts": 314
   },
   {
    "name": "欧洲",
    "countries": 29,
-   "mentions": 1418,
    "posts": 255
-  },
-  {
-   "name": "南美洲",
-   "countries": 10,
-   "mentions": 792,
-   "posts": 96
   },
   {
    "name": "非洲",
    "countries": 31,
-   "mentions": 768,
    "posts": 133
+  },
+  {
+   "name": "南美洲",
+   "countries": 10,
+   "posts": 96
   },
   {
    "name": "大洋洲",
    "countries": 6,
-   "mentions": 256,
    "posts": 64
   }
  ],
@@ -44,716 +37,597 @@
   {
    "name": "美国",
    "continent": "北美洲",
-   "posts": 314,
-   "mentions": 1414
+   "posts": 314
   },
   {
    "name": "印度",
    "continent": "亚洲",
-   "posts": 113,
-   "mentions": 458
-  },
-  {
-   "name": "巴西",
-   "continent": "南美洲",
-   "posts": 55,
-   "mentions": 401
+   "posts": 113
   },
   {
    "name": "日本",
    "continent": "亚洲",
-   "posts": 97,
-   "mentions": 393
-  },
-  {
-   "name": "土耳其",
-   "continent": "亚洲",
-   "posts": 52,
-   "mentions": 340
-  },
-  {
-   "name": "以色列",
-   "continent": "亚洲",
-   "posts": 22,
-   "mentions": 257
-  },
-  {
-   "name": "肯尼亚",
-   "continent": "非洲",
-   "posts": 43,
-   "mentions": 232
+   "posts": 97
   },
   {
    "name": "英国",
    "continent": "欧洲",
-   "posts": 81,
-   "mentions": 194
-  },
-  {
-   "name": "新加坡",
-   "continent": "亚洲",
-   "posts": 52,
-   "mentions": 192
-  },
-  {
-   "name": "尼泊尔",
-   "continent": "亚洲",
-   "posts": 25,
-   "mentions": 175
-  },
-  {
-   "name": "加纳",
-   "continent": "非洲",
-   "posts": 34,
-   "mentions": 155
-  },
-  {
-   "name": "德国",
-   "continent": "欧洲",
-   "posts": 53,
-   "mentions": 149
+   "posts": 81
   },
   {
    "name": "法国",
    "continent": "欧洲",
-   "posts": 66,
-   "mentions": 120
+   "posts": 66
   },
   {
-   "name": "新西兰",
-   "continent": "大洋洲",
-   "posts": 24,
-   "mentions": 117
-  },
-  {
-   "name": "泰国",
-   "continent": "亚洲",
-   "posts": 41,
-   "mentions": 113
-  },
-  {
-   "name": "智利",
+   "name": "巴西",
    "continent": "南美洲",
-   "posts": 8,
-   "mentions": 110
+   "posts": 55
   },
   {
-   "name": "荷兰",
+   "name": "德国",
    "continent": "欧洲",
-   "posts": 22,
-   "mentions": 108
+   "posts": 53
   },
   {
-   "name": "韩国",
+   "name": "土耳其",
    "continent": "亚洲",
-   "posts": 33,
-   "mentions": 98
+   "posts": 52
   },
   {
-   "name": "瑞典",
-   "continent": "欧洲",
-   "posts": 26,
-   "mentions": 94
-  },
-  {
-   "name": "西班牙",
-   "continent": "欧洲",
-   "posts": 46,
-   "mentions": 94
-  },
-  {
-   "name": "加拿大",
-   "continent": "北美洲",
-   "posts": 41,
-   "mentions": 87
+   "name": "新加坡",
+   "continent": "亚洲",
+   "posts": 52
   },
   {
    "name": "意大利",
    "continent": "欧洲",
-   "posts": 48,
-   "mentions": 83
+   "posts": 48
   },
   {
-   "name": "哥伦比亚",
-   "continent": "南美洲",
-   "posts": 15,
-   "mentions": 82
-  },
-  {
-   "name": "越南",
-   "continent": "亚洲",
-   "posts": 41,
-   "mentions": 82
+   "name": "西班牙",
+   "continent": "欧洲",
+   "posts": 46
   },
   {
    "name": "南非",
    "continent": "非洲",
-   "posts": 44,
-   "mentions": 79
+   "posts": 44
   },
   {
-   "name": "厄瓜多尔",
-   "continent": "南美洲",
-   "posts": 14,
-   "mentions": 78
+   "name": "肯尼亚",
+   "continent": "非洲",
+   "posts": 43
   },
   {
-   "name": "柬埔寨",
+   "name": "加拿大",
+   "continent": "北美洲",
+   "posts": 41
+  },
+  {
+   "name": "泰国",
    "continent": "亚洲",
-   "posts": 15,
-   "mentions": 76
+   "posts": 41
   },
   {
-   "name": "克罗地亚",
-   "continent": "欧洲",
-   "posts": 9,
-   "mentions": 73
-  },
-  {
-   "name": "斐济",
-   "continent": "大洋洲",
-   "posts": 13,
-   "mentions": 71
-  },
-  {
-   "name": "伊朗",
+   "name": "越南",
    "continent": "亚洲",
-   "posts": 16,
-   "mentions": 66
+   "posts": 41
   },
   {
-   "name": "葡萄牙",
-   "continent": "欧洲",
-   "posts": 26,
-   "mentions": 63
-  },
-  {
-   "name": "菲律宾",
-   "continent": "亚洲",
-   "posts": 15,
-   "mentions": 62
-  },
-  {
-   "name": "挪威",
-   "continent": "欧洲",
-   "posts": 24,
-   "mentions": 61
-  },
-  {
-   "name": "秘鲁",
-   "continent": "南美洲",
-   "posts": 18,
-   "mentions": 61
-  },
-  {
-   "name": "希腊",
-   "continent": "欧洲",
-   "posts": 23,
-   "mentions": 59
+   "name": "加纳",
+   "continent": "非洲",
+   "posts": 34
   },
   {
    "name": "澳大利亚",
    "continent": "大洋洲",
-   "posts": 34,
-   "mentions": 59
+   "posts": 34
+  },
+  {
+   "name": "韩国",
+   "continent": "亚洲",
+   "posts": 33
   },
   {
    "name": "墨西哥",
    "continent": "北美洲",
-   "posts": 30,
-   "mentions": 55
+   "posts": 30
   },
   {
-   "name": "印度尼西亚",
+   "name": "瑞典",
+   "continent": "欧洲",
+   "posts": 26
+  },
+  {
+   "name": "葡萄牙",
+   "continent": "欧洲",
+   "posts": 26
+  },
+  {
+   "name": "尼泊尔",
    "continent": "亚洲",
-   "posts": 13,
-   "mentions": 52
-  },
-  {
-   "name": "波兰",
-   "continent": "欧洲",
-   "posts": 15,
-   "mentions": 52
-  },
-  {
-   "name": "芬兰",
-   "continent": "欧洲",
-   "posts": 18,
-   "mentions": 50
+   "posts": 25
   },
   {
    "name": "马来西亚",
    "continent": "亚洲",
-   "posts": 25,
-   "mentions": 49
+   "posts": 25
   },
   {
-   "name": "埃及",
-   "continent": "非洲",
-   "posts": 21,
-   "mentions": 47
+   "name": "挪威",
+   "continent": "欧洲",
+   "posts": 24
   },
   {
-   "name": "斯里兰卡",
+   "name": "新西兰",
+   "continent": "大洋洲",
+   "posts": 24
+  },
+  {
+   "name": "希腊",
+   "continent": "欧洲",
+   "posts": 23
+  },
+  {
+   "name": "以色列",
    "continent": "亚洲",
-   "posts": 17,
-   "mentions": 47
+   "posts": 22
   },
   {
    "name": "瑞士",
    "continent": "欧洲",
-   "posts": 22,
-   "mentions": 45
+   "posts": 22
   },
   {
-   "name": "卢森堡",
+   "name": "荷兰",
    "continent": "欧洲",
-   "posts": 7,
-   "mentions": 42
+   "posts": 22
   },
   {
-   "name": "阿根廷",
-   "continent": "南美洲",
-   "posts": 14,
-   "mentions": 38
+   "name": "埃及",
+   "continent": "非洲",
+   "posts": 21
   },
   {
    "name": "丹麦",
    "continent": "欧洲",
-   "posts": 19,
-   "mentions": 31
-  },
-  {
-   "name": "刚果民主共和国",
-   "continent": "非洲",
-   "posts": 3,
-   "mentions": 30
-  },
-  {
-   "name": "孟加拉国",
-   "continent": "亚洲",
-   "posts": 10,
-   "mentions": 27
-  },
-  {
-   "name": "比利时",
-   "continent": "欧洲",
-   "posts": 14,
-   "mentions": 27
-  },
-  {
-   "name": "毛里求斯",
-   "continent": "非洲",
-   "posts": 8,
-   "mentions": 25
-  },
-  {
-   "name": "巴基斯坦",
-   "continent": "亚洲",
-   "posts": 11,
-   "mentions": 24
+   "posts": 19
   },
   {
    "name": "俄罗斯",
    "continent": "欧洲",
-   "posts": 18,
-   "mentions": 23
+   "posts": 18
+  },
+  {
+   "name": "秘鲁",
+   "continent": "南美洲",
+   "posts": 18
+  },
+  {
+   "name": "芬兰",
+   "continent": "欧洲",
+   "posts": 18
+  },
+  {
+   "name": "斯里兰卡",
+   "continent": "亚洲",
+   "posts": 17
+  },
+  {
+   "name": "伊朗",
+   "continent": "亚洲",
+   "posts": 16
+  },
+  {
+   "name": "哥伦比亚",
+   "continent": "南美洲",
+   "posts": 15
+  },
+  {
+   "name": "柬埔寨",
+   "continent": "亚洲",
+   "posts": 15
+  },
+  {
+   "name": "波兰",
+   "continent": "欧洲",
+   "posts": 15
+  },
+  {
+   "name": "菲律宾",
+   "continent": "亚洲",
+   "posts": 15
+  },
+  {
+   "name": "厄瓜多尔",
+   "continent": "南美洲",
+   "posts": 14
+  },
+  {
+   "name": "比利时",
+   "continent": "欧洲",
+   "posts": 14
+  },
+  {
+   "name": "阿根廷",
+   "continent": "南美洲",
+   "posts": 14
   },
   {
    "name": "阿联酋",
    "continent": "亚洲",
-   "posts": 14,
-   "mentions": 23
+   "posts": 14
   },
   {
-   "name": "老挝",
+   "name": "印度尼西亚",
    "continent": "亚洲",
-   "posts": 4,
-   "mentions": 21
+   "posts": 13
+  },
+  {
+   "name": "斐济",
+   "continent": "大洋洲",
+   "posts": 13
   },
   {
    "name": "伊拉克",
    "continent": "亚洲",
-   "posts": 12,
-   "mentions": 20
+   "posts": 12
   },
   {
-   "name": "坦桑尼亚",
-   "continent": "非洲",
-   "posts": 7,
-   "mentions": 20
-  },
-  {
-   "name": "朝鲜",
+   "name": "巴基斯坦",
    "continent": "亚洲",
-   "posts": 5,
-   "mentions": 20
-  },
-  {
-   "name": "摩洛哥",
-   "continent": "非洲",
-   "posts": 10,
-   "mentions": 19
-  },
-  {
-   "name": "苏丹",
-   "continent": "非洲",
-   "posts": 6,
-   "mentions": 17
-  },
-  {
-   "name": "乌干达",
-   "continent": "非洲",
-   "posts": 9,
-   "mentions": 16
+   "posts": 11
   },
   {
    "name": "海地",
    "continent": "北美洲",
-   "posts": 11,
-   "mentions": 16
+   "posts": 11
   },
   {
-   "name": "缅甸",
+   "name": "孟加拉国",
    "continent": "亚洲",
-   "posts": 7,
-   "mentions": 16
+   "posts": 10
+  },
+  {
+   "name": "摩洛哥",
+   "continent": "非洲",
+   "posts": 10
+  },
+  {
+   "name": "乌干达",
+   "continent": "非洲",
+   "posts": 9
+  },
+  {
+   "name": "克罗地亚",
+   "continent": "欧洲",
+   "posts": 9
   },
   {
    "name": "捷克",
    "continent": "欧洲",
-   "posts": 8,
-   "mentions": 14
+   "posts": 8
   },
   {
-   "name": "乌拉圭",
+   "name": "智利",
    "continent": "南美洲",
-   "posts": 3,
-   "mentions": 13
+   "posts": 8
   },
   {
-   "name": "莫桑比克",
+   "name": "毛里求斯",
    "continent": "非洲",
-   "posts": 7,
-   "mentions": 13
-  },
-  {
-   "name": "吉尔吉斯斯坦",
-   "continent": "亚洲",
-   "posts": 3,
-   "mentions": 12
-  },
-  {
-   "name": "博茨瓦纳",
-   "continent": "非洲",
-   "posts": 5,
-   "mentions": 11
-  },
-  {
-   "name": "尼日利亚",
-   "continent": "非洲",
-   "posts": 5,
-   "mentions": 11
-  },
-  {
-   "name": "津巴布韦",
-   "continent": "非洲",
-   "posts": 6,
-   "mentions": 11
-  },
-  {
-   "name": "突尼斯",
-   "continent": "非洲",
-   "posts": 4,
-   "mentions": 10
+   "posts": 8
   },
   {
    "name": "爱尔兰",
    "continent": "欧洲",
-   "posts": 8,
-   "mentions": 9
+   "posts": 8
   },
   {
-   "name": "马里",
+   "name": "卢森堡",
+   "continent": "欧洲",
+   "posts": 7
+  },
+  {
+   "name": "坦桑尼亚",
    "continent": "非洲",
-   "posts": 7,
-   "mentions": 9
-  },
-  {
-   "name": "叙利亚",
-   "continent": "亚洲",
-   "posts": 6,
-   "mentions": 8
+   "posts": 7
   },
   {
    "name": "巴哈马",
    "continent": "北美洲",
-   "posts": 7,
-   "mentions": 8
+   "posts": 7
   },
   {
-   "name": "卡塔尔",
+   "name": "缅甸",
    "continent": "亚洲",
-   "posts": 4,
-   "mentions": 7
+   "posts": 7
   },
   {
-   "name": "卢旺达",
+   "name": "莫桑比克",
    "continent": "非洲",
-   "posts": 5,
-   "mentions": 7
+   "posts": 7
   },
   {
-   "name": "喀麦隆",
+   "name": "马里",
    "continent": "非洲",
-   "posts": 3,
-   "mentions": 7
+   "posts": 7
   },
   {
-   "name": "汤加",
-   "continent": "大洋洲",
-   "posts": 5,
-   "mentions": 7
+   "name": "叙利亚",
+   "continent": "亚洲",
+   "posts": 6
   },
   {
-   "name": "索马里",
+   "name": "津巴布韦",
    "continent": "非洲",
-   "posts": 5,
-   "mentions": 7
+   "posts": 6
   },
   {
    "name": "纳米比亚",
    "continent": "非洲",
-   "posts": 6,
-   "mentions": 7
+   "posts": 6
   },
   {
-   "name": "马拉维",
+   "name": "苏丹",
    "continent": "非洲",
-   "posts": 2,
-   "mentions": 7
+   "posts": 6
   },
   {
-   "name": "乌克兰",
-   "continent": "欧洲",
-   "posts": 4,
-   "mentions": 6
+   "name": "博茨瓦纳",
+   "continent": "非洲",
+   "posts": 5
   },
   {
-   "name": "古巴",
-   "continent": "北美洲",
-   "posts": 4,
-   "mentions": 6
+   "name": "卢旺达",
+   "continent": "非洲",
+   "posts": 5
   },
   {
    "name": "埃塞俄比亚",
    "continent": "非洲",
-   "posts": 5,
-   "mentions": 6
-  },
-  {
-   "name": "委内瑞拉",
-   "continent": "南美洲",
-   "posts": 4,
-   "mentions": 6
-  },
-  {
-   "name": "沙特阿拉伯",
-   "continent": "亚洲",
-   "posts": 5,
-   "mentions": 6
-  },
-  {
-   "name": "蒙古",
-   "continent": "亚洲",
-   "posts": 5,
-   "mentions": 6
-  },
-  {
-   "name": "阿尔及利亚",
-   "continent": "非洲",
-   "posts": 2,
-   "mentions": 6
-  },
-  {
-   "name": "马达加斯加",
-   "continent": "非洲",
-   "posts": 4,
-   "mentions": 6
-  },
-  {
-   "name": "匈牙利",
-   "continent": "欧洲",
-   "posts": 2,
-   "mentions": 5
-  },
-  {
-   "name": "多米尼加",
-   "continent": "北美洲",
-   "posts": 4,
-   "mentions": 5
+   "posts": 5
   },
   {
    "name": "奥地利",
    "continent": "欧洲",
-   "posts": 5,
-   "mentions": 5
+   "posts": 5
   },
   {
-   "name": "哈萨克斯坦",
+   "name": "尼日利亚",
+   "continent": "非洲",
+   "posts": 5
+  },
+  {
+   "name": "朝鲜",
    "continent": "亚洲",
-   "posts": 3,
-   "mentions": 4
+   "posts": 5
+  },
+  {
+   "name": "汤加",
+   "continent": "大洋洲",
+   "posts": 5
+  },
+  {
+   "name": "沙特阿拉伯",
+   "continent": "亚洲",
+   "posts": 5
+  },
+  {
+   "name": "索马里",
+   "continent": "非洲",
+   "posts": 5
+  },
+  {
+   "name": "蒙古",
+   "continent": "亚洲",
+   "posts": 5
+  },
+  {
+   "name": "乌克兰",
+   "continent": "欧洲",
+   "posts": 4
+  },
+  {
+   "name": "卡塔尔",
+   "continent": "亚洲",
+   "posts": 4
+  },
+  {
+   "name": "古巴",
+   "continent": "北美洲",
+   "posts": 4
+  },
+  {
+   "name": "多米尼加",
+   "continent": "北美洲",
+   "posts": 4
+  },
+  {
+   "name": "委内瑞拉",
+   "continent": "南美洲",
+   "posts": 4
   },
   {
    "name": "巴拿马",
    "continent": "北美洲",
-   "posts": 4,
-   "mentions": 4
+   "posts": 4
+  },
+  {
+   "name": "突尼斯",
+   "continent": "非洲",
+   "posts": 4
   },
   {
    "name": "罗马尼亚",
    "continent": "欧洲",
-   "posts": 4,
-   "mentions": 4
+   "posts": 4
+  },
+  {
+   "name": "老挝",
+   "continent": "亚洲",
+   "posts": 4
+  },
+  {
+   "name": "马达加斯加",
+   "continent": "非洲",
+   "posts": 4
+  },
+  {
+   "name": "乌拉圭",
+   "continent": "南美洲",
+   "posts": 3
+  },
+  {
+   "name": "刚果民主共和国",
+   "continent": "非洲",
+   "posts": 3
+  },
+  {
+   "name": "吉尔吉斯斯坦",
+   "continent": "亚洲",
+   "posts": 3
+  },
+  {
+   "name": "哈萨克斯坦",
+   "continent": "亚洲",
+   "posts": 3
+  },
+  {
+   "name": "喀麦隆",
+   "continent": "非洲",
+   "posts": 3
   },
   {
    "name": "利比亚",
    "continent": "非洲",
-   "posts": 2,
-   "mentions": 3
+   "posts": 2
   },
   {
-   "name": "约旦",
-   "continent": "亚洲",
-   "posts": 2,
-   "mentions": 3
-  },
-  {
-   "name": "黎巴嫩",
-   "continent": "亚洲",
-   "posts": 2,
-   "mentions": 3
-  },
-  {
-   "name": "利比里亚",
-   "continent": "非洲",
-   "posts": 1,
-   "mentions": 2
+   "name": "匈牙利",
+   "continent": "欧洲",
+   "posts": 2
   },
   {
    "name": "危地马拉",
    "continent": "北美洲",
-   "posts": 2,
-   "mentions": 2
+   "posts": 2
   },
   {
    "name": "哥斯达黎加",
    "continent": "北美洲",
-   "posts": 2,
-   "mentions": 2
-  },
-  {
-   "name": "圭亚那",
-   "continent": "南美洲",
-   "posts": 1,
-   "mentions": 2
+   "posts": 2
   },
   {
    "name": "塞尔维亚",
    "continent": "欧洲",
-   "posts": 2,
-   "mentions": 2
+   "posts": 2
   },
   {
    "name": "拉脱维亚",
    "continent": "欧洲",
-   "posts": 2,
-   "mentions": 2
+   "posts": 2
   },
   {
    "name": "洪都拉斯",
    "continent": "北美洲",
-   "posts": 2,
-   "mentions": 2
+   "posts": 2
+  },
+  {
+   "name": "约旦",
+   "continent": "亚洲",
+   "posts": 2
   },
   {
    "name": "萨尔瓦多",
    "continent": "北美洲",
-   "posts": 2,
-   "mentions": 2
+   "posts": 2
+  },
+  {
+   "name": "阿尔及利亚",
+   "continent": "非洲",
+   "posts": 2
+  },
+  {
+   "name": "马拉维",
+   "continent": "非洲",
+   "posts": 2
+  },
+  {
+   "name": "黎巴嫩",
+   "continent": "亚洲",
+   "posts": 2
   },
   {
    "name": "乌兹别克斯坦",
    "continent": "亚洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "冰岛",
    "continent": "欧洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "几内亚",
    "continent": "非洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
+  },
+  {
+   "name": "利比里亚",
+   "continent": "非洲",
+   "posts": 1
+  },
+  {
+   "name": "圭亚那",
+   "continent": "南美洲",
+   "posts": 1
   },
   {
    "name": "塞内加尔",
    "continent": "非洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "巴布亚新几内亚",
    "continent": "大洋洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "布基纳法索",
    "continent": "非洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "爱沙尼亚",
    "continent": "欧洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "玻利维亚",
    "continent": "南美洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "立陶宛",
    "continent": "欧洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "萨摩亚",
    "continent": "大洋洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "贝宁",
    "continent": "非洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   },
   {
    "name": "赞比亚",
    "continent": "非洲",
-   "posts": 1,
-   "mentions": 1
+   "posts": 1
   }
  ]
 }

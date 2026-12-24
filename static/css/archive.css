@@ -223,3 +223,107 @@ section{padding:92px 0;border-top:1px solid var(--rule)}
   .head-top{flex-direction:column}
   section{padding:64px 0}
 }
+
+/* ============================================================
+   CAPE 视角（卷首语下方）
+   ============================================================ */
+.seeds{margin-top:64px;padding-top:26px;border-top:1px solid var(--rule)}
+.seeds-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin-bottom:22px}
+.seeds-kicker{font-family:var(--sans);font-size:12px;letter-spacing:.28em;color:var(--accent)}
+.seeds-sub{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--muted)}
+.seeds-more{margin-left:auto;font-family:var(--sans);font-size:12px;letter-spacing:.08em;border-bottom:1px solid var(--rule)}
+.seeds-more:hover{color:var(--accent);border-color:var(--accent)}
+.seeds-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 28px}
+.seed{display:block;padding-top:14px;border-top:2px solid var(--rule);transition:border-color .2s}
+.seed:hover{border-color:var(--accent)}
+.seed-no{font-family:var(--latin);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.seed-q{margin:8px 0 14px;font-size:17px;line-height:1.8;letter-spacing:.01em}
+.seed-by{margin:0;font-size:15px;letter-spacing:.04em}
+.seed-by span{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;color:var(--muted);margin-top:3px}
+.seed-src{margin:10px 0 0;font-size:12px;color:var(--muted);letter-spacing:.02em}
+.seed:hover .seed-src{color:var(--ink-2)}
+
+/* ============================================================
+   CAPE Meetup 滚动照片墙
+   ============================================================ */
+.mp-marquee{overflow:hidden;position:relative}
+.mp-marquee + .mp-marquee{margin-top:14px}
+.mm-track{display:flex;width:max-content;animation:mm-scroll 72s linear infinite}
+.mm-track.mm-rev{animation-direction:reverse;animation-duration:90s}
+.mp-marquee:hover .mm-track{animation-play-state:paused}
+.mm-item{position:relative;display:block;flex:0 0 auto;width:300px;height:200px;margin-right:14px;overflow:hidden;background:var(--paper-3)}
+.mm-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mm-item:hover img{transform:scale(1.06)}
+.mm-cap{position:absolute;left:0;bottom:0;padding:18px 10px 5px;background:linear-gradient(transparent,rgba(20,17,12,.72));color:#f6f1e4;font-size:12px;letter-spacing:.08em;font-family:var(--sans)}
+@keyframes mm-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mm-track{animation:none}}
+
+/* 首页 Meetup 带 */
+.mb-stats{display:flex;flex-wrap:wrap;gap:16px 48px;margin:8px 0 30px}
+.mb-stats b{display:block;font-family:var(--latin);font-size:36px;font-weight:400;line-height:1.15}
+.mb-stats span{font-family:var(--sans);font-size:12px;letter-spacing:.12em;color:var(--muted)}
+.mb-marquee{margin:0 0 28px}
+.meetup-band .mm-item{width:260px;height:175px}
+
+/* ============================================================
+   /meetup/ 专页
+   ============================================================ */
+.nav a.is-current{color:var(--accent);border-color:var(--accent)}
+.mp-hero{padding:88px 0 26px;border-top:0}
+.mp-quote{margin:26px 0 0;font-size:22px;letter-spacing:.04em;color:var(--accent);font-weight:500}
+.mp-stats-band{padding:0 0 60px;border-top:0}
+.mp-stats{display:flex;flex-wrap:wrap;gap:22px 56px;border-top:1px solid var(--ink);padding-top:22px}
+.mp-stats b{display:block;font-family:var(--latin);font-size:46px;font-weight:400;line-height:1.1}
+.mp-stats span{font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:var(--muted)}
+.mp-note{margin:14px 0 0;font-family:var(--sans);font-size:12px;letter-spacing:.05em;color:var(--muted)}
+.mp-photos{padding:0 0 56px;border-top:0}
+.mp-cities{padding:72px 0 56px}
+.city-wall{display:flex;flex-wrap:wrap;gap:10px 12px;margin:0 0 20px}
+.city-chip{display:inline-flex;align-items:baseline;gap:7px;padding:6px 14px;border:1px solid var(--rule);background:var(--paper);font-size:18px;letter-spacing:.04em}
+.city-chip i{font-style:normal;font-family:var(--latin);font-size:12px;color:var(--accent)}
+.mp-timeline{padding:56px 0 72px;border-top:1px solid var(--rule)}
+.mp-tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.mp-tl li{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.tl-date{flex:0 0 78px;font-family:var(--latin);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.tl-city{flex:0 0 54px;font-family:var(--sans);font-size:11px;letter-spacing:.05em;color:var(--accent);white-space:nowrap}
+.tl-title{flex:1;font-size:15px;line-height:1.6}
+.tl-title:hover{color:var(--accent)}
+.mp-topics{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:80px 0 72px}
+.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.topic-card{padding:22px 22px 18px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.topic-card h3{margin:0 0 10px;font-size:22px;letter-spacing:.06em}
+.topic-items{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--ink-2)}
+.topic-items span::before{content:"· ";color:var(--accent)}
+.mp-forms{padding:72px 0 64px}
+.form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.form-card{border-top:2px solid var(--ink);padding-top:14px}
+.form-card h3{margin:0 0 8px;font-size:22px}
+.form-card p{margin:0;font-size:14px;line-height:1.8;color:var(--ink-2)}
+.mp-how{padding:64px 0 92px}
+.how-list{list-style:none;margin:0 0 16px;padding:0;counter-reset:how}
+.how-list li{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.how-list li::before{counter-increment:how;content:counter(how,decimal-leading-zero);font-family:var(--latin);font-size:12px;color:var(--accent);flex:0 0 22px}
+.how-list li b{flex:0 0 70px;letter-spacing:.06em}
+.mp-rules{font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:.03em;margin:0 0 20px}
+
+@media (max-width:1024px){
+  .seeds-grid{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .form-grid{grid-template-columns:repeat(2,1fr)}
+  .mp-tl{grid-template-columns:1fr}
+  .mp-photos{padding-bottom:40px}
+}
+@media (max-width:720px){
+  .seeds-grid{grid-template-columns:1fr}
+  .seeds-more{margin-left:0;width:100%}
+  .mp-hero{padding:44px 0 20px}
+  .mp-quote{font-size:18px}
+  .mp-stats{gap:16px 32px}
+  .mp-stats b{font-size:34px}
+  .mm-item{width:220px;height:147px}
+  .meetup-band .mm-item{width:200px;height:134px}
+  .topic-grid,.form-grid{grid-template-columns:1fr}
+  .mp-tl li{flex-wrap:wrap;gap:4px 10px}
+  .mp-cities,.mp-timeline,.mp-forms,.mp-how{padding:56px 0}
+  .mp-topics{padding:56px 0 48px}
+}

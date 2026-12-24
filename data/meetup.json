@@ -1,0 +1,991 @@
+{
+ "posts": 68,
+ "city_count": 26,
+ "cities": [
+  {
+   "name": "深圳",
+   "count": 7
+  },
+  {
+   "name": "西安",
+   "count": 6
+  },
+  {
+   "name": "北京",
+   "count": 6
+  },
+  {
+   "name": "南宁",
+   "count": 6
+  },
+  {
+   "name": "武汉",
+   "count": 4
+  },
+  {
+   "name": "杭州",
+   "count": 2
+  },
+  {
+   "name": "纽约",
+   "count": 2
+  },
+  {
+   "name": "成都",
+   "count": 2
+  },
+  {
+   "name": "上海",
+   "count": 2
+  },
+  {
+   "name": "广州",
+   "count": 2
+  },
+  {
+   "name": "香港",
+   "count": 2
+  },
+  {
+   "name": "贵港",
+   "count": 2
+  },
+  {
+   "name": "呼和浩特",
+   "count": 2
+  },
+  {
+   "name": "东莞",
+   "count": 2
+  },
+  {
+   "name": "四会",
+   "count": 2
+  },
+  {
+   "name": "无锡",
+   "count": 1
+  },
+  {
+   "name": "舟山",
+   "count": 1
+  },
+  {
+   "name": "珠海",
+   "count": 1
+  },
+  {
+   "name": "澄海",
+   "count": 1
+  },
+  {
+   "name": "新加坡",
+   "count": 1
+  },
+  {
+   "name": "太原",
+   "count": 1
+  },
+  {
+   "name": "宁德",
+   "count": 1
+  },
+  {
+   "name": "重庆",
+   "count": 1
+  },
+  {
+   "name": "乐山",
+   "count": 1
+  },
+  {
+   "name": "昆明",
+   "count": 1
+  },
+  {
+   "name": "汕头",
+   "count": 1
+  }
+ ],
+ "years": [
+  {
+   "year": "2012",
+   "count": 5
+  },
+  {
+   "year": "2013",
+   "count": 29
+  },
+  {
+   "year": "2014",
+   "count": 33
+  },
+  {
+   "year": "2015",
+   "count": 1
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2012-08-12",
+   "title": "中文网志CAPE营活动8.5在杭州举行",
+   "url": "/2012/08/cnbloggercamp-hangzhou/",
+   "city": "杭州"
+  },
+  {
+   "date": "2012-08-14",
+   "title": "【CAPExNYC】8月10日纽约Caper聚会小记",
+   "url": "/2012/08/meetup-with-purpose-in-nyc-1/",
+   "city": "纽约"
+  },
+  {
+   "date": "2012-09-26",
+   "title": "9.23武汉Meetup后记：跨界，寻找新的可能性",
+   "url": "/2012/09/cape-meetup-in-wuhan-1/",
+   "city": "武汉"
+  },
+  {
+   "date": "2012-10-05",
+   "title": "新鲜的旅游",
+   "url": "/2012/10/fresh-travel/",
+   "city": "专题"
+  },
+  {
+   "date": "2012-11-26",
+   "title": "青年在思考",
+   "url": "/2012/11/cape-meetup-wuhan-2/",
+   "city": "武汉"
+  },
+  {
+   "date": "2013-01-16",
+   "title": "【CAPE Travel|华南】1.23~1.31社会创新之旅",
+   "url": "/2013/01/cape-travel-1/",
+   "city": "专题"
+  },
+  {
+   "date": "2013-02-23",
+   "title": "2.3CAPE Meetup在无锡，一起探讨青年空间及青年行动",
+   "url": "/2013/02/meetup-in-wuxi-1/",
+   "city": "无锡"
+  },
+  {
+   "date": "2013-02-23",
+   "title": "2.8 CAPE深圳Meetup “青年空间与社会创新的联结 ”聚会回顾",
+   "url": "/2013/02/shenzhen-meetup-review/",
+   "city": "深圳"
+  },
+  {
+   "date": "2013-04-18",
+   "title": "发酵创意，点燃行动——3月29日成都Meetup回顾",
+   "url": "/2013/04/idea-worth-action/",
+   "city": "成都"
+  },
+  {
+   "date": "2013-04-26",
+   "title": "4.14上海Meetup分享——拖延症VS想要的未来",
+   "url": "/2013/04/capemeetupshreview/",
+   "city": "上海"
+  },
+  {
+   "date": "2013-05-08",
+   "title": "04.20“魔都蹭课族”线下交流会文字实录",
+   "url": "/2013/05/04-20-sh-capemeetup-review/",
+   "city": "上海"
+  },
+  {
+   "date": "2013-05-16",
+   "title": "“朝九晚六外的lifestyle，做个积极行动派！”—4.21深圳Meetup回顾",
+   "url": "/2013/05/shenzhen-meetup-review-1/",
+   "city": "深圳"
+  },
+  {
+   "date": "2013-05-28",
+   "title": "青年正能量传播与探索——5.10西安Meetup分享回顾",
+   "url": "/2013/05/xian-meetup-review-1/",
+   "city": "西安"
+  },
+  {
+   "date": "2013-06-08",
+   "title": "5.23 CAPE线上主题分享会<如何深入推进聚会主题>内容回顾",
+   "url": "/2013/06/cape-yy-meeting-review-1/",
+   "city": "线上"
+  },
+  {
+   "date": "2013-06-16",
+   "title": "5.5 CAPE广州Meetup “青年空间与青年发展 ”聚会回顾",
+   "url": "/2013/06/cape-guangzhou-youth-space/",
+   "city": "广州"
+  },
+  {
+   "date": "2013-06-18",
+   "title": "[CAPE西安播报]6.2 两个姑娘的丝绸之路分享会现场回顾",
+   "url": "/2013/06/two-girls-silk-road/",
+   "city": "西安"
+  },
+  {
+   "date": "2013-06-21",
+   "title": "[CAPE深圳播报]5.26“多元青年交流平台的可持续发展”Meetup回顾",
+   "url": "/2013/06/shenzhen-meetup-review-2/",
+   "city": "深圳"
+  },
+  {
+   "date": "2013-07-03",
+   "title": "6.16 “Call to action—如何开展回乡青年行动？”北京聚会回顾",
+   "url": "/2013/07/beijing-meetup-review-1/",
+   "city": "北京"
+  },
+  {
+   "date": "2013-07-09",
+   "title": "新青年力量",
+   "url": "/2013/07/zhoushan-meetup-review-2/",
+   "city": "舟山"
+  },
+  {
+   "date": "2013-07-10",
+   "title": "6.16珠海Meetup “二三线城市青年与公益行动”回顾",
+   "url": "/2013/07/zhuhai-meetup-review-1/",
+   "city": "珠海"
+  },
+  {
+   "date": "2013-07-14",
+   "title": "【深圳播报】6.23<香港x深圳——青年力量>聚会回顾",
+   "url": "/2013/07/cape-meetup-review-2/",
+   "city": "深圳"
+  },
+  {
+   "date": "2013-08-16",
+   "title": "青年力量——6.9西安Meet up分享回顾",
+   "url": "/2013/08/cape-meetup-xian-review4/",
+   "city": "西安"
+  },
+  {
+   "date": "2013-08-22",
+   "title": "【成都播报]】8.2 “返乡行动”活动回顾",
+   "url": "/2013/08/chengdu-meetup-retour/",
+   "city": "成都"
+  },
+  {
+   "date": "2013-09-14",
+   "title": "【西安播报】8.28 对当代大学精神的省思与展望",
+   "url": "/2013/09/xian-cape-meetup-review/",
+   "city": "西安"
+  },
+  {
+   "date": "2013-10-03",
+   "title": "【澄海播报】8.17“本土文化行动”活动回顾",
+   "url": "/2013/10/chenghai-meetup/",
+   "city": "澄海"
+  },
+  {
+   "date": "2013-10-06",
+   "title": "【香港播报】8.25 深港公益伙伴，一起构建资源地图",
+   "url": "/2013/10/resource-mapping/",
+   "city": "香港"
+  },
+  {
+   "date": "2013-10-06",
+   "title": "【新加坡播报】9.15“创业与公益”主题沙龙回顾",
+   "url": "/2013/10/singepore-meetup/",
+   "city": "新加坡"
+  },
+  {
+   "date": "2013-10-21",
+   "title": "【太原播报】9.8 “太原地区青年文化和青年公益的发展”探讨回顾",
+   "url": "/2013/10/taiyuan-3/",
+   "city": "太原"
+  },
+  {
+   "date": "2013-10-23",
+   "title": "【深圳播报】9.7Lifestyle系列之 “深夜文化与行动”活动回顾",
+   "url": "/2013/10/shenzhen-lifestyle/",
+   "city": "深圳"
+  },
+  {
+   "date": "2013-10-31",
+   "title": "【西安播报】10.27<“第三重身份”—遇见未知的自己>活动回顾",
+   "url": "/2013/10/meetup-xian-10/",
+   "city": "西安"
+  },
+  {
+   "date": "2013-11-07",
+   "title": "聚思这三年 我学到了什么 – 动力，热情，促进合作来加快中国绿色化",
+   "url": "/2013/11/juccce-chenyu/",
+   "city": "专题"
+  },
+  {
+   "date": "2013-11-26",
+   "title": "【南宁播报】10.7“南宁回乡青年的工作、生活和发展”聚会回顾",
+   "url": "/2013/11/nanning-meetup-review/",
+   "city": "南宁"
+  },
+  {
+   "date": "2013-12-04",
+   "title": "【纽约播报】“第三重身份”故事分享会回顾",
+   "url": "/2013/12/nyc-meetup/",
+   "city": "纽约"
+  },
+  {
+   "date": "2013-12-22",
+   "title": "【香港播报】12.08分享会总结：跨出一步，惊喜总会有的",
+   "url": "/2013/12/capexchange365/",
+   "city": "香港"
+  },
+  {
+   "date": "2014-01-27",
+   "title": "1.19南宁美式知识”聚餐”CAPE Meetup小结",
+   "url": "/2014/01/nanning-experience-sharing/",
+   "city": "南宁"
+  },
+  {
+   "date": "2014-01-27",
+   "title": "【南宁播报】1.19 美式知识“聚餐”回顾",
+   "url": "/2014/01/nanning-meetup-review-2/",
+   "city": "南宁"
+  },
+  {
+   "date": "2014-02-12",
+   "title": "2.6南宁CAPE Meetup“返乡青年的返乡故事和视野共享”活动组织经验小结",
+   "url": "/2014/02/nanning-meetup-experience/",
+   "city": "南宁"
+  },
+  {
+   "date": "2014-02-12",
+   "title": "【南宁播报】2.6“返乡青年的返乡故事和视野共享”活动回顾",
+   "url": "/2014/02/nanning-meetup-reivew-2/",
+   "city": "南宁"
+  },
+  {
+   "date": "2014-02-12",
+   "title": "生命生活，生机勃勃 ——记南宁第三次CAPE Meetup 返乡青年聚会",
+   "url": "/2014/02/report-the-nanning-meetup/",
+   "city": "南宁"
+  },
+  {
+   "date": "2014-02-18",
+   "title": "2.9贵港 CAPE Meetup「Push to Pull—— 做更好的自己」活动小结",
+   "url": "/2014/02/guigang-meetup-experience/",
+   "city": "贵港"
+  },
+  {
+   "date": "2014-02-18",
+   "title": "【贵港播报】2.9 CAPE Meetup「Push to Pull——做更好的自己」",
+   "url": "/2014/02/guigang-meetup-review/",
+   "city": "贵港"
+  },
+  {
+   "date": "2014-02-21",
+   "title": "2.9 CAPE Meetup「外面的世界和更多的路——我们能为内蒙古做些什么」活动小结",
+   "url": "/2014/02/huhehaote-meetup-experience/",
+   "city": "呼和浩特"
+  },
+  {
+   "date": "2014-02-21",
+   "title": "【呼和浩特播报】2.9 CAPE Meetup「外面的世界和更多的路——我们能为内蒙古做些什么」活动回顾",
+   "url": "/2014/02/huhehaote-meetup-review/",
+   "city": "呼和浩特"
+  },
+  {
+   "date": "2014-02-24",
+   "title": "【宁德播报】2.4 Meetup “青春作伴好还乡”",
+   "url": "/2014/02/ningde-meetup-review/",
+   "city": "宁德"
+  },
+  {
+   "date": "2014-02-28",
+   "title": "假期候鸟效应—大学生也试试返乡？",
+   "url": "/2014/02/holidays-migratory-effect/",
+   "city": "专题"
+  },
+  {
+   "date": "2014-03-01",
+   "title": "2.9 CAPE Meetup「青春不长，不如去闯」活动小结",
+   "url": "/2014/03/chongqing-meetup-experience/",
+   "city": "重庆"
+  },
+  {
+   "date": "2014-03-01",
+   "title": "我的返乡之旅",
+   "url": "/2014/03/my-returing-trip/",
+   "city": "专题"
+  },
+  {
+   "date": "2014-03-02",
+   "title": "从CAPE Meetup看返乡青年自组织实践",
+   "url": "/2014/03/youth-self-organization-practice/",
+   "city": "专题"
+  },
+  {
+   "date": "2014-03-05",
+   "title": "【乐山播报】2.3「为生活打点鸡血–新四年青年的自我探索」活动回顾",
+   "url": "/2014/03/leshan-meetup-experience/",
+   "city": "乐山"
+  },
+  {
+   "date": "2014-03-12",
+   "title": "【深圳播报】2.22 CAPE Meetup「青年自组织的行动模式与社会张力」活动回顾",
+   "url": "/2014/03/cape-meet-review-shenzhen/",
+   "city": "深圳"
+  },
+  {
+   "date": "2014-03-12",
+   "title": "2.22深圳CAPE Meetup活动组织经验小结",
+   "url": "/2014/03/shenzhen-222-meetup-experience/",
+   "city": "深圳"
+  },
+  {
+   "date": "2014-04-03",
+   "title": "【北京播报】3.19“自学英语从背单词开始“回顾",
+   "url": "/2014/04/beijing-meetup-review/",
+   "city": "北京"
+  },
+  {
+   "date": "2014-04-08",
+   "title": "3.1 CAPE Meetup「武汉青年搞么斯」活动小结",
+   "url": "/2014/04/wuhan-31-meetup-experience/",
+   "city": "武汉"
+  },
+  {
+   "date": "2014-04-08",
+   "title": "【武汉播报】3.1 CAPE Meetup「武汉青年搞么斯」活动回顾",
+   "url": "/2014/04/wuhan-31-meetup-review/",
+   "city": "武汉"
+  },
+  {
+   "date": "2014-04-13",
+   "title": "【昆明播报】3.18 CAPE Meetup「第三重身份——活出全新的自己」活动回顾",
+   "url": "/2014/04/kunming-318-meetup-review/",
+   "city": "昆明"
+  },
+  {
+   "date": "2014-05-06",
+   "title": "【CAPE西安播报】4.26探寻公益与社会创新的真实背后分享回顾",
+   "url": "/2014/05/cape-meetup-review-xian/",
+   "city": "西安"
+  },
+  {
+   "date": "2014-05-20",
+   "title": "【北京播报】4.12 CAPE Meetup「社交即改变」活动回顾",
+   "url": "/2014/05/beijing-412-meetup-review/",
+   "city": "北京"
+  },
+  {
+   "date": "2014-05-25",
+   "title": "CAPE Meetup项目2013年年度报告",
+   "url": "/2014/05/cape-meetup-program-2013-annual-report/",
+   "city": "年报"
+  },
+  {
+   "date": "2014-07-14",
+   "title": "【东莞播报】7.12 CAPE Meetup「外面的世界和更多的路——东莞青年在做什么」活动回顾",
+   "url": "/2014/07/cape-dongguan-review/",
+   "city": "东莞"
+  },
+  {
+   "date": "2014-07-15",
+   "title": "CAPE WALK回顾 | 7.5「北京，走你！」",
+   "url": "/2014/07/cape-walk-beijing-review/",
+   "city": "北京"
+  },
+  {
+   "date": "2014-08-09",
+   "title": "【四会播报】7.23 CAPE Meetup「过来瞧瞧别人的生活」活动回顾",
+   "url": "/2014/08/cape-meetup-sihui-review/",
+   "city": "四会"
+  },
+  {
+   "date": "2014-08-09",
+   "title": "7.23 四会CAPE Meetup活动总结",
+   "url": "/2014/08/cape-meetup-sihui-summary/",
+   "city": "四会"
+  },
+  {
+   "date": "2014-08-10",
+   "title": "【北京播报】7.19「Minecraft 中国教育，从中外教育差异说起」活动回顾",
+   "url": "/2014/08/cape-meetup-beijing-review/",
+   "city": "北京"
+  },
+  {
+   "date": "2014-09-12",
+   "title": "【北京播报】 8.30 「社区运营一起聊」活动回顾",
+   "url": "/2014/09/cape-meetup-beijing-review-2/",
+   "city": "北京"
+  },
+  {
+   "date": "2014-10-24",
+   "title": "【汕头播报】10.5 CAPE Meetup「当公益创新碰撞本土社区」",
+   "url": "/2014/10/cape-meetup-shantou-review/",
+   "city": "汕头"
+  },
+  {
+   "date": "2014-11-03",
+   "title": "【广州播报】10.25 CAPE Meetup「Morph——我们为了梦想也蛮拼」活动回顾",
+   "url": "/2014/11/cape-meetup-guangzhou-review/",
+   "city": "广州"
+  },
+  {
+   "date": "2014-11-04",
+   "title": "【东莞播报】10.25 CAPE Meetup「双城故事.我们的怕与爱」",
+   "url": "/2014/11/cape-meetup-dongguang/",
+   "city": "东莞"
+  },
+  {
+   "date": "2015-02-16",
+   "title": "【杭州播报】10.07 CAPE Meetup「学习社群助益个人成长」",
+   "url": "/2015/02/cape-meetup-review-hangzhou/",
+   "city": "杭州"
+  }
+ ],
+ "photos": [
+  {
+   "image": "/wp-content/uploads/2012/08/7771447588_86641cf272_z.jpg",
+   "thumb": "/img/meetup/meetup-01.jpg",
+   "city": "纽约",
+   "title": "【CAPExNYC】8月10日纽约Caper聚会小记",
+   "url": "/2012/08/meetup-with-purpose-in-nyc-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2012/09/14-e1348671825188.jpg",
+   "thumb": "/img/meetup/meetup-02.jpg",
+   "city": "武汉",
+   "title": "9.23武汉Meetup后记：跨界，寻找新的可能性",
+   "url": "/2012/09/cape-meetup-in-wuhan-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2.jpg",
+   "thumb": "/img/meetup/meetup-03.jpg",
+   "city": "武汉",
+   "title": "青年在思考",
+   "url": "/2012/11/cape-meetup-wuhan-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/02/QQ截图20130224000210.jpg",
+   "thumb": "/img/meetup/meetup-04.jpg",
+   "city": "无锡",
+   "title": "2.3CAPE Meetup在无锡，一起探讨青年空间及青年行动",
+   "url": "/2013/02/meetup-in-wuxi-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/02/medium.jpg",
+   "thumb": "/img/meetup/meetup-05.jpg",
+   "city": "深圳",
+   "title": "2.8 CAPE深圳Meetup “青年空间与社会创新的联结 ”聚会回顾",
+   "url": "/2013/02/shenzhen-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/04/图片1.jpg",
+   "thumb": "/img/meetup/meetup-06.jpg",
+   "city": "成都",
+   "title": "发酵创意，点燃行动——3月29日成都Meetup回顾",
+   "url": "/2013/04/idea-worth-action/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/04/QQ截图20130426222359.jpg",
+   "thumb": "/img/meetup/meetup-07.jpg",
+   "city": "上海",
+   "title": "4.14上海Meetup分享——拖延症VS想要的未来",
+   "url": "/2013/04/capemeetupshreview/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/05/5fab6634jw1e40legk9mtj21kw16o4ph-e1367998178875.jpg",
+   "thumb": "/img/meetup/meetup-08.jpg",
+   "city": "上海",
+   "title": "04.20“魔都蹭课族”线下交流会文字实录",
+   "url": "/2013/05/04-20-sh-capemeetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/05/1-e1368705815339.jpg",
+   "thumb": "/img/meetup/meetup-09.jpg",
+   "city": "深圳",
+   "title": "“朝九晚六外的lifestyle，做个积极行动派！”—4.21深圳Meetup回顾",
+   "url": "/2013/05/shenzhen-meetup-review-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/05/4.jpg",
+   "thumb": "/img/meetup/meetup-10.jpg",
+   "city": "西安",
+   "title": "青年正能量传播与探索——5.10西安Meetup分享回顾",
+   "url": "/2013/05/xian-meetup-review-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/06/图片11.jpg",
+   "thumb": "/img/meetup/meetup-11.jpg",
+   "city": "广州",
+   "title": "5.5 CAPE广州Meetup “青年空间与青年发展 ”聚会回顾",
+   "url": "/2013/06/cape-guangzhou-youth-space/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/06/图片13.jpg",
+   "thumb": "/img/meetup/meetup-12.jpg",
+   "city": "西安",
+   "title": "[CAPE西安播报]6.2 两个姑娘的丝绸之路分享会现场回顾",
+   "url": "/2013/06/two-girls-silk-road/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/06/图片10.jpg",
+   "thumb": "/img/meetup/meetup-13.jpg",
+   "city": "深圳",
+   "title": "[CAPE深圳播报]5.26“多元青年交流平台的可持续发展”Meetup回顾",
+   "url": "/2013/06/shenzhen-meetup-review-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/07/7.jpg",
+   "thumb": "/img/meetup/meetup-14.jpg",
+   "city": "北京",
+   "title": "6.16 “Call to action—如何开展回乡青年行动？”北京聚会回顾",
+   "url": "/2013/07/beijing-meetup-review-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/07/IMG_0294.png",
+   "thumb": "/img/meetup/meetup-15.jpg",
+   "city": "舟山",
+   "title": "新青年力量",
+   "url": "/2013/07/zhoushan-meetup-review-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/07/2.jpg",
+   "thumb": "/img/meetup/meetup-16.jpg",
+   "city": "珠海",
+   "title": "6.16珠海Meetup “二三线城市青年与公益行动”回顾",
+   "url": "/2013/07/zhuhai-meetup-review-1/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/07/HPq6W.png",
+   "thumb": "/img/meetup/meetup-17.jpg",
+   "city": "深圳",
+   "title": "【深圳播报】6.23<香港x深圳——青年力量>聚会回顾",
+   "url": "/2013/07/cape-meetup-review-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/07/image.jpg",
+   "thumb": "/img/meetup/meetup-18.jpg",
+   "city": "西安",
+   "title": "青年力量——6.9西安Meet up分享回顾",
+   "url": "/2013/08/cape-meetup-xian-review4/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/09/WJxrG.png",
+   "thumb": "/img/meetup/meetup-19.jpg",
+   "city": "西安",
+   "title": "【西安播报】8.28 对当代大学精神的省思与展望",
+   "url": "/2013/09/xian-cape-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/10/medish.jpg",
+   "thumb": "/img/meetup/meetup-20.jpg",
+   "city": "新加坡",
+   "title": "【新加坡播报】9.15“创业与公益”主题沙龙回顾",
+   "url": "/2013/10/singepore-meetup/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/10/medish1.jpg",
+   "thumb": "/img/meetup/meetup-21.jpg",
+   "city": "太原",
+   "title": "【太原播报】9.8 “太原地区青年文化和青年公益的发展”探讨回顾",
+   "url": "/2013/10/taiyuan-3/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/10/medium.jpg",
+   "thumb": "/img/meetup/meetup-22.jpg",
+   "city": "深圳",
+   "title": "【深圳播报】9.7Lifestyle系列之 “深夜文化与行动”活动回顾",
+   "url": "/2013/10/shenzhen-lifestyle/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/10/7.png",
+   "thumb": "/img/meetup/meetup-23.jpg",
+   "city": "西安",
+   "title": "【西安播报】10.27<“第三重身份”—遇见未知的自己>活动回顾",
+   "url": "/2013/10/meetup-xian-10/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/12/22.jpg",
+   "thumb": "/img/meetup/meetup-24.jpg",
+   "city": "纽约",
+   "title": "【纽约播报】“第三重身份”故事分享会回顾",
+   "url": "/2013/12/nyc-meetup/"
+  },
+  {
+   "image": "/wp-content/uploads/2013/12/custom.jpg",
+   "thumb": "/img/meetup/meetup-25.jpg",
+   "city": "香港",
+   "title": "【香港播报】12.08分享会总结：跨出一步，惊喜总会有的",
+   "url": "/2013/12/capexchange365/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/01/1111.jpg",
+   "thumb": "/img/meetup/meetup-26.jpg",
+   "city": "南宁",
+   "title": "1.19南宁美式知识”聚餐”CAPE Meetup小结",
+   "url": "/2014/01/nanning-experience-sharing/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/01/medium.jpg",
+   "thumb": "/img/meetup/meetup-27.jpg",
+   "city": "南宁",
+   "title": "【南宁播报】1.19 美式知识“聚餐”回顾",
+   "url": "/2014/01/nanning-meetup-review-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/3C3815A36098441703050D758B19AA72.jpg",
+   "thumb": "/img/meetup/meetup-28.jpg",
+   "city": "南宁",
+   "title": "2.6南宁CAPE Meetup“返乡青年的返乡故事和视野共享”活动组织经验小结",
+   "url": "/2014/02/nanning-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/medium-1.png",
+   "thumb": "/img/meetup/meetup-29.jpg",
+   "city": "南宁",
+   "title": "【南宁播报】2.6“返乡青年的返乡故事和视野共享”活动回顾",
+   "url": "/2014/02/nanning-meetup-reivew-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/medium-2.png",
+   "thumb": "/img/meetup/meetup-30.jpg",
+   "city": "南宁",
+   "title": "生命生活，生机勃勃 ——记南宁第三次CAPE Meetup 返乡青年聚会",
+   "url": "/2014/02/report-the-nanning-meetup/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/DSC_0649_副本.jpg",
+   "thumb": "/img/meetup/meetup-31.jpg",
+   "city": "贵港",
+   "title": "2.9贵港 CAPE Meetup「Push to Pull—— 做更好的自己」活动小结",
+   "url": "/2014/02/guigang-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/DSC_0614_副本.jpg",
+   "thumb": "/img/meetup/meetup-32.jpg",
+   "city": "贵港",
+   "title": "【贵港播报】2.9 CAPE Meetup「Push to Pull——做更好的自己」",
+   "url": "/2014/02/guigang-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/2.9呼和浩特1.png",
+   "thumb": "/img/meetup/meetup-33.jpg",
+   "city": "呼和浩特",
+   "title": "2.9 CAPE Meetup「外面的世界和更多的路——我们能为内蒙古做些什么」活动小结",
+   "url": "/2014/02/huhehaote-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/2.9呼和浩特3.png",
+   "thumb": "/img/meetup/meetup-34.jpg",
+   "city": "呼和浩特",
+   "title": "【呼和浩特播报】2.9 CAPE Meetup「外面的世界和更多的路——我们能为内蒙古做些什么」活动回顾",
+   "url": "/2014/02/huhehaote-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/02/11.jpg",
+   "thumb": "/img/meetup/meetup-35.jpg",
+   "city": "宁德",
+   "title": "【宁德播报】2.4 Meetup “青春作伴好还乡”",
+   "url": "/2014/02/ningde-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/03/leshan-meetup-1.png",
+   "thumb": "/img/meetup/meetup-36.jpg",
+   "city": "乐山",
+   "title": "【乐山播报】2.3「为生活打点鸡血–新四年青年的自我探索」活动回顾",
+   "url": "/2014/03/leshan-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/03/shenzhen-222-11.png",
+   "thumb": "/img/meetup/meetup-37.jpg",
+   "city": "深圳",
+   "title": "【深圳播报】2.22 CAPE Meetup「青年自组织的行动模式与社会张力」活动回顾",
+   "url": "/2014/03/cape-meet-review-shenzhen/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/03/shenzhen-222-12.png",
+   "thumb": "/img/meetup/meetup-38.jpg",
+   "city": "深圳",
+   "title": "2.22深圳CAPE Meetup活动组织经验小结",
+   "url": "/2014/03/shenzhen-222-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/03/custom.jpg",
+   "thumb": "/img/meetup/meetup-39.jpg",
+   "city": "北京",
+   "title": "【北京播报】3.19“自学英语从背单词开始“回顾",
+   "url": "/2014/04/beijing-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/04/09.jpg",
+   "thumb": "/img/meetup/meetup-40.jpg",
+   "city": "武汉",
+   "title": "3.1 CAPE Meetup「武汉青年搞么斯」活动小结",
+   "url": "/2014/04/wuhan-31-meetup-experience/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/04/01.jpg",
+   "thumb": "/img/meetup/meetup-41.jpg",
+   "city": "武汉",
+   "title": "【武汉播报】3.1 CAPE Meetup「武汉青年搞么斯」活动回顾",
+   "url": "/2014/04/wuhan-31-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/04/28.jpg",
+   "thumb": "/img/meetup/meetup-42.jpg",
+   "city": "昆明",
+   "title": "【昆明播报】3.18 CAPE Meetup「第三重身份——活出全新的自己」活动回顾",
+   "url": "/2014/04/kunming-318-meetup-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/07/无标题7.png",
+   "thumb": "/img/meetup/meetup-43.jpg",
+   "city": "西安",
+   "title": "【CAPE西安播报】4.26探寻公益与社会创新的真实背后分享回顾",
+   "url": "/2014/05/cape-meetup-review-xian/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/07/无标题9.png",
+   "thumb": "/img/meetup/meetup-44.jpg",
+   "city": "东莞",
+   "title": "【东莞播报】7.12 CAPE Meetup「外面的世界和更多的路——东莞青年在做什么」活动回顾",
+   "url": "/2014/07/cape-dongguan-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/07/合照.jpg",
+   "thumb": "/img/meetup/meetup-45.jpg",
+   "city": "北京",
+   "title": "CAPE WALK回顾 | 7.5「北京，走你！」",
+   "url": "/2014/07/cape-walk-beijing-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/08/图片7.jpg",
+   "thumb": "/img/meetup/meetup-46.jpg",
+   "city": "四会",
+   "title": "【四会播报】7.23 CAPE Meetup「过来瞧瞧别人的生活」活动回顾",
+   "url": "/2014/08/cape-meetup-sihui-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/08/图片1.jpg",
+   "thumb": "/img/meetup/meetup-47.jpg",
+   "city": "北京",
+   "title": "【北京播报】7.19「Minecraft 中国教育，从中外教育差异说起」活动回顾",
+   "url": "/2014/08/cape-meetup-beijing-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/09/a1.jpg",
+   "thumb": "/img/meetup/meetup-48.jpg",
+   "city": "北京",
+   "title": "【北京播报】 8.30 「社区运营一起聊」活动回顾",
+   "url": "/2014/09/cape-meetup-beijing-review-2/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/10/照片6-合照6.jpg",
+   "thumb": "/img/meetup/meetup-49.jpg",
+   "city": "汕头",
+   "title": "【汕头播报】10.5 CAPE Meetup「当公益创新碰撞本土社区」",
+   "url": "/2014/10/cape-meetup-shantou-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/11/1.jpg",
+   "thumb": "/img/meetup/meetup-50.jpg",
+   "city": "广州",
+   "title": "【广州播报】10.25 CAPE Meetup「Morph——我们为了梦想也蛮拼」活动回顾",
+   "url": "/2014/11/cape-meetup-guangzhou-review/"
+  },
+  {
+   "image": "/wp-content/uploads/2014/11/medium.jpg",
+   "thumb": "/img/meetup/meetup-51.jpg",
+   "city": "东莞",
+   "title": "【东莞播报】10.25 CAPE Meetup「双城故事.我们的怕与爱」",
+   "url": "/2014/11/cape-meetup-dongguang/"
+  },
+  {
+   "image": "/wp-content/uploads/2015/02/9.jpg",
+   "thumb": "/img/meetup/meetup-52.jpg",
+   "city": "杭州",
+   "title": "【杭州播报】10.07 CAPE Meetup「学习社群助益个人成长」",
+   "url": "/2015/02/cape-meetup-review-hangzhou/"
+  }
+ ],
+ "topic_groups": [
+  {
+   "name": "泛公益",
+   "items": [
+    "社会创新",
+    "公益咨询",
+    "changemaker",
+    "社会企业"
+   ]
+  },
+  {
+   "name": "青年",
+   "items": [
+    "青年空间",
+    "青年发展",
+    "返乡青年",
+    "青年力量",
+    "青年自组织",
+    "青年文化",
+    "非一线城市青年"
+   ]
+  },
+  {
+   "name": "生活方式",
+   "items": [
+    "朝九晚六之外",
+    "深夜文化",
+    "旅行",
+    "摄影",
+    "读书"
+   ]
+  },
+  {
+   "name": "教育",
+   "items": [
+    "开放学习",
+    "大学教育",
+    "蹭课",
+    "创新教育"
+   ]
+  },
+  {
+   "name": "工作",
+   "items": [
+    "创业",
+    "创客",
+    "分享经济",
+    "新媒体"
+   ]
+  },
+  {
+   "name": "文化",
+   "items": [
+    "城市文化",
+    "本土文化保育",
+    "非遗保护",
+    "城市创想"
+   ]
+  },
+  {
+   "name": "心理",
+   "items": [
+    "拖延症",
+    "自我探索",
+    "第三重身份",
+    "年终回首"
+   ]
+  }
+ ],
+ "formats": [
+  {
+   "name": "实践型",
+   "desc": "从实践行动出发，基于具体问题或项目发起主题探讨，邀请有实战经验的嘉宾分享，号召下一步行动。最常见。"
+  },
+  {
+   "name": "分享型",
+   "desc": "邀请 1–3 位分享者围绕某个话题深度分享，如「两个姑娘重走丝绸之路」分享会。"
+  },
+  {
+   "name": "体验型",
+   "desc": "强调参与体验，场所可以是移动的、户外的：CAPE Walk 城市探索、新加坡「黑暗中的对话」工作坊。"
+  },
+  {
+   "name": "线上分享会",
+   "desc": "打破地域限制：活动经验交流（如何发起一场有价值的 Meetup）或与伙伴合作的跨地域主题分享。"
+  }
+ ]
+}

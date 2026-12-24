@@ -1,5 +1,6 @@
 {{- $d := hugo.Data.archive_home -}}
 {{- $w := hugo.Data.world_footprint -}}
+{{- $m := hugo.Data.meetup -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -43,6 +44,7 @@
       <a href="#timeline">年代</a>
       <a href="#world">足迹</a>
       <a href="#themes">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
       <a href="#featured">精选</a>
       <a href="#authors">作者</a>
       <a href="#gallery">影像</a>
@@ -92,6 +94,24 @@
         <cite>陈露 · CAPE 创办人 ·《创办初衷》2016</cite>
       </blockquote>
       <a class="link-arrow" href="{{ "/why/" | relURL }}">阅读《创办初衷》全文 <span aria-hidden="true">→</span></a>
+
+      <div class="seeds">
+        <div class="seeds-head">
+          <span class="seeds-kicker">CAPE 视角</span>
+          <span class="seeds-sub">最初的几位，和运营团队的一些思考与故事记录</span>
+          <a class="seeds-more" href="{{ "/categories/cape视角/" | relURL }}">全部 12 篇 <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="seeds-grid">
+          {{ range $i, $s := $d.seeds }}
+          <a class="seed" href="{{ $s.url }}">
+            <span class="seed-no">{{ printf "%02d" (add $i 1) }}</span>
+            <p class="seed-q">“{{ $s.quote }}”</p>
+            <p class="seed-by">{{ $s.author }}<span>{{ $s.role }}</span></p>
+            <p class="seed-src">《{{ $s.title }}》· {{ $s.year }}</p>
+          </a>
+          {{ end }}
+        </div>
+      </div>
     </div>
   </section>
 
@@ -124,22 +144,21 @@
         <span class="sec-en">Footprints</span>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
-      <p class="sec-lead">{{ $w.total_posts }} 篇文章写到 {{ $w.total_countries }} 个国家、{{ $w.total_mentions }} 次提及。地图上颜色越深、圆圈越大，被写得越多。</p>
+      <p class="sec-lead">{{ $w.total_posts }} 篇文章写到 {{ $w.total_countries }} 个国家。地图上颜色越深、圆圈越大，被写到的文章越多。</p>
       <figure class="world-map">
         {{ os.ReadFile "static/img/world-footprint.svg" | safeHTML }}
       </figure>
       <div class="world-legend">
-        <span><i class="lg-fill"></i>国界颜色越深 = 被提及越多</span>
-        <span><i class="lg-dot"></i>圆圈大小 = 提及次数（前 14 国）</span>
-        <span>中国为起点，不计入</span>
+        <span><i class="lg-fill"></i>颜色越深 = 提到该国的文章越多</span>
+        <span><i class="lg-dot"></i>圆圈大小 = 文章篇数（前 14 国）</span>
+        <span>标签数字 = 文章篇数 · 中国为起点，不计入</span>
       </div>
       <div class="world-lists">
         <div class="continents">
           {{ range $w.continents }}
           <div class="cont">
             <span class="c-name">{{ .name }}</span>
-            <span class="c-sub">{{ .countries }} 国 · {{ .posts }} 篇</span>
-            <span class="c-num">{{ .mentions }} 次</span>
+            <span class="c-sub">{{ .countries }} 国 · {{ .posts }} 篇文章</span>
           </div>
           {{ end }}
         </div>
@@ -148,7 +167,7 @@
           <li>
             <span class="rk">{{ printf "%02d" (add $i 1) }}</span>
             <span class="cn">{{ $c.name }}</span>
-            <span class="cm">{{ $c.mentions }} 次</span>
+            <span class="cm">{{ $c.posts }} 篇</span>
           </li>
           {{ end }}
         </ol>
@@ -181,10 +200,38 @@
     </div>
   </section>
 
-  <section class="featured" id="featured">
+  <section class="meetup-band" id="meetup">
     <div class="wrap">
       <header class="sec-head">
         <span class="sec-num">05</span>
+        <h2>CAPE Meetup</h2>
+        <span class="sec-en">Meetup with Purpose</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+      <p class="sec-lead">一座城市，一场对话。2012 年 6 月第一场，2013 年 31 座城市 102 场 Meetup——每个参加者既是分享者，也是行动者。</p>
+      <div class="mb-stats">
+        <div><b>31</b><span>座城市</span></div>
+        <div><b>102</b><span>场 Meetup</span></div>
+        <div><b>2000+</b><span>位参与者</span></div>
+        <div><b>200+</b><span>位发起人</span></div>
+      </div>
+    </div>
+    {{ $half := div (len $m.photos) 2 }}
+    <div class="mp-marquee mb-marquee">
+      <div class="mm-track">
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+      </div>
+    </div>
+    <div class="wrap">
+      <a class="link-arrow" href="{{ "/meetup/" | relURL }}">走进 Meetup 档案：城市 · 时间线 · 话题 · 发起方法 <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section class="featured" id="featured">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">06</span>
         <h2>精选</h2>
         <span class="sec-en">Editor's Picks</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -196,7 +243,7 @@
         <article class="f-main">
           <a href="{{ $main.url }}">
             <figure><img src="{{ $main.image }}" alt="{{ $main.title }}" loading="lazy"></figure>
-            <p class="meta"><span>{{ $main.date }}</span><span>{{ $main.author }}</span></p>
+            <p class="meta"><span>{{ $main.date }}</span>{{ if $main.byline }}<span>{{ $main.byline }}</span>{{ end }}</p>
             <h3>{{ $main.title }}</h3>
             <p class="excerpt">{{ $main.excerpt }}</p>
             <span class="link-arrow">阅读全文 →</span>
@@ -206,7 +253,7 @@
           {{ range $i, $p := . }}{{ if gt $i 0 }}
           <a class="f-item" href="{{ $p.url }}">
             <div class="f-item-text">
-              <p class="meta">{{ $p.date }} · {{ $p.author }}</p>
+              <p class="meta">{{ $p.date }}{{ if $p.byline }} · {{ $p.byline }}{{ end }}</p>
               <h3>{{ $p.title }}</h3>
               <p class="excerpt">{{ $p.excerpt }}</p>
             </div>
@@ -222,7 +269,7 @@
   <section class="authors" id="authors">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">06</span>
+        <span class="sec-num">07</span>
         <h2>作者</h2>
         <span class="sec-en">Writers</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -243,7 +290,7 @@
   <section class="gallery" id="gallery">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">07</span>
+        <span class="sec-num">08</span>
         <h2>影像</h2>
         <span class="sec-en">From the Archive</span>
         <span class="sec-rule" aria-hidden="true"></span>
