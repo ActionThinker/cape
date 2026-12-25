@@ -652,3 +652,19 @@ section{padding:92px 0;border-top:1px solid var(--rule)}
 .xp-band-item span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.16em;color:var(--accent);margin-bottom:3px}
 .xp-band-item:hover{color:var(--accent)}
 @media (max-width:720px){.xp-band-grid{grid-template-columns:1fr}}
+
+/* 首页 02 · 故事线（大事件） */
+.hp-tl{display:grid;grid-template-columns:repeat(7,1fr);gap:0 22px;margin-top:22px;border-top:1px solid var(--ink)}
+.hp-y{position:relative;padding-top:24px}
+.hp-y::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.hp-yy{font-family:var(--latin);font-size:30px;line-height:1;margin:0 0 12px;letter-spacing:.01em}
+.hp-ev{margin:0 0 14px}
+.hp-d{display:block;font-family:var(--latin);font-size:11px;letter-spacing:.08em;color:var(--accent);margin-bottom:2px}
+.hp-t{display:block;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:.01em}
+a.hp-t:hover{color:var(--accent)}
+.hp-x{display:block;margin-top:3px;font-size:12px;line-height:1.65;color:var(--muted);font-family:var(--sans);letter-spacing:.01em}
+@media (max-width:960px){
+  .hp-tl{grid-template-columns:repeat(4,1fr);gap:26px 20px;border-top:none}
+  .hp-y{border-top:1px solid var(--ink);padding-top:22px}
+}
+@media (max-width:720px){.hp-tl{grid-template-columns:repeat(2,1fr)}}

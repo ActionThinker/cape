@@ -149,16 +149,22 @@
       <header class="sec-head">
         <span class="sec-num">02</span>
         <h2>年代</h2>
-        <span class="sec-en">By Year</span>
+        <span class="sec-en">Story Line</span>
         <span class="sec-rule" aria-hidden="true"></span>
+        <a class="sec-more" href="{{ "/timeline/" | relURL }}">完整编年史 <span aria-hidden="true">→</span></a>
       </header>
-      <p class="sec-lead">2011 年 7 月 12 日，第一篇文章发出。往后九年，{{ $d.stats.posts }} 篇文章按年份排开。</p>
-      <div class="years">
-        {{ range $d.years }}
-        <div class="year{{ if eq .bar 150 }} is-max{{ end }}">
-          <span class="yc">{{ .count }}</span>
-          <span class="yb" style="height:{{ .bar }}px"></span>
-          <span class="yy">{{ .year }}</span>
+      <p class="sec-lead">从 2011 年 6 月 13 日的一句话，到 31 城 102 场 Meetup、{{ $d.stats.posts }} 篇文章——十五年，一条线。</p>
+      <div class="hp-tl">
+        {{ range hugo.Data.timeline.highlights }}
+        <div class="hp-y">
+          <p class="hp-yy">{{ .year }}</p>
+          {{ range .events }}
+          <div class="hp-ev">
+            <span class="hp-d">{{ .date }}</span>
+            {{ if .url }}<a class="hp-t" href="{{ .url }}">{{ .title }}</a>{{ else }}<span class="hp-t">{{ .title }}</span>{{ end }}
+            <span class="hp-x">{{ .text }}</span>
+          </div>
+          {{ end }}
         </div>
         {{ end }}
       </div>
