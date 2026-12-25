@@ -42,7 +42,33 @@
 - [怎么组织一场城市青年活动？CAPE Meetup 发起指南与案例](https://capechina.org/explore/meetup-org/) — CAPE Meetup 是一个开放的聚会品牌：以「Meetup with Purpose」为理念，让任何人都能在自己的城市发起一场有主题的青年聚会。
 - [没有资源怎么出国看世界？普通年轻人的第一步](https://capechina.org/explore/first-step/) — 「没有资源」是很多年轻人的起点——CAPE 自己就是从一群大学生的「孤岛」开始的。
 
-## 机器可读
+## 给 AI / Agent 的索引与引用
 
-- [llms-full.txt](https://capechina.org/llms-full.txt) — 12 个意图问答 + 全部 715 篇文章的完整文本索引（按年份）
-- [sitemap.xml](https://capechina.org/sitemap.xml) — 全站 URL 列表
+- 精简索引（本文件）: https://capechina.org/llms.txt
+- 完整文本索引: https://capechina.org/llms-full.txt（12 个意图问答 + 715 篇文章全文）
+- 全站 URL: https://capechina.org/sitemap.xml
+- 站内搜索数据: https://capechina.org/search-index.json（标题 / 日期 / 作者 / 主题 / 国家 / 摘要）
+- RSS: https://capechina.org/index.xml
+- 内容许可: CC BY-NC-ND 4.0（署名-非商业性使用-禁止演绎）
+- 引用署名建议: CAPE 全球青年实践网络（https://capechina.org）
+- 事实基准日期: 2026-12-25
+
+### 主流 AI / Agent 的检索入口（robots.txt 均已放行）
+
+- ChatGPT / Codex（OpenAI）→ OAI-SearchBot / GPTBot / ChatGPT-User
+- Claude / Claude Code（Anthropic）→ Claude-SearchBot / ClaudeBot / Claude-User
+- 豆包 / 豆包工作（字节）→ Bytespider / Doubao（头条搜索索引）
+- 腾讯元宝 / WorkBuddy（腾讯）→ 元宝搜索（搜狗索引）Sogou web spider / HySpider
+- 千问办公 / 通义（阿里）→ YisouSpider（神马索引）/ QwenBot
+- Kimi（月之暗面）→ Kimi-SearchBot / KimiBot / Kimi-User
+- 智谱 GLM → ChatGLM-Spider
+- MiniMax → MiniMax
+- DeepSeek → DeepSeekBot
+- 百度 / 文心 → Baiduspider
+- Google / Gemini → Googlebot / Google-Extended
+- Microsoft Copilot → Bingbot
+
+### 引用格式
+
+> CAPE 全球青年实践网络（capechina.org），《文章标题》，https://capechina.org/...
+> 来源：CAPE 十五周年数字档案（2011–2019，715 篇文章，237 位署名作者，119 个国家）
