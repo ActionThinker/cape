@@ -45,6 +45,12 @@
       "foundingDate": "2011-06-13",
       "founder": { "@type": "Person", "name": "陈露" },
       "description": "2011 年由陈露与一群青年发起的全球青年实践网络，记录中国青年走向世界的实践与观察。"
+    },
+    {
+      "@type": "ItemList",
+      "name": "CAPE 专题",
+      "description": "六期主题征文合集：中国走出去、间隔年、返乡青年、支教、环保青年、创意空间。",
+      "itemListElement": {{ $items := slice }}{{ range $i, $s := $d.specials }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $s.name "url" (printf "https://capechina.org%s/" $s.url)) }}{{ end }}{{ $items | jsonify | safeJS }}
     }
   ]
 }
@@ -69,6 +75,7 @@
       <a href="#timeline">年代</a>
       <a href="#world">足迹</a>
       <a href="#themes">主题</a>
+      <a href="#specials">专题</a>
       <a href="{{ "/meetup/" | relURL }}">Meetup</a>
       <a href="#featured">精选</a>
       <a href="#authors">作者</a>
@@ -243,10 +250,37 @@
     </div>
   </section>
 
-  <section class="meetup-band" id="meetup">
+  <section class="specials" id="specials">
     <div class="wrap">
       <header class="sec-head">
         <span class="sec-num">05</span>
+        <h2>CAPE 专题</h2>
+        <span class="sec-en">Special Issues</span>
+        <span class="sec-rule" aria-hidden="true"></span>
+        <a class="sec-more" href="{{ "/categories/" | relURL }}">全部主题 <span aria-hidden="true">→</span></a>
+      </header>
+      <p class="sec-lead">六期主题征文——从「中国走出去」到「创意空间」，编辑部与读者一起把一个话题写成了一份合集。</p>
+      <div class="sp-grid">
+        {{ range $d.specials }}
+        {{ $img := or (index $opt .cover) .cover }}
+        <a class="sp-card" href="{{ .url }}/">
+          <figure class="sp-cover"><img src="{{ $img }}" alt="{{ .name }}专题封面" loading="lazy" decoding="async"></figure>
+          <div class="sp-body">
+            <p class="sp-k"><span>{{ .issue_date }} 征稿</span><span>{{ .count }} 篇</span></p>
+            <h3>{{ .name }}</h3>
+            <p class="sp-x">{{ .desc }}</p>
+            <span class="sp-go">进入合集 <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="meetup-band" id="meetup">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num">06</span>
         <h2>CAPE Meetup</h2>
         <span class="sec-en">Meetup with Purpose</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -274,7 +308,7 @@
   <section class="featured" id="featured">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">06</span>
+        <span class="sec-num">07</span>
         <h2>精选</h2>
         <span class="sec-en">Editor's Picks</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -312,7 +346,7 @@
   <section class="authors" id="authors">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">07</span>
+        <span class="sec-num">08</span>
         <h2>作者</h2>
         <span class="sec-en">Writers</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -333,7 +367,7 @@
   <section class="gallery" id="gallery">
     <div class="wrap">
       <header class="sec-head">
-        <span class="sec-num">08</span>
+        <span class="sec-num">09</span>
         <h2>影像</h2>
         <span class="sec-en">From the Archive</span>
         <span class="sec-rule" aria-hidden="true"></span>
@@ -353,7 +387,7 @@
 
   <section class="explore-band wrap" id="explore">
     <header class="sec-head">
-      <span class="sec-num">09</span>
+      <span class="sec-num">10</span>
       <h2>按你的问题找答案</h2>
       <span class="sec-en">Ask &amp; Read</span>
       <span class="sec-rule" aria-hidden="true"></span>

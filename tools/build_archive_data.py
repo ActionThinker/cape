@@ -22,6 +22,22 @@ THEMES = [
 
 MORE_THEMES = ["中国走出去", "间隔年", "返乡青年", "支教", "环保青年", "创意空间", "CAPE专题", "星星的孩子"]
 
+# 「CAPE 专题」—— 六期主题征文（封面取自征稿启事，点击进入该主题合集）
+SPECIALS = [
+    {"cat": "中国走出去", "issue": "/2014/03/china-goingout/",
+     "desc": "中国企业、NGO 与年轻人走向世界的观察和记录"},
+    {"cat": "间隔年", "issue": "/2013/09/gap-year/",
+     "desc": "辞职、休学、旅行——把一段时间留给自己"},
+    {"cat": "返乡青年", "issue": "/2014/01/returning-youth/",
+     "desc": "回到家乡的年轻人，如何重新选择留下或出发"},
+    {"cat": "支教", "issue": "/2013/08/support-education/",
+     "desc": "短期与长期支教、乡村教育的一线故事和反思"},
+    {"cat": "环保青年", "issue": "/2013/11/green-youth/",
+     "desc": "在环保行业里工作的年轻人，他们的选择与日常"},
+    {"cat": "创意空间", "issue": "/2014/06/creative-space/",
+     "desc": "独立书店、社区空间与城市里的青年实践现场"},
+]
+
 FEATURED = [
     "/2013/09/talk-with-first-gap-year-man/",
     "/2014/05/haforenzaifeizhou/",
@@ -217,6 +233,19 @@ more = [{"name": n, "count": cats.get(n, 0), "url": cat_url(n)} for n in MORE_TH
 
 author_rows = [{"name": a, "count": c} for a, c in authors.most_common(12)]
 
+specials = []
+for s in SPECIALS:
+    p = by_url.get(s["issue"])
+    if not p or not img_exists(p["image"]):
+        print("missing special:", s["cat"])
+        continue
+    specials.append({
+        "name": s["cat"], "desc": s["desc"], "url": cat_url(s["cat"]),
+        "cover": p["image"], "count": cats.get(s["cat"], 0),
+        "issue": p["url"], "issue_title": p["title"],
+        "issue_date": p["date"][:7].replace("-", "."),
+    })
+
 featured = []
 for u in FEATURED:
     p = by_url.get(u)
@@ -257,6 +286,7 @@ data = {
     "featured": featured,
     "gallery": gallery,
     "seeds": SEEDS,
+    "specials": specials,
 }
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with io.open(OUT, "w", encoding="utf-8") as f:
@@ -265,4 +295,4 @@ print("wrote", OUT)
 print("stats:", data["stats"])
 print("themes:", [(t["name"], t["count"]) for t in themes])
 print("authors:", author_rows[:12])
-print("featured:", len(featured), "gallery:", len(gallery))
+print("featured:", len(featured), "gallery:", len(gallery), "specials:", len(specials))
