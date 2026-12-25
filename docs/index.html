@@ -15,12 +15,30 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "CAPE 全球青年实践网络",
-  "alternateName": "CAPE",
-  "url": "https://capechina.org/",
-  "description": "CAPE 是一个全球青年实践网络，2011 年 6 月由青年和学生发起，记录中国青年在海外的实践与观察。",
-  "inLanguage": "zh-CN"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "CAPE 全球青年实践网络",
+      "alternateName": "CAPE",
+      "url": "https://capechina.org/",
+      "description": "CAPE 是一个全球青年实践网络，2011 年 6 月由青年和学生发起，记录中国青年在海外的实践与观察。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://capechina.org/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "CAPE 全球青年实践网络",
+      "alternateName": "CAPE",
+      "url": "https://capechina.org/",
+      "foundingDate": "2011-06-13",
+      "founder": { "@type": "Person", "name": "陈露" },
+      "description": "2011 年由陈露与一群青年发起的全球青年实践网络，记录中国青年走向世界的实践与观察。"
+    }
+  ]
 }
 </script>
 	<meta name="generator" content="Hugo 0.173.0">
@@ -48,6 +66,7 @@
       <a href="#featured">精选</a>
       <a href="#authors">作者</a>
       <a href="#gallery">影像</a>
+      <a href="/explore/">找答案</a>
       <a href="/search/">搜索</a>
       <a href="/archives/">归档</a>
     </nav>
@@ -64,6 +83,7 @@
       <div class="hero-cta">
         <a class="btn" href="/why/">从缘起读起 <span aria-hidden="true">→</span></a>
         <a class="link-under" href="/start/">从这里开始读 <span aria-hidden="true">→</span></a>
+        <a class="link-under" href="/explore/">按问题找答案 <span aria-hidden="true">→</span></a>
       </div>
       <div class="stats">
         <div class="stat"><span class="n">715</span><span class="l">篇文章</span></div>
@@ -713,6 +733,31 @@
         </a>
         
       </div>
+    </div>
+  </section>
+
+  <section class="explore-band wrap" id="explore">
+    <header class="sec-head">
+      <span class="sec-num">09</span>
+      <h2>按你的问题找答案</h2>
+      <span class="sec-en">Ask &amp; Read</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+      <a class="sec-more" href="/explore/">全部问题 <span aria-hidden="true">→</span></a>
+    </header>
+    <p class="sec-lead">715 篇文章，按 12 个年轻人在探索全球化时最常问的问题重新聚合。</p>
+    <div class="xp-band-grid">
+      <a class="xp-band-item" href="/explore/gap-year/"><span>意图 · 间隔年</span>间隔年是什么？中国年轻人怎么过间隔年</a>
+      <a class="xp-band-item" href="/explore/overseas-internship/"><span>意图 · 海外实习</span>大学生怎么找海外实习？联合国实习、AIESEC 与海外实习实录</a>
+      <a class="xp-band-item" href="/explore/volunteer-abroad/"><span>意图 · 义工旅行</span>义工旅行怎么报名？海外志愿者经历、渠道与提醒</a>
+      <a class="xp-band-item" href="/explore/world-universities/"><span>意图 · 留学与高校</span>国外大学是什么样？30&#43; 所世界高校的探访与就读体验</a>
+      <a class="xp-band-item" href="/explore/backpack-travel/"><span>意图 · 环球旅行</span>环游世界要多少钱？背包客、沙发客与环球旅行实录</a>
+      <a class="xp-band-item" href="/explore/returning-youth/"><span>意图 · 返乡青年</span>返乡青年能做什么？回到家乡的年轻人正在做什么</a>
+      <a class="xp-band-item" href="/explore/social-innovation/"><span>意图 · 社会创新</span>什么是社会创新？中国年轻人如何用行动改变社会</a>
+      <a class="xp-band-item" href="/explore/teaching/"><span>意图 · 支教</span>大学生支教怎么准备？一线支教者的故事与反思</a>
+      <a class="xp-band-item" href="/explore/green-youth/"><span>意图 · 环保青年</span>青年环保行动怎么做？环保青年的故事与一线观察</a>
+      <a class="xp-band-item" href="/explore/cross-culture/"><span>意图 · 跨文化交流</span>跨文化交流要注意什么？海外生活的文化冲击与适应</a>
+      <a class="xp-band-item" href="/explore/meetup-org/"><span>意图 · 如何办活动</span>怎么组织一场城市青年活动？CAPE Meetup 发起指南与案例</a>
+      <a class="xp-band-item" href="/explore/first-step/"><span>意图 · 第一步</span>没有资源怎么出国看世界？普通年轻人的第一步</a>
     </div>
   </section>
 
