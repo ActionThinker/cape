@@ -1,11 +1,19 @@
 {{- $cats := hugo.Data.archive_home.categories_all -}}
+{{- $authors := slice "赵轩" "庄巧祎" "黄泓翔" "吴孟霖" "周舒" "郑清之" "蔡安澜" "ActionThinker" "潘文颖" "董弈" "习婉钰" "朱智" "茄而" "Ding" -}}
+{{- $brand := slice -}}{{- $people := slice -}}{{- $theme := slice -}}
+{{- range $cats -}}
+  {{- if strings.HasPrefix (upper .name) "CAPE" -}}{{- $brand = $brand | append . -}}
+  {{- else if in $authors .name -}}{{- $people = $people | append . -}}
+  {{- else -}}{{- $theme = $theme | append . -}}
+  {{- end -}}
+{{- end -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>主题 | CAPE 全球青年实践网络</title>
-<meta name="description" content="CAPE 全球青年实践网络的全部主题：海外行者分享、CAPE专栏、CAPE随笔、编辑推荐、CAPE Meetup 等，按主题读档案。">
+<meta name="description" content="CAPE 全球青年实践网络的全部 38 个分类：CAPE 品牌项目（CAPE 专栏、CAPE Talk、CAPE 周刊、CAPE Meetup…）、作者栏目（14 位作者）与内容主题（海外行者分享、探访世界高校、返乡青年、间隔年、支教…）。">
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
 </head>
 <body>
@@ -40,12 +48,40 @@
   <section class="cat-head wrap">
     <p class="kicker">主题 · THEMES</p>
     <h1 class="hero-title">按主题读</h1>
-    <p class="lead">{{ len $cats }} 个主题：从「海外行者分享」「CAPE专栏」到「返乡青年」「间隔年」，挑一个主题进去读。</p>
+    <p class="lead">{{ len $cats }} 个分类，分成三类：CAPE 品牌项目（{{ len $brand }}）· 作者栏目（{{ len $people }}）· 内容主题（{{ len $theme }}）。</p>
   </section>
 
-  <section class="wrap">
+  <section class="wrap cg-sec">
+    <header class="cg-head">
+      <h2>CAPE 品牌项目</h2>
+      <span>{{ len $brand }} 个 · CAPE 的栏目与产品线</span>
+    </header>
     <div class="allcat-grid">
-      {{- range $cats }}
+      {{- range $brand }}
+      <a class="allcat" href="{{ .url }}"><span>{{ .name }}</span><i>{{ .count }}</i></a>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="wrap cg-sec">
+    <header class="cg-head">
+      <h2>作者栏目</h2>
+      <span>{{ len $people }} 位作者的专栏 · <a href="{{ "/writers/" | relURL }}">全部作者 →</a></span>
+    </header>
+    <div class="allcat-grid">
+      {{- range $people }}
+      <a class="allcat" href="{{ .url }}"><span>{{ .name }}</span><i>{{ .count }}</i></a>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="wrap cg-sec">
+    <header class="cg-head">
+      <h2>内容主题</h2>
+      <span>{{ len $theme }} 个 · 按议题、场景与话题读</span>
+    </header>
+    <div class="allcat-grid">
+      {{- range $theme }}
       <a class="allcat" href="{{ .url }}"><span>{{ .name }}</span><i>{{ .count }}</i></a>
       {{- end }}
     </div>
