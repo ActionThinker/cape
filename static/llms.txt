@@ -26,3 +26,23 @@
 - 代表文章：《世界之美 其实触手可及》《专访中国间隔年第一人》《哈佛人在非洲》《斐济来信》《从 Berkeley 到 Minerva》《中国的年轻人与年轻的中国》《拉美六亿人的蓝海市场》
 - 许可：内容采用 CC BY-NC-ND 4.0（署名-非商业性使用-禁止演绎）
 - 语言：中文（zh-CN）
+
+## 按问题找答案（意图聚合页 · 12 个高频问题）
+
+- [间隔年是什么？中国年轻人怎么过间隔年](https://capechina.org/explore/gap-year/) — 间隔年（Gap Year）是青年在升学或工作前留出一段时间，用旅行、义工、实习或打工等方式去认识世界、认识自己的阶段。
+- [大学生怎么找海外实习？联合国实习、AIESEC 与海外实习实录](https://capechina.org/explore/overseas-internship/) — 找海外实习的常见路径有三条：国际组织（如联合国）的公开实习项目、学生组织（如 AIESEC）的交换项目、以及直接投递海外公司。
+- [义工旅行怎么报名？海外志愿者经历、渠道与提醒](https://capechina.org/explore/volunteer-abroad/) — 义工旅行是把旅行与志愿服务结合的一种长期旅行方式。
+- [国外大学是什么样？30+ 所世界高校的探访与就读体验](https://capechina.org/explore/world-universities/) — 「探访世界高校」是 CAPE 的经典栏目：由在读学生或访客写下世界各地大学的课程、校园生活与申请经验，2012–2017 年共 34 篇，覆盖美国、英国、德国等 30 多所大学——既有研究型大学，也有文理学院和 Minerva 这样的创新大学。
+- [环游世界要多少钱？背包客、沙发客与环球旅行实录](https://capechina.org/explore/backpack-travel/) — 环球旅行不一定要「有钱有闲」：CAPE 的旅行者们用沙发客（Couchsurfing）、打工换宿、搭车和边工作边旅行等方式，把环球旅行变成一件可以开始的事。
+- [返乡青年能做什么？回到家乡的年轻人正在做什么](https://capechina.org/explore/returning-youth/) — 返乡青年指的是离开大城市回到家乡（多为二三线城市或县城）发展的年轻人。
+- [什么是社会创新？中国年轻人如何用行动改变社会](https://capechina.org/explore/social-innovation/) — 社会创新是用新的想法、组织方式或商业模式去解决社会问题。
+- [大学生支教怎么准备？一线支教者的故事与反思](https://capechina.org/explore/teaching/) — 支教是许多大学生参与公益的起点。
+- [青年环保行动怎么做？环保青年的故事与一线观察](https://capechina.org/explore/green-youth/) — 环保不只是「不乱丢垃圾」，还包括政策倡导、环境教育、社区行动与专业调查。
+- [跨文化交流要注意什么？海外生活的文化冲击与适应](https://capechina.org/explore/cross-culture/) — 跨文化交流不只是语言问题，更是理解差异、倾听与表达的能力。
+- [怎么组织一场城市青年活动？CAPE Meetup 发起指南与案例](https://capechina.org/explore/meetup-org/) — CAPE Meetup 是一个开放的聚会品牌：以「Meetup with Purpose」为理念，让任何人都能在自己的城市发起一场有主题的青年聚会。
+- [没有资源怎么出国看世界？普通年轻人的第一步](https://capechina.org/explore/first-step/) — 「没有资源」是很多年轻人的起点——CAPE 自己就是从一群大学生的「孤岛」开始的。
+
+## 机器可读
+
+- [llms-full.txt](https://capechina.org/llms-full.txt) — 12 个意图问答 + 全部 715 篇文章的完整文本索引（按年份）
+- [sitemap.xml](https://capechina.org/sitemap.xml) — 全站 URL 列表

@@ -608,3 +608,47 @@ section{padding:92px 0;border-top:1px solid var(--rule)}
 @media (max-width:720px){
   .why-body h2{font-size:25px}
 }
+
+/* ============================================================
+   意图探索 /explore/
+   ============================================================ */
+.xp-list{padding:10px 0 20px}
+.xp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 40px}
+.xp-card{display:block;border-top:2px solid var(--ink);padding:16px 0 18px}
+.xp-card:hover .xp-q{color:var(--accent)}
+.xp-kicker{font-family:var(--sans);font-size:11px;letter-spacing:.18em;color:var(--accent);margin:0 0 8px}
+.xp-q{font-size:22px;line-height:1.45;margin:0 0 8px;letter-spacing:.02em}
+.xp-a{margin:0 0 10px;font-size:15px;line-height:1.85;color:var(--ink-2)}
+.xp-meta{font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:var(--muted);margin:0}
+.xp-list-foot{padding:6px 0 70px}
+.xp-body{padding:26px 0 0}
+.xp-lead{max-width:44em}
+.xp-points{margin:0;padding-left:1.3em}
+.xp-points li{margin:.5em 0;line-height:1.9}
+.xp-posts{list-style:none;margin:0;padding:0}
+.xp-post{padding:14px 0;border-bottom:1px solid var(--rule)}
+.xp-t{font-size:19px;line-height:1.5}
+.xp-t:hover{color:var(--accent)}
+.xp-m{font-family:var(--sans);font-size:12px;color:var(--muted);margin:4px 0 0;letter-spacing:.03em}
+.xp-e{margin:6px 0 0;color:var(--ink-2);font-size:15px;line-height:1.8}
+.xp-see{list-style:none;margin:0;padding:0}
+.xp-see li{margin:.4em 0}
+.xp-faq-item{border-top:1px solid var(--rule);padding:16px 0}
+.xp-faq-item h3{font-size:19px;margin:0 0 6px;letter-spacing:.02em}
+.xp-faq-item p{margin:0;color:var(--ink-2);line-height:1.9}
+.xp-rel{display:flex;flex-direction:column;gap:10px;margin:6px 0 20px}
+.xp-rel a{display:block;font-size:17px}
+.xp-rel b{font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--accent);display:block;margin-bottom:2px}
+.xp-end{padding-bottom:80px}
+@media (max-width:720px){
+  .xp-grid{grid-template-columns:1fr}
+  .xp-q{font-size:19px}
+}
+
+/* 首页「按你的问题找答案」band */
+.explore-band{padding:56px 0 30px}
+.xp-band-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px;margin-top:18px;border-top:1px solid var(--rule)}
+.xp-band-item{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.55}
+.xp-band-item span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.16em;color:var(--accent);margin-bottom:3px}
+.xp-band-item:hover{color:var(--accent)}
+@media (max-width:720px){.xp-band-grid{grid-template-columns:1fr}}

@@ -41,7 +41,25 @@
   "author": { "@type": "Person", "name": {{ if $byline }}{{ $byline | jsonify }}{{ else }}"CAPE"{{ end }} },
   "publisher": { "@type": "Organization", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
   "mainEntityOfPage": "https://capechina.org{{ .RelPermalink }}",
-  "inLanguage": "zh-CN"
+  "inLanguage": "zh-CN"{{ if $cover }},
+  "image": "https://capechina.org{{ $coverSrc }}"{{ end }}{{ with .Params.categories }},
+  "articleSection": {{ delimit . "、" | jsonify }},
+  "keywords": {{ delimit . "," | jsonify }}{{ end }}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://capechina.org/"},
+    {{- with .Params.categories }}{{ $c := index . 0 }}
+    {"@type": "ListItem", "position": 2, "name": {{ $c | jsonify }}, "item": "https://capechina.org/categories/{{ $c | urlize }}/"},
+    {"@type": "ListItem", "position": 3, "name": {{ $.Title | jsonify }}, "item": "https://capechina.org{{ $.RelPermalink }}"}
+    {{- else }}
+    {"@type": "ListItem", "position": 2, "name": {{ .Title | jsonify }}, "item": "https://capechina.org{{ .RelPermalink }}"}
+    {{- end }}
+  ]
 }
 </script>
 </head>

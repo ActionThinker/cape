@@ -1,0 +1,178 @@
+{{- $x := hugo.Data.explore -}}
+{{- $slug := .Params.slug -}}
+{{- $h := index $x.hubs $slug -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $h.title }}</title>
+<meta name="description" content="{{ $h.desc }}">
+<meta name="keywords" content="{{ delimit $h.keywords "，" }}">
+<link rel="canonical" href="https://capechina.org/explore/{{ $slug }}/">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/about/" | relURL }}">关于</a>
+      <a href="{{ "/timeline/" | relURL }}">编年史</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">{{ $h.kicker }}</p>
+    <h1 class="hero-title">{{ $h.h1 }}</h1>
+    <p class="lead xp-lead">{{ $h.answer }}</p>
+    <p class="cat-meta">{{ len $h.posts }} 篇文章 · 关键词：{{ delimit $h.keywords " · " }} · <a href="{{ "/explore/" | relURL }}">全部问题 →</a></p>
+  </section>
+
+  <section class="wrap xp-body">
+    <h2 class="pf-h">要点</h2>
+    <ul class="xp-points">
+      {{- range $h.points }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+  </section>
+
+  <section class="wrap xp-body">
+    <h2 class="pf-h">文章聚合 <span>{{ len $h.posts }} 篇</span></h2>
+    <ul class="xp-posts">
+      {{- range $h.posts }}
+      <li class="xp-post">
+        <a class="xp-t" href="{{ .u }}">{{ .t }}</a>
+        <p class="xp-m">{{ .d }}{{ if .a }} · {{ .a }}{{ end }}</p>
+        {{- if .e }}<p class="xp-e">{{ .e }}</p>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+
+  {{- if $h.seealso }}
+  <section class="wrap xp-body">
+    <h2 class="pf-h">相关页面</h2>
+    <ul class="xp-see">
+      {{- range $h.seealso }}
+      <li><a href="{{ .u }}">{{ .t }} →</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  <section class="wrap xp-body">
+    <h2 class="pf-h">常见问题</h2>
+    <div class="xp-faq">
+      {{- range $h.faqs }}
+      <div class="xp-faq-item">
+        <h3>{{ index . 0 }}</h3>
+        <p>{{ index . 1 }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="wrap xp-body xp-end">
+    <h2 class="pf-h">相关意图</h2>
+    <div class="xp-rel">
+      {{- range $h.related }}
+      {{- $r := index $x.hubs . }}
+      <a href="{{ "/explore/" | relURL }}{{ . }}/"><b>{{ $r.short }}</b>{{ $r.h1 }}</a>
+      {{- end }}
+    </div>
+    <p class="mp-note">继续读：<a href="{{ "/explore/" | relURL }}">按你的问题找答案</a> · <a href="{{ "/start/" | relURL }}">从这里开始读</a> · <a href="{{ "/archives/" | relURL }}">全部归档</a></p>
+  </section>
+
+  {{- $top := first 15 $h.posts }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": {{ $h.h1 | jsonify }},
+    "description": {{ $h.desc | jsonify }},
+    "url": "https://capechina.org/explore/{{ $slug }}/",
+    "inLanguage": "zh-CN",
+    "keywords": {{ delimit $h.keywords "," | jsonify }},
+    "isPartOf": { "@type": "WebSite", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": {{ len $top }},
+      "itemListElement": [
+      {{- range $i, $p := $top }}
+        {"@type": "ListItem", "position": {{ add $i 1 }}, "url": "https://capechina.org{{ $p.u }}", "name": {{ $p.t | jsonify }}}{{ if lt (add $i 1) (len $top) }},{{ end }}
+      {{- end }}
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+    {{- range $i, $f := $h.faqs }}
+      {"@type": "Question", "name": {{ index $f 0 | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ index $f 1 | jsonify }}}}{{ if lt (add $i 1) (len $h.faqs) }},{{ end }}
+    {{- end }}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://capechina.org/"},
+      {"@type": "ListItem", "position": 2, "name": "按你的问题找答案", "item": "https://capechina.org/explore/"},
+      {"@type": "ListItem", "position": 3, "name": {{ $h.h1 | jsonify }}, "item": "https://capechina.org/explore/{{ $slug }}/"}
+    ]
+  }
+  </script>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/about/" | relURL }}">关于</a>
+        <a href="{{ "/timeline/" | relURL }}">编年史</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

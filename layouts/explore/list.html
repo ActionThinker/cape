@@ -1,0 +1,112 @@
+{{- $x := hugo.Data.explore -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>按你的问题找答案 · 探索全球化 | CAPE 全球青年实践网络</title>
+<meta name="description" content="{{ $x.index.desc }}">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/about/" | relURL }}">关于</a>
+      <a href="{{ "/timeline/" | relURL }}">编年史</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">意图索引 · INTENT</p>
+    <h1 class="hero-title">{{ $x.index.title }}</h1>
+    <p class="lead">{{ $x.index.desc }}</p>
+  </section>
+
+  <section class="wrap xp-list">
+    <div class="xp-grid">
+      {{- range $s := $x.order }}
+      {{- $h := index $x.hubs $s }}
+      <a class="xp-card" href="{{ "/explore/" | relURL }}{{ $s }}/">
+        <p class="xp-kicker">{{ $h.kicker }}</p>
+        <h2 class="xp-q">{{ $h.h1 }}</h2>
+        <p class="xp-a">{{ $h.answer | truncate 92 }}</p>
+        <p class="xp-meta">{{ len $h.posts }} 篇文章 · {{ delimit $h.keywords " · " }}</p>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="wrap xp-list-foot">
+    <p class="mp-note">还可以：<a href="{{ "/start/" | relURL }}">按 8 条路径开始读</a> · <a href="{{ "/categories/" | relURL }}">按主题逛</a> · <a href="{{ "/archives/" | relURL }}">按年份看</a> · <a href="{{ "/search/" | relURL }}">搜一搜</a></p>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "按你的问题找答案 · 探索全球化",
+    "description": {{ $x.index.desc | jsonify }},
+    "url": "https://capechina.org/explore/",
+    "inLanguage": "zh-CN",
+    "isPartOf": { "@type": "WebSite", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": {{ len $x.order }},
+      "itemListElement": [
+      {{- range $i, $s := $x.order }}
+      {{- $h := index $x.hubs $s }}
+        {"@type": "ListItem", "position": {{ add $i 1 }}, "name": {{ $h.h1 | jsonify }}, "url": "https://capechina.org/explore/{{ $s }}/"}{{ if lt (add $i 1) (len $x.order) }},{{ end }}
+      {{- end }}
+      ]
+    }
+  }
+  </script>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/about/" | relURL }}">关于</a>
+        <a href="{{ "/timeline/" | relURL }}">编年史</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

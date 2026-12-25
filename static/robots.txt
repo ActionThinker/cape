@@ -1,4 +1,48 @@
+# CAPE 全球青年实践网络 · capechina.org
+# 欢迎所有搜索引擎与 AI 搜索 / 问答引擎抓取与引用。
+# LLM 友好索引: https://capechina.org/llms.txt · https://capechina.org/llms-full.txt
+
 User-agent: *
+Allow: /
+
+# AI 搜索 / 助手爬虫（显式允许）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DeepSeekBot
 Allow: /
 
 Sitemap: https://capechina.org/sitemap.xml

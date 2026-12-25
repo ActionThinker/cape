@@ -22,12 +22,30 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "CAPE 全球青年实践网络",
-  "alternateName": "CAPE",
-  "url": "https://capechina.org/",
-  "description": "CAPE 是一个全球青年实践网络，2011 年 6 月由青年和学生发起，记录中国青年在海外的实践与观察。",
-  "inLanguage": "zh-CN"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "CAPE 全球青年实践网络",
+      "alternateName": "CAPE",
+      "url": "https://capechina.org/",
+      "description": "CAPE 是一个全球青年实践网络，2011 年 6 月由青年和学生发起，记录中国青年在海外的实践与观察。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://capechina.org/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "CAPE 全球青年实践网络",
+      "alternateName": "CAPE",
+      "url": "https://capechina.org/",
+      "foundingDate": "2011-06-13",
+      "founder": { "@type": "Person", "name": "陈露" },
+      "description": "2011 年由陈露与一群青年发起的全球青年实践网络，记录中国青年走向世界的实践与观察。"
+    }
+  ]
 }
 </script>
 </head>
@@ -54,6 +72,7 @@
       <a href="#featured">精选</a>
       <a href="#authors">作者</a>
       <a href="#gallery">影像</a>
+      <a href="{{ "/explore/" | relURL }}">找答案</a>
       <a href="{{ "/search/" | relURL }}">搜索</a>
       <a href="{{ "/archives/" | relURL }}">归档</a>
     </nav>
@@ -70,6 +89,7 @@
       <div class="hero-cta">
         <a class="btn" href="{{ "/why/" | relURL }}">从缘起读起 <span aria-hidden="true">→</span></a>
         <a class="link-under" href="{{ "/start/" | relURL }}">从这里开始读 <span aria-hidden="true">→</span></a>
+        <a class="link-under" href="{{ "/explore/" | relURL }}">按问题找答案 <span aria-hidden="true">→</span></a>
       </div>
       <div class="stats">
         <div class="stat"><span class="n">{{ $d.stats.posts }}</span><span class="l">篇文章</span></div>
@@ -313,6 +333,23 @@
         </a>
         {{ end }}
       </div>
+    </div>
+  </section>
+
+  <section class="explore-band wrap" id="explore">
+    <header class="sec-head">
+      <span class="sec-num">09</span>
+      <h2>按你的问题找答案</h2>
+      <span class="sec-en">Ask &amp; Read</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+      <a class="sec-more" href="{{ "/explore/" | relURL }}">全部问题 <span aria-hidden="true">→</span></a>
+    </header>
+    <p class="sec-lead">715 篇文章，按 12 个年轻人在探索全球化时最常问的问题重新聚合。</p>
+    <div class="xp-band-grid">
+      {{- range $s := hugo.Data.explore.order }}
+      {{- $h := index hugo.Data.explore.hubs $s }}
+      <a class="xp-band-item" href="{{ "/explore/" | relURL }}{{ $s }}/"><span>{{ $h.kicker }}</span>{{ $h.h1 }}</a>
+      {{- end }}
     </div>
   </section>
 
