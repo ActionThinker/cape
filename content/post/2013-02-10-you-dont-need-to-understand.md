@@ -52,7 +52,7 @@ tags:
 </div>
 
 <div>
-  <a href="http://www.hicape.com/wp-content/uploads/2013/02/IMGSRC_20130210205456_26.jpg"><img class="alignnone  wp-image-5075" alt="IMGSRC_20130210205456_26" src="http://www.hicape.com/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-1024x682.jpg" width="491" height="327" srcset="http://hicape.com/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-1024x682.jpg 1024w, http://hicape.com/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-300x200.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26.jpg"><img class="alignnone  wp-image-5075" alt="IMGSRC_20130210205456_26" src="https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-1024x682.jpg" width="491" height="327" srcset="https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-1024x682.jpg 1024w, https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-300x200.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </div>
 
 <div>

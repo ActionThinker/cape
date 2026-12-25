@@ -32,7 +32,7 @@ tags:
 
 **校园环境：城市**
 
-<img class="alignnone size-full wp-image-2672" style="border-style: initial; border-color: initial;" title="1" src="http://www.capechina.org/wp-content/uploads/2012/03/13.jpg" alt="" width="580" height="427" srcset="http://hicape.com/wp-content/uploads/2012/03/13.jpg 580w, http://hicape.com/wp-content/uploads/2012/03/13-300x220.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" /> 
+<img class="alignnone size-full wp-image-2672" style="border-style: initial; border-color: initial;" title="1" src="http://www.capechina.org/wp-content/uploads/2012/03/13.jpg" alt="" width="580" height="427" srcset="https://www.capechina.org/wp-content/uploads/2012/03/13.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/03/13-300x220.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" /> 
 
 &nbsp;
 

@@ -26,7 +26,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-6725" alt="h_large_eyph_b711000002e3113e" src="http://hicape.com/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg" width="600" height="336" srcset="http://hicape.com/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg 600w, http://hicape.com/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e-300x168.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
+[<img class="alignnone size-full wp-image-6725" alt="h_large_eyph_b711000002e3113e" src="https://www.capechina.org/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg" width="600" height="336" srcset="https://www.capechina.org/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg 600w, https://www.capechina.org/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e-300x168.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
 
 <h4 style="text-align: left;">
   <b>Why go abroad?</b>
@@ -132,4 +132,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/06/h_large_eyph_b711000002e3113e.jpg

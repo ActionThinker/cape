@@ -26,7 +26,7 @@ tags:
 &nbsp;
 
 <p align="left">
-  从6月13日注册<a href="http:// hicape.com/" target="_blank"> hicape.com</a>到今日，<wbr>一共是2个月零12天，<wbr>我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享<wbr>者超过20多名社区成员，邮件讨论组接近600封邮件。</wbr></wbr></wbr>
+  从6月13日注册<a href="https://www.capechina.org/" target="_blank"> https://www.capechina.org</a>到今日，<wbr>一共是2个月零12天，<wbr>我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享<wbr>者超过20多名社区成员，邮件讨论组接近600封邮件。</wbr></wbr></wbr>
 </p>
 
 &nbsp;
@@ -120,7 +120,7 @@ tags:
 </p>
 
 <p style="text-align: center;" align="left">
-   <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg"><img class="size-full wp-image-1288" title="CAPE_cape" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg" alt="" width="540" height="300" srcset="http://hicape.com/wp-content/uploads/2011/08/CAPE_cape1.jpg 540w, http://hicape.com/wp-content/uploads/2011/08/CAPE_cape1-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a><a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape.jpg"><br /> </a>
+   <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg"><img class="size-full wp-image-1288" title="CAPE_cape" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg" alt="" width="540" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg 540w, https://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a><a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape.jpg"><br /> </a>
 </p>
 
 <p style="text-align: center;" align="left">
@@ -128,7 +128,7 @@ tags:
 </p>
 
 <p style="text-align: center;" align="left">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg"><img class="aligncenter size-full wp-image-1289" title="CAPE_C" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg" alt="" width="540" height="300" srcset="http://hicape.com/wp-content/uploads/2011/08/CAPE_C.jpg 540w, http://hicape.com/wp-content/uploads/2011/08/CAPE_C-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg"><img class="aligncenter size-full wp-image-1289" title="CAPE_C" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg" alt="" width="540" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg 540w, https://www.capechina.org/wp-content/uploads/2011/08/CAPE_C-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
 </p>
 
 <p style="text-align: center;" align="left">
@@ -136,7 +136,7 @@ tags:
 </p>
 
 <p style="text-align: center;" align="left">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg"><img class="aligncenter size-full wp-image-1290" title="CAPE_A" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg" alt="" width="540" height="300" srcset="http://hicape.com/wp-content/uploads/2011/08/CAPE_A.jpg 540w, http://hicape.com/wp-content/uploads/2011/08/CAPE_A-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg"><img class="aligncenter size-full wp-image-1290" title="CAPE_A" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg" alt="" width="540" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg 540w, https://www.capechina.org/wp-content/uploads/2011/08/CAPE_A-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
 </p>
 
 <p style="text-align: center;" align="left">
@@ -144,7 +144,7 @@ tags:
 </p>
 
 <p style="text-align: center;" align="left">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg"><img class="aligncenter size-full wp-image-1291" title="CAPE_P" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg" alt="" width="540" height="300" srcset="http://hicape.com/wp-content/uploads/2011/08/CAPE_P.jpg 540w, http://hicape.com/wp-content/uploads/2011/08/CAPE_P-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a><strong></strong>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg"><img class="aligncenter size-full wp-image-1291" title="CAPE_P" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg" alt="" width="540" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg 540w, https://www.capechina.org/wp-content/uploads/2011/08/CAPE_P-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a><strong></strong>
 </p>
 
 <p style="text-align: center;" align="left">
@@ -152,7 +152,7 @@ tags:
 </p>
 
 <p style="text-align: center;" align="left">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg"><img class="aligncenter size-full wp-image-1292" title="CAPE_E" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg" alt="" width="540" height="300" srcset="http://hicape.com/wp-content/uploads/2011/08/CAPE_E.jpg 540w, http://hicape.com/wp-content/uploads/2011/08/CAPE_E-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg"><img class="aligncenter size-full wp-image-1292" title="CAPE_E" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg" alt="" width="540" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg 540w, https://www.capechina.org/wp-content/uploads/2011/08/CAPE_E-300x166.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" /></a>
 </p>
 
 <p style="text-align: center;" align="left">

@@ -29,7 +29,7 @@ tags:
 
 五月十日，星期五，告别了几日来的阵雨，在这样一个阳光明媚的下午五在我们相聚在西安进行第一期CAPE Meetup。
 
-[<img class="alignnone  wp-image-6492" alt="4" src="http://hicape.com/wp-content/uploads/2013/05/4.jpg" width="547" height="362" srcset="http://hicape.com/wp-content/uploads/2013/05/4.jpg 920w, http://hicape.com/wp-content/uploads/2013/05/4-300x198.jpg 300w" sizes="(max-width: 547px) 100vw, 547px" />][1]
+[<img class="alignnone  wp-image-6492" alt="4" src="https://www.capechina.org/wp-content/uploads/2013/05/4.jpg" width="547" height="362" srcset="https://www.capechina.org/wp-content/uploads/2013/05/4.jpg 920w, https://www.capechina.org/wp-content/uploads/2013/05/4-300x198.jpg 300w" sizes="(max-width: 547px) 100vw, 547px" />][1]
 
 七点未到，夜色未浓，参加聚会的朋友们就渐渐在劳南馆的婕妮花咖啡里相聚。温馨的环境，宁静的氛围，配上咖啡的清香，为整晚的聚会奠定了一个文艺风。活动发起人程钰琛在颇具魅力的开场介绍里为全场的嘉宾和朋友们带来了一份如夜风般清凉的舒爽。作为开场，程钰琛首先向大家介绍了CAPE及CAPE西安城市小站，并对活动的由来做了简单的阐释，即致力于打造青年交流与实践支持的平台，促进青年做出自身改变。程钰琛讲到，正如今天活动分享的主题一样“青年正能量传播与探索”。
 
@@ -171,7 +171,7 @@ AIESEC的意外结束并没有打乱刘若楠对人生道路的追求，既然AI
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/05/4.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/05/4.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/CTutiy8y/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/CTuugvEa/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CTuugPUL/medium.jpg

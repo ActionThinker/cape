@@ -42,7 +42,7 @@ tags:
 
 哦，忘了交代一个重要事实：这幅画中唯一的主人公，就是我，一个卡通版的我自己。提到我和“我”的这次奇妙邂逅，故事还得从头说起——
 
-[<img class="alignnone  wp-image-5267" alt="“我”的画像" src="http://www.hicape.com/wp-content/uploads/2013/03/“我”的画像-682x1024.jpg" width="409" height="614" srcset="http://hicape.com/wp-content/uploads/2013/03/“我”的画像-682x1024.jpg 682w, http://hicape.com/wp-content/uploads/2013/03/“我”的画像-199x300.jpg 199w, http://hicape.com/wp-content/uploads/2013/03/“我”的画像.jpg 691w" sizes="(max-width: 409px) 100vw, 409px" />][1]
+[<img class="alignnone  wp-image-5267" alt="“我”的画像" src="https://www.capechina.org/wp-content/uploads/2013/03/“我”的画像-682x1024.jpg" width="409" height="614" srcset="https://www.capechina.org/wp-content/uploads/2013/03/“我”的画像-682x1024.jpg 682w, https://www.capechina.org/wp-content/uploads/2013/03/“我”的画像-199x300.jpg 199w, https://www.capechina.org/wp-content/uploads/2013/03/“我”的画像.jpg 691w" sizes="(max-width: 409px) 100vw, 409px" />][1]
 
 乡村学校，在课程安排和考勤制度上还是存在着较大的随意性。仅有的几位老师则需要全科教学，从科学到体育、从数学到德育，一身多职，教学内容也灵活不固定。同时，总共八位老师中只有一人住在附近村里，其他人家都在数十公里外的清莱市。四五年级的班主任（由于学生少，故经常把临近的年级合并成一个班。这里的班级安排情况为，一二三年级和四五年级分为两个班，算作低年级；六年级至初三则算作高年级，虽然人少但也保持一个年级一个班）经常请假外出——这个样貌酷似艺术家艾未未的“大汉”老师有一辆看起来很酷的原装本田摩托，在雨季无处不在的泥泞中摸爬滚打一番后，他总要把车小心翼翼地推到教室门口的檐廊下，细细擦拭。然而他的车并非每天都能出现在那个避雨的佳地，所以我这个多余出来的“师资力量”（中文本非主科，又有正式雇员顾老师在）就得时常把自己变成一块教育事业中的板儿砖——哪里需要就往哪里搬。
 
@@ -94,4 +94,4 @@ tags:
 
 作为一个老师，还能收到什么比学生亲笔勾画出的自己的形象更美好的礼物呢？
 
- [1]: http://www.hicape.com/wp-content/uploads/2013/03/“我”的画像.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/03/“我”的画像.jpg

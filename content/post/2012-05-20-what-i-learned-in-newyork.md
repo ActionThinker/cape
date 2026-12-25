@@ -87,9 +87,9 @@ Y**ou can be original and empowered at the same time.**这是我个人长期以�
 
 附上新做的模型——人生就是trial-and-error。我无法在第一次尝试就顺利无误地使所有五边形各边颜色不同，或者所有五边形各边和相等，但trial-and-error可以让我完成最终作品。**If you don&#8217;t try, you can&#8217;t fail.**
 
-[<img class="alignnone size-full wp-image-3336" title="1" alt="" src="http:// hicape.com/wp-content/uploads/2012/05/12.jpg" width="580" height="580" srcset="http://hicape.com/wp-content/uploads/2012/05/12.jpg 580w, http://hicape.com/wp-content/uploads/2012/05/12-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2012/05/12-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2012/05/12-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-3336" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/12.jpg" width="580" height="580" srcset="https://www.capechina.org/wp-content/uploads/2012/05/12.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/05/12-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2012/05/12-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/05/12-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
-[<img class="alignnone size-full wp-image-3337" title="2" alt="" src="http:// hicape.com/wp-content/uploads/2012/05/24.jpg" width="580" height="580" srcset="http://hicape.com/wp-content/uploads/2012/05/24.jpg 580w, http://hicape.com/wp-content/uploads/2012/05/24-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2012/05/24-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2012/05/24-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][2]
+[<img class="alignnone size-full wp-image-3337" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg" width="580" height="580" srcset="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/05/24-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2012/05/24-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/05/24-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][2]
 
 &nbsp;
 
@@ -97,6 +97,6 @@ Y**ou can be original and empowered at the same time.**这是我个人长期以�
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2012/05/12.jpg
- [2]: http://hicape.com/wp-content/uploads/2012/05/24.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/05/12.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/05/24.jpg
  [3]: http://weibo.com/n/%E7%BA%BD%E7%BA%A6%E5%A5%B3%E6%95%99%E5%B8%88

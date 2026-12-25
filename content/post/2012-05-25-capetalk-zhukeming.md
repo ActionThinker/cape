@@ -34,7 +34,7 @@ tags:
 
 几年前的苏门答腊之旅，是他人生的一个转折点。原本是国际财团组织的旅游，成了他一个人的咖啡园探险之旅。他避开所有人，独自前往庄园和当地人交流，了解他们的生活状况，这才发现，原来高价的咖啡交易背后，隐藏的是庞大的机制黑洞。巨额利润都被国际财团牢牢抓在手里，而大部分的咖啡农却只能在自己的咖啡庄园里辛苦劳动，维持人均每日1美元的消费水准。这次的交流，使他下定决心开始回国做起了公平贸易咖啡生意，并创立了个人的公平贸易咖啡品牌：货圆甲。在后来的时间里，他定期走访非洲，在马拉威等国家兴建学校，提供当地寡妇村妇女工作，并且帮助更多的咖啡农获得了合理的利润。
 
-[<img class="alignnone size-full wp-image-3368" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/05/13-e1337924150784.jpg" width="400" height="267" />][1]
+[<img class="alignnone size-full wp-image-3368" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/13-e1337924150784.jpg" width="400" height="267" />][1]
 
 （附：公平贸易是一个以交流对谈、透明化和互相尊重为基础的贸易关系。它企图寻求一种新的社会财富分配方式，为偏远地区，第三世界国家的生产者提供合理的报酬和有尊严的生活方式。）
 
@@ -51,7 +51,7 @@ tags:
 
 在非洲我们主要做三块内容，第一，就是帮助当地农民收获更好的咖啡，我们会教导他们一些专业生产筛选咖啡的方法，这样做的同时，也减少了我们在收购后筛选的损失，达到一个平衡。第二，在咖啡生产的过程中，又会涉及到很多纯手工的工作，我们把这样的工作机会更多地提供给寡妇村的妇女。第三，我们直接资助当地的小学，帮助非洲一些落后国家的孩子，获得更好的教育。
 
-_ [<img class="alignnone size-full wp-image-3369" title="2" alt="" src="http://www.hicape.com/wp-content/uploads/2012/05/26-e1337924187623.jpg" width="400" height="300" />][2]_  
+_ [<img class="alignnone size-full wp-image-3369" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/26-e1337924187623.jpg" width="400" height="300" />][2]_  
 **问：您在非洲从事公平贸易咖啡生意时，会碰到很多困境吗，比如和国际财团的竞争？**  
 朱：非常多非常多。尤其在国外，人生地不熟，常常被警察刁难。还有一个现象比较糟糕，有很多的中国人去非洲当背包客和冒险家，他们一路从奥地利跑到乌干达，又从乌干达到马拉威淘金。有一些中国人英文比较差一点，所以在碰到和海关没有办法沟通时，就会习惯拿一些钱去解决问题。导致有一些黑人遇到黄皮肤的，就觉得有利可图。所以我们入境后，常常碰到这种情况。我们在马拉威的时候，因为总统贪污，这个地方非常非常穷。前段时间这位总统死了，新政府把更多的资源掌握在手里，出口就更加困难了。
 
@@ -70,13 +70,13 @@ _ [<img class="alignnone size-full wp-image-3369" title="2" alt="" src="http://
 
 在咖啡的部分，我们也直接提供脱皮去壳筛选的设备，帮助农民能够做出更高品质的咖啡。这是我们目前在非洲做的事情，以后在每一个走到的非洲国家都是一样的，第一件事就是去关怀农民在生活上的困境。虽然以我的财力现在还没办法像Dean那样，在很多国家成立小额信贷，但我们同样在相同的方向上努力着。
 
-[<img class="alignnone size-full wp-image-3370" title="3" alt="" src="http://www.hicape.com/wp-content/uploads/2012/05/31-e1337924234557.jpg" width="400" height="267" />][3]
+[<img class="alignnone size-full wp-image-3370" title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/31-e1337924234557.jpg" width="400" height="267" />][3]
 
 【采访后记】  
 采访的结束，我问朱先生，你会觉得自己在做一件伟大的事吗？他笑着摇头，告诉我“做这件事，只是让我觉得很开心，我找回了做咖啡生意时的踏实感。去非洲帮助那些弱势的农民，让我觉得自己更有power，更年轻，更有使命感，也更有责任。”
 
 这种理念，也传递给了所有在他身边做事的工作人员。从我刚踏入货圆甲的大门这一刻起，就深刻地感受到了这个小小空间里的温情和友善。这是一个公平贸易咖啡商可以做的，踏入非洲这片土地，帮助更多的人。除了他还有更多的公平贸易者，在为第三世界国家的人民和偏远山区的弱势群体争取他们应有的报酬。诸如Motherhouse, people tree，是这些人，这些举动，让我们看到这个社会，除了自由贸易和利益最大化的目标外，还有另一种价值的实现。而这种价值，就存在于人们内心对公平和正义的追求，也是我们对未来社会分配方式的崭新期待。
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/05/13.jpg
- [2]: http://www.hicape.com/wp-content/uploads/2012/05/26.jpg
- [3]: http://www.hicape.com/wp-content/uploads/2012/05/31.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/05/13.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/05/26.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2012/05/31.jpg

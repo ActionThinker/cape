@@ -23,7 +23,7 @@ tags:
   - 返乡青年
 
 ---
-[<img class="wp-image-8426 alignnone" alt="CAPE Meetup" src="http://hicape.com/wp-content/uploads/2014/02/CAPE-Meetup1.jpg" width="600" height="397" srcset="http://hicape.com/wp-content/uploads/2014/02/CAPE-Meetup1.jpg 1000w, http://hicape.com/wp-content/uploads/2014/02/CAPE-Meetup1-300x198.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
+[<img class="wp-image-8426 alignnone" alt="CAPE Meetup" src="https://www.capechina.org/wp-content/uploads/2014/02/CAPE-Meetup1.jpg" width="600" height="397" srcset="https://www.capechina.org/wp-content/uploads/2014/02/CAPE-Meetup1.jpg 1000w, https://www.capechina.org/wp-content/uploads/2014/02/CAPE-Meetup1-300x198.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
 
 <p align="center">
   Kayie  摄影 / 克洛尔CLOVER 撰文
@@ -59,4 +59,4 @@ tags:
   流水账般地回忆了一回我的返乡之旅。愿你也在这旅途上。
 </p>
 
- [1]: http://hicape.com/wp-content/uploads/2014/02/CAPE-Meetup1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/02/CAPE-Meetup1.jpg

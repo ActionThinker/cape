@@ -23,7 +23,7 @@ tags:
 
 ---
 <p style="color: #3e3e3e;">
-  <img class="alignnone wp-image-9187" src="http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员.jpg" alt="CAPE特约观察员" width="734" height="372" srcset="http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员.jpg 898w, http://hicape.com/wp-content/uploads/2014/06/CAPE特约观察员-300x152.jpg 300w" sizes="(max-width: 734px) 100vw, 734px" />
+  <img class="alignnone wp-image-9187" src="https://www.capechina.org/wp-content/uploads/2014/06/CAPE特约观察员.jpg" alt="CAPE特约观察员" width="734" height="372" srcset="https://www.capechina.org/wp-content/uploads/2014/06/CAPE特约观察员.jpg 898w, https://www.capechina.org/wp-content/uploads/2014/06/CAPE特约观察员-300x152.jpg 300w" sizes="(max-width: 734px) 100vw, 734px" />
 </p>
 
 <p style="color: #3e3e3e;">

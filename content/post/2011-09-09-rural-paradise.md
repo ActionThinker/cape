@@ -49,4 +49,4 @@ tags:
 
  [1]: http://www.capechina.org/wp-content/uploads/2011/09/14.jpg
  [2]: http://weibo.com/rebeccawanyi
- [3]: hicape.com/2011/08/rebecca-india/
+ [3]: https://www.capechina.org/2011/08/rebecca-india/

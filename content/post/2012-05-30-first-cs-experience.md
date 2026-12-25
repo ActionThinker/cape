@@ -156,7 +156,7 @@ tags:
 &nbsp;
 
 <p align="left">
-   <a href="http://www.capechina.org/wp-content/uploads/2012/05/DSCN3399.jpg"><img class="size-full wp-image-3419 alignnone" title="DSCN3399" src="http://www.capechina.org/wp-content/uploads/2012/05/DSCN3399.jpg" alt="" width="411" height="308" srcset="http://hicape.com/wp-content/uploads/2012/05/DSCN3399.jpg 411w, http://hicape.com/wp-content/uploads/2012/05/DSCN3399-300x224.jpg 300w" sizes="(max-width: 411px) 100vw, 411px" /></a>
+   <a href="http://www.capechina.org/wp-content/uploads/2012/05/DSCN3399.jpg"><img class="size-full wp-image-3419 alignnone" title="DSCN3399" src="http://www.capechina.org/wp-content/uploads/2012/05/DSCN3399.jpg" alt="" width="411" height="308" srcset="https://www.capechina.org/wp-content/uploads/2012/05/DSCN3399.jpg 411w, https://www.capechina.org/wp-content/uploads/2012/05/DSCN3399-300x224.jpg 300w" sizes="(max-width: 411px) 100vw, 411px" /></a>
 </p>
 
 <p align="left">

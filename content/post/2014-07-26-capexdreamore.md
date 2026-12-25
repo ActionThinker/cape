@@ -23,7 +23,7 @@ tags:
 
 ---
 <p style="color: #3e3e3e;">
-  <a href="http://hicape.com/wp-content/uploads/2014/07/dreamore.png"><img class="alignnone  wp-image-9413" src="http://hicape.com/wp-content/uploads/2014/07/dreamore.png" alt="dreamore" width="645" height="419" srcset="http://hicape.com/wp-content/uploads/2014/07/dreamore.png 892w, http://hicape.com/wp-content/uploads/2014/07/dreamore-300x195.png 300w" sizes="(max-width: 645px) 100vw, 645px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2014/07/dreamore.png"><img class="alignnone  wp-image-9413" src="https://www.capechina.org/wp-content/uploads/2014/07/dreamore.png" alt="dreamore" width="645" height="419" srcset="https://www.capechina.org/wp-content/uploads/2014/07/dreamore.png 892w, https://www.capechina.org/wp-content/uploads/2014/07/dreamore-300x195.png 300w" sizes="(max-width: 645px) 100vw, 645px" /></a>
 </p>
 
 <p style="color: #3e3e3e;">
@@ -31,7 +31,7 @@ tags:
 </p>
 
 <p style="color: #3e3e3e;">
-  CAPE（HiCAPE.com）是一个全球青年实践网络，由青年和学生在2011年6月份发起的，旨在借助当代青年和学生在全球化的教育、经济和文化中的实践和观察，共同探索我们新的未来。
+  CAPE（https://www.capechina.org）是一个全球青年实践网络，由青年和学生在2011年6月份发起的，旨在借助当代青年和学生在全球化的教育、经济和文化中的实践和观察，共同探索我们新的未来。
 </p>
 
 <p style="color: #3e3e3e;">

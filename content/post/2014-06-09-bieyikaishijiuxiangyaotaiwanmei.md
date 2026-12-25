@@ -76,7 +76,7 @@ tags:
 
 YY分享会的录音链接：http://www.tudou.com/programs/view/_mxBrWYThkI/
 
-返乡青年专题中山卉的文章：http://hicape.com/2014/02/returning-for-better-fusion/
+返乡青年专题中山卉的文章：https://www.capechina.org/2014/02/returning-for-better-fusion/
 
 &nbsp;
 

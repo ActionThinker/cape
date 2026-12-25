@@ -53,5 +53,5 @@ Sustainable Social Entrepreneurship第一节课如之前我给你所说，让我
 
 **注**：作者系Semaster At Sea 2013年学员，后面将会和大家分享系列SAS环球游学经历和见闻，[阅读系列文章点击][1]。
 
- [1]: http://hicape.com/category/column/zhengqingzhi/
+ [1]: https://www.capechina.org/category/column/zhengqingzhi/
 

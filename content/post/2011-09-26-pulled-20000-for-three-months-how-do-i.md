@@ -98,4 +98,4 @@ by Isabella
 
 &nbsp;
 
- [1]: http://www.hicape.com/2011/09/isabella-s-antarctic-diary/
+ [1]: https://www.capechina.org/2011/09/isabella-s-antarctic-diary/

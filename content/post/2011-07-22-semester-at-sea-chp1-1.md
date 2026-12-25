@@ -406,7 +406,7 @@ http://www.semesteratsea.org
 </p>
 
 <p align="center">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/07/13.jpg"><img class="alignnone size-medium wp-image-895" alt="" src="http:// hicape.com/wp-content/uploads/2011/07/13-300x188.jpg" width="511" height="318" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/07/13.jpg"><img class="alignnone size-medium wp-image-895" alt="" src="https://www.capechina.org/wp-content/uploads/2011/07/13-300x188.jpg" width="511" height="318" /></a>
 </p>
 
 <p align="center">
@@ -502,14 +502,14 @@ http://www.semesteratsea.org
 </div>
 
 
-本文链接：[http:// hicape.com/2011/07/semester-at-sea-chp1-1/][1] 欢迎大家关注我的微博@[轩的小航海时代][2]，近期将会开始和大家进行交流。
+本文链接：[https://www.capechina.org/2011/07/semester-at-sea-chp1-1/][1] 欢迎大家关注我的微博@[轩的小航海时代][2]，近期将会开始和大家进行交流。
 
 阅读更多赵轩[《追寻生命之光——环球游学，那些并不遥远的故事》][3]
 
 
  [1]: http://capechina.org/2011/07/semester-at-sea-chp1-1/
  [2]: http://weibo.com/semesteratsea
- [3]: hicape.com/2011/07/diaries-zhaoxuan/
+ [3]: https://www.capechina.org/2011/07/diaries-zhaoxuan/
  [4]: http://feed.feedsky.com/gypn
  [5]: http://weibo.com/gypn
 

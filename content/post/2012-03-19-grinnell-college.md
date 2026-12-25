@@ -28,7 +28,7 @@ tags:
  **公立/私立：私立**  
  **地理位置：爱荷华州**  
  **校园环境：乡村**  
-[<img class="alignnone size-full wp-image-2791" title="格林奈尔学院" src="http://www.capechina.org/wp-content/uploads/2012/03/格林奈尔学院.jpg" alt="" width="580" height="371" srcset="http://hicape.com/wp-content/uploads/2012/03/格林奈尔学院.jpg 580w, http://hicape.com/wp-content/uploads/2012/03/格林奈尔学院-300x191.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-2791" title="格林奈尔学院" src="http://www.capechina.org/wp-content/uploads/2012/03/格林奈尔学院.jpg" alt="" width="580" height="371" srcset="https://www.capechina.org/wp-content/uploads/2012/03/格林奈尔学院.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/03/格林奈尔学院-300x191.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 纵观全美无数的院校，最能给人一种家的感觉的，就是那些身处偏僻（in the middle of  nowhere）的学校了。格林奈尔学院（<a href="http://www.grinnell.edu/" target="_blank">Grinnell College</a>）就是其中具有代表性的一个。首先，不要问我格林奈尔的玉米多不多，不要问我格林奈尔的玉米甜不甜，我对这些都不感兴趣，因为那都是给猪吃的。
 

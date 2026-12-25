@@ -29,7 +29,7 @@ tags:
   </p>
   
   <p>
-    <a href="http://www.hicape.com/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg"><img class="alignnone size-full wp-image-4651" title="5f013ed4x7b0b9f4ec80e&690" src="http://www.hicape.com/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg" alt="" width="490" height="326" srcset="http://hicape.com/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg 490w, http://hicape.com/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690-300x199.jpg 300w" sizes="(max-width: 490px) 100vw, 490px" /></a>
+    <a href="https://www.capechina.org/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg"><img class="alignnone size-full wp-image-4651" title="5f013ed4x7b0b9f4ec80e&690" src="https://www.capechina.org/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg" alt="" width="490" height="326" srcset="https://www.capechina.org/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg 490w, https://www.capechina.org/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690-300x199.jpg 300w" sizes="(max-width: 490px) 100vw, 490px" /></a>
   </p>
   
   <p>

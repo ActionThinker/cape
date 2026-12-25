@@ -34,7 +34,7 @@ tags:
   <strong>特别鸣谢</strong>：陈露 小石
 </p>
 
-[<img class="alignnone  wp-image-2359" title="DSC07909_副本" src="http://www.hicape.com/wp-content/uploads/2012/01/DSC07909_副本-1024x728.jpg" alt="" width="443" height="309" />][1]
+[<img class="alignnone  wp-image-2359" title="DSC07909_副本" src="https://www.capechina.org/wp-content/uploads/2012/01/DSC07909_副本-1024x728.jpg" alt="" width="443" height="309" />][1]
 
 <p style="text-align: left;">
                                                          理想不落Utopia
@@ -62,7 +62,7 @@ Grace苘： 能先为我们介绍一下“理想国”的缘起吗?
   <table style="width: 453px; height: 288px;" cellspacing="0" cellpadding="0">
     <tr>
       <td valign="top">
-        <a href="http://www.www.hicape.com/wp-content/uploads/2012/01/DSC07911_副本.jpg"><img class="alignnone  wp-image-2358" title="DSC07911_副本" src="http://www.hicape.com/wp-content/uploads/2012/01/DSC07911_副本-1024x770.jpg" alt="" width="459" height="387" /></a>
+        <a href="http://www.https://www.capechina.org/wp-content/uploads/2012/01/DSC07911_副本.jpg"><img class="alignnone  wp-image-2358" title="DSC07911_副本" src="https://www.capechina.org/wp-content/uploads/2012/01/DSC07911_副本-1024x770.jpg" alt="" width="459" height="387" /></a>
       </td>
     </tr>
     
@@ -116,8 +116,8 @@ Grace苘：在谈到理想国的建立和发展时，您和我说过“天地人
 
 &nbsp;
 
-续：<a href="http://www.hicape.com/2012/01/zhuan-fang-tai-wan-li-xiang-guo-utopia-bai-xi-min-er/" target="_blank">专访：台湾“理想国Utopia”白锡旼（二）</a>
+续：<a href="https://www.capechina.org/2012/01/zhuan-fang-tai-wan-li-xiang-guo-utopia-bai-xi-min-er/" target="_blank">专访：台湾“理想国Utopia”白锡旼（二）</a>
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/01/DSC07909_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/01/DSC07909_副本.jpg

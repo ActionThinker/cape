@@ -134,7 +134,7 @@ tags:
 
 CAPE：
 
-<http://www.HiCAPE.com>
+<https://www.capechina.org>
 
 青年社会领袖田野营：
 
@@ -196,7 +196,7 @@ HVF她说：
 
 &nbsp;
 
-**活动形式：<a href="http://hicape.com/cape-meetup/" target="_blank">CAPE Meetup</a>**是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。**  
+**活动形式：<a href="https://www.capechina.org/cape-meetup/" target="_blank">CAPE Meetup</a>**是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。**  
 ** 
 
 &nbsp;

@@ -29,7 +29,7 @@ tags:
 地理位置：明尼苏达州  
 校园环境：郊区
 
-[<img class="size-full wp-image-3576 alignnone" style="border-style: initial; border-color: initial;" title="11" src="http://www.capechina.org/wp-content/uploads/2012/06/111.jpg" alt="" width="400" height="320" srcset="http://hicape.com/wp-content/uploads/2012/06/111.jpg 400w, http://hicape.com/wp-content/uploads/2012/06/111-300x240.jpg 300w" sizes="(max-width: 400px) 100vw, 400px" />][1]
+[<img class="size-full wp-image-3576 alignnone" style="border-style: initial; border-color: initial;" title="11" src="http://www.capechina.org/wp-content/uploads/2012/06/111.jpg" alt="" width="400" height="320" srcset="https://www.capechina.org/wp-content/uploads/2012/06/111.jpg 400w, https://www.capechina.org/wp-content/uploads/2012/06/111-300x240.jpg 300w" sizes="(max-width: 400px) 100vw, 400px" />][1]
 
 <div>
   <div>

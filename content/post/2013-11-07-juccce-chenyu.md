@@ -85,7 +85,7 @@ tags:
 
 当时聚思只招研究生和大三以上的本科生。我大胆的咨询如何才能在大二到聚思做实习，伊丽莎白鼓励我要积极主动去体现自己的价值。我找到了将聚思和普大语言项目(PULP)联系起来的方法，那就是聚思可以给学习英语、韩语和其他语言的学生提供很好的实践机会。因为在那个时候，翻译特别的重要。在经过了主动献力做项目和几个月的等待之后，我得到了聚思的实习机会，走上一条永不回头的征程。
 
-[<img class="alignnone  wp-image-7913" src="http://hicape.com/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" width="504" height="378" srcset="http://hicape.com/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg 720w, http://hicape.com/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f-300x225.jpg 300w" sizes="(max-width: 504px) 100vw, 504px" />][2]
+[<img class="alignnone  wp-image-7913" src="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" width="504" height="378" srcset="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg 720w, https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f-300x225.jpg 300w" sizes="(max-width: 504px) 100vw, 504px" />][2]
 
 （聚思x群硕和悦社区<a href="http://www.heyuecity.com/" target="_blank">www.heyuecity.com</a>团队）**<img title="photo-media" alt="" border="0" />**
 
@@ -159,10 +159,10 @@ Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
 ** “If I can I must, if you can, please do. “**
 
-<a href="http://hicape.com/2013/11/green-youth/" target="_blank"><img src="http://pic.yupoo.com/chenluaihr_v/DijDDYL5/PazsX.jpg" alt="345" /></a>
+<a href="https://www.capechina.org/2013/11/green-youth/" target="_blank"><img src="http://pic.yupoo.com/chenluaihr_v/DijDDYL5/PazsX.jpg" alt="345" /></a>
 
 &nbsp;
 
  [1]: http://rrurl.cn/339f74
- [2]: http://hicape.com/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg
  [3]: http://rrurl.cn/niIbmM

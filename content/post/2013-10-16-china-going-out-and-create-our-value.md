@@ -27,7 +27,7 @@ tags:
   文/<a href="http://weibo.com/u/1747478474" target="_blank">黄泓翔</a>
 </p>
 
-<img class="alignnone size-full wp-image-7775" alt="QQ20131016-2" src="http://hicape.com/wp-content/uploads/2013/10/QQ20131016-2.png" width="601" height="329" srcset="http://hicape.com/wp-content/uploads/2013/10/QQ20131016-2.png 601w, http://hicape.com/wp-content/uploads/2013/10/QQ20131016-2-300x164.png 300w" sizes="(max-width: 601px) 100vw, 601px" /> 
+<img class="alignnone size-full wp-image-7775" alt="QQ20131016-2" src="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131016-2.png" width="601" height="329" srcset="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131016-2.png 601w, https://www.capechina.org/wp-content/uploads/2013/10/QQ20131016-2-300x164.png 300w" sizes="(max-width: 601px) 100vw, 601px" /> 
 
 相信大家，尤其是身在中国以外地方的各位，都已经发现了，“中国走出去”已经是一个国际上非常热门的话题了：国际媒体的报道里，中国的名字会出现在与非洲，南美，东南亚许多国家相关的新闻里；各个关注“中国－非洲”类型话题的机构不断成立，The China Africa Project， The China Africa Reporting Project，Zhong-Fei.org，当然还有我们自己的chinagoingout.org；各个大学，银行机构，咨询公司都在做一些中国海外扩张方面的研究；哪怕是NGO领域，也有如WILD AID一样把姚明李冰冰请去从而做中国与非洲象牙的campaign。
 

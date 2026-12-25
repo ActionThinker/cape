@@ -22,7 +22,7 @@ tags:
 ---
 当地时间11月4日,腾讯益行家一行拜访了美国的盖茨基金会,盖茨中国的Dina专门从北京飞去西雅图全程带领益行家！
 
-[<img class="alignnone  wp-image-9921" src="http://hicape.com/wp-content/uploads/2014/11/题图合照-300x210.jpg" alt="题图合照" width="559" height="391" srcset="http://hicape.com/wp-content/uploads/2014/11/题图合照-300x210.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/题图合照.jpg 800w" sizes="(max-width: 559px) 100vw, 559px" />][1]
+[<img class="alignnone  wp-image-9921" src="https://www.capechina.org/wp-content/uploads/2014/11/题图合照-300x210.jpg" alt="题图合照" width="559" height="391" srcset="https://www.capechina.org/wp-content/uploads/2014/11/题图合照-300x210.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/题图合照.jpg 800w" sizes="(max-width: 559px) 100vw, 559px" />][1]
 
 4个普通的年轻人——厦门大学的蔡懿翔、喻婧、武炜呈、刘馨欣因为参与“腾讯益行家”项目，组织超过50场公益活动而获得年度总冠军，获得了腾讯基金会提供的“环球社会创新”名额，代表中国青年走访包括大自然保护协会（TNC）、盖茨基金会、哈佛大学、世界自然基金会（WWF）。这是中国公益领域首次大型环球考察计划，而盖茨基金会的拜访也是腾讯益行家美国之行的最后一站。
 
@@ -30,7 +30,7 @@ tags:
 
 **三句话·了解盖茨基金会**
 
- **<img class="alignnone  wp-image-9930" src="http://hicape.com/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" width="530" height="398" srcset="http://hicape.com/wp-content/uploads/2014/11/理念墙-300x225.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/理念墙-900x675.jpg 900w, http://hicape.com/wp-content/uploads/2014/11/理念墙.jpg 960w" sizes="(max-width: 530px) 100vw, 530px" />**
+ **<img class="alignnone  wp-image-9930" src="https://www.capechina.org/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" width="530" height="398" srcset="https://www.capechina.org/wp-content/uploads/2014/11/理念墙-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/理念墙-900x675.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/11/理念墙.jpg 960w" sizes="(max-width: 530px) 100vw, 530px" />**
 
 **1.15****年捐款超过300亿美元****  
 ** 
@@ -71,7 +71,7 @@ tags:
 
 **印象·盖茨基金会**
 
-[<img class="alignnone  wp-image-9935" src="http://hicape.com/wp-content/uploads/2014/11/理念语句-225x300.jpg" alt="理念语句" width="408" height="544" srcset="http://hicape.com/wp-content/uploads/2014/11/理念语句-225x300.jpg 225w, http://hicape.com/wp-content/uploads/2014/11/理念语句.jpg 720w" sizes="(max-width: 408px) 100vw, 408px" />][2]
+[<img class="alignnone  wp-image-9935" src="https://www.capechina.org/wp-content/uploads/2014/11/理念语句-225x300.jpg" alt="理念语句" width="408" height="544" srcset="https://www.capechina.org/wp-content/uploads/2014/11/理念语句-225x300.jpg 225w, https://www.capechina.org/wp-content/uploads/2014/11/理念语句.jpg 720w" sizes="(max-width: 408px) 100vw, 408px" />][2]
 
 **1.故事：年过八旬的老盖茨**
 
@@ -89,7 +89,7 @@ tags:
 
 参观区内不仅有直面公益研发的实物，更有很多设计巧妙的互动装置，例如把自己实时拍摄的照片投射在荧幕墙上。
 
-[<img class="alignnone  wp-image-9927" src="http://hicape.com/wp-content/uploads/2014/11/实时荧幕-300x300.jpg" alt="实时荧幕" width="529" height="529" srcset="http://hicape.com/wp-content/uploads/2014/11/实时荧幕-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-1024x1024.jpg 1024w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-50x50.jpg 50w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-125x125.jpg 125w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-144x144.jpg 144w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕-900x900.jpg 900w, http://hicape.com/wp-content/uploads/2014/11/实时荧幕.jpg 1136w" sizes="(max-width: 529px) 100vw, 529px" />][3]
+[<img class="alignnone  wp-image-9927" src="https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-300x300.jpg" alt="实时荧幕" width="529" height="529" srcset="https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-1024x1024.jpg 1024w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-50x50.jpg 50w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-125x125.jpg 125w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-144x144.jpg 144w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-900x900.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕.jpg 1136w" sizes="(max-width: 529px) 100vw, 529px" />][3]
 
 &nbsp;
 
@@ -107,7 +107,7 @@ tags:
 
 2015年的大挑战年会将于10月在北京举行，试试看吧，也许下一个10万美金获得者就是你！
 
-[<img class="alignnone  wp-image-9925" src="http://hicape.com/wp-content/uploads/2014/11/独创改变未来-300x225.jpg" alt="独创改变未来" width="537" height="403" srcset="http://hicape.com/wp-content/uploads/2014/11/独创改变未来-300x225.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/独创改变未来-900x675.jpg 900w, http://hicape.com/wp-content/uploads/2014/11/独创改变未来.jpg 960w" sizes="(max-width: 537px) 100vw, 537px" />][4]
+[<img class="alignnone  wp-image-9925" src="https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来-300x225.jpg" alt="独创改变未来" width="537" height="403" srcset="https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来-900x675.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来.jpg 960w" sizes="(max-width: 537px) 100vw, 537px" />][4]
 
 拨款上亿美元的“探索大挑战&#8221;（Grand Challenges Explorations）催生和孵化了一个个上至科学家、下至普通大学生都能参与的奇思妙想。即使商业成功率极低，但只要其中一两个项目能为消灭发展中国家严峻而少为人关注的疾病和健康问题带来深远社会影响，这样执着的尝试就值得。
 
@@ -115,7 +115,7 @@ tags:
 
 **4.创变的来源：企业家精神+新技术创造者**
 
-[<img class="alignnone  wp-image-9928" src="http://hicape.com/wp-content/uploads/2014/11/盖茨-224x300.jpg" alt="盖茨" width="439" height="588" />][5]
+[<img class="alignnone  wp-image-9928" src="https://www.capechina.org/wp-content/uploads/2014/11/盖茨-224x300.jpg" alt="盖茨" width="439" height="588" />][5]
 
 “只有当我们帮助穷人摆脱病困时，全世界才能彻底实现可持续发展。为穷人投资需要社会各界的参与。” 盖茨的这句话指明了基金会的方向，即关注全球健康和全球发展，资助倾向于科研项目以及被忽略的领域，如脊髓灰质炎的根除。
 
@@ -127,7 +127,7 @@ tags:
 
 **5.访客中心：启发人思考“自己可以做什么”**
 
-<img class="alignnone  wp-image-9924" src="http://hicape.com/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg" alt="展馆-小小的改变" width="438" height="584" srcset="http://hicape.com/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg 225w, http://hicape.com/wp-content/uploads/2014/11/展馆-小小的改变.jpg 720w" sizes="(max-width: 438px) 100vw, 438px" /> 
+<img class="alignnone  wp-image-9924" src="https://www.capechina.org/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg" alt="展馆-小小的改变" width="438" height="584" srcset="https://www.capechina.org/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg 225w, https://www.capechina.org/wp-content/uploads/2014/11/展馆-小小的改变.jpg 720w" sizes="(max-width: 438px) 100vw, 438px" /> 
 
 在基金会专门对外开放的展馆里，不仅让游客了解基金会的历史与工作，还有许多互动装置让大家思考自己可以做些什么。
 
@@ -135,7 +135,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone  wp-image-9929" src="http://hicape.com/wp-content/uploads/2014/11/入夜-西雅图-300x224.jpg" alt="入夜-西雅图" width="532" height="397" />][6]
+[<img class="alignnone  wp-image-9929" src="https://www.capechina.org/wp-content/uploads/2014/11/入夜-西雅图-300x224.jpg" alt="入夜-西雅图" width="532" height="397" />][6]
 
 站在Space Needle上俯瞰西雅图夜景
 
@@ -182,9 +182,9 @@ A: 这首先关乎个人的价值观，是以社会利益和影响力为导向�
 
 **支持机构：****无二之旅，****BottleDream，****Airbnb**
 
- [1]: http://hicape.com/wp-content/uploads/2014/11/题图合照.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/11/理念语句.jpg
- [3]: http://hicape.com/wp-content/uploads/2014/11/实时荧幕.jpg
- [4]: http://hicape.com/wp-content/uploads/2014/11/独创改变未来.jpg
- [5]: http://hicape.com/wp-content/uploads/2014/11/盖茨.jpg
- [6]: http://hicape.com/wp-content/uploads/2014/11/入夜-西雅图.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/11/题图合照.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/11/理念语句.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来.jpg
+ [5]: https://www.capechina.org/wp-content/uploads/2014/11/盖茨.jpg
+ [6]: https://www.capechina.org/wp-content/uploads/2014/11/入夜-西雅图.jpg

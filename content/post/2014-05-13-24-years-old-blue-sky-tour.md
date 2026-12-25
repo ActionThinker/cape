@@ -65,7 +65,7 @@ _德国 Deutschland_
 于是一个人拖着 30 多公斤的行李——我的全部家当、揣着几千欧的积蓄上路,寻觅一席最合适的安身之所&#8230;&#8230;慢慢地,拉丁美洲这片神奇的土地就给了我,而繁华欧洲给不了我的, 家一样的感觉,似乎我命中注定属于这篇乐土&#8230;&#8230;
 
 <p style="text-align: alignnone;">
-  <a href="http://hicape.com/wp-content/uploads/2014/05/br-16_副本.jpg"><img class="alignnone" src="http://hicape.com/wp-content/uploads/2014/05/br-16_副本.jpg" alt="br 16_副本" width="671" height="248" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2014/05/br-16_副本.jpg"><img class="alignnone" src="https://www.capechina.org/wp-content/uploads/2014/05/br-16_副本.jpg" alt="br 16_副本" width="671" height="248" /></a>
 </p>
 
 <p style="text-align: left;">
@@ -82,7 +82,7 @@ _德国 Deutschland_
 
 至于消费,拉美人似乎都没什么存钱的习惯,更注重生活的享乐。年轻人,没钱的时候就去 工作一下,有钱的时候就消费。啤酒、足球、大麻、派对、恋爱,基本就是巴西年轻人的生 活重心。更有甚者穷到囊中羞涩也要贷款去度假,这确实也是享受生活的一种方式,恐怕绝大部分中国人难以接受吧。
 
-<img class="alignnone" src="http://hicape.com/wp-content/uploads/2014/05/uy-09_副本.jpg" alt="uy 09_副本" width="489" height="341" />  
+<img class="alignnone" src="https://www.capechina.org/wp-content/uploads/2014/05/uy-09_副本.jpg" alt="uy 09_副本" width="489" height="341" />  
 _ 乌拉圭 Uruguay_
 
 <p style="text-align: left;">
@@ -91,7 +91,7 @@ _ 乌拉圭 Uruguay_
 
 乌拉圭,小小的国家,如果不是举办了历史上第一次世界杯足球赛并且赢了它,恐怕就不会 有多少中国人听说过这里。乌拉圭的大海和蓝天,有着最干净的湛蓝色,美得直达内心。漫长的海岸线,轻拂沙滩的海浪,蕴藏着数不尽的温柔。这里,唤醒我内心深处对大海的眷恋, 成就了我融入海阔天空的梦想。
 
-<img class="alignnone wp-image-8950" src="http://hicape.com/wp-content/uploads/2014/05/uy-06_副本-198x300.jpg" alt="uy 06_副本" width="290" height="439" srcset="http://hicape.com/wp-content/uploads/2014/05/uy-06_副本-198x300.jpg 198w, http://hicape.com/wp-content/uploads/2014/05/uy-06_副本.jpg 418w" sizes="(max-width: 290px) 100vw, 290px" /> 
+<img class="alignnone wp-image-8950" src="https://www.capechina.org/wp-content/uploads/2014/05/uy-06_副本-198x300.jpg" alt="uy 06_副本" width="290" height="439" srcset="https://www.capechina.org/wp-content/uploads/2014/05/uy-06_副本-198x300.jpg 198w, https://www.capechina.org/wp-content/uploads/2014/05/uy-06_副本.jpg 418w" sizes="(max-width: 290px) 100vw, 290px" /> 
 
 我借住在一个海景公寓里,最幸福的便是站在阳台上眺望遥远的海天交际线和被晚霞染红的城市。乌拉圭的狂欢节游行,丝毫不逊色于巴西,火辣性感舞者争芳斗艳,服饰华美。中国驻乌拉圭大使馆的蛇年春节招待会,让我有机会结识了许多杰出的华人代表。
 
@@ -105,7 +105,7 @@ _ 乌拉圭 Uruguay_
   记得第一次萌生来秘鲁的念头,源于几年前在南非开普敦的码头上,头一回近距离接触印第安文化,欣赏两位身着有羽毛头饰的传统服装的卖艺人,在传统乐器排箫的伴奏之下的舞蹈,当时那种空灵而悠扬的箫声萦绕耳边,触及了我心里最柔软的部分。
 </p>
 
-[<img class="alignnone wp-image-8958" src="http://hicape.com/wp-content/uploads/2014/05/pe-35_副本-300x230.jpg" alt="pe 35_副本" width="458" height="351" srcset="http://hicape.com/wp-content/uploads/2014/05/pe-35_副本-300x230.jpg 300w, http://hicape.com/wp-content/uploads/2014/05/pe-35_副本.jpg 542w" sizes="(max-width: 458px) 100vw, 458px" />][1]  
+[<img class="alignnone wp-image-8958" src="https://www.capechina.org/wp-content/uploads/2014/05/pe-35_副本-300x230.jpg" alt="pe 35_副本" width="458" height="351" srcset="https://www.capechina.org/wp-content/uploads/2014/05/pe-35_副本-300x230.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/05/pe-35_副本.jpg 542w" sizes="(max-width: 458px) 100vw, 458px" />][1]  
 _秘鲁 Perú_
 
 南半球亚热带的秋季来临前夕,我离开乌拉圭,北上至热带,抵达秘鲁。这个神奇的国度不 仅是世界第一大河亚马逊河的源流国,土豆和玉米的发源地,亦是包括著名的印加文明在内 的数十个古代文明的发祥地,绝对是考古学家们的最爱。她以一种远离发达社会的、远古的野性美深深地吸引了我,更有特产神兽羊驼美洲驼(草泥马)这样的神奇物种撩拨着我的好 奇心。
@@ -114,7 +114,7 @@ _秘鲁 Perú_
 
 我在首都利马的市中心区租了个简朴的房间,总算有了一个栖居小窝,终于结束了此前 2 年 7 个月里辗转了近百个住处、从未能够在一个房间里居住超过 60 天的飘荡生活。家楼下 便是一个热闹的蔬菜水果加生活用品市场,日常生活十分方便,方便到什么程度呢?有的时 候炉上的锅开始加热,突然觉得还需要什么菜,就可以赶紧下楼去买,回来时锅刚热好,菜 洗洗就可以下锅了。
 
-[<img class="alignnone wp-image-8956" src="http://hicape.com/wp-content/uploads/2014/05/pe-15_副本.jpg" alt="pe 15_副本" width="563" height="266" srcset="http://hicape.com/wp-content/uploads/2014/05/pe-15_副本.jpg 795w, http://hicape.com/wp-content/uploads/2014/05/pe-15_副本-300x141.jpg 300w" sizes="(max-width: 563px) 100vw, 563px" />][2]
+[<img class="alignnone wp-image-8956" src="https://www.capechina.org/wp-content/uploads/2014/05/pe-15_副本.jpg" alt="pe 15_副本" width="563" height="266" srcset="https://www.capechina.org/wp-content/uploads/2014/05/pe-15_副本.jpg 795w, https://www.capechina.org/wp-content/uploads/2014/05/pe-15_副本-300x141.jpg 300w" sizes="(max-width: 563px) 100vw, 563px" />][2]
 
 我住的地方离大海不远,走路十分钟就可到达海边,有时我看书累了,就会散步去海边,看 夕阳落进大海里,余晖染红半个天边和大片的海水,晚霞渲染上灿烂的金红色,倒映入大海, 此时海天一色,不是湛蓝,而是朱红,美得摄人心魄&#8230;&#8230;太平洋的对岸,就是我们中国。在 这里沉入大海的日落的同时,海的对岸的同胞们正在看着海中冉冉升起的红日。时常,我就 会静静地坐在海边,思考前世今生,眺望远方的天际线,听涛声诉说大海的故事&#8230;&#8230;
 
@@ -176,5 +176,5 @@ _秘鲁 Perú_
 
 编辑：杨帆
 
- [1]: http://hicape.com/wp-content/uploads/2014/05/pe-35_副本.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/05/pe-15_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/05/pe-35_副本.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/05/pe-15_副本.jpg

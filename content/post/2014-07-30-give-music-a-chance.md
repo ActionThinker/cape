@@ -29,7 +29,7 @@ tags:
 
 <dl id="" class="wp-caption aligncenter" style="width: 555px;">
   <dt class="wp-caption-dt">
-    <span style="color: #000000;"><img src="http://hicape.com/wp-content/uploads/2014/07/give-music-a-chance.jpg" alt="" width="545" height="409" /></span>
+    <span style="color: #000000;"><img src="https://www.capechina.org/wp-content/uploads/2014/07/give-music-a-chance.jpg" alt="" width="545" height="409" /></span>
   </dt>
   
   <dt class="wp-caption-dt">
@@ -81,7 +81,7 @@ tags:
 <span style="text-decoration: underline;"><strong>能力建设和可持续的运作</strong></span>
 
 <div style="width: 519px" class="wp-caption aligncenter">
-  <img src="http://hicape.com/wp-content/uploads/2014/07/Gert-Schrijvers-giving-initiation-course-in-repair-techniques-of-string-instruments-in-Ramallah-May-2006.jpg" alt="" width="509" height="382" /></p> 
+  <img src="https://www.capechina.org/wp-content/uploads/2014/07/Gert-Schrijvers-giving-initiation-course-in-repair-techniques-of-string-instruments-in-Ramallah-May-2006.jpg" alt="" width="509" height="382" /></p> 
   
   <p class="wp-caption-text">
     <span style="color: #000000;">当地人学习修理乐器</span>
@@ -102,7 +102,7 @@ tags:
 
 <dl id="" class="wp-caption aligncenter" style="width: 529px;">
   <dt class="wp-caption-dt">
-    <img src="http://hicape.com/wp-content/uploads/2014/07/在金沙萨（刚果）音乐学校的学生进行表演.jpg" alt="" width="519" height="389" />
+    <img src="https://www.capechina.org/wp-content/uploads/2014/07/在金沙萨（刚果）音乐学校的学生进行表演.jpg" alt="" width="519" height="389" />
   </dt>
   
   <dd class="wp-caption-dd">
@@ -120,7 +120,7 @@ tags:
 
 <dl id="" class="wp-caption aligncenter" style="width: 537px;">
   <dt class="wp-caption-dt">
-    <img src="http://hicape.com/wp-content/uploads/2014/07/海地音乐学校的学生在为音乐会进行排练.jpg" alt="" width="527" height="395" />
+    <img src="https://www.capechina.org/wp-content/uploads/2014/07/海地音乐学校的学生在为音乐会进行排练.jpg" alt="" width="527" height="395" />
   </dt>
   
   <dd class="wp-caption-dd">

@@ -35,7 +35,7 @@ tags:
 
 前几天翻看严冬冬的博客，看到他写的纪念2010年在优山美地（Yosemite)登山中遇难的Christina Chan（陈家慧）的文字：“Chris让我能够记起的是她的笑容，温暖而又恬淡的笑容，表面温婉而内里坚韧。我没有想到的是她已经31岁了，尽管现在想来这应该是自自然然的，那时我不知是从何处得到的虚假的信息，以为她只有20岁左右的年轻，当然其实20岁的人是几乎不可能积累起那样的温润恬淡背后透着厚重的气质的。”从冬冬一个男人的眼光里，这个30多岁的女人有着20多岁的女人所不可能沉淀出的气质和美丽。温婉、坚韧、恬淡、挚爱登山，让我对这个女人的故事充满好奇。Google 后发现，Chris生前竟然正好是斯坦福的博士生，我们在同一个校园生活过，突然让我觉得很亲切。像所有热爱登山的人一样，这是一个向往自由，充满着梦想和激情，追逐自己理想生活方式的人。也许就这样将生命永远的停留在自己钟爱的事业上，被埋葬在在优山美地那个她所喜爱的地方，也是种浪漫的归宿，就像那个写“小王子”的圣埃克苏佩里，开着飞机消失在了这个星球一样。
 
-[<img class="alignnone  wp-image-4487" title="chris_chan" src="http:// hicape.com/wp-content/uploads/2012/10/chris_chan.jpeg" alt="" width="614" height="410" />][1]
+[<img class="alignnone  wp-image-4487" title="chris_chan" src="https://www.capechina.org/wp-content/uploads/2012/10/chris_chan.jpeg" alt="" width="614" height="410" />][1]
 
 (Chris Chan/网络图片)
 
@@ -47,7 +47,7 @@ tags:
 
 这两个生活看起来没有交集的人，然而却在98年结婚了。那一年，刘昕30岁了，事业在美国，是个喜欢自由、似乎永远“在路上”的职业女性。那一年，段永平是中国年轻的富豪，他的才智资本绝对不亚于娶了大S的汪小菲。婚后，刘昕回国生活了一段时间，做了一些关于中国的新闻工作。2000年前后，他们的第一个孩子在美国出生。2002年，不惑之年的段永平淡出了国内打下的江山，把家搬到了美国，和妻儿团圆。用他自己的话说，“是兑现与太太结婚时的承诺”。到美国后的段永平开始做起了投资，被誉为“中国的巴菲特”。2005年他们夫妇创立了家庭慈善基金Enlight Foundation，2008年在国内创立了“心平公益基金会”。他们在斯坦福设立基金资助来自中国大陆的留学生，在中国偏远山区设立图书角，去年向母校人大捐赠了3000万美元，汶川地震时捐赠300万美元。
 
-[<img class="alignnone size-full wp-image-4488" title="Xin_Ping" src="http:// hicape.com/wp-content/uploads/2012/10/Xin_Ping.jpeg" alt="" width="331" height="327" srcset="http://hicape.com/wp-content/uploads/2012/10/Xin_Ping.jpeg 331w, http://hicape.com/wp-content/uploads/2012/10/Xin_Ping-300x296.jpeg 300w, http://hicape.com/wp-content/uploads/2012/10/Xin_Ping-50x50.jpeg 50w" sizes="(max-width: 331px) 100vw, 331px" />][2]
+[<img class="alignnone size-full wp-image-4488" title="Xin_Ping" src="https://www.capechina.org/wp-content/uploads/2012/10/Xin_Ping.jpeg" alt="" width="331" height="327" srcset="https://www.capechina.org/wp-content/uploads/2012/10/Xin_Ping.jpeg 331w, https://www.capechina.org/wp-content/uploads/2012/10/Xin_Ping-300x296.jpeg 300w, https://www.capechina.org/wp-content/uploads/2012/10/Xin_Ping-50x50.jpeg 50w" sizes="(max-width: 331px) 100vw, 331px" />][2]
 
 （刘昕、段永平夫妇/网络图片）
 
@@ -71,5 +71,5 @@ tags:
 
 &nbsp;
 
- [1]: http:// hicape.com/wp-content/uploads/2012/10/chris_chan.jpeg
- [2]: http:// hicape.com/wp-content/uploads/2012/10/Xin_Ping.jpeg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/10/chris_chan.jpeg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/10/Xin_Ping.jpeg

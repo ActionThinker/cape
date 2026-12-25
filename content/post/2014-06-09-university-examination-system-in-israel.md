@@ -29,7 +29,7 @@ tags:
 
 在某一次，我存满相片的移动硬盘崩溃之后，突然意识到一个人即使游完了全世界，如果只是走马观花看热闹，留下了一堆没有意义的照片或者自拍，不过是刻在一个静止时间与空间的到此一游罢了。如果是单反，占据的空间更大。你并不知道它们哪一天就不见了。如果没有对这些不同世界的认真观摩与思考，那些游历也不过就慢慢消失在记忆里了。而文字是记录这些思考最好的工具，甚至比图片表达地更清晰透彻。
 
-[<img class="aligncenter wp-image-9160 size-full" src="http://hicape.com/wp-content/uploads/2014/06/2-seaside_副本.png" alt="2 seaside_副本" width="849" height="415" srcset="http://hicape.com/wp-content/uploads/2014/06/2-seaside_副本.png 849w, http://hicape.com/wp-content/uploads/2014/06/2-seaside_副本-300x146.png 300w" sizes="(max-width: 849px) 100vw, 849px" />][1]
+[<img class="aligncenter wp-image-9160 size-full" src="https://www.capechina.org/wp-content/uploads/2014/06/2-seaside_副本.png" alt="2 seaside_副本" width="849" height="415" srcset="https://www.capechina.org/wp-content/uploads/2014/06/2-seaside_副本.png 849w, https://www.capechina.org/wp-content/uploads/2014/06/2-seaside_副本-300x146.png 300w" sizes="(max-width: 849px) 100vw, 849px" />][1]
 
 对于来以色列学习一年的这种际遇，大概和这个国家给人的感觉一样，只能够用<span lang="EN-US">“</span>神奇、命运、奇葩<span lang="EN-US">”</span>这种 <span lang="EN-US">“</span>形而上学<span lang="EN-US">”</span>的词来解释了。一直觉得，求学是深入感知一个城市、一种文化、一种气息的最好方式。不会被忙碌占据去感知的时间，不会因为太多利益而蒙蔽去感知的双眼。
 
@@ -46,7 +46,7 @@ tags:
 回看我们中国孩子，对成败是相当敏感的。所谓敏感，是一旦失败，很容易气馁。一贯的<span lang="EN-US">“</span>应届<span lang="EN-US">”</span>思想，总让我们觉得<span lang="EN-US">“</span>机不可失失不再来<span lang="EN-US">”</span>，一次失足千古恨。曾经我们把<span lang="EN-US">“</span>复读<span lang="EN-US">”</span>竟然扭曲的看成了是一种不光彩的事情，现在想想，这是一个多么有趣可笑的社会规范。如果能够有第二次机会的保障，对于成败看的轻一点，也许我们的心态以及对世界的认真，会更平和更从容，多出一些悠闲去将一件事情真正快乐地做好。
 
 [  
-][2] [<img class="aligncenter wp-image-9162 size-full" src="http://hicape.com/wp-content/uploads/2014/06/3.png" alt="3" width="857" height="605" srcset="http://hicape.com/wp-content/uploads/2014/06/3.png 857w, http://hicape.com/wp-content/uploads/2014/06/3-300x211.png 300w" sizes="(max-width: 857px) 100vw, 857px" />][3]
+][2] [<img class="aligncenter wp-image-9162 size-full" src="https://www.capechina.org/wp-content/uploads/2014/06/3.png" alt="3" width="857" height="605" srcset="https://www.capechina.org/wp-content/uploads/2014/06/3.png 857w, https://www.capechina.org/wp-content/uploads/2014/06/3-300x211.png 300w" sizes="(max-width: 857px) 100vw, 857px" />][3]
 
 而说起具体的考试现场，不存在<span lang="EN-US">“</span>交头接耳，传小纸条，夹带<span lang="EN-US">”</span>的现象。每个人的考卷都不同，题目的顺序都是随机打乱的，所以发卷子的时候是一个个叫名字领卷子。从源头上最大限度的杜绝了作弊的可能性。这让我想到社会心理学中，说改变行为意向的最有效方式，是改变能够激发意向的客观条件。人心有恶，不能够企图人人主动来维持好的秩序，但是能够通过简单的客观限制来避免作恶的动机，正确的引导。这些考卷，还真是用心良苦。
 
@@ -58,6 +58,6 @@ tags:
 
 编辑:杨帆
 
- [1]: http://hicape.com/wp-content/uploads/2014/06/2-seaside_副本.png
- [2]: http://hicape.com/wp-content/uploads/2014/06/1_副本.png
- [3]: http://hicape.com/wp-content/uploads/2014/06/3.png
+ [1]: https://www.capechina.org/wp-content/uploads/2014/06/2-seaside_副本.png
+ [2]: https://www.capechina.org/wp-content/uploads/2014/06/1_副本.png
+ [3]: https://www.capechina.org/wp-content/uploads/2014/06/3.png

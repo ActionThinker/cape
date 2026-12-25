@@ -29,7 +29,7 @@ tags:
 公立/私立：公立  
 地理位置：宾夕法尼亚州  
 校园环境：城市**  
-[<img class="alignnone size-full wp-image-3224" title="宾州州立大学" src="http://www.capechina.org/wp-content/uploads/2012/05/宾州州立大学.jpg" alt="" width="580" height="411" srcset="http://hicape.com/wp-content/uploads/2012/05/宾州州立大学.jpg 580w, http://hicape.com/wp-content/uploads/2012/05/宾州州立大学-300x212.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-3224" title="宾州州立大学" src="http://www.capechina.org/wp-content/uploads/2012/05/宾州州立大学.jpg" alt="" width="580" height="411" srcset="https://www.capechina.org/wp-content/uploads/2012/05/宾州州立大学.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/05/宾州州立大学-300x212.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 <a href="http://www.psu.edu/" target="_blank">宾州州立大学</a>（Pennsylvania State University，简称Penn State），在150多年是一所农业学院。早年求学的学子们每天天不亮便要下地干农活，而后更要上课学习。老中心（Old Main）行政楼上的种便是当年全校叫早的闹钟。经历了时代的变迁，如今的Penn State拥有四万多名学生和学者，可以说这里是一个文化多元，机会丰富而又鱼龙混杂的地方。
 

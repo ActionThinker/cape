@@ -37,7 +37,7 @@ tags:
 
 #### **【编者按】**
 
-<img class="size-full wp-image-4798 alignleft" title="h_large_WIRD_6cbb0000a3af2f75" alt="" src="http://www.hicape.com/wp-content/uploads/2012/12/h_large_WIRD_6cbb0000a3af2f75.jpg" width="196" height="254" /> 
+<img class="size-full wp-image-4798 alignleft" title="h_large_WIRD_6cbb0000a3af2f75" alt="" src="https://www.capechina.org/wp-content/uploads/2012/12/h_large_WIRD_6cbb0000a3af2f75.jpg" width="196" height="254" /> 
 
 他是我采访的第一个陌生人。
 
@@ -59,7 +59,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-4797" title="h_large_NkHo_5f4b000058dd2f75" alt="" src="http://www.hicape.com/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg" width="600" height="400" srcset="http://hicape.com/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg 600w, http://hicape.com/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][3]
+[<img class="alignnone size-full wp-image-4797" title="h_large_NkHo_5f4b000058dd2f75" alt="" src="https://www.capechina.org/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg" width="600" height="400" srcset="https://www.capechina.org/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg 600w, https://www.capechina.org/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75-300x200.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][3]
 
 #### **情定<a href="http://www.vjoinunion.org/vjoinunion_v4/index.php" target="_blank">VJoin</a>**
 
@@ -245,7 +245,7 @@ tags:
 
 #### **关于CAPE Talk——Talk with Changemaker**
 
-CAPE Talk鼓励大家发现和采访身边的<a href="http://www.hicape.com/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。
+CAPE Talk鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。
 
 CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
@@ -253,4 +253,4 @@ CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本�
 
  [1]: http://i.imgur.com/SVJoX.jpg "Hosted by imgur.com"
  [2]: http://imgur.com/SVJoX
- [3]: http://www.hicape.com/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2012/12/h_large_NkHo_5f4b000058dd2f75.jpg

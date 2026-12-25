@@ -23,7 +23,7 @@ tags:
 ---
 8月5日，阳光明媚的下午，一群素未蒙面的朋友因为@ActionThinker和@勇敢小昱的召集<a href="http://page.renren.com/699149900/note/864222271" target="_blank">【Meetup with Purpose in杭州】</a>，齐聚在杭州西湖边的张铭音乐图书馆，一起度过了非常美妙的一个下午。
 
-[<img class="alignnone size-full wp-image-3868" title="cnbloggercamp_hangzhou" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png" width="600" height="317" srcset="http://hicape.com/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png 600w, http://hicape.com/wp-content/uploads/2012/08/cnbloggercamp_hangzhou-300x158.png 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
+[<img class="alignnone size-full wp-image-3868" title="cnbloggercamp_hangzhou" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png" width="600" height="317" srcset="https://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png 600w, https://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou-300x158.png 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
 
 &nbsp;
 
@@ -31,7 +31,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone  wp-image-3867" title="8a842e04jw1dvlvmee111j" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg" srcset="http://hicape.com/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg 640w, http://hicape.com/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j-300x224.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" />][2]
+[<img class="alignnone  wp-image-3867" title="8a842e04jw1dvlvmee111j" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg" srcset="https://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg 640w, https://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j-300x224.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" />][2]
 
 关于这次聚会，参与者之一董弈同学在会后和我们分享了她在这次聚会后的收获和思考<a href="http://page.renren.com/699149900/note/864683239" target="_blank"><</a>**<a href="http://page.renren.com/699149900/note/864683239" target="_blank">写在Meetup with purpose之后> </a>：**
 
@@ -315,5 +315,5 @@ tags:
   </div>
 </div>
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png
- [2]: http://www.hicape.com/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png
+ [2]: https://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg

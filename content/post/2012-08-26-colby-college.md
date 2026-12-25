@@ -29,7 +29,7 @@ tags:
 **地理位置：**缅因州  
 **校园环境：**城市
 
-[<img class="alignnone size-full wp-image-3975" title="keerbi" alt="" src="http://www.hicape.com/wp-content/uploads/2012/08/keerbi.jpg" width="580" height="356" srcset="http://hicape.com/wp-content/uploads/2012/08/keerbi.jpg 580w, http://hicape.com/wp-content/uploads/2012/08/keerbi-300x184.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-3975" title="keerbi" alt="" src="https://www.capechina.org/wp-content/uploads/2012/08/keerbi.jpg" width="580" height="356" srcset="https://www.capechina.org/wp-content/uploads/2012/08/keerbi.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/08/keerbi-300x184.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 文/徐思阳
 
@@ -85,4 +85,4 @@ tags:
 
 &nbsp;
 
- [1]: http://www.www.hicape.com/wp-content/uploads/2012/08/keerbi.jpg
+ [1]: http://www.https://www.capechina.org/wp-content/uploads/2012/08/keerbi.jpg

@@ -142,4 +142,4 @@ CAPE也将为这次的中国肯尼亚交流之旅提供项目支持，也会推�
 
 &nbsp;
 
- [1]: http://hicape.com/2012/11/my-nianbaoyuze/
+ [1]: https://www.capechina.org/2012/11/my-nianbaoyuze/

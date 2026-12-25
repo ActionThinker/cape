@@ -92,7 +92,7 @@ tags:
 </p>
 
 <p align="left">
-  <a href="http://hicape.com/wp-content/uploads/2013/12/点燃你的骨头.jpg"><img class="alignnone  wp-image-7970" alt="点燃你的骨头" src="http://hicape.com/wp-content/uploads/2013/12/点燃你的骨头.jpg" width="486" height="365" srcset="http://hicape.com/wp-content/uploads/2013/12/点燃你的骨头.jpg 900w, http://hicape.com/wp-content/uploads/2013/12/点燃你的骨头-300x225.jpg 300w" sizes="(max-width: 486px) 100vw, 486px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2013/12/点燃你的骨头.jpg"><img class="alignnone  wp-image-7970" alt="点燃你的骨头" src="https://www.capechina.org/wp-content/uploads/2013/12/点燃你的骨头.jpg" width="486" height="365" srcset="https://www.capechina.org/wp-content/uploads/2013/12/点燃你的骨头.jpg 900w, https://www.capechina.org/wp-content/uploads/2013/12/点燃你的骨头-300x225.jpg 300w" sizes="(max-width: 486px) 100vw, 486px" /></a>
 </p>
 
 <p align="left">

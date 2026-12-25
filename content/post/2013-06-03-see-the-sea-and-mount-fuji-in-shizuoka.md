@@ -25,7 +25,7 @@ tags:
   文/吴孟霖
 </p>
 
- [<img class="alignnone  wp-image-6519" alt="图片1" src="http://hicape.com/wp-content/uploads/2013/06/图片1.jpg" width="507" height="338" srcset="http://hicape.com/wp-content/uploads/2013/06/图片1.jpg 960w, http://hicape.com/wp-content/uploads/2013/06/图片1-300x200.jpg 300w" sizes="(max-width: 507px) 100vw, 507px" />][1]
+ [<img class="alignnone  wp-image-6519" alt="图片1" src="https://www.capechina.org/wp-content/uploads/2013/06/图片1.jpg" width="507" height="338" srcset="https://www.capechina.org/wp-content/uploads/2013/06/图片1.jpg 960w, https://www.capechina.org/wp-content/uploads/2013/06/图片1-300x200.jpg 300w" sizes="(max-width: 507px) 100vw, 507px" />][1]
 
 有一天，一位静冈朋友传来一张富士山照片，不是远眺那种，是真的登上富士山。我问他：「富士山要怎么去呢？」他说：「从东京搭车来静冈就会遇到啦！」
 
@@ -90,7 +90,7 @@ tags:
 
 ![图片7][7]
 
- [1]: http://hicape.com/wp-content/uploads/2013/06/图片1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/06/图片1.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/CUpU3RGo/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/CUpU3Hnu/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CUpU4gDn/medium.jpg

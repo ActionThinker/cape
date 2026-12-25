@@ -36,7 +36,7 @@ tags:
 </p>
 
 <p align="left">
-  <a href="http://hicape.com/wp-content/uploads/2013/10/cape封面图.jpg"><img class="size-full wp-image-7768 alignnone" alt="cape封面图" src="http://hicape.com/wp-content/uploads/2013/10/cape封面图.jpg" width="640" height="480" srcset="http://hicape.com/wp-content/uploads/2013/10/cape封面图.jpg 640w, http://hicape.com/wp-content/uploads/2013/10/cape封面图-300x225.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2013/10/cape封面图.jpg"><img class="size-full wp-image-7768 alignnone" alt="cape封面图" src="https://www.capechina.org/wp-content/uploads/2013/10/cape封面图.jpg" width="640" height="480" srcset="https://www.capechina.org/wp-content/uploads/2013/10/cape封面图.jpg 640w, https://www.capechina.org/wp-content/uploads/2013/10/cape封面图-300x225.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a>
 </p>
 
 <p align="left">

@@ -52,4 +52,4 @@ by Rebecca Chen
 
  [1]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
  [2]: http://weibo.com/rebeccawanyi
- [3]: ../2011/09/rural-paradise/ hicape.com/2011/08/rebecca-india/
+ [3]: ../2011/09/rural-paradise/ https://www.capechina.org/2011/08/rebecca-india/

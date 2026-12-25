@@ -28,7 +28,7 @@ tags:
 
 要不是陈柯如的约稿，这篇文章想必还得一拖再拖。从2013年6月3号在柬埔寨首都金边落地到现在坐在电脑前落笔已经过去了大半年，很多真实的情景已经内化为一种隐隐的感觉留存在心里，像一卷长时间未洗的胶卷，已经被时间夺去了些许精彩。仅以记忆之所存与大家分享。
 
-[<img class="alignnone  wp-image-8596" alt="1" src="http://hicape.com/wp-content/uploads/2014/03/1.jpg" width="512" height="338" srcset="http://hicape.com/wp-content/uploads/2014/03/1.jpg 854w, http://hicape.com/wp-content/uploads/2014/03/1-300x197.jpg 300w" sizes="(max-width: 512px) 100vw, 512px" />  
+[<img class="alignnone  wp-image-8596" alt="1" src="https://www.capechina.org/wp-content/uploads/2014/03/1.jpg" width="512" height="338" srcset="https://www.capechina.org/wp-content/uploads/2014/03/1.jpg 854w, https://www.capechina.org/wp-content/uploads/2014/03/1-300x197.jpg 300w" sizes="(max-width: 512px) 100vw, 512px" />  
 ][1] 柬埔寨是位于东南亚中南半岛的一个国家，与越南的、老挝、泰国毗邻。人口1,400万，其中53%是24岁以下的年轻人，年龄中位数为23.8岁。整体人口的识字率为73.9%，在世界上所有国家中排名167位。研究报告显示80%的小学生成功完成了小学教育，然而只有30%到40%的人选择继续初中的教育。经济方面，80%的出口依赖服装业，而服装工人（多是女工）工资往往只有每月100美金。传统的柬埔寨家庭里，母亲往往是整个家庭的顶梁柱，不仅负责家庭事务，还外出务工赚取家庭的生活费来供养一家五口人。导致的结果是，整个国家近50%的人口每天的生活费不足2美元。
 
 这可能是我去到柬埔寨之前对于这个国家全部的认识，冰冷的数字和文字勾勒出了一个简单的轮廓，40年前红色高棉的悲剧在这上面若隐若现。那次人类历史上惨绝人寰的浩劫抹杀了这个国家几乎一半的人口，且绝大多是知识分子。从各个角度我们都可以看出这是一个百废待兴的国家。即使作为首都，金边也没有完善的基本公共配套，至少从交通来看是如此。整个城市没有公共汽车和巴士，更谈不上地铁轻轨，全民的出行都依靠自有的交通工具或者TukTuk — 一种由摩托车改造而来的载客工具，而这也是柬埔寨男性最赖以生存的谋生手段之一。在金边，开汽车是没有前途的，虽然私家车还是不少的。一方面城市建设导致市中心以外的道路还达不到汽车顺畅行驶的要求，往往尘土飞扬；另一方面，自行车和摩托车是如此之多以至于在马路上司机往往发现自己被自行车和摩托车团团围住，经验告诉我们，这时候你和这些两轮的交通工具在行进速度上是没有本质区别的。
@@ -72,7 +72,7 @@ Thanet是一个感情丰富的人，豪爽外放而且乐于交流，一个男�
   写于巴黎蒙马特
 </p>
 
- [1]: http://hicape.com/wp-content/uploads/2014/03/1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/03/1.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/DBtQT9xb/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/DBtQHJzj/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/DBtQV9Ie/medium.jpg

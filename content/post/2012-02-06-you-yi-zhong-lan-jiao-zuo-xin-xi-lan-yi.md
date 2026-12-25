@@ -61,7 +61,7 @@ tags:
     </p>
     
     <p>
-      <img class="alignnone  wp-image-2404" style="border-style: initial; border-color: initial;" title="pic1" src="http://www.capechina.org/wp-content/uploads/2012/02/pic1.jpg" alt="" width="363" height="545" srcset="http://hicape.com/wp-content/uploads/2012/02/pic1.jpg 519w, http://hicape.com/wp-content/uploads/2012/02/pic1-200x300.jpg 200w" sizes="(max-width: 363px) 100vw, 363px" />
+      <img class="alignnone  wp-image-2404" style="border-style: initial; border-color: initial;" title="pic1" src="http://www.capechina.org/wp-content/uploads/2012/02/pic1.jpg" alt="" width="363" height="545" srcset="https://www.capechina.org/wp-content/uploads/2012/02/pic1.jpg 519w, https://www.capechina.org/wp-content/uploads/2012/02/pic1-200x300.jpg 200w" sizes="(max-width: 363px) 100vw, 363px" />
     </p>
     
     <p>

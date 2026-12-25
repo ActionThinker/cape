@@ -29,7 +29,7 @@ categories:
 
 “中国人一般都是买象牙，黑木和一些其他动物制品，像玳瑁制品，牛羊角制品等。”一个非洲小贩告诉我他的观察。
 
-[<img class="alignnone size-full wp-image-8007" alt="1A95168A-8454-470C-9B15-290E6667786A" src="http://hicape.com/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg" width="601" height="450" />][1]
+[<img class="alignnone size-full wp-image-8007" alt="1A95168A-8454-470C-9B15-290E6667786A" src="https://www.capechina.org/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg" width="601" height="450" />][1]
 
 “大家都买这些，其他的我们不懂。”老王，马普托一个中资建筑公司的员工这么告诉我。当我向店主询问一个用果壳制作的精巧工艺品价格时，老王表示他不了解这些东西的行情。相反，对于象牙制品，如何判别真伪，不同的成色价格应该是多少，他非常熟悉。他告诉笔者，其他的那些东西，他不懂，也不太发现有中国人懂或想懂的。
 
@@ -71,4 +71,4 @@ _This investigation by the Oxpeckers Centre for Investigative Environmental Jour
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg

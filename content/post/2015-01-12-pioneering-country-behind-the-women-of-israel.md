@@ -39,7 +39,7 @@ tags:
 
 不过即使两种极端女性，却在以色列这个充满众多创业男人的国度中，扮演着同样的角色——妻子，又表现出一种同质性——对创业丈夫的极大支持与包容。以色列创业公司在小国发展的普遍战略就是走国际化路线，开发国际市场。于是创业男们就也避免不了“走南闯北”，甚至驻扎海外。有趣的是，以色列女人大都不会接受“跨国恋”饱受相思之苦，要跨国就自己也一起跨过去，干脆就陪着创业男“为爱与理想闯天涯”。
 
-[<img class="alignnone size-medium wp-image-9977" src="http://hicape.com/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131-278x300.jpg" alt="56B611ECF198BC9F10A12BE7D3C4F131" width="278" height="300" srcset="http://hicape.com/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131-278x300.jpg 278w, http://hicape.com/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131.jpg 634w" sizes="(max-width: 278px) 100vw, 278px" />][1]
+[<img class="alignnone size-medium wp-image-9977" src="https://www.capechina.org/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131-278x300.jpg" alt="56B611ECF198BC9F10A12BE7D3C4F131" width="278" height="300" srcset="https://www.capechina.org/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131-278x300.jpg 278w, https://www.capechina.org/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131.jpg 634w" sizes="(max-width: 278px) 100vw, 278px" />][1]
 
   * 用行动支持
 
@@ -65,4 +65,4 @@ tags:
 
 习婉钰，“歪打正着”进了一所传统犹太大学Bar-Ilan University 的International MBA班，正体验着现代以色列的科技与创业文化，她将持续为CAPE读者分享更多关于以色列的观察及故事。联系她：bettyxi.china@gmail.com
 
- [1]: http://hicape.com/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/12/56B611ECF198BC9F10A12BE7D3C4F131.jpg

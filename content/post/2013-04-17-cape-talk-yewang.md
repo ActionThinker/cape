@@ -118,7 +118,7 @@ tags:
 
 想到做到，行动派的王烨想到就做，以TEDxTheGardenBridge的名义开始了她的女性启蒙事业。一场“妳的幸福由谁定义”接着一场 “百花齐放”，**她希望透过****TEDx****的舞台，让每一个女性都自信地寻找和绽放自己，无论是什么颜色或姿态，让世界成为百花齐放的花园。**
 
-[<img class="alignnone size-medium wp-image-5561" alt="2" src="http://hicape.com/wp-content/uploads/2013/04/2-300x200.jpg" width="300" height="200" srcset="http://hicape.com/wp-content/uploads/2013/04/2-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2013/04/2.jpg 640w" sizes="(max-width: 300px) 100vw, 300px" />][6]
+[<img class="alignnone size-medium wp-image-5561" alt="2" src="https://www.capechina.org/wp-content/uploads/2013/04/2-300x200.jpg" width="300" height="200" srcset="https://www.capechina.org/wp-content/uploads/2013/04/2-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/04/2.jpg 640w" sizes="(max-width: 300px) 100vw, 300px" />][6]
 
 #### **Over the GardenBridge**
 
@@ -171,4 +171,4 @@ TEDx TheGardenbridge 不是王烨的女性启蒙事业的终点，而是一个�
  [3]: http://pic.yupoo.com/chenluaihr_v/COKClY8K/medium.jpg
  [4]: http://v.163.com/movie/2011/7/5/A/M77989MRB_M779G7B5A.html
  [5]: http://tedtochina.com/
- [6]: http://hicape.com/wp-content/uploads/2013/04/2.jpg
+ [6]: https://www.capechina.org/wp-content/uploads/2013/04/2.jpg

@@ -61,7 +61,7 @@ tags:
 
 某个早上再睁开眼，耳边会不会再响起清晨垃圾车经过的旋律，阿姨一边打扫楼道一边絮絮叨叨的台语，小红巴到站的喇叭响，松饼飘香的交大小木屋的排号声，进出seven的叮咚，以及最最熟悉，无处不在的＂是哦？谢谢，不好意思，不会＂。
 
-[<img class="alignnone size-full wp-image-2355" title="4" src="http://www.capechina.org/wp-content/uploads/2012/01/4.jpg" alt="" width="496" height="643" srcset="http://hicape.com/wp-content/uploads/2012/01/4.jpg 496w, http://hicape.com/wp-content/uploads/2012/01/4-231x300.jpg 231w" sizes="(max-width: 496px) 100vw, 496px" />][4]
+[<img class="alignnone size-full wp-image-2355" title="4" src="http://www.capechina.org/wp-content/uploads/2012/01/4.jpg" alt="" width="496" height="643" srcset="https://www.capechina.org/wp-content/uploads/2012/01/4.jpg 496w, https://www.capechina.org/wp-content/uploads/2012/01/4-231x300.jpg 231w" sizes="(max-width: 496px) 100vw, 496px" />][4]
 
 是的，一如最初试着把翘舌音去掉把声音变细让嗓门变小揣摩着台湾腔想竭力融入一样，习惯性的使用着繁体字，为了再一次抓住这些仅有的回忆，试图可以让他们保留得久一点，更久一点。那是会一直回荡在耳边，萦绕在记忆里的，属于你们的，台湾心跳声。
 

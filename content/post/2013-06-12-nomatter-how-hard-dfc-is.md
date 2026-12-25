@@ -26,7 +26,7 @@ tags:
   文/茄而 (DreamMag 香港)
 </p>
 
-[<img class="alignnone  wp-image-6560" alt="QQ截图20130612221735" src="http://hicape.com/wp-content/uploads/2013/06/QQ截图20130612221735.jpg" width="512" height="365" srcset="http://hicape.com/wp-content/uploads/2013/06/QQ截图20130612221735.jpg 854w, http://hicape.com/wp-content/uploads/2013/06/QQ截图20130612221735-300x213.jpg 300w" sizes="(max-width: 512px) 100vw, 512px" />][1]
+[<img class="alignnone  wp-image-6560" alt="QQ截图20130612221735" src="https://www.capechina.org/wp-content/uploads/2013/06/QQ截图20130612221735.jpg" width="512" height="365" srcset="https://www.capechina.org/wp-content/uploads/2013/06/QQ截图20130612221735.jpg 854w, https://www.capechina.org/wp-content/uploads/2013/06/QQ截图20130612221735-300x213.jpg 300w" sizes="(max-width: 512px) 100vw, 512px" />][1]
 
 到中国推行Design For Change到今年，<wbr />是不可思议的。感恩我们出生就有选择，是很多前人、<wbr />父母做了很多努力去成就今天有知识､有教育､有理想的自己，<wbr />而不是我们做了什麼了不起的东西。如果我们懂得感恩，<wbr />就应该成就世界上更多人有多一点的选择权。所以，<wbr />我期望给中国小孩子更多选择权，他们也许不知道，<wbr />除了走社会告诉他要走的一条路，他可以选择自己去创造。<wbr />他们也许不知道，人生除了自己外，<wbr />其实可以和其他人走在一起去改变自己不喜欢的命运。
 
@@ -92,4 +92,4 @@ DFC的对象是小孩子､中学生，<wbr />看着一路走来在中国做大�
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/06/QQ截图20130612221735.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/06/QQ截图20130612221735.jpg

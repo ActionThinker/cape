@@ -44,7 +44,7 @@ by 赵轩
 
 好困，就不废话了。说两点今天的番外篇：
 
-1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img class="aligncenter size-medium wp-image-1706" title="2" src="http://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg" alt="" width="342" height="118" srcset="http://hicape.com/wp-content/uploads/2011/09/22-300x104.jpg 300w, http://hicape.com/wp-content/uploads/2011/09/22.jpg 561w" sizes="(max-width: 342px) 100vw, 342px" />][1]
+1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img class="aligncenter size-medium wp-image-1706" title="2" src="http://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg" alt="" width="342" height="118" srcset="https://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/09/22.jpg 561w" sizes="(max-width: 342px) 100vw, 342px" />][1]
 
 左图右数第三个是我们的extended family mum，气场惊人。大概比我高一点。第一天参加pizza party的时候我穿着拖鞋就过去了，完全被其气场镇住——披肩连衣裙高跟鞋，保守估计也要比我高一头，我心里暗暗尖叫，“so goreous!”
 

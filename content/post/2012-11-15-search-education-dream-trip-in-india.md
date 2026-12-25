@@ -27,7 +27,7 @@ tags:
   文/茄而 (DreamMag 香港)
 </p>
 
-[<img class="size-full wp-image-4618 alignnone" title="561671_10151043752401991_1689518037_n" src="http://www.hicape.com/wp-content/uploads/2012/11/561671_10151043752401991_1689518037_n-e1352956771413.jpg" alt="" width="640" height="426" />][1]
+[<img class="size-full wp-image-4618 alignnone" title="561671_10151043752401991_1689518037_n" src="https://www.capechina.org/wp-content/uploads/2012/11/561671_10151043752401991_1689518037_n-e1352956771413.jpg" alt="" width="640" height="426" />][1]
 
 2012年1月，在一个亚洲青年会议中，我认识了一位来自印度､对现有教育制度不满，因而创造了一家追求梦想教育学校Riverside School的设计师。
 
@@ -107,6 +107,6 @@ Design For Change全球最大的孩童创意行动: <a href="www.dfcworld.com" t
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/11/561671_10151043752401991_1689518037_n-e1352956771413.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/11/561671_10151043752401991_1689518037_n-e1352956771413.jpg
  [2]: http://i.imgur.com/JVdFO.jpg "Hosted by imgur.com"
  [3]: http://imgur.com/JVdFO

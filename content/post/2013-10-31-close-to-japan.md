@@ -79,7 +79,7 @@ tags:
   </p>
   
   <p style="text-align: left;" align="center">
-    <a href="http://hicape.com/wp-content/uploads/2013/10/22.png"><img class="wp-image-7889 alignnone" alt="22" src="http://hicape.com/wp-content/uploads/2013/10/22.png" width="470" height="353" srcset="http://hicape.com/wp-content/uploads/2013/10/22.png 671w, http://hicape.com/wp-content/uploads/2013/10/22-300x225.png 300w" sizes="(max-width: 470px) 100vw, 470px" /></a>
+    <a href="https://www.capechina.org/wp-content/uploads/2013/10/22.png"><img class="wp-image-7889 alignnone" alt="22" src="https://www.capechina.org/wp-content/uploads/2013/10/22.png" width="470" height="353" srcset="https://www.capechina.org/wp-content/uploads/2013/10/22.png 671w, https://www.capechina.org/wp-content/uploads/2013/10/22-300x225.png 300w" sizes="(max-width: 470px) 100vw, 470px" /></a>
   </p>
   
   <p style="text-align: left;" align="center">

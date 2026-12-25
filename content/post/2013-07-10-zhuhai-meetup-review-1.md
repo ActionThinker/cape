@@ -39,7 +39,7 @@ tags:
 
 珠海高校整体有一定的公益氛围，但与社会资源对接较少、可供社会人士参与的不多；另一方面，珠海是个宜居城市，环境优美、生活节奏慢的另一面是城市的创造力、活跃度稍稍欠缺，包括公益领域。<span style="font-family: 微软雅黑;">NGO</span>资源稀缺，青年文化薄弱，与青年人意气相投的公益实践更是少之又少。本次聚会的朋友大多数是大学生群体，少数是社会人士，这样的身份背景让大家更加有了话题可以分享。自我介绍是为了拉近彼此的距离，对彼此有一个大概的了解。
 
-[<img class="alignnone  wp-image-6839" alt="2" src="http://hicape.com/wp-content/uploads/2013/07/2.jpg" width="516" height="344" data-pinit="registered" srcset="http://hicape.com/wp-content/uploads/2013/07/2.jpg 1024w, http://hicape.com/wp-content/uploads/2013/07/2-300x200.jpg 300w" sizes="(max-width: 516px) 100vw, 516px" />][1]
+[<img class="alignnone  wp-image-6839" alt="2" src="https://www.capechina.org/wp-content/uploads/2013/07/2.jpg" width="516" height="344" data-pinit="registered" srcset="https://www.capechina.org/wp-content/uploads/2013/07/2.jpg 1024w, https://www.capechina.org/wp-content/uploads/2013/07/2-300x200.jpg 300w" sizes="(max-width: 516px) 100vw, 516px" />][1]
 
 [@<span style="font-family: 宋体;">傻猫f</span>][2]<span style="font-family: 微软雅黑;"><a href="http://weibo.com/samaofay">ay </a>  </span><span style="font-family: 宋体;">（北理工大四准毕业生，大一接触环保，大二实践环保，大三加入大学生环保组织绿色珠海，希望能在工作与公益方面找到平衡）;</span>
 
@@ -178,7 +178,7 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/2.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/2.jpg
  [2]: http://weibo.com/samaofay
  [3]: http://weibo.com/yandong92
  [4]: http://weibo.com/chundoris

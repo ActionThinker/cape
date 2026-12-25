@@ -44,7 +44,7 @@ tags:
 
 记得在义工聚集的Hotel Maria，有人在天台上写“在加尔各答学会爱”，我在加尔各答的十七天，也学会了“To love and serve&#8221;。
 
-[<img class="alignnone wp-image-9103 size-full" src="http://hicape.com/wp-content/uploads/2014/05/天台-副本.jpg" alt="天台 副本" width="673" height="484" srcset="http://hicape.com/wp-content/uploads/2014/05/天台-副本.jpg 673w, http://hicape.com/wp-content/uploads/2014/05/天台-副本-300x215.jpg 300w" sizes="(max-width: 673px) 100vw, 673px" />][1]
+[<img class="alignnone wp-image-9103 size-full" src="https://www.capechina.org/wp-content/uploads/2014/05/天台-副本.jpg" alt="天台 副本" width="673" height="484" srcset="https://www.capechina.org/wp-content/uploads/2014/05/天台-副本.jpg 673w, https://www.capechina.org/wp-content/uploads/2014/05/天台-副本-300x215.jpg 300w" sizes="(max-width: 673px) 100vw, 673px" />][1]
 
 &nbsp;
 
@@ -88,7 +88,7 @@ tags:
 
 #### **（三）学着面对不幸** ****
 
-[<img class="alignnone wp-image-9104" src="http://hicape.com/wp-content/uploads/2014/05/036_副本-300x200.jpg" alt="036_副本" width="466" height="310" srcset="http://hicape.com/wp-content/uploads/2014/05/036_副本-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2014/05/036_副本-900x600.jpg 900w, http://hicape.com/wp-content/uploads/2014/05/036_副本.jpg 960w" sizes="(max-width: 466px) 100vw, 466px" />][2]
+[<img class="alignnone wp-image-9104" src="https://www.capechina.org/wp-content/uploads/2014/05/036_副本-300x200.jpg" alt="036_副本" width="466" height="310" srcset="https://www.capechina.org/wp-content/uploads/2014/05/036_副本-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/05/036_副本-900x600.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/05/036_副本.jpg 960w" sizes="(max-width: 466px) 100vw, 466px" />][2]
 
 垂死之家的病人大部分是被家人遗弃在火车站，被修女之家火车救济站的义工救助来到垂死之家的。因为印度教中相信因果报应，所以他们的家人相信这些病人得重病是因为前世作孽，再加上家里可能已经没有条件住院，做临终的护理，就将他们遗弃在人流密集的火车站，便撒手不管了。
 
@@ -116,5 +116,5 @@ tags:
 
 编辑：杨帆
 
- [1]: http://hicape.com/wp-content/uploads/2014/05/天台-副本.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/05/036_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/05/天台-副本.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/05/036_副本.jpg

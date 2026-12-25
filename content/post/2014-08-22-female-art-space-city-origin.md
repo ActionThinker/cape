@@ -94,7 +94,7 @@ tags:
 
 遗憾的是，随着连锁书店和网络书店的双重冲击，美国的女性书店从97年的一百五十家倒到现今仅存三十多家（《书店风景》07年的数据），一些老字号的女性书店如洛杉矶的姐妹情(Sisterhood Bookstore)、熊妈妈书店(Mama Bear’s Books)等纷纷宣告歇业。但不可否认的是，女性主义书店的兴起已经在全世界形成强大的影响力。
 
-[<img class="alignnone  wp-image-9659" src="http://hicape.com/wp-content/uploads/2014/08/nvshudian-4.jpg" alt="nvshudian 4" width="504" height="335" srcset="http://hicape.com/wp-content/uploads/2014/08/nvshudian-4.jpg 814w, http://hicape.com/wp-content/uploads/2014/08/nvshudian-4-300x199.jpg 300w" sizes="(max-width: 504px) 100vw, 504px" />][1]
+[<img class="alignnone  wp-image-9659" src="https://www.capechina.org/wp-content/uploads/2014/08/nvshudian-4.jpg" alt="nvshudian 4" width="504" height="335" srcset="https://www.capechina.org/wp-content/uploads/2014/08/nvshudian-4.jpg 814w, https://www.capechina.org/wp-content/uploads/2014/08/nvshudian-4-300x199.jpg 300w" sizes="(max-width: 504px) 100vw, 504px" />][1]
 
 #### **“女书店”的角色和意义**
 
@@ -112,4 +112,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/08/nvshudian-4.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/08/nvshudian-4.jpg

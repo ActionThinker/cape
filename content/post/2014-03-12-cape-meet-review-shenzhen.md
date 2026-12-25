@@ -143,7 +143,7 @@ DFC还为我们提供了视频案例。第一个是在广州“我和单车有�
 
 分享者：辣椒
 
-网站：<a href="hicape.com" target="_blank">hicape.com</a>
+网站：<a href="https://www.capechina.org" target="_blank">https://www.capechina.org</a>
 
 &nbsp;
 
@@ -301,4 +301,4 @@ TEDx王赛——规模化的代价是自组织只能单一的、专注的做最�
 
 ……
 
- [1]: http://hicape.com/ai1ec_event/cape-meetup-shenzhen/?instance_id=
+ [1]: https://www.capechina.org/ai1ec_event/cape-meetup-shenzhen/?instance_id=

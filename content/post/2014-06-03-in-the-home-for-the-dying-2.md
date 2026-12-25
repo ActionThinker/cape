@@ -30,7 +30,7 @@ tags:
   封面图/计雪妮
 </h4>
 
-[<img class="aligncenter size-medium wp-image-9124" src="http://hicape.com/wp-content/uploads/2014/05/照片-300x282.jpg" alt="照片" width="300" height="282" srcset="http://hicape.com/wp-content/uploads/2014/05/照片-300x282.jpg 300w, http://hicape.com/wp-content/uploads/2014/05/照片-1024x965.jpg 1024w, http://hicape.com/wp-content/uploads/2014/05/照片-900x848.jpg 900w, http://hicape.com/wp-content/uploads/2014/05/照片.jpg 1145w" sizes="(max-width: 300px) 100vw, 300px" />][1]
+[<img class="aligncenter size-medium wp-image-9124" src="https://www.capechina.org/wp-content/uploads/2014/05/照片-300x282.jpg" alt="照片" width="300" height="282" srcset="https://www.capechina.org/wp-content/uploads/2014/05/照片-300x282.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/05/照片-1024x965.jpg 1024w, https://www.capechina.org/wp-content/uploads/2014/05/照片-900x848.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/05/照片.jpg 1145w" sizes="(max-width: 300px) 100vw, 300px" />][1]
 
 简单来说，垂死之家是由病人，修女，义工还有印度女工这四种人组成的，其中当地的女工是特蕾莎修女之家花钱请来的。在这里一般的规律是义工“怕”病人，病人“怕”当地女工，女工“怕”修女。
 
@@ -80,4 +80,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/05/照片.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/05/照片.jpg

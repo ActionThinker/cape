@@ -37,7 +37,7 @@ tags:
 
 <span style="font-size: large; color: #0000ff;">“联合国的实习是非常难忘的经历，有机会去了解国际组织的内部运作以及与积累和各种不同文化的人交流的经验，对自己来说，是一个每天都在学习的过程。 ”</span>
 
-[<img class="alignnone size-full wp-image-2428" title="4" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/41.jpg" width="528" height="410" srcset="http://hicape.com/wp-content/uploads/2012/02/41.jpg 528w, http://hicape.com/wp-content/uploads/2012/02/41-300x232.jpg 300w" sizes="(max-width: 528px) 100vw, 528px" />][1]
+[<img class="alignnone size-full wp-image-2428" title="4" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/41.jpg" width="528" height="410" srcset="https://www.capechina.org/wp-content/uploads/2012/02/41.jpg 528w, https://www.capechina.org/wp-content/uploads/2012/02/41-300x232.jpg 300w" sizes="(max-width: 528px) 100vw, 528px" />][1]
 
 <span style="color: #ff0000;">UN Bazaar和同事在一起</span>
 
@@ -211,31 +211,31 @@ X：许多同学如果暂时不能安排3到6个月实习的，可以考虑在�
 
 <https://careers.un.org/lbw/home.aspx?viewtype=IP>
 
-[<img class="alignnone size-full wp-image-2425" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/11-e1328674778143.jpg" width="500" height="386" />][2]
+[<img class="alignnone size-full wp-image-2425" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/11-e1328674778143.jpg" width="500" height="386" />][2]
 
-[<img class="alignnone size-full wp-image-2426" title="2" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/21-e1328674870992.jpg" width="400" height="369" />][3]
+[<img class="alignnone size-full wp-image-2426" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/21-e1328674870992.jpg" width="400" height="369" />][3]
 
 <span style="color: #ff0000;">UN大楼里面的展览</span>
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2427" title="3" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/31-e1328674984645.jpg" width="400" height="363" />][4]
+[<img class="alignnone size-full wp-image-2427" title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/31-e1328674984645.jpg" width="400" height="363" />][4]
 
 <span style="color: #ff0000;">UN里面组织的音乐会</span>
 
-[<img class="alignnone size-full wp-image-2429" title="5" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/51-e1328676675944.jpg" width="400" height="308" />][5]
+[<img class="alignnone size-full wp-image-2429" title="5" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/51-e1328676675944.jpg" width="400" height="308" />][5]
 
 <span style="color: #ff0000;">同事与上司（左二）</span>
 
-[<img class="alignnone size-full wp-image-2430" title="6" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/6-e1328676754879.jpg" width="400" height="307" />][6]
+[<img class="alignnone size-full wp-image-2430" title="6" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/6-e1328676754879.jpg" width="400" height="307" />][6]
 
 <span style="color: #ff0000;">与实习生们的周末</span>
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/02/41.jpg
- [2]: http://www.hicape.com/wp-content/uploads/2012/02/11.jpg
- [3]: http://www.hicape.com/wp-content/uploads/2012/02/21.jpg
- [4]: http://www.hicape.com/wp-content/uploads/2012/02/31.jpg
- [5]: http://www.hicape.com/wp-content/uploads/2012/02/51.jpg
- [6]: http://www.hicape.com/wp-content/uploads/2012/02/6.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/02/41.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/02/11.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2012/02/21.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2012/02/31.jpg
+ [5]: https://www.capechina.org/wp-content/uploads/2012/02/51.jpg
+ [6]: https://www.capechina.org/wp-content/uploads/2012/02/6.jpg

@@ -21,7 +21,7 @@ tags:
   - CAPE祝福
 
 ---
-[<img class="alignnone  wp-image-8154" alt="QQ20140101-1" src="http://hicape.com/wp-content/uploads/2013/12/QQ20140101-1.png" width="641" height="482" srcset="http://hicape.com/wp-content/uploads/2013/12/QQ20140101-1.png 801w, http://hicape.com/wp-content/uploads/2013/12/QQ20140101-1-300x225.png 300w" sizes="(max-width: 641px) 100vw, 641px" />][1]
+[<img class="alignnone  wp-image-8154" alt="QQ20140101-1" src="https://www.capechina.org/wp-content/uploads/2013/12/QQ20140101-1.png" width="641" height="482" srcset="https://www.capechina.org/wp-content/uploads/2013/12/QQ20140101-1.png 801w, https://www.capechina.org/wp-content/uploads/2013/12/QQ20140101-1-300x225.png 300w" sizes="(max-width: 641px) 100vw, 641px" />][1]
 
 “这是最好的年代，这也是最坏的年代；这是智慧的年代，这也是最愚蠢的年代。”狄更斯在其著作《双城记》里给我们这个时代写下了最好的注解。  
 之所以说是最好的时代，是因为这是人类科技物质文明最发达的时代；这是最坏的时代，随着物质文明的发展，引发了种种问题，全球性的气候灾难，金融体系的奔溃，贫富不均的资本结构，环境问题等。这是智慧的年代，只要你能够连上网络，你都可以找到你想要的资讯；这也是最愚蠢的年代，因为在庞大的资讯里面，参杂着很多个人的主观意见，个人的偏见或者某些意识形态。
@@ -44,4 +44,4 @@ _{<span style="color: #ff0000;">微调查</span>｝<a href="http://mp.weixin.qq.
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/12/QQ20140101-1.png
+ [1]: https://www.capechina.org/wp-content/uploads/2013/12/QQ20140101-1.png

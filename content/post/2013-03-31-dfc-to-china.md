@@ -27,7 +27,7 @@ tags:
   文<span style="font-family: Georgia;">/</span><span style="font-family: 宋体;">邓家怡</span><span style="font-family: Georgia;">Carrie(</span><span style="font-family: 宋体;">中国</span><span style="font-family: Georgia;">DFC </span><span style="font-family: 宋体;">发起人</span><span style="font-family: Georgia;">)</span>
 </p>
 
- <img class="alignnone  wp-image-5290" style="font-size: 13px; line-height: 19px;" src="http://www.hicape.com/wp-content/uploads/2013/03/222-1024x556.jpg" alt="222" width="491" height="267" />
+ <img class="alignnone  wp-image-5290" style="font-size: 13px; line-height: 19px;" src="https://www.capechina.org/wp-content/uploads/2013/03/222-1024x556.jpg" alt="222" width="491" height="267" />
 
 #### **学校让<span style="font-family: Georgia;">DFC </span><span style="font-family: 宋体;">吃闭门羹？</span>**
 
@@ -290,7 +290,7 @@ tags:
 
 Design for Change是由印度河滨学校的瑟吉校长（Kiran Bir Sethi）发起的一个鼓励儿童发挥创造力，成为change maker的非盈利项目。在她受邀于 TED分享[DFC成果][1]后，引起全球响应。2011年全球有超过二十五个国家参与，2012年共有近四十个国家投入这个项目中。
 
-<a href="http://www.dfcworld.com/dfc/china/" target="_blank">DFC China</a>创始人Carrier在CAPE上分享她的故事，大家可以点击查看<a href="http://www.hicape.com/category/topic-and-discussion/every-child-can-%E6%AF%8F%E4%B8%AA%E5%AD%A9%E5%AD%90%E9%83%BD%E8%83%BD/" target="_blank">Every Child Can</a>专栏。
+<a href="http://www.dfcworld.com/dfc/china/" target="_blank">DFC China</a>创始人Carrier在CAPE上分享她的故事，大家可以点击查看<a href="https://www.capechina.org/category/topic-and-discussion/every-child-can-%E6%AF%8F%E4%B8%AA%E5%AD%A9%E5%AD%90%E9%83%BD%E8%83%BD/" target="_blank">Every Child Can</a>专栏。
 
 ## 
 

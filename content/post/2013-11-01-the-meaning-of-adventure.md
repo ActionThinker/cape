@@ -28,7 +28,7 @@ tags:
   <span style="font-size: 13px; line-height: 19px;">文/黄泓翔</span>
 </h1>
 
-[<img class="wp-image-7788 alignnone" alt="large_VpD0_624f0000854e1260" src="http://hicape.com/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg" width="432" height="314" srcset="http://hicape.com/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg 720w, http://hicape.com/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260-300x217.jpg 300w" sizes="(max-width: 432px) 100vw, 432px" />][1]
+[<img class="wp-image-7788 alignnone" alt="large_VpD0_624f0000854e1260" src="https://www.capechina.org/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg" width="432" height="314" srcset="https://www.capechina.org/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg 720w, https://www.capechina.org/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260-300x217.jpg 300w" sizes="(max-width: 432px) 100vw, 432px" />][1]
 
 从今年8月15日第一次踏上非洲到前天从莫桑比克回来，<wbr />我的非洲之旅已经攒了三个国家的签证了：肯尼亚，<wbr />南非和莫桑比克。很快，10月15日就是我到非洲的两个月整。<wbr />虽然南美走了很多次，非洲对我而言还是一片空白。
 
@@ -76,4 +76,4 @@ tags:
 
 “不要追求成功。追求卓越，成功自然会追着你。”<wbr />有个人在电影里笑着这么说。
 
- [1]: http://hicape.com/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg

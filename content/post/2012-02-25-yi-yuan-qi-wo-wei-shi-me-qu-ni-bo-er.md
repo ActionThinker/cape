@@ -39,7 +39,7 @@ tags:
 
 我，去尼泊尔做什么？
 
-<img class="size-full wp-image-2596 alignnone" style="border-style: initial; border-color: initial;" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/17-e1330170603294.jpg" width="400" height="536" /> 
+<img class="size-full wp-image-2596 alignnone" style="border-style: initial; border-color: initial;" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/17-e1330170603294.jpg" width="400" height="536" /> 
 
 或许这本身就是很困扰我的问题。决定了寒假一定要去尼泊尔，但是我希望自己的行程能够更加有意义，不仅仅是一次对自己有所增益的志工旅行，更希望能够帮助到别人，尽我所能。
 

@@ -223,7 +223,7 @@ tags:
 &nbsp;
 
 相关链接：  
-<a href="http://hicape.com/2013/07/beijing-meetup-review-1/" target="_blank">【CAPE Meetup|北京】6.16如何开展回乡青年行动？”北京聚会回顾</a>
+<a href="https://www.capechina.org/2013/07/beijing-meetup-review-1/" target="_blank">【CAPE Meetup|北京】6.16如何开展回乡青年行动？”北京聚会回顾</a>
 
 &nbsp;
 

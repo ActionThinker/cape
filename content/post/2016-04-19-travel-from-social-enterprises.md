@@ -35,7 +35,7 @@ tags:
 
 社会企业，无疑是最近几年最夯的话题，随着资讯分享的普及，跨领域的交流，越来越多人投入这个领域发展，其中扮演此趋势的重大推手，莫过于第一个台湾华文社会企业资讯汇流平台──<a href="http://www.seinsights.asia/" target="_blank">社企流</a>。
 
-[<img class="alignnone size-full wp-image-10134" src="http://hicape.com/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg" alt="7289C730-B959-4B93-9428-7041479DDA74" width="650" height="426" srcset="http://hicape.com/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg 650w, http://hicape.com/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74-300x197.jpg 300w" sizes="(max-width: 650px) 100vw, 650px" />][1]
+[<img class="alignnone size-full wp-image-10134" src="https://www.capechina.org/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg" alt="7289C730-B959-4B93-9428-7041479DDA74" width="650" height="426" srcset="https://www.capechina.org/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg 650w, https://www.capechina.org/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74-300x197.jpg 300w" sizes="(max-width: 650px) 100vw, 650px" />][1]
 
 在结束的社企流《<a href="http://www.seinsights.asia/annual_event/index.html" target="_blank">梦想自造家</a>》论坛内，总共吸引了一千三百多位朋友报名，也开启了许多年轻朋友对于社会企业的想象。论坛中，很多讲者分享自己的经验，例如：厚生市集张骏极透过网路建构小农与消费者直接互动的平台、绿色地球汪剑超让回收的垃圾重新找到新的生命。这些成功的案例，象征年轻创业家不再只是追求商业利润，而是在利润及理想中找到平衡，寻求永续发展的模式。
 
@@ -63,4 +63,4 @@ tags:
 
 如雨后春笋般的小旅行不断冒出，各种文化及地方意识抬头，加上社群媒体报导，相信未来将会出现更多具有创新能量的旅行方式。而在这股浪潮中，社会企业路线可能变成一种主流，期待年轻朋友发挥创意，共同思考如何实践，在理想及现实生活中，走出一条属于自己的康庄大道！
 
- [1]: http://hicape.com/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2016/04/7289C730-B959-4B93-9428-7041479DDA74.jpg

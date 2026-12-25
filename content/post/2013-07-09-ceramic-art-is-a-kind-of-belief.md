@@ -26,7 +26,7 @@ tags:
    文/杜婧
 </p>
 
-[<img class="alignnone size-full wp-image-6829" alt="0_副本" src="http://hicape.com/wp-content/uploads/2013/07/0_副本.jpg" width="221" height="166" />][1]
+[<img class="alignnone size-full wp-image-6829" alt="0_副本" src="https://www.capechina.org/wp-content/uploads/2013/07/0_副本.jpg" width="221" height="166" />][1]
 
 &nbsp;
 
@@ -64,7 +64,7 @@ tags:
 
 这是我第一次上课，因为一个老师的讲述而落泪，而且当着那么多还不太熟悉的台湾学生的面，他们很诧异地看着我，但是罗老师只是很平静地继续讲他的故事。
 
-[<img class="alignnone  wp-image-6830" alt="CIMG0023_副本" src="http://hicape.com/wp-content/uploads/2013/07/CIMG0023_副本.jpg" width="360" height="251" srcset="http://hicape.com/wp-content/uploads/2013/07/CIMG0023_副本.jpg 600w, http://hicape.com/wp-content/uploads/2013/07/CIMG0023_副本-300x209.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" />][3]
+[<img class="alignnone  wp-image-6830" alt="CIMG0023_副本" src="https://www.capechina.org/wp-content/uploads/2013/07/CIMG0023_副本.jpg" width="360" height="251" srcset="https://www.capechina.org/wp-content/uploads/2013/07/CIMG0023_副本.jpg 600w, https://www.capechina.org/wp-content/uploads/2013/07/CIMG0023_副本-300x209.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" />][3]
 
 #### **陶艺是我的信仰**
 
@@ -94,11 +94,11 @@ tags:
 
 课程结束的时候，我的陶艺老师带着自己从阳明山上采来的茶叶，让我们用自己做的陶碗陶壶沏茶，大家围坐在一起聊这学期的收获和忙碌。老师说你们过年的时候可以用自己做的陶罐来酿酒、用陶碗吃饭。我结婚的时候所有装喜糖的碟子都是我自己做的，我妻子的头饰也是我用陶土烧的。他很幸福的笑着。他还嘱咐我：不管多重一定要把自己做的陶罐带回北京，想念台湾的时候可以拿出来看看。
 
-[<img class="alignnone size-full wp-image-6827" alt="shows_image_63b952d7bdd" src="http://hicape.com/wp-content/uploads/2013/07/shows_image_63b952d7bdd.jpg" width="300" height="152" />][4]
+[<img class="alignnone size-full wp-image-6827" alt="shows_image_63b952d7bdd" src="https://www.capechina.org/wp-content/uploads/2013/07/shows_image_63b952d7bdd.jpg" width="300" height="152" />][4]
 
 这是我的陶艺老师，他叫罗森豪，是亚洲陶艺界的领军人物，也是世界最知名的陶艺家之一。那天偶然在网上搜了一下他做的天目碗，如他所说，每一个出自他手中的天目碗，都凝结了他对陶艺的信仰。
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/0_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/0_副本.jpg
  [2]: http://www.publicart.tnua.edu.tw/chinese/02_artist/01_detail.php?aid=59
- [3]: http://hicape.com/wp-content/uploads/2013/07/CIMG0023_副本.jpg
- [4]: http://hicape.com/wp-content/uploads/2013/07/shows_image_63b952d7bdd.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2013/07/CIMG0023_副本.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2013/07/shows_image_63b952d7bdd.jpg

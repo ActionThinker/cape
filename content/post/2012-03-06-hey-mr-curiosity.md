@@ -31,7 +31,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2667" title="2" alt="" src="http://www.hicape.com/wp-content/uploads/2012/03/21-e1331031249566.jpg" width="600" height="398" />][1]
+[<img class="alignnone size-full wp-image-2667" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/21-e1331031249566.jpg" width="600" height="398" />][1]
 
 &nbsp;
 
@@ -45,7 +45,7 @@ tags:
 
 也会有想停下的时候，比如在上海新天地大醉被朋友抬回几公里远的酒店，比如2011年的夏天夜里在惠新西街的那座天桥上看车流，比如从青岛坐船去大连的途中，比如冬季坐在杭州西湖旁的石凳上，比如在香港人声鼎沸的海港城，比如在三亚亚龙湾的沙滩上。经常会想，为什么一些人要放弃衣食无忧的优越生活，颠沛流离到流离失所。为什么一些人乐此不疲地从一个地方辗转至另一处，生活在路上。
 
-[<img class="alignnone size-full wp-image-2669" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/03/12-e1331031494657.jpg" width="400" height="535" />][2]
+[<img class="alignnone size-full wp-image-2669" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/12-e1331031494657.jpg" width="400" height="535" />][2]
 
 **正是与别人多少的不同，才能让我们看到不同的景致，有不同的体验，从而创造自己的故事和生活。去到一些完全陌生的地方，感受不同的文化，作为独立个体与当地人事发生物理与化学反应**。想到“旅行的物理性”，如果你能够勇敢地放下所有令你感到舒适又熟悉的一切，任何的一切包括你的房子，忧愁，然后出发去探索真理，不管是表象的还是心灵的，若你真心愿意去注重所有，发生在这旅途上的一切当线索时，而你接受在这个过程中历经的人都是你的导师。而你又准备好了去面对和原谅自己一些很艰苦的现实，那真理就会显现出来。
 
@@ -67,5 +67,5 @@ tags:
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/03/21.jpg
- [2]: http://www.hicape.com/wp-content/uploads/2012/03/12.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/03/21.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/03/12.jpg

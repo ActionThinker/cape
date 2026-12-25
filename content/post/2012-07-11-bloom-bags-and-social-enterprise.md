@@ -49,7 +49,7 @@ AAC协会，是一个已经支持50多个当地公平贸易手工艺团体实现
 
 你永远不知道这片土地在发生什么，一些运营良好的社会企业背后，也有可能难为人知的秘辛，而那些普通工厂的铁皮屋子更是拒绝了员工与外界的所有接触。
 
-[<img class="alignnone size-full wp-image-3681" title="1" src="http://www.capechina.org/wp-content/uploads/2012/07/11.jpg" alt="" width="511" height="344" srcset="http://hicape.com/wp-content/uploads/2012/07/11.jpg 511w, http://hicape.com/wp-content/uploads/2012/07/11-300x201.jpg 300w" sizes="(max-width: 511px) 100vw, 511px" />][1]
+[<img class="alignnone size-full wp-image-3681" title="1" src="http://www.capechina.org/wp-content/uploads/2012/07/11.jpg" alt="" width="511" height="344" srcset="https://www.capechina.org/wp-content/uploads/2012/07/11.jpg 511w, https://www.capechina.org/wp-content/uploads/2012/07/11-300x201.jpg 300w" sizes="(max-width: 511px) 100vw, 511px" />][1]
 
 （摄于柬埔寨暹粒的一家workshop）
 
@@ -73,7 +73,7 @@ Bloom Bags是一个当地以公平贸易为主题的手工包包品牌。这个�
 
 然而最后，另外7个单身妈妈让她留了下来，不仅留下来，还在暹粒开了自己的guest house和cafe。“生命只有一次， I should do something just follow my heart。她坐在即将开业的咖啡馆里告诉我。
 
-[<img class="alignnone size-full wp-image-3682" title="2" src="http://www.capechina.org/wp-content/uploads/2012/07/21.jpg" alt="" width="507" height="335" srcset="http://hicape.com/wp-content/uploads/2012/07/21.jpg 507w, http://hicape.com/wp-content/uploads/2012/07/21-300x198.jpg 300w" sizes="(max-width: 507px) 100vw, 507px" />][2]
+[<img class="alignnone size-full wp-image-3682" title="2" src="http://www.capechina.org/wp-content/uploads/2012/07/21.jpg" alt="" width="507" height="335" srcset="https://www.capechina.org/wp-content/uploads/2012/07/21.jpg 507w, https://www.capechina.org/wp-content/uploads/2012/07/21-300x198.jpg 300w" sizes="(max-width: 507px) 100vw, 507px" />][2]
 
 （摄于bloom cafe楼上的小型workshop）
 

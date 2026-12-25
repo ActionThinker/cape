@@ -29,7 +29,7 @@ tags:
  **公立/私立：私立**  
  **地理位置：马萨诸塞州**  
  **校园环境：郊区**  
-<img class="size-full wp-image-3440 alignnone" title="1129_wellesley-college_485x340" src="http://www.capechina.org/wp-content/uploads/2012/06/1129_wellesley-college_485x340.jpg" alt="" width="485" height="340" srcset="http://hicape.com/wp-content/uploads/2012/06/1129_wellesley-college_485x340.jpg 485w, http://hicape.com/wp-content/uploads/2012/06/1129_wellesley-college_485x340-300x210.jpg 300w" sizes="(max-width: 485px) 100vw, 485px" /> 
+<img class="size-full wp-image-3440 alignnone" title="1129_wellesley-college_485x340" src="http://www.capechina.org/wp-content/uploads/2012/06/1129_wellesley-college_485x340.jpg" alt="" width="485" height="340" srcset="https://www.capechina.org/wp-content/uploads/2012/06/1129_wellesley-college_485x340.jpg 485w, https://www.capechina.org/wp-content/uploads/2012/06/1129_wellesley-college_485x340-300x210.jpg 300w" sizes="(max-width: 485px) 100vw, 485px" /> 
 
 在中国，<a href="http://new.wellesley.edu/" target="_blank">韦尔斯利学院</a>（Wellesley College）对大多数人来说还是一个陌生的字眼。她甚至还没有一个统一的译名，有威尔斯利、韦尔斯里、卫斯理等等。但是在美国，这却是一个响亮的名字，短短的几个音节里蕴含着传统的贵族式教育的理念和百年来枝繁叶茂的独立女性之精神。
 

@@ -29,7 +29,7 @@ tags:
 
 在今天的公益圈，如果你还没有听说过“社会企业”的话，那你铁定是out了。这个概念被引入中国，往长了说也不过10年光景，受到关注的程度却与日俱增。奋不顾身敢为人先者有之，摩拳擦掌跃跃欲试者有之，欲拒还迎举棋不定者有之，冷眼旁观大摇其头者亦有之。然而，纵观这么些年来各种与社会企业有关的活动，被反覆问及的却似乎总是那些老问题。可见热闹归热闹，正本清源的工作还是远远不到位的，这也是很多新鲜事物在普及时常见的情形。接下来，笔者不揣浅陋，尝试对那些自己曾被许多次问到的问题做一个集中的回答，希望能在一定程度上促进“社会企业”这个领域“多做一些实践，少谈一些问题”。
 
-####<img class="size-full wp-image-7657 alignnone" alt="SocialEnterprise_graphic2" src="http://hicape.com/wp-content/uploads/2013/09/SocialEnterprise_graphic2.png" width="520" height="280" srcset="http://hicape.com/wp-content/uploads/2013/09/SocialEnterprise_graphic2.png 520w, http://hicape.com/wp-content/uploads/2013/09/SocialEnterprise_graphic2-300x161.png 300w" sizes="(max-width: 520px) 100vw, 520px" /> 
+####<img class="size-full wp-image-7657 alignnone" alt="SocialEnterprise_graphic2" src="https://www.capechina.org/wp-content/uploads/2013/09/SocialEnterprise_graphic2.png" width="520" height="280" srcset="https://www.capechina.org/wp-content/uploads/2013/09/SocialEnterprise_graphic2.png 520w, https://www.capechina.org/wp-content/uploads/2013/09/SocialEnterprise_graphic2-300x161.png 300w" sizes="(max-width: 520px) 100vw, 520px" /> 
 
 #### **1. 社会企业是什么？**
 

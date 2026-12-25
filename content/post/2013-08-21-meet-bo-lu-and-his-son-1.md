@@ -33,7 +33,7 @@ tags:
 
 这是一段重走丝绸之路的旅途中让我觉得最美好，一直珍藏于心的经历，也创下了我搭车史上最长的纪录——14天。那是在吉尔吉斯斯坦的时候，我搭上了一对瑞士父子的顺风车，从此却不想同他们说再见，直至我签证到期，不得不穿越边境回到中国的那一天。
 
-<img class="alignnone  wp-image-7310" alt="IMGP2417" src="http://hicape.com/wp-content/uploads/2013/08/IMGP2417.jpg" width="546" height="363" srcset="http://hicape.com/wp-content/uploads/2013/08/IMGP2417.jpg 3610w, http://hicape.com/wp-content/uploads/2013/08/IMGP2417-300x199.jpg 300w, http://hicape.com/wp-content/uploads/2013/08/IMGP2417-1024x680.jpg 1024w" sizes="(max-width: 546px) 100vw, 546px" /> 
+<img class="alignnone  wp-image-7310" alt="IMGP2417" src="https://www.capechina.org/wp-content/uploads/2013/08/IMGP2417.jpg" width="546" height="363" srcset="https://www.capechina.org/wp-content/uploads/2013/08/IMGP2417.jpg 3610w, https://www.capechina.org/wp-content/uploads/2013/08/IMGP2417-300x199.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/08/IMGP2417-1024x680.jpg 1024w" sizes="(max-width: 546px) 100vw, 546px" /> 
 
 第一天到达吉尔吉斯斯坦的时候，一身疲惫的我入住了一家小旅店。对面房间传出的用中文交谈的声音让我十分欣喜，毕竟又是很久没有遇见中国人了。这不禁让我轻轻的走近他们的房间，敲了敲门。开门的是个中年西方人，我惊讶又尴尬的说，“不好意思，我听错了，我以为你们是中国人呢！”中年男子忙把一个少年领出来，解释说他前妻是台湾人，他儿子刚才在用中文跟他妈妈Skype。
 
@@ -83,7 +83,7 @@ tags:
 
 ## 一起开始的旅程
 
-[<img class="alignnone  wp-image-7311" alt="IMGP2732" src="http://hicape.com/wp-content/uploads/2013/08/IMGP2732.jpg" width="2573" height="1709" />][1]
+[<img class="alignnone  wp-image-7311" alt="IMGP2732" src="https://www.capechina.org/wp-content/uploads/2013/08/IMGP2732.jpg" width="2573" height="1709" />][1]
 
 清早起来，我们一起去集市上买了各种鸡蛋、胡萝卜、洋葱、起司、馕、酸奶和各种香料之后，就向着首都比什凯克出发了。
 
@@ -305,4 +305,4 @@ tags:
 
 远方的泊露和松雁，你们在哪儿，你们还好吗？
 
- [1]: http://hicape.com/wp-content/uploads/2013/08/IMGP2732.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/08/IMGP2732.jpg

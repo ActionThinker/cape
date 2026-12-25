@@ -30,7 +30,7 @@ tags:
   <strong>Wajapi: 亚马逊丛林里的另一个宇宙</strong>
 </h4>
 
-[<img class="alignnone size-full wp-image-4069" title="11" src="http://www.capechina.org/wp-content/uploads/2012/09/11.jpg" alt="" width="567" height="378" srcset="http://hicape.com/wp-content/uploads/2012/09/11.jpg 567w, http://hicape.com/wp-content/uploads/2012/09/11-300x200.jpg 300w" sizes="(max-width: 567px) 100vw, 567px" />][1]
+[<img class="alignnone size-full wp-image-4069" title="11" src="http://www.capechina.org/wp-content/uploads/2012/09/11.jpg" alt="" width="567" height="378" srcset="https://www.capechina.org/wp-content/uploads/2012/09/11.jpg 567w, https://www.capechina.org/wp-content/uploads/2012/09/11-300x200.jpg 300w" sizes="(max-width: 567px) 100vw, 567px" />][1]
 
 在巴西北部亚马逊地区阿马帕州的西边边境丛林深处，坐落着巴西最著名的土著人部落之一Wajapi人的栖息地，他们以不分男女都只穿着植物染的红色兜裆布而容易辨认。1928年，来自葡萄牙的殖民者第一次敲开了他们的丛林大门，从那开始，部落便小心翼翼地与外界交流，既寻求更好的生活，也努力地保存着自己的传统。然而，在“进步”面前的坚守，总是那么地不易。
 

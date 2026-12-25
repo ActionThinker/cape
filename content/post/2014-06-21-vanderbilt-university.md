@@ -27,7 +27,7 @@ tags:
   <strong style="font-size: 13px;">文/</strong><strong style="font-size: 13px;">杨曼</strong>
 </p>
 
-[<img class="alignnone  wp-image-9272" src="http://hicape.com/wp-content/uploads/2014/06/daxue.jpg" alt="daxue" width="677" height="448" srcset="http://hicape.com/wp-content/uploads/2014/06/daxue.jpg 901w, http://hicape.com/wp-content/uploads/2014/06/daxue-300x198.jpg 300w, http://hicape.com/wp-content/uploads/2014/06/daxue-900x594.jpg 900w" sizes="(max-width: 677px) 100vw, 677px" />][1]
+[<img class="alignnone  wp-image-9272" src="https://www.capechina.org/wp-content/uploads/2014/06/daxue.jpg" alt="daxue" width="677" height="448" srcset="https://www.capechina.org/wp-content/uploads/2014/06/daxue.jpg 901w, https://www.capechina.org/wp-content/uploads/2014/06/daxue-300x198.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/06/daxue-900x594.jpg 900w" sizes="(max-width: 677px) 100vw, 677px" />][1]
 
 时值六月，盛夏的气息在几个星期的酝酿之下慢慢变浓。漫步在Vanderbilt安静而又充满活力的校园里，蔓延的碧绿和沁鼻的芬芳荡漾在脑海里久久不能离去。
 
@@ -43,4 +43,4 @@ Vanderbilt的学生通常会亲昵地称呼母校为Vandy。学生是Vanderbilt�
 
 坐在校园中心区域的图书馆的长凳上，看着夏天雨后叶落满地，感受着微风吹过脸庞的丝丝凉意，旁边一位音乐家在忘情波动着琴弦，远处一位老者坐在椅子上看书，眼镜几乎快滑落下来让你忍不住想上去帮他推一把……一切都在无形中向你展示着这所南方古老学校的智慧和气质，而你则会慢慢发现这所大学给你的是一份难得的纯真和优雅的惬意。
 
- [1]: http://hicape.com/wp-content/uploads/2014/06/daxue.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/06/daxue.jpg

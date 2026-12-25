@@ -88,7 +88,7 @@ tags:
   </p>
   
   <p>
-    <a href="http://hicape.com/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg"><img class="alignnone size-full wp-image-6474" alt="F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332" src="http://hicape.com/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg" width="500" height="332" srcset="http://hicape.com/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg 500w, http://hicape.com/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" /></a>
+    <a href="https://www.capechina.org/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg"><img class="alignnone size-full wp-image-6474" alt="F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332" src="https://www.capechina.org/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg" width="500" height="332" srcset="https://www.capechina.org/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg 500w, https://www.capechina.org/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" /></a>
   </p>
   
   <p>

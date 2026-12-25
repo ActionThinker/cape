@@ -43,7 +43,7 @@ tags:
 </p>
 
 <h4 style="text-align: left;" align="center">
-  <a href="http://hicape.com/wp-content/uploads/2013/07/Pao_de_acucar.jpg"><img class="wp-image-7004 alignnone" alt="Pao_de_acucar" src="http://hicape.com/wp-content/uploads/2013/07/Pao_de_acucar.jpg" width="622" height="167" srcset="http://hicape.com/wp-content/uploads/2013/07/Pao_de_acucar.jpg 1200w, http://hicape.com/wp-content/uploads/2013/07/Pao_de_acucar-300x81.jpg 300w, http://hicape.com/wp-content/uploads/2013/07/Pao_de_acucar-1024x276.jpg 1024w" sizes="(max-width: 622px) 100vw, 622px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar.jpg"><img class="wp-image-7004 alignnone" alt="Pao_de_acucar" src="https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar.jpg" width="622" height="167" srcset="https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar.jpg 1200w, https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar-300x81.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar-1024x276.jpg 1024w" sizes="(max-width: 622px) 100vw, 622px" /></a>
 </h4>
 
 <h4 align="center">

@@ -30,7 +30,7 @@ tags:
   文/<a href="http://weibo.com/duoduo4peaceandlove" target="_blank">李佳兴</a>
 </p>
 
- [<img class="alignnone  wp-image-7074" alt="1372235628013_240" src="http://hicape.com/wp-content/uploads/2013/08/1372235628013_240.jpg" width="538" height="335" srcset="http://hicape.com/wp-content/uploads/2013/08/1372235628013_240.jpg 896w, http://hicape.com/wp-content/uploads/2013/08/1372235628013_240-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][1]
+ [<img class="alignnone  wp-image-7074" alt="1372235628013_240" src="https://www.capechina.org/wp-content/uploads/2013/08/1372235628013_240.jpg" width="538" height="335" srcset="https://www.capechina.org/wp-content/uploads/2013/08/1372235628013_240.jpg 896w, https://www.capechina.org/wp-content/uploads/2013/08/1372235628013_240-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][1]
 
 在大学学习期间，曾经遇到过一个非常nice，对我影响非常大的外教，来自美国的老太太Dot。我想我们专业这一届的毕业生都不会忘记她，没错，她不仅仅是我们的英语口语老师，更是我们人生的导师。她鼓励我们去追寻自己的人生，带领我们体验西方的文化，让我们做“open-minded”的人。那时候，从未出过国门的我敢于前往西非加纳做国际义工，也是受了她的鼓励——来自纽约曼哈顿的她曾放弃美国的优渥条件去非洲从事英语教学。
 
@@ -50,4 +50,4 @@ tags:
 
 对了，今晚，我还要给Dot发一封邮件，把今天和孩子们过万圣节的喜悦和她一起分享。
 
- [1]: http://hicape.com/wp-content/uploads/2013/08/1372235628013_240.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/08/1372235628013_240.jpg

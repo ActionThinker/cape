@@ -26,7 +26,7 @@ tags:
   文/黄泓翔
 </p>
 
-[<img class="alignnone size-full wp-image-7863" alt="QQ截图20130616162254-640x290" src="http://hicape.com/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png" width="640" height="290" srcset="http://hicape.com/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png 640w, http://hicape.com/wp-content/uploads/2013/10/QQ截图20130616162254-640x290-300x135.png 300w" sizes="(max-width: 640px) 100vw, 640px" />][1]
+[<img class="alignnone size-full wp-image-7863" alt="QQ截图20130616162254-640x290" src="https://www.capechina.org/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png" width="640" height="290" srcset="https://www.capechina.org/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png 640w, https://www.capechina.org/wp-content/uploads/2013/10/QQ截图20130616162254-640x290-300x135.png 300w" sizes="(max-width: 640px) 100vw, 640px" />][1]
 
 《<a href="http://www.chinagoingout.org/" target="_blank">中南对话</a>》从发起到现在其实才短短数个月，<wbr />但是群组里到今天为止已经聚集了50余个有经历，<wbr />有意思的中国青年。他们或在研究机构，或在NGO，或在企业，<wbr />或在媒体；他们或在世界视野的最高点读书，或在非洲，南美，<wbr />中东的广阔大地上行走。这里大家聚集起来，源于对“中国走出去”<wbr />话题的兴趣和在时代大潮中找到自己价值的渴望。
 
@@ -70,5 +70,5 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png
+ [1]: https://www.capechina.org/wp-content/uploads/2013/10/QQ截图20130616162254-640x290.png
  [2]: mailto:capechina2011@gmail.com

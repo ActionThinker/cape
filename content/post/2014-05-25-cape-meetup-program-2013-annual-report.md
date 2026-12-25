@@ -21,7 +21,7 @@ tags:
 
 ---
 <p style="text-align: left;">
-  <a href="http://hicape.com/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03.png"><img class="alignnone  wp-image-10011" src="http://hicape.com/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png" alt="cape2013年度总结" width="630" height="242" srcset="http://hicape.com/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png 300w, http://hicape.com/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03.png 594w" sizes="(max-width: 630px) 100vw, 630px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03.png"><img class="alignnone  wp-image-10011" src="https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png" alt="cape2013年度总结" width="630" height="242" srcset="https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png 300w, https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03.png 594w" sizes="(max-width: 630px) 100vw, 630px" /></a>
 </p>
 
 <p style="text-align: center;">
@@ -258,7 +258,7 @@ CAPE 专栏作者/意见领域能否通过通过CAPE Meetup广泛传播其实�
 
 **（****1****）活现潮汕：一个话题带来行动创变**
 
-2013年8月，Kayie在潮汕发起“本土文化行动”的CAPE Meetup（活动总结：http://hicape.com/2013/10/chenghai-meetup/），收到了很多本地青年积极的反馈，通过几个月的酝酿，她创建了微信公共账号平台【活现潮汕】线上线下结合的自媒体平台，旨在挖掘潮汕本土文化故事，用新眼光解读潮汕本土文化民俗风情，分享本土文化努力的人物故事，活跃本土青年圈子。通过微信，找到了潮汕本地的团队成员，春节期间，推出了“潮汕地区迎老爷指南”等备受关注的本土文化文章，还举行或推动了多次线下活动。
+2013年8月，Kayie在潮汕发起“本土文化行动”的CAPE Meetup（活动总结：<https://www.capechina.org/2013/10/chenghai-meetup/>），收到了很多本地青年积极的反馈，通过几个月的酝酿，她创建了微信公共账号平台【活现潮汕】线上线下结合的自媒体平台，旨在挖掘潮汕本土文化故事，用新眼光解读潮汕本土文化民俗风情，分享本土文化努力的人物故事，活跃本土青年圈子。通过微信，找到了潮汕本地的团队成员，春节期间，推出了“潮汕地区迎老爷指南”等备受关注的本土文化文章，还举行或推动了多次线下活动。
 
 【活现潮汕】的案例可以总结如下几点经验：
 

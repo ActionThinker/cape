@@ -37,7 +37,7 @@ tags:
 
 #### **【编者按】**
 
-<img class="alignleft" alt="touxiang" src="http://hicape.com/wp-content/uploads/2013/05/touxiang-236x300.png" width="236" height="300" /> 
+<img class="alignleft" alt="touxiang" src="https://www.capechina.org/wp-content/uploads/2013/05/touxiang-236x300.png" width="236" height="300" /> 
 
 第一次见<a href="http://www.qiuyiwu.com/" target="_blank">邱懿武</a>是在浙大的一个咖啡馆里。应邀参加VTalk的分享，他正好也是嘉宾之一，坐在我左边。起初并没有怎么注意他，直到一位听众很激动地说：“因为邱懿武学长今天有分享，所以我一定要来，我必须给他捧场。”我不禁好奇起来，身边的这个高高瘦瘦的大男孩是谁？左看右看，看不出什么特别，除了他手中iPad里的PPT很漂亮，我着实看不出其他有什么“异样”。
 

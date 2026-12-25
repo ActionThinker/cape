@@ -44,7 +44,7 @@ tags:
 
 接下来是一个很特殊的合唱团上台唱歌，小马哥跟我们一起坐在场下听。这个合唱团的小朋友都是患了一些病导致一定程度的身体障碍。混身长满了肿瘤、面部骨头增生、全身肌肉萎缩……这些病我只在电视上听说过，没想到在圣诞节前夕，他们就这样站在我面前，站在一场算得上政治活动的舞台上表演，我隐隐约约觉得不对劲，有点心酸和无奈。
 
-<img class="alignnone  wp-image-2306" title="配图" src="http://www.capechina.org/wp-content/uploads/2011/12/配图.jpg" alt="" width="720" height="540" srcset="http://hicape.com/wp-content/uploads/2011/12/配图.jpg 800w, http://hicape.com/wp-content/uploads/2011/12/配图-300x225.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" /> 
+<img class="alignnone  wp-image-2306" title="配图" src="http://www.capechina.org/wp-content/uploads/2011/12/配图.jpg" alt="" width="720" height="540" srcset="https://www.capechina.org/wp-content/uploads/2011/12/配图.jpg 800w, https://www.capechina.org/wp-content/uploads/2011/12/配图-300x225.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" /> 
 
 演唱之前，小朋友们被要求一一介绍自己，包括说出自己患的是什么病。其中有一个小女孩，她连自己病症的全称都说不出来，看起来很紧张，眼巴巴地看着她的老师，然后老师告诉我们，她的病跟盆骨有关，导致不能正常走路。我有注意这时候的马总统，他很专注地在看歌词，因为一会儿他会被邀上去跟小朋友们一起合唱，很明显他没有充分准备，此时刚拿到歌词就在预习中。
 
@@ -76,7 +76,7 @@ tags:
 
 回想整个活动，除了看见小马哥的激动，我更多的感受是负面的。我不愿意去想，马总统认识这群小孩子吗？真的关心过他们吗？毕竟，他那么忙，毕竟，他虽然给他们戴上平安符，除此之外他可能没正眼看过他们。我知道，这不是政治的逻辑。所以，我只是微微感到心疼，所以，我只是希望有一天，能有一群真正的听众来听他们的天籁之音。
 
-[<img class="wp-image-2307 alignnone" title="DSCN4912" src="http://www.capechina.org/wp-content/uploads/2011/12/DSCN4912-1024x768.jpg" alt="" width="738" height="553" srcset="http://hicape.com/wp-content/uploads/2011/12/DSCN4912-1024x768.jpg 1024w, http://hicape.com/wp-content/uploads/2011/12/DSCN4912-300x225.jpg 300w" sizes="(max-width: 738px) 100vw, 738px" />][2]
+[<img class="wp-image-2307 alignnone" title="DSCN4912" src="http://www.capechina.org/wp-content/uploads/2011/12/DSCN4912-1024x768.jpg" alt="" width="738" height="553" srcset="https://www.capechina.org/wp-content/uploads/2011/12/DSCN4912-1024x768.jpg 1024w, https://www.capechina.org/wp-content/uploads/2011/12/DSCN4912-300x225.jpg 300w" sizes="(max-width: 738px) 100vw, 738px" />][2]
 
 全世界圣诞快乐！！
 

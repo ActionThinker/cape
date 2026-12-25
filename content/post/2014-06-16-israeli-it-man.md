@@ -23,7 +23,7 @@ tags:
   - 创业公司
 
 ---
-[<img class="alignnone size-full wp-image-9248" src="http://hicape.com/wp-content/uploads/2014/06/the-israeli-entrepreneur.png" alt="the-israeli-entrepreneur" width="616" height="480" srcset="http://hicape.com/wp-content/uploads/2014/06/the-israeli-entrepreneur.png 616w, http://hicape.com/wp-content/uploads/2014/06/the-israeli-entrepreneur-300x233.png 300w" sizes="(max-width: 616px) 100vw, 616px" />][1]
+[<img class="alignnone size-full wp-image-9248" src="https://www.capechina.org/wp-content/uploads/2014/06/the-israeli-entrepreneur.png" alt="the-israeli-entrepreneur" width="616" height="480" srcset="https://www.capechina.org/wp-content/uploads/2014/06/the-israeli-entrepreneur.png 616w, https://www.capechina.org/wp-content/uploads/2014/06/the-israeli-entrepreneur-300x233.png 300w" sizes="(max-width: 616px) 100vw, 616px" />][1]
 
 <p style="text-align: center;">
   文/习婉钰Betty
@@ -89,4 +89,4 @@ S虽不能代表以色列，但却能够折射出一点，那就是以色列这�
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/06/the-israeli-entrepreneur.png
+ [1]: https://www.capechina.org/wp-content/uploads/2014/06/the-israeli-entrepreneur.png

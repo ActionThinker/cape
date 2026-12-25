@@ -48,5 +48,5 @@ By Rebecca Chen
 
  [1]: http://www.capechina.org/wp-content/uploads/2011/09/12.jpg
  [2]: http://weibo.com/rebeccawanyi
- [3]: hicape.com/2011/08/rebecca-india/
+ [3]: https://www.capechina.org/2011/08/rebecca-india/
  [4]: http://feed.feedsky.com/capechina

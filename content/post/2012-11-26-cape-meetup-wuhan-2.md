@@ -25,7 +25,7 @@ tags:
   文/简丹
 </p>
 
-<img class=" wp-image-4701 alignnone" title="CAPE Meetup 11.22 武汉 (2)" src="http://www.hicape.com/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2.jpg" alt="" width="576" height="324" srcset="http://hicape.com/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2.jpg 720w, http://hicape.com/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2-300x168.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" /> 
+<img class=" wp-image-4701 alignnone" title="CAPE Meetup 11.22 武汉 (2)" src="https://www.capechina.org/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2.jpg" alt="" width="576" height="324" srcset="https://www.capechina.org/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2.jpg 720w, https://www.capechina.org/wp-content/uploads/2012/11/CAPE-Meetup-11.22-武汉-2-300x168.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" /> 
 
 似乎每次Meetup来到武汉都会下雨，而这次11月22号的<wbr>聚会有恰逢感恩节，所以意义略显特殊。<wbr>很感谢每一次冒雨来参加分享的朋友们。</wbr></wbr>
 

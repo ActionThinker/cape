@@ -33,7 +33,7 @@ tags:
   </p>
   
   <p style="color: #3e3e3e;">
-    <img class="alignnone  wp-image-9257" src="http://hicape.com/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191.jpg" alt="original_3cx0_6a850000027d1191" width="723" height="481" srcset="http://hicape.com/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191.jpg 1024w, http://hicape.com/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191-300x199.jpg 300w, http://hicape.com/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191-900x598.jpg 900w" sizes="(max-width: 723px) 100vw, 723px" />
+    <img class="alignnone  wp-image-9257" src="https://www.capechina.org/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191.jpg" alt="original_3cx0_6a850000027d1191" width="723" height="481" srcset="https://www.capechina.org/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191.jpg 1024w, https://www.capechina.org/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191-300x199.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/06/original_3cx0_6a850000027d1191-900x598.jpg 900w" sizes="(max-width: 723px) 100vw, 723px" />
   </p>
   
   <p style="color: #3e3e3e;">

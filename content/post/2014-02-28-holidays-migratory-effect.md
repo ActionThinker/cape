@@ -23,7 +23,7 @@ tags:
   - 返乡青年
 
 ---
-[<img class="size-full wp-image-8439 aligncenter" alt="图片6" src="http://hicape.com/wp-content/uploads/2014/02/图片6.jpg" width="500" height="333" srcset="http://hicape.com/wp-content/uploads/2014/02/图片6.jpg 500w, http://hicape.com/wp-content/uploads/2014/02/图片6-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
+[<img class="size-full wp-image-8439 aligncenter" alt="图片6" src="https://www.capechina.org/wp-content/uploads/2014/02/图片6.jpg" width="500" height="333" srcset="https://www.capechina.org/wp-content/uploads/2014/02/图片6.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/02/图片6-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
 
 <p align="center">
   文／许倬尔（《吵chaos》大学生杂志主编）
@@ -41,15 +41,15 @@ tags:
 
 而这个寒假，我们团队成员里的潮汕孩子也开启了我们自己返乡道路的第一站：汕头。
 
-[<img class="size-full wp-image-8441 aligncenter" alt="图片1" src="http://hicape.com/wp-content/uploads/2014/02/图片1.jpg" width="500" height="500" srcset="http://hicape.com/wp-content/uploads/2014/02/图片1.jpg 500w, http://hicape.com/wp-content/uploads/2014/02/图片1-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2014/02/图片1-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2014/02/图片1-50x50.jpg 50w, http://hicape.com/wp-content/uploads/2014/02/图片1-125x125.jpg 125w" sizes="(max-width: 500px) 100vw, 500px" />][2]
+[<img class="size-full wp-image-8441 aligncenter" alt="图片1" src="https://www.capechina.org/wp-content/uploads/2014/02/图片1.jpg" width="500" height="500" srcset="https://www.capechina.org/wp-content/uploads/2014/02/图片1.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/02/图片1-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2014/02/图片1-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/02/图片1-50x50.jpg 50w, https://www.capechina.org/wp-content/uploads/2014/02/图片1-125x125.jpg 125w" sizes="(max-width: 500px) 100vw, 500px" />][2]
 
 这是一个揉杂着多种形式的系列活动。第一场是TED形式的大学生分享会，你会看到六个完全不同领域不同生活方式的有趣青年分享他们的故事，他们会告诉你们故乡带给他们了什么，而他们在外面接触的视野和新鲜事物又有什么可以分享给自己的家乡，别忘了他们还有一个共同的身份：在读大学生。
 
-[<img class="size-full wp-image-8443 aligncenter" alt="图片3" src="http://hicape.com/wp-content/uploads/2014/02/图片3.jpg" width="500" height="375" srcset="http://hicape.com/wp-content/uploads/2014/02/图片3.jpg 500w, http://hicape.com/wp-content/uploads/2014/02/图片3-300x225.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][3]
+[<img class="size-full wp-image-8443 aligncenter" alt="图片3" src="https://www.capechina.org/wp-content/uploads/2014/02/图片3.jpg" width="500" height="375" srcset="https://www.capechina.org/wp-content/uploads/2014/02/图片3.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/02/图片3-300x225.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][3]
 
 第二场是一场live，私人而自由，这是我们与一群有趣而特别的大学生合作的一场音乐聚会。高中毅然休学去北京经历迷笛音乐学校的洗礼，现在就读于墨尔本皇家音乐学院的苏泽尘和他的朋友们这一次把他们的独立音乐厂牌Apollo Tea的大篷车开到了潮汕大地。
 
-[<img class="size-full wp-image-8444 aligncenter" alt="图片2" src="http://hicape.com/wp-content/uploads/2014/02/图片2.jpg" width="500" height="333" srcset="http://hicape.com/wp-content/uploads/2014/02/图片2.jpg 500w, http://hicape.com/wp-content/uploads/2014/02/图片2-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][4]
+[<img class="size-full wp-image-8444 aligncenter" alt="图片2" src="https://www.capechina.org/wp-content/uploads/2014/02/图片2.jpg" width="500" height="333" srcset="https://www.capechina.org/wp-content/uploads/2014/02/图片2.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/02/图片2-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][4]
 
 第三场是一个创业沙龙。创业这个基因流淌在世世代代潮汕人的血液里，在这里我们已经不需要一一列举那些响亮的潮商名字。这次创业沙龙我们邀请的有互联网创业者，实体店运营者，更有将实体产品与互联网产品结合捆绑的创新实践者。除了常规的嘉宾分享外，我们开设了一个小时的时间给参与者，每个人有五到十分钟的时间阐述自己的一个创业项目，可以是已经做出一些成绩的，也可以仅仅是停留在想法层面的。希望经过这个下午，一些创业萌芽可以真正茁壮成长，延续潮汕大地的创业传统。
 
@@ -59,7 +59,7 @@ tags:
 
 在过年回家的时候，多背一公斤视野，多背一公斤精神力量，在家乡撒上一把文化的种子。过一个春天，再过一个秋天，也许真的有改变，只要你不愿旁观。
 
- [1]: http://hicape.com/wp-content/uploads/2014/02/图片6.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/02/图片1.jpg
- [3]: http://hicape.com/wp-content/uploads/2014/02/图片3.jpg
- [4]: http://hicape.com/wp-content/uploads/2014/02/图片2.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/02/图片6.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/02/图片1.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2014/02/图片3.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2014/02/图片2.jpg

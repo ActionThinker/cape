@@ -108,7 +108,7 @@ tags:
 > </p>
 
 <p style="color: #000000;">
-  <a href="http://hicape.com/wp-content/uploads/2014/06/xinjiapo.png"><img class="alignnone  wp-image-9296" src="http://hicape.com/wp-content/uploads/2014/06/xinjiapo.png" alt="xinjiapo" width="548" height="362" srcset="http://hicape.com/wp-content/uploads/2014/06/xinjiapo.png 907w, http://hicape.com/wp-content/uploads/2014/06/xinjiapo-300x198.png 300w, http://hicape.com/wp-content/uploads/2014/06/xinjiapo-900x594.png 900w" sizes="(max-width: 548px) 100vw, 548px" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo.png"><img class="alignnone  wp-image-9296" src="https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo.png" alt="xinjiapo" width="548" height="362" srcset="https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo.png 907w, https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo-300x198.png 300w, https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo-900x594.png 900w" sizes="(max-width: 548px) 100vw, 548px" /></a>
 </p>
 
 <p style="color: #000000;">

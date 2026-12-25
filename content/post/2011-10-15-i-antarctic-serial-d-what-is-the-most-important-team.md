@@ -137,7 +137,7 @@ tags:
                                             </p>
                                             
                                             <p align="left">
-                                               <a href="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg"><img class="alignleft size-full wp-image-1973" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg" alt="" width="690" height="515" srcset="http://hicape.com/wp-content/uploads/2011/10/123.jpg 690w, http://hicape.com/wp-content/uploads/2011/10/123-300x223.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a>
+                                               <a href="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg"><img class="alignleft size-full wp-image-1973" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg" alt="" width="690" height="515" srcset="https://www.capechina.org/wp-content/uploads/2011/10/123.jpg 690w, https://www.capechina.org/wp-content/uploads/2011/10/123-300x223.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a>
                                             </p>
                                             
                                             <p align="left">
@@ -161,7 +161,7 @@ tags:
                                                                             </p>
                                                                             
                                                                             <p align="left">
-                                                                               <a href="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg"><img class="alignnone size-full wp-image-1974" title="2" src="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg" alt="" width="690" height="460" srcset="http://hicape.com/wp-content/uploads/2011/10/25.jpg 690w, http://hicape.com/wp-content/uploads/2011/10/25-300x200.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a>
+                                                                               <a href="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg"><img class="alignnone size-full wp-image-1974" title="2" src="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg" alt="" width="690" height="460" srcset="https://www.capechina.org/wp-content/uploads/2011/10/25.jpg 690w, https://www.capechina.org/wp-content/uploads/2011/10/25-300x200.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a>
                                                                             </p>
                                                                             
                                                                             <p align="left">
@@ -169,7 +169,7 @@ tags:
                                                                             </p>
                                                                             
                                                                             <p align="left">
-                                                                              <a href="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg"><img class="alignnone size-full wp-image-1975" title="3" src="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg" alt="" width="690" height="460" srcset="http://hicape.com/wp-content/uploads/2011/10/3.jpg 690w, http://hicape.com/wp-content/uploads/2011/10/3-300x200.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a><br /> 登顶后的风景，是慰劳辛勤和汗水的最高赏赐。没有团队帮助我走过难行小径，我便不会到达这里。从高处看下乌苏怀亚的风光，将永远刻在脑海中。
+                                                                              <a href="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg"><img class="alignnone size-full wp-image-1975" title="3" src="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg" alt="" width="690" height="460" srcset="https://www.capechina.org/wp-content/uploads/2011/10/3.jpg 690w, https://www.capechina.org/wp-content/uploads/2011/10/3-300x200.jpg 300w" sizes="(max-width: 690px) 100vw, 690px" /></a><br /> 登顶后的风景，是慰劳辛勤和汗水的最高赏赐。没有团队帮助我走过难行小径，我便不会到达这里。从高处看下乌苏怀亚的风光，将永远刻在脑海中。
                                                                             </p>
                                                                             
                                                                             <p>

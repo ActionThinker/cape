@@ -74,7 +74,7 @@ tags:
   </p>
   
   <p>
-    <a href="http://hicape.com/wp-content/uploads/2013/10/QQ20131014-1.png"><img class="alignnone size-full wp-image-7765" alt="QQ20131014-1" src="http://hicape.com/wp-content/uploads/2013/10/QQ20131014-1.png" width="602" height="447" srcset="http://hicape.com/wp-content/uploads/2013/10/QQ20131014-1.png 602w, http://hicape.com/wp-content/uploads/2013/10/QQ20131014-1-300x222.png 300w" sizes="(max-width: 602px) 100vw, 602px" /></a>
+    <a href="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131014-1.png"><img class="alignnone size-full wp-image-7765" alt="QQ20131014-1" src="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131014-1.png" width="602" height="447" srcset="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131014-1.png 602w, https://www.capechina.org/wp-content/uploads/2013/10/QQ20131014-1-300x222.png 300w" sizes="(max-width: 602px) 100vw, 602px" /></a>
   </p>
   
   <p>

@@ -21,7 +21,7 @@ tags:
   - 中国走出去
 
 ---
-[<img class="alignnone  wp-image-8622" alt="zouchuqu" src="http://hicape.com/wp-content/uploads/2014/03/zouchuqu.jpg" width="690" height="364" srcset="http://hicape.com/wp-content/uploads/2014/03/zouchuqu.jpg 1150w, http://hicape.com/wp-content/uploads/2014/03/zouchuqu-300x158.jpg 300w, http://hicape.com/wp-content/uploads/2014/03/zouchuqu-1024x539.jpg 1024w" sizes="(max-width: 690px) 100vw, 690px" />][1]
+[<img class="alignnone  wp-image-8622" alt="zouchuqu" src="https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu.jpg" width="690" height="364" srcset="https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu.jpg 1150w, https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu-300x158.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu-1024x539.jpg 1024w" sizes="(max-width: 690px) 100vw, 690px" />][1]
 
 <p dir="ltr">
   “引进来”、“走出去”这样的词汇， 对于出生、成长于改革开放大潮的我们来说，并不陌生。中国不断融入全球的浪潮，在世界舞台扮演越来越重要的角色，与外部世界开始了更多的资本、资源的互通和人才、思想的交流。
@@ -117,4 +117,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/03/zouchuqu.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu.jpg

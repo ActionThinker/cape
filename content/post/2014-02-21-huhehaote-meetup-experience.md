@@ -94,4 +94,4 @@ Tips：
 
 &nbsp;
 
-注：此文为CAPE Meetup「外面的世界和更多的路-我们能为内蒙古做些什么」主题活动小结，活动召集帖<a href="http://hicape.com/ai1ec_event/capemeetup-hhht/?instance_id=" target="_blank">点击此处</a>阅读。
+注：此文为CAPE Meetup「外面的世界和更多的路-我们能为内蒙古做些什么」主题活动小结，活动召集帖<a href="https://www.capechina.org/ai1ec_event/capemeetup-hhht/?instance_id=" target="_blank">点击此处</a>阅读。

@@ -321,7 +321,7 @@ tags:
 
 #### **关于CAPE Talk**
 
-<a href="http:// hicape.com/cape-talk/" target="_blank">CAPE Talk</a>是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+<a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
 &nbsp;
 

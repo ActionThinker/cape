@@ -401,7 +401,7 @@ tags:
   </p>
   
   <p>
-    这部分内容是我去香港途中见到@Carrie_茄而 ，她给我做的介绍和分享内容，大家详细参考@Carrie_茄而 的文章：“梦想分享-写给关爱中国和香港小孩未来的人”<a href="http://www.hicape.com/2013/02/dfc-2013/">http://www.hicape.com/2013/02/dfc-2013/</a>
+    这部分内容是我去香港途中见到@Carrie_茄而 ，她给我做的介绍和分享内容，大家详细参考@Carrie_茄而 的文章：“梦想分享-写给关爱中国和香港小孩未来的人”<a href="https://www.capechina.org/2013/02/dfc-2013/">https://www.capechina.org/2013/02/dfc-2013/</a>
   </p>
   
   <p>

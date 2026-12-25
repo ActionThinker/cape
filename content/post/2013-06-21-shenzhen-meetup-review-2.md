@@ -80,7 +80,7 @@ tags:
 
 &nbsp;
 
-CAPE<span style="font-family: 宋体;">（</span><span style="font-family: Calibri;">http://hicape.com</span><span style="font-family: 宋体;">）：CAPE是一个全球青年实践网络。CAPE关注积极青年的社会实践与行动，号召全球青年参与海外学习体验分享;汇聚一群有想法、有行动力、志同道合的新青年；通过CAPE Talk项目，采访并传播Changemaker的故事；支持青年发起线下聚会协作打破青年单打独斗的行动，共同推动本地化青年社区的发展，让每个青年都相信：我可以，一起行动创造未来。其中</span><span style="font-family: Calibri;">CAPE</span><span style="font-family: 宋体;">社区的线上</span><span style="font-family: Calibri;">Google Group</span><span style="font-family: 宋体;">，汇集各领域行动青年和专业人士，任何社区成员均可在线上发起讨论话题，与社区所有成员交流，产生更多想法与行动召集。</span>
+CAPE<span style="font-family: 宋体;">（</span><span style="font-family: Calibri;">https://www.capechina.org</span><span style="font-family: 宋体;">）：CAPE是一个全球青年实践网络。CAPE关注积极青年的社会实践与行动，号召全球青年参与海外学习体验分享;汇聚一群有想法、有行动力、志同道合的新青年；通过CAPE Talk项目，采访并传播Changemaker的故事；支持青年发起线下聚会协作打破青年单打独斗的行动，共同推动本地化青年社区的发展，让每个青年都相信：我可以，一起行动创造未来。其中</span><span style="font-family: Calibri;">CAPE</span><span style="font-family: 宋体;">社区的线上</span><span style="font-family: Calibri;">Google Group</span><span style="font-family: 宋体;">，汇集各领域行动青年和专业人士，任何社区成员均可在线上发起讨论话题，与社区所有成员交流，产生更多想法与行动召集。</span>
 
 &nbsp;
 
@@ -184,7 +184,7 @@ CAPE<span style="font-family: 宋体;">（</span><span style="font-family: Calib
 &nbsp;
 
 大多数参与者表示来参加<span style="font-family: Calibri;">Meetup</span><span style="font-family: 宋体;">就是为了结识一群志同道合的人，每月一次的打鸡血和正能量聚会。很开心</span><span style="font-family: Calibri;">CAPE</span><span style="font-family: 宋体;">能给大家带来这样的正面作用，也期望大家在</span><span style="font-family: Calibri;">Meetup</span><span style="font-family: 宋体;">结束之后能够将这份正能量延续下去，并感染到更多的人！</span>  
-[<img class="alignnone  wp-image-6680" alt="图片10" src="http://hicape.com/wp-content/uploads/2013/06/图片10.jpg" width="548" height="380" srcset="http://hicape.com/wp-content/uploads/2013/06/图片10.jpg 1185w, http://hicape.com/wp-content/uploads/2013/06/图片10-300x208.jpg 300w, http://hicape.com/wp-content/uploads/2013/06/图片10-1024x710.jpg 1024w" sizes="(max-width: 548px) 100vw, 548px" />][10]  
+[<img class="alignnone  wp-image-6680" alt="图片10" src="https://www.capechina.org/wp-content/uploads/2013/06/图片10.jpg" width="548" height="380" srcset="https://www.capechina.org/wp-content/uploads/2013/06/图片10.jpg 1185w, https://www.capechina.org/wp-content/uploads/2013/06/图片10-300x208.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/06/图片10-1024x710.jpg 1024w" sizes="(max-width: 548px) 100vw, 548px" />][10]  
 期待深圳的<span style="font-family: Calibri;">co-working space</span><span style="font-family: 宋体;">早日建成，期待下次的</span><span style="font-family: Calibri;">Meetup</span><span style="font-family: 宋体;">更加精彩！</span>
 
 &nbsp;
@@ -204,4 +204,4 @@ CAPE<span style="font-family: 宋体;">（</span><span style="font-family: Calib
  [7]: http://pic.yupoo.com/chenluaihr_v/CX7oBGFQ/medium.jpg
  [8]: http://pic.yupoo.com/chenluaihr_v/CX7oBNav/medium.jpg
  [9]: http://pic.yupoo.com/chenluaihr_v/CX7oJCuF/medium.jpg
- [10]: http://hicape.com/wp-content/uploads/2013/06/图片10.jpg
+ [10]: https://www.capechina.org/wp-content/uploads/2013/06/图片10.jpg

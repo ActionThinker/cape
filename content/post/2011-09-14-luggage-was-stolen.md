@@ -49,4 +49,4 @@ By Rebecca Chen
  [2]: http://www.capechina.org/2011/09/luggage-was-stolen/ ‎
  [3]: http://weibo.com/rebeccawanyi
  [4]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
- [5]: ../2011/09/rural-paradise/ hicape.com/2011/08/rebecca-india/
+ [5]: ../2011/09/rural-paradise/ https://www.capechina.org/2011/08/rebecca-india/

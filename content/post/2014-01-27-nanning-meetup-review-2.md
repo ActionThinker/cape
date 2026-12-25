@@ -366,7 +366,7 @@ TL与我们以往所接触到的学校教育完全不同，传统的教育更注
 
 我（[@芸之君][15]）虽然参与了活动的发起并负责整体的VI设计，却因当日有事无法到现场。在后期做资料整理时，浏览大家精心制作的PPT，仿佛也能闻到“美式”知识聚餐的美味香气。分享是一个双向学习的过程，相信到场的每一位分享者都获得了独特而又宝贵的经验和知识。而不同领域的相互交流，可以带来完全不一样的视野和思想的碰撞。期待这次活动能引发更多的思想风暴，活跃新思维；志气相投的小伙伴们能碰撞出更多的火花：D
 
- [1]: http://hicape.com/ai1ec_event/nanning-1/?instance_id=146
+ [1]: https://www.capechina.org/ai1ec_event/nanning-1/?instance_id=146
  [2]: http://weibo.com/1758475701/AsUwieF5i
  [3]: http://weibo.com/summercapad
  [4]: http://weibo.com/yuyukafuka

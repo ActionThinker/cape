@@ -26,7 +26,7 @@ tags:
   文/吴小凡
 </h4>
 
-[<img class="aligncenter size-medium wp-image-9170" src="http://hicape.com/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-300x200.jpg" alt="565010_10201422009168771_409058641_n" width="300" height="200" srcset="http://hicape.com/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-900x600.jpg 900w, http://hicape.com/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n.jpg 960w" sizes="(max-width: 300px) 100vw, 300px" />][1]
+[<img class="aligncenter size-medium wp-image-9170" src="https://www.capechina.org/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-300x200.jpg" alt="565010_10201422009168771_409058641_n" width="300" height="200" srcset="https://www.capechina.org/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n-900x600.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n.jpg 960w" sizes="(max-width: 300px) 100vw, 300px" />][1]
 
 <p style="text-align: left;">
   有一次，一个印度人问我，你觉得印度最好的东西是什么，我没去过泰姬陵，也没去过四色城，我所看到的印度只有充满恶臭味的加尔各答。我思考了一下，我说我觉得在印度最美好的是仁爱之家的修女们，她们对我来说就像天使一样。
@@ -80,4 +80,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/06/565010_10201422009168771_409058641_n.jpg

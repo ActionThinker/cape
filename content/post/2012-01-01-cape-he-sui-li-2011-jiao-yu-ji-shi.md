@@ -21,7 +21,7 @@ tags:
   - 2011教育纪事
 
 ---
-[<img class="size-full wp-image-2314 alignnone" title="主题图片" src="http://www.capechina.org/wp-content/uploads/2012/01/主题图片.jpg" alt="" width="642" height="290" srcset="http://hicape.com/wp-content/uploads/2012/01/主题图片.jpg 642w, http://hicape.com/wp-content/uploads/2012/01/主题图片-300x135.jpg 300w, http://hicape.com/wp-content/uploads/2012/01/主题图片-640x290.jpg 640w" sizes="(max-width: 642px) 100vw, 642px" />][1]
+[<img class="size-full wp-image-2314 alignnone" title="主题图片" src="http://www.capechina.org/wp-content/uploads/2012/01/主题图片.jpg" alt="" width="642" height="290" srcset="https://www.capechina.org/wp-content/uploads/2012/01/主题图片.jpg 642w, https://www.capechina.org/wp-content/uploads/2012/01/主题图片-300x135.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/01/主题图片-640x290.jpg 640w" sizes="(max-width: 642px) 100vw, 642px" />][1]
 
 &nbsp;
 

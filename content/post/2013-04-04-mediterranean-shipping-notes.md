@@ -22,7 +22,7 @@ tags:
   <span style="font-size: 13px; line-height: 19px;">文/卓扬  </span>
 </p>
 
- <img class="alignnone  wp-image-5490" style="font-size: 13px; line-height: 19px;" alt="_MG_9516" src="http://www.hicape.com/wp-content/uploads/2013/04/MG_9516.jpg" width="540" height="360" srcset="http://hicape.com/wp-content/uploads/2013/04/MG_9516.jpg 900w, http://hicape.com/wp-content/uploads/2013/04/MG_9516-300x200.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />
+ <img class="alignnone  wp-image-5490" style="font-size: 13px; line-height: 19px;" alt="_MG_9516" src="https://www.capechina.org/wp-content/uploads/2013/04/MG_9516.jpg" width="540" height="360" srcset="https://www.capechina.org/wp-content/uploads/2013/04/MG_9516.jpg 900w, https://www.capechina.org/wp-content/uploads/2013/04/MG_9516-300x200.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />
 
 我从没想过物理环境的改变能够作用如此巨大。下船之后，我能感到那个颠簸航行在地中海上的自己每一分每一秒都在流失，身不由己地重新落进所谓“日常生活”的角色之中。
 

@@ -29,7 +29,7 @@ tags:
   <span style="color: #000000;">文|吴孟霖</span><br /> <span style="color: #000000;"> 编辑|全量</span>
 </p>
 
-[<img class="alignnone size-full wp-image-9880" src="http://hicape.com/wp-content/uploads/2014/11/20141031144554_5463.jpg" alt="20141031144554_5463" width="960" height="540" srcset="http://hicape.com/wp-content/uploads/2014/11/20141031144554_5463.jpg 960w, http://hicape.com/wp-content/uploads/2014/11/20141031144554_5463-300x168.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/20141031144554_5463-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][1]
+[<img class="alignnone size-full wp-image-9880" src="https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg" alt="20141031144554_5463" width="960" height="540" srcset="https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg 960w, https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463-300x168.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][1]
 
 Steve Jobs曾经说过一句话：「If you do something and it turns out pretty good, then you should go do something else wonderful, not dwell on it for too long. Just figure out what&#8217;s next!」
 
@@ -43,7 +43,7 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 而Google却给人焕然一新的感觉，处处可见的Android装饰，彩色脚踏车还有公司内别的沙滩排球场，让员工可以在开放多元的环境下工作。户外还有很多咖啡厅座椅，如果想要好好享受下午茶时光，走出办公室大门就是一个很棒的选择。
 
-[<img class="alignnone size-full wp-image-9869" src="http://hicape.com/wp-content/uploads/2014/11/20141031142006_1644.jpg" alt="20141031142006_1644" width="960" height="540" srcset="http://hicape.com/wp-content/uploads/2014/11/20141031142006_1644.jpg 960w, http://hicape.com/wp-content/uploads/2014/11/20141031142006_1644-300x168.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/20141031142006_1644-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][2]
+[<img class="alignnone size-full wp-image-9869" src="https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg" alt="20141031142006_1644" width="960" height="540" srcset="https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg 960w, https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644-300x168.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][2]
 
 我和几位美国工程师朋友见面，聊聊硅谷经验，普遍认为在美国的学习，让他们蜕变了不少，不仅是专业知识，还有更多对自己的肯定。尤其当老板在进公司数月后，直接交代一件重要人物，如此信任，会让人感到既兴奋又害怕，但在硅谷文化内，却是一件很普通的事。
 
@@ -55,7 +55,7 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 举例来说，在台湾假设A部门提出一个新的应用，B部门同仁并不一定会直接将看到的疑问和建议通知A部门，一来领域不相干，二来怕万一问错问题贻笑对方大牙。但在硅谷不一样，任何部门都有义务思考其他部门的产品，并且欢迎任何建议和问题，即使相当愚蠢，收到问题的人也必须思考，为何别人会这样问。
 
-[<img class="alignnone wp-image-9870" src="http://hicape.com/wp-content/uploads/2014/11/20141031141931_1788-168x300.jpg" alt="20141031141931_1788" width="250" height="444" srcset="http://hicape.com/wp-content/uploads/2014/11/20141031141931_1788-576x1024.jpg 576w, http://hicape.com/wp-content/uploads/2014/11/20141031141931_1788-900x1600.jpg 900w" sizes="(max-width: 250px) 100vw, 250px" />][3]
+[<img class="alignnone wp-image-9870" src="https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788-168x300.jpg" alt="20141031141931_1788" width="250" height="444" srcset="https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788-576x1024.jpg 576w, https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788-900x1600.jpg 900w" sizes="(max-width: 250px) 100vw, 250px" />][3]
 
 这个文化的差异，除了东西方本质不同外，还有一个原因是效率。有经验的工作者都知道，如果太常被小事打断，有可能降低自身工作效率，而一个工程师，在每天处理忙不完程式开发的同时，还要兼顾[客服]，岂不是一个头两个大，影响自己的进度。因此，亚洲公司在追赶科技领先者的同时，可能无法停下脚步思考[如何让产品更加人性化]。
 
@@ -65,13 +65,13 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 你相信现在做的是一件伟大的工作吗？用一点创新、加一些创意，每个人都可能改变世界。
 
-[<img class="alignnone size-full wp-image-9865" src="http://hicape.com/wp-content/uploads/2014/11/20141031143457_3912.jpg" alt="20141031143457_3912" width="960" height="540" srcset="http://hicape.com/wp-content/uploads/2014/11/20141031143457_3912.jpg 960w, http://hicape.com/wp-content/uploads/2014/11/20141031143457_3912-300x168.jpg 300w, http://hicape.com/wp-content/uploads/2014/11/20141031143457_3912-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][4]**作者介绍**
+[<img class="alignnone size-full wp-image-9865" src="https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912.jpg" alt="20141031143457_3912" width="960" height="540" srcset="https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912.jpg 960w, https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912-300x168.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912-900x506.jpg 900w" sizes="(max-width: 960px) 100vw, 960px" />][4]**作者介绍**
 
 吴孟霖，台湾大学电信研究所毕业/新加坡南洋理工大学交换学生，《土耳其进行曲》作者。喜欢旅行，视旅行为生活的一部份，喜欢摄影及写作，希望用亲身经历，让更多人看到生命的故事。近几年来写作重心转往在地故事，2009年前往莞尔小岛──马祖，和在地人互动、纪录，并在2011年出版第二本书《原来，我们都忘了马祖》。他相信，透过分享、反省、思考，能够沉淀心灵，亦能感动人心。他将以台湾年轻人的视角在CAPE为我们分享他的所观所感。
 
 了解更多，可以关注**<https://www.facebook.com/travelrick>**
 
- [1]: http://hicape.com/wp-content/uploads/2014/11/20141031144554_5463.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/11/20141031142006_1644.jpg
- [3]: http://hicape.com/wp-content/uploads/2014/11/20141031141931_1788.jpg
- [4]: http://hicape.com/wp-content/uploads/2014/11/20141031143457_3912.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912.jpg

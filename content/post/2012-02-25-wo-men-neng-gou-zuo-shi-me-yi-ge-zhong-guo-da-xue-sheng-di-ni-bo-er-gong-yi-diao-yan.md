@@ -39,7 +39,7 @@ tags:
 
 &nbsp;
 
-** **<img class=" wp-image-2591 alignnone" title="V" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/V1.jpg" width="641" height="320" srcset="http://hicape.com/wp-content/uploads/2012/02/V1.jpg 641w, http://hicape.com/wp-content/uploads/2012/02/V1-300x149.jpg 300w" sizes="(max-width: 641px) 100vw, 641px" />
+** **<img class=" wp-image-2591 alignnone" title="V" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/V1.jpg" width="641" height="320" srcset="https://www.capechina.org/wp-content/uploads/2012/02/V1.jpg 641w, https://www.capechina.org/wp-content/uploads/2012/02/V1-300x149.jpg 300w" sizes="(max-width: 641px) 100vw, 641px" />
 
 &nbsp;
 
@@ -55,7 +55,7 @@ tags:
 
 <span style="color: #0000ff;">我希望通过1月31日到2月14日共15天的尼泊尔之行，解答这些疑问。</span>
 
-<img class="wp-image-2586 alignnone" title="2" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/25-e1330162638126.jpg" width="280" height="375" /> 
+<img class="wp-image-2586 alignnone" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/25-e1330162638126.jpg" width="280" height="375" /> 
 
 <div>
 </div>
@@ -71,10 +71,10 @@ tags:
 </div>
 
 <div>
-  <a style="font-weight: bold; font-size: small;" href="http://www.hicape.com/2012/02/yi-yuan-qi-wo-wei-shi-me-qu-ni-bo-er/" target="_blank">（一） 缘起——我为什么去尼泊尔？</a>
+  <a style="font-weight: bold; font-size: small;" href="https://www.capechina.org/2012/02/yi-yuan-qi-wo-wei-shi-me-qu-ni-bo-er/" target="_blank">（一） 缘起——我为什么去尼泊尔？</a>
 </div>
 
-## <span style="font-size: small;"><a href="http://www.hicape.com/2012/02/er-diao-yan-jin-xing-shi-ni-bo-er-gu-er-yuan-di-sheng-cun-xian-zhuang/" target="_blank">（二）调研进行时——尼泊尔孤儿院的生存现状</a></span>
+## <span style="font-size: small;"><a href="https://www.capechina.org/2012/02/er-diao-yan-jin-xing-shi-ni-bo-er-gu-er-yuan-di-sheng-cun-xian-zhuang/" target="_blank">（二）调研进行时——尼泊尔孤儿院的生存现状</a></span>
 
 ### 
 

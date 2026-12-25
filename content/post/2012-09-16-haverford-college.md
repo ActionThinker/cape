@@ -29,7 +29,7 @@ tags:
 **校园环境**：郊区
 
 <p align="left">
-  <img class="size-full wp-image-4167 alignnone" style="border-style: initial; border-color: initial;" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/09/13.jpg" width="580" height="435" srcset="http://hicape.com/wp-content/uploads/2012/09/13.jpg 580w, http://hicape.com/wp-content/uploads/2012/09/13-300x225.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />
+  <img class="size-full wp-image-4167 alignnone" style="border-style: initial; border-color: initial;" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/09/13.jpg" width="580" height="435" srcset="https://www.capechina.org/wp-content/uploads/2012/09/13.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/09/13-300x225.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />
 </p>
 
 <p align="left">

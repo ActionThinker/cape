@@ -43,116 +43,116 @@ categories:
 
 第一次到新疆，新疆的瓜果羊肉特色啤酒卡瓦斯也都是这次旅行颇大的收获。很喜欢乌鲁木齐这座城市，吃货一定要去，而且乌市人的生活方式给人特别舒心的感觉，上了高中之后在西安在帝都，很少再见这样广泛的群众集体休闲活动了。这次尝试让人信心倍增，继续坚定了上路的决心。
 
-[<img class="alignnone  wp-image-2815" title="搜狗浏览器截图" src="http://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg" alt="" width="602" height="418" srcset="http://hicape.com/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg 753w, http://hicape.com/wp-content/uploads/2012/03/搜狗浏览器截图-300x207.jpg 300w" sizes="(max-width: 602px) 100vw, 602px" />][1]
+[<img class="alignnone  wp-image-2815" title="搜狗浏览器截图" src="http://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg" alt="" width="602" height="418" srcset="https://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg 753w, https://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图-300x207.jpg 300w" sizes="(max-width: 602px) 100vw, 602px" />][1]
 
 【在甘肃】  
 路边的山由葱郁转向瘠凉
 
-[<img class="alignnone  wp-image-2816" title="DSC_0109" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0109.jpg" alt="" width="544" height="819" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0109.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0109-199x300.jpg 199w" sizes="(max-width: 544px) 100vw, 544px" />][2]
+[<img class="alignnone  wp-image-2816" title="DSC_0109" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0109.jpg" alt="" width="544" height="819" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0109.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0109-199x300.jpg 199w" sizes="(max-width: 544px) 100vw, 544px" />][2]
 
 一路朝西 追赶着夕阳
 
-[<img class="alignnone  wp-image-2817" title="DSC_0175" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0175.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0175.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0175-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][3]
+[<img class="alignnone  wp-image-2817" title="DSC_0175" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0175.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0175.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0175-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][3]
 
 &nbsp;
 
 祁连雪山出现在公路侧方
 
-[<img class="alignnone  wp-image-2818" title="DSC_0213" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0213.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0213.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0213-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][4]
+[<img class="alignnone  wp-image-2818" title="DSC_0213" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0213.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0213.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0213-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][4]
 
 &nbsp;
 
 等不到车，摆拍照张相
 
-[<img class="alignnone  wp-image-2850" title="DSC_0187" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0187.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0187.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0187-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][5]
+[<img class="alignnone  wp-image-2850" title="DSC_0187" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0187.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0187.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0187-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][5]
 
 &nbsp;
 
 在城市路口歇息半晌
 
-[<img class="alignnone  wp-image-2849" title="DSC_0268" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0268.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0268.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0268-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][6]
+[<img class="alignnone  wp-image-2849" title="DSC_0268" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0268.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0268.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0268-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][6]
 
 &nbsp;
 
 路在茫茫戈壁中伸向远方
 
-[<img class="alignnone  wp-image-2848" title="DSC_0471" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0471.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0471.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0471-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][7]
+[<img class="alignnone  wp-image-2848" title="DSC_0471" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0471.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0471.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0471-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][7]
 
 &nbsp;
 
 沙丘深处，植被光光
 
-[<img class="alignnone  wp-image-2847" title="DSC_0597" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0597.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0597.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0597-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][8]
+[<img class="alignnone  wp-image-2847" title="DSC_0597" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0597.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0597.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0597-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][8]
 
 &nbsp;
 
 夕阳沙脊，姑娘眺望
 
-[<img class="alignnone  wp-image-2846" title="DSC_0666" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0666.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0666.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0666-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][9]
+[<img class="alignnone  wp-image-2846" title="DSC_0666" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0666.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0666.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0666-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][9]
 
 &nbsp;
 
 反弹琵琶头顶，是运营商
 
-[<img class="alignnone  wp-image-2845" title="DSC_0700" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0700.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0700.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0700-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][10]
+[<img class="alignnone  wp-image-2845" title="DSC_0700" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0700.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0700.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0700-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][10]
 
 &nbsp;
 
 满面尘土，穿过河西走廊
 
-[<img class="alignnone  wp-image-2844" title="DSC_0768" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0768.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0768.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0768-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][11]
+[<img class="alignnone  wp-image-2844" title="DSC_0768" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0768.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0768.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0768-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][11]
 
 &nbsp;
 
 【在新疆】  
 大巴扎的维族风光
 
-[<img class="alignnone  wp-image-2837" title="DSC_0111" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0111.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0111.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0111-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][12]
+[<img class="alignnone  wp-image-2837" title="DSC_0111" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0111.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0111.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0111-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][12]
 
 &nbsp;
 
 亚克西的公交
 
-[<img class="alignnone  wp-image-2836" title="DSC_0151" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0151.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0151.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0151-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][13]
+[<img class="alignnone  wp-image-2836" title="DSC_0151" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0151.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0151.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0151-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][13]
 
 &nbsp;
 
 吃货们的天堂  
 南湖夜市的卡瓦斯，羊肉串
 
-[<img class="alignnone  wp-image-2840" title="DSC_0012" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0012.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0012.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0012-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][14]
+[<img class="alignnone  wp-image-2840" title="DSC_0012" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0012.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0012.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0012-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][14]
 
-[<img class="alignnone  wp-image-2839" title="DSC_0015" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0015.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0015.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0015-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][15]
+[<img class="alignnone  wp-image-2839" title="DSC_0015" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0015.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0015.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0015-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][15]
 
 &nbsp;
 
 二道桥的羊羔肉
 
-[<img class="alignnone  wp-image-2838" title="DSC_0093" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0093.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0093.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0093-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][16]
+[<img class="alignnone  wp-image-2838" title="DSC_0093" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0093.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0093.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0093-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][16]
 
 &nbsp;
 
 司机大哥分着哈密的瓜
 
-[<img class="alignnone  wp-image-2843" title="DSC_0800" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0800.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0800.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0800-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][17]
+[<img class="alignnone  wp-image-2843" title="DSC_0800" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0800.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0800.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0800-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][17]
 
 &nbsp;
 
 吐鲁番的葡萄还没熟
 
-[<img class="alignnone  wp-image-2842" title="DSC_0922" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0922.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0922.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0922-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][18]
+[<img class="alignnone  wp-image-2842" title="DSC_0922" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0922.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0922.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0922-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][18]
 
 &nbsp;
 
 乌市人民晚饭后有文化生活，帝都伤啊
 
-[<img class="alignnone  wp-image-2841" title="DSC_0003" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0003.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0003.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0003-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][19]
+[<img class="alignnone  wp-image-2841" title="DSC_0003" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0003.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0003.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0003-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][19]
 
 &nbsp;
 
 西北汉子的童年，纯真难忘
 
-[<img class="alignnone  wp-image-2835" title="DSC_0211" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0211.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0211.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0211-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][20]
+[<img class="alignnone  wp-image-2835" title="DSC_0211" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0211.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0211.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0211-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][20]
 
 &nbsp;
 
@@ -173,66 +173,66 @@ categories:
 【在尼泊尔】  
 看着大眼睛的信仰
 
-[<img class="alignnone  wp-image-2831" title="DSC_0037" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0037.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0037.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0037-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][21]
+[<img class="alignnone  wp-image-2831" title="DSC_0037" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0037.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0037.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0037-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][21]
 
 &nbsp;
 
 坐在驾驶室时，遭遇车祸的现场  
 这辆没有挡风玻璃的车继续为我们开了4个小时到终点
 
-[<img class="alignnone  wp-image-2829" title="DSC_0155" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0155.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0155.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0155-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][22]
+[<img class="alignnone  wp-image-2829" title="DSC_0155" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0155.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0155.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0155-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][22]
 
 &nbsp;
 
 雨中的费瓦湖，雨季不是去尼泊尔的好时节
 
-[<img class="alignnone  wp-image-2826" title="DSC_0718" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0718.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0718.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0718-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][23]
+[<img class="alignnone  wp-image-2826" title="DSC_0718" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0718.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0718.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0718-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][23]
 
 &nbsp;
 
 依然是那些闪着光的美丽童年
 
-[<img class="alignnone  wp-image-2830" title="DSC_0146" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0146.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0146.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0146-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][24]
+[<img class="alignnone  wp-image-2830" title="DSC_0146" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0146.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0146.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0146-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][24]
 
-[<img class="alignnone  wp-image-2828" title="DSC_0509" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0509.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0509.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0509-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][25]
+[<img class="alignnone  wp-image-2828" title="DSC_0509" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0509.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0509.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0509-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][25]
 
-[<img class="alignnone  wp-image-2827" title="DSC_0693" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0693.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0693.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0693-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][26]
+[<img class="alignnone  wp-image-2827" title="DSC_0693" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0693.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0693.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0693-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][26]
 
 &nbsp;
 
 【在西藏】  
 没进布宫没进大昭寺，只为和好友们相聚，也为下次来留个念想。毕业一年多未见的好友们，再次见面竟不是在帝都，而是在拉萨。
 
-[<img class="alignnone  wp-image-2834" title="DSC_0439" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0439.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0439.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0439-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][27]
+[<img class="alignnone  wp-image-2834" title="DSC_0439" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0439.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0439.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0439-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][27]
 
 &nbsp;
 
 大庆前的拉萨
 
-[<img class="alignnone  wp-image-2833" title="DSC_0704" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0704.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0704.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0704-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][28]
+[<img class="alignnone  wp-image-2833" title="DSC_0704" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0704.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0704.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0704-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][28]
 
-[<img class="alignnone  wp-image-2832" title="DSC_0745" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0745.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0745.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0745-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][29]
+[<img class="alignnone  wp-image-2832" title="DSC_0745" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0745.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0745.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0745-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][29]
 
 &nbsp;
 
 在纳木错等天开，在临走前等到
 
-[<img class="alignnone  wp-image-2825" title="DSC_0138" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0138.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0138.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0138-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][30]
+[<img class="alignnone  wp-image-2825" title="DSC_0138" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0138.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0138.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0138-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][30]
 
-[<img class="alignnone  wp-image-2824" title="DSC_0413" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0413.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0413.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0413-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][31]
+[<img class="alignnone  wp-image-2824" title="DSC_0413" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0413.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0413.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0413-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][31]
 
 &nbsp;
 
 回到拉萨的那天，出现了日晕
 
-[<img class="alignnone  wp-image-2852" title="DSC_1142" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1142.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_1142.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_1142-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][32]
+[<img class="alignnone  wp-image-2852" title="DSC_1142" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1142.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_1142.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_1142-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][32]
 
 &nbsp;
 
 **8月**  
 临开学前造访杭州，和在拉萨遇到的朋友骑单车到西湖旁。上次到杭州是5年前，西湖畔依然是交织的游人，杭州仿佛没有什么改变，而自己已然经历完了大学生活带来的巨大变化，这种强烈反差的感觉，似乎只能在不是自己每天生活的那个地方感受得到。
 
-[<img class="alignnone  wp-image-2823" title="DSC_0668" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0668.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0668.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0668-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][33]
+[<img class="alignnone  wp-image-2823" title="DSC_0668" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0668.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0668.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0668-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][33]
 
 &nbsp;
 
@@ -243,7 +243,7 @@ categories:
 
 黄金巷，卡夫卡故居旁，晒太阳
 
-[<img class="alignnone  wp-image-2822" title="DSC_0102" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0102.jpg" alt="" width="408" height="614" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0102.jpg 680w, http://hicape.com/wp-content/uploads/2012/03/DSC_0102-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][34]
+[<img class="alignnone  wp-image-2822" title="DSC_0102" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0102.jpg" alt="" width="408" height="614" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0102.jpg 680w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0102-199x300.jpg 199w" sizes="(max-width: 408px) 100vw, 408px" />][34]
 
 &nbsp;
 
@@ -251,16 +251,16 @@ categories:
 大学挚友到访，相约去奥斯陆见面，他乡遇故知，亲切感油然而生。  
 在诺奖和平奖展馆参观,一堆带敏感词的明信片，你找到了吗？
 
-[<img class="alignnone  wp-image-2821" title="DSC_0152" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0152.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0152.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0152-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][35]
+[<img class="alignnone  wp-image-2821" title="DSC_0152" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0152.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0152.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0152-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][35]
 
 &nbsp;
 
 **12月**  
 挨到寒假，想到这应该是唯一一个在北欧过的冬天，极光一直就是耳边不停传说，毫不犹豫的选择再出发。碰碰机会看能不能看的到，因为太阳活动和天气都有要求，据说比较不容易看到。北极圈内的城市特罗姆瑟，每天两三个小时的白天，太阳不露出地平线。恰巧第二天就天晴了，看到网站北极光活动指数的预告。出门等了不久，很幸运真的就看到了，肉眼看到的虽然没有相机长时间曝光的绚丽，也足够奇幻震撼了。
 
-[<img class="alignnone  wp-image-2820" title="SONY DSC" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC01044.jpg" alt="" width="614" height="409" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC01044.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC01044-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][36]
+[<img class="alignnone  wp-image-2820" title="SONY DSC" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC01044.jpg" alt="" width="614" height="409" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC01044.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC01044-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][36]
 
-[<img class="alignnone  wp-image-2819" title="DSC_0106" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0106.jpg" alt="" width="614" height="408" srcset="http://hicape.com/wp-content/uploads/2012/03/DSC_0106.jpg 1024w, http://hicape.com/wp-content/uploads/2012/03/DSC_0106-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][37]
+[<img class="alignnone  wp-image-2819" title="DSC_0106" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0106.jpg" alt="" width="614" height="408" srcset="https://www.capechina.org/wp-content/uploads/2012/03/DSC_0106.jpg 1024w, https://www.capechina.org/wp-content/uploads/2012/03/DSC_0106-300x199.jpg 300w" sizes="(max-width: 614px) 100vw, 614px" />][37]
 
 有幸在2011年末看到北极光，为2011年画了一个圆满的句号。在极光下，为各路好友祈福，愿大家的2012更美好。大学几年的在图书馆看旅游杂志时的蠢蠢欲动，终于在2011年变成了真的出发上路。
 

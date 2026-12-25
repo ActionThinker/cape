@@ -29,7 +29,7 @@ tags:
   文/孙一帆
 </p>
 
- <img class="alignnone  wp-image-4868" alt="large_w4m6_525b000018461260" src="http://www.hicape.com/wp-content/uploads/2012/12/large_w4m6_525b000018461260.jpg" width="648" height="430" srcset="http://hicape.com/wp-content/uploads/2012/12/large_w4m6_525b000018461260.jpg 720w, http://hicape.com/wp-content/uploads/2012/12/large_w4m6_525b000018461260-300x199.jpg 300w" sizes="(max-width: 648px) 100vw, 648px" />
+ <img class="alignnone  wp-image-4868" alt="large_w4m6_525b000018461260" src="https://www.capechina.org/wp-content/uploads/2012/12/large_w4m6_525b000018461260.jpg" width="648" height="430" srcset="https://www.capechina.org/wp-content/uploads/2012/12/large_w4m6_525b000018461260.jpg 720w, https://www.capechina.org/wp-content/uploads/2012/12/large_w4m6_525b000018461260-300x199.jpg 300w" sizes="(max-width: 648px) 100vw, 648px" />
 
 对于我而言，从小就向往着远方，像徐霞客那样的人物格外的让我着迷。这些年下来也居然在不知不觉之中，过了24年，走过了4个大洲，37个国家。这一路上的经历的那些事，那些人，教会我成长，也成为我人生里特别重要的一部分。
 
@@ -189,7 +189,7 @@ tags:
 
 &nbsp;
 
-我也更加相信，自己的喜欢的事情，梦想是要勇敢追寻并且坚持的。在之前那篇采访我和蔡韵的《<a href="http://www.hicape.com/2012/10/two-girls-dreams/" target="_blank">24岁的梦想</a>》的文章中，我讲述了自己实现了几个白日梦的故事。一个是我没有钱买钢琴，于是借来一架钢琴每天苦练10个小时，最后考出了钢琴十级。还有一个经历是我曾经被一场音乐会里台上女指挥的风采震撼，于是煞费苦心的找到新加坡国家华乐团的前任指挥，拜师学习，一年后我成为新加坡国立大学华会华乐团的里的主席兼指挥，并指挥了一场400多观众的音乐会。另外，大学期间打工环游世界也是我的一个白日梦。
+我也更加相信，自己的喜欢的事情，梦想是要勇敢追寻并且坚持的。在之前那篇采访我和蔡韵的《<a href="https://www.capechina.org/2012/10/two-girls-dreams/" target="_blank">24岁的梦想</a>》的文章中，我讲述了自己实现了几个白日梦的故事。一个是我没有钱买钢琴，于是借来一架钢琴每天苦练10个小时，最后考出了钢琴十级。还有一个经历是我曾经被一场音乐会里台上女指挥的风采震撼，于是煞费苦心的找到新加坡国家华乐团的前任指挥，拜师学习，一年后我成为新加坡国立大学华会华乐团的里的主席兼指挥，并指挥了一场400多观众的音乐会。另外，大学期间打工环游世界也是我的一个白日梦。
 
 &nbsp;
 

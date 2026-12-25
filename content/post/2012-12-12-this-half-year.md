@@ -63,7 +63,7 @@ tags:
 
 大二的时候，我最想做的事，是两个ex：explore,experience。我来自于一个小小的城市，从小到大的生活足迹没有离开过江浙沪，因而对于我来说，每一个向外的脚步都能激发强烈的求知欲望，促使我带着好奇不断深入一个内容，带着激情去解开某个未知的秘密的东西。这种求知的欲望，帮助我这半年的交流里收获了远比自己想象地还要生动、具体、充实的东西，无论是友情，还是经验，无论是个人价值感知，还是人生发展方向，这半年的经历，都是一个从破到立的全新过程。
 
-<img class="alignnone  wp-image-4829" alt="1" src="http://www.hicape.com/wp-content/uploads/2012/12/1.jpg" width="576" height="384" srcset="http://hicape.com/wp-content/uploads/2012/12/1.jpg 720w, http://hicape.com/wp-content/uploads/2012/12/1-300x200.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" /> 
+<img class="alignnone  wp-image-4829" alt="1" src="https://www.capechina.org/wp-content/uploads/2012/12/1.jpg" width="576" height="384" srcset="https://www.capechina.org/wp-content/uploads/2012/12/1.jpg 720w, https://www.capechina.org/wp-content/uploads/2012/12/1-300x200.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" /> 
 
 （摄于日月潭。与大陆交换生、台湾朋友、美国英语教师同游）
 
@@ -139,7 +139,7 @@ tags:
 
 &nbsp;
 
-我在一个全球青年实践网络社区CAPE里开了一个<a href="http://www.hicape.com/category/column/%E8%91%A3%E5%BC%88/" target="_blank">自己的专栏</a>，和生活在三十多个国家的500多位年轻人一起在全球化的社会环境下探讨青年的发展与文化交融。我在筑梦计划里做真人图书馆的真人图书，将自己的故事与观众和记者分享，我的文章在网络上可以轻而易举地搜到。所做的这些，都是希望那些没有走出去的人，能够接着我的手与口，接触到一个全新的世界，也希望那些已经走出去了的人，能够最大化地感受当地的文化，寻找一种独特的探索捷径。
+我在一个全球青年实践网络社区CAPE里开了一个<a href="https://www.capechina.org/category/column/%E8%91%A3%E5%BC%88/" target="_blank">自己的专栏</a>，和生活在三十多个国家的500多位年轻人一起在全球化的社会环境下探讨青年的发展与文化交融。我在筑梦计划里做真人图书馆的真人图书，将自己的故事与观众和记者分享，我的文章在网络上可以轻而易举地搜到。所做的这些，都是希望那些没有走出去的人，能够接着我的手与口，接触到一个全新的世界，也希望那些已经走出去了的人，能够最大化地感受当地的文化，寻找一种独特的探索捷径。
 
 &nbsp;
 

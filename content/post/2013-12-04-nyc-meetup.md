@@ -36,7 +36,7 @@ tags:
 
 首先，开场是一个破冰活动，每个人拥有30秒钟的时间让大家记住自己，所有人介绍结束后随意抽出一个人来检验是否他能记住所有人的名字，最后我们将惩罚没有被记住名字的人。这个活动的目的是希望大家在生活中能找出自己与其他人的不同点，并主动让别人记住自己。很幸运的是大家都用有趣的方式让别人记住了自己，于是主持人准备的惩罚也没有派上用场，接下来我们就以访谈的形式，听嘉宾分享她们的故事。
 
-[<img class="alignnone  wp-image-7966" alt="22" src="http://hicape.com/wp-content/uploads/2013/12/22.jpg" width="544" height="360" srcset="http://hicape.com/wp-content/uploads/2013/12/22.jpg 906w, http://hicape.com/wp-content/uploads/2013/12/22-300x198.jpg 300w" sizes="(max-width: 544px) 100vw, 544px" />][1]
+[<img class="alignnone  wp-image-7966" alt="22" src="https://www.capechina.org/wp-content/uploads/2013/12/22.jpg" width="544" height="360" srcset="https://www.capechina.org/wp-content/uploads/2013/12/22.jpg 906w, https://www.capechina.org/wp-content/uploads/2013/12/22-300x198.jpg 300w" sizes="(max-width: 544px) 100vw, 544px" />][1]
 
 #### **问题一：现在的多重身份分别是？**
 
@@ -169,9 +169,9 @@ Tea Drunk老板娘腾姐姐
 #### **什么是CAPE Meetup?**
 
 <p align="left">
-  <a href="http://hicape.com/cape-meetup/" target="_blank">CAPE Meetup</a>是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。
+  <a href="https://www.capechina.org/cape-meetup/" target="_blank">CAPE Meetup</a>是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。
 </p>
 
- [1]: http://hicape.com/wp-content/uploads/2013/12/22.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/12/22.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/Dmqy1YAx/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/Dmqy2Ctc/medium.jpg

@@ -283,4 +283,4 @@ P.S..马修是一位高调的同志，关注青年性别议题及两岸四地社
 
 &nbsp;
 
-链接：<a href="http://hicape.com/2014/04/a-questionnaire-of-8-desktop-answer/" target="_blank">一份问卷的8种台式回答（1）</a>
+链接：<a href="https://www.capechina.org/2014/04/a-questionnaire-of-8-desktop-answer/" target="_blank">一份问卷的8种台式回答（1）</a>

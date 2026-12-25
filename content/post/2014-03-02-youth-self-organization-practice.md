@@ -23,7 +23,7 @@ tags:
   - 返乡青年
 
 ---
-<span style="text-decoration: underline;"><a href="http://hicape.com/wp-content/uploads/2014/02/返乡2.jpg"><img class="size-full wp-image-8448 alignnone" alt="返乡2" src="http://hicape.com/wp-content/uploads/2014/02/返乡2.jpg" width="687" height="942" srcset="http://hicape.com/wp-content/uploads/2014/02/返乡2.jpg 687w, http://hicape.com/wp-content/uploads/2014/02/返乡2-218x300.jpg 218w" sizes="(max-width: 687px) 100vw, 687px" /></a></span>
+<span style="text-decoration: underline;"><a href="https://www.capechina.org/wp-content/uploads/2014/02/返乡2.jpg"><img class="size-full wp-image-8448 alignnone" alt="返乡2" src="https://www.capechina.org/wp-content/uploads/2014/02/返乡2.jpg" width="687" height="942" srcset="https://www.capechina.org/wp-content/uploads/2014/02/返乡2.jpg 687w, https://www.capechina.org/wp-content/uploads/2014/02/返乡2-218x300.jpg 218w" sizes="(max-width: 687px) 100vw, 687px" /></a></span>
 
 <p align="center">
   文/<a href="http://weibo.com/lajiao613" target="_blank">胡姣</a>（CAPE Meetup项目负责人）

@@ -34,7 +34,7 @@ tags:
 
 没有用木耳、黄花和淀粉芡出的卤，只好在刚刚点好了石膏新鲜出炉的豆花里加点带有浓重泰国口味的酱油（有股发腥的鱼露味），不过味道也还不错，毕竟那份带着热气的新鲜是任何经过了时间打磨的珍馐美味无可企及的。半个月来，我一直想问问顾老师，他如何看待生活如何定义幸福却未尝找到合适的机会开口。现在看来，或许没有这个必要了，因为答案，就在这碗搭配奇特尽显山寨的豆腐脑下午茶里。
 
-[<img class="alignnone  wp-image-5264" alt="顾老师" src="http://www.hicape.com/wp-content/uploads/2013/03/顾老师-1024x682.jpg" width="614" height="409" srcset="http://hicape.com/wp-content/uploads/2013/03/顾老师-1024x682.jpg 1024w, http://hicape.com/wp-content/uploads/2013/03/顾老师-300x199.jpg 300w, http://hicape.com/wp-content/uploads/2013/03/顾老师.jpg 1037w" sizes="(max-width: 614px) 100vw, 614px" />][1]<wbr />
+[<img class="alignnone  wp-image-5264" alt="顾老师" src="https://www.capechina.org/wp-content/uploads/2013/03/顾老师-1024x682.jpg" width="614" height="409" srcset="https://www.capechina.org/wp-content/uploads/2013/03/顾老师-1024x682.jpg 1024w, https://www.capechina.org/wp-content/uploads/2013/03/顾老师-300x199.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/03/顾老师.jpg 1037w" sizes="(max-width: 614px) 100vw, 614px" />][1]<wbr />
 
 顾老师，是这个村子里唯一一个第一代华人，从他夹杂着柔软的南洋风味儿的乡音中，很难辨认出他其实是个土生土长的贵州汉子。相识伊始，他用了不到十分钟的时间把他二十年的颠沛生涯讲给我听，语气平和而又轻描淡写，好像在复述一段别人的故事，根本与己无关。
 
@@ -130,4 +130,4 @@ tags:
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2013/03/顾老师.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/03/顾老师.jpg

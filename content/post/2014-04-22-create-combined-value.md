@@ -26,7 +26,7 @@ tags:
   文/段烨
 </p>
 
-一个影响力投资基金能够同时带来商业和社会价值。然而如何界定这些价值，它与传统意义上的基金会以及股权投资基金有什么区别？资金投向哪些地方才能实现价值最大化？始终是问题讨论的焦点。 个人比较认同的观点是将资金投向以社会效应最大化为主要目标，且能兼顾利润，创造财富、以解决社会问题为根本出发点的公益属性的企业。相比于纯商业企业，这些企业承担了一定的社会成本，把创造社会效应提升到了一个战略高度，以三重底线（社会、经济与环境）为原则衡量企业的价值。 <img class="alignnone size-full wp-image-8754" style="line-height: 1.5em;" alt="impact_investing6" src="http://hicape.com/wp-content/uploads/2014/04/impact_investing6.jpg" width="500" height="248" srcset="http://hicape.com/wp-content/uploads/2014/04/impact_investing6.jpg 500w, http://hicape.com/wp-content/uploads/2014/04/impact_investing6-300x148.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />
+一个影响力投资基金能够同时带来商业和社会价值。然而如何界定这些价值，它与传统意义上的基金会以及股权投资基金有什么区别？资金投向哪些地方才能实现价值最大化？始终是问题讨论的焦点。 个人比较认同的观点是将资金投向以社会效应最大化为主要目标，且能兼顾利润，创造财富、以解决社会问题为根本出发点的公益属性的企业。相比于纯商业企业，这些企业承担了一定的社会成本，把创造社会效应提升到了一个战略高度，以三重底线（社会、经济与环境）为原则衡量企业的价值。 <img class="alignnone size-full wp-image-8754" style="line-height: 1.5em;" alt="impact_investing6" src="https://www.capechina.org/wp-content/uploads/2014/04/impact_investing6.jpg" width="500" height="248" srcset="https://www.capechina.org/wp-content/uploads/2014/04/impact_investing6.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/04/impact_investing6-300x148.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />
 
 无论是何种企业，在考量商业价值时，首先会期待其本身做到Break-even (盈亏平衡)。这也是企业自身发展的重要的里程碑。由于不同行业的核心发展要素不同，达到这个平衡点所花费的时间也有所差异。影响力投资者提供的&#8221;耐心资本&#8221;看待这一点往往更加从容淡定。达到这第一重要求后，进一步的期望是希望它能够逐步的实现盈利，盈利部分可以用于抵御风险，扩大经营规模。盈利到一定程度时，公司股东和投资者均会获得一定的财务回报。最关键的是，合理的盈利可以使企业实现自身的财务可持续性，为创造更广泛的社会效应打好基础。
 

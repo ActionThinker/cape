@@ -28,7 +28,7 @@ tags:
 **地理位置**：北卡罗来纳州  
 **校园环境**：郊区
 
-[<img class=" wp-image-4205 alignnone" title="11" alt="" src="http://www.hicape.com/wp-content/uploads/2012/09/111.jpg" width="470" height="626" srcset="http://hicape.com/wp-content/uploads/2012/09/111.jpg 580w, http://hicape.com/wp-content/uploads/2012/09/111-225x300.jpg 225w" sizes="(max-width: 470px) 100vw, 470px" />][1]
+[<img class=" wp-image-4205 alignnone" title="11" alt="" src="https://www.capechina.org/wp-content/uploads/2012/09/111.jpg" width="470" height="626" srcset="https://www.capechina.org/wp-content/uploads/2012/09/111.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/09/111-225x300.jpg 225w" sizes="(max-width: 470px) 100vw, 470px" />][1]
 
 <p align="left">
   很高兴能够向学弟学妹介绍一下<a href="http://www.duke.edu/" target="_blank">杜克大学</a>（Duke University）。杜克大学成立于1838年，坐落于风景如画的北卡罗来纳州的达勒姆市，四周森林环抱，占地9 400英亩，包括三个校区，在距离达勒姆市四小时车程的波弗特县还有一个海洋实验室。
@@ -66,4 +66,4 @@ tags:
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/09/111.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/09/111.jpg

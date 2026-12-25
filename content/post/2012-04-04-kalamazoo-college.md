@@ -29,7 +29,7 @@ tags:
  **地理位置：密西根州**  
  **校园环境：城市**
 
-[<img class="alignnone size-full wp-image-2946" title="克拉玛祖学院" src="http://www.capechina.org/wp-content/uploads/2012/04/克拉玛祖学院.jpg" alt="" width="580" height="651" srcset="http://hicape.com/wp-content/uploads/2012/04/克拉玛祖学院.jpg 580w, http://hicape.com/wp-content/uploads/2012/04/克拉玛祖学院-267x300.jpg 267w" sizes="(max-width: 580px) 100vw, 580px" />][1]  
+[<img class="alignnone size-full wp-image-2946" title="克拉玛祖学院" src="http://www.capechina.org/wp-content/uploads/2012/04/克拉玛祖学院.jpg" alt="" width="580" height="651" srcset="https://www.capechina.org/wp-content/uploads/2012/04/克拉玛祖学院.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/04/克拉玛祖学院-267x300.jpg 267w" sizes="(max-width: 580px) 100vw, 580px" />][1]  
 近两百年以前，一位名叫托马斯•梅里尔的青年官员带着七美元和一个建立浸礼会大学的梦想，来到密歇根。之后终于在1883年，这个青年梦想成真，大学正式成立，便是至今已拥有175年历史的<a href="http://www.kzoo.edu/" target="_blank">卡拉玛祖学院</a>（Kalamazoo College），不过，今天的学校和教会已没有直接关系了。
 
 &nbsp;  

@@ -147,7 +147,7 @@ Terry总结出创客的三种精神：
 
 最后我们也欢迎大家和我们来一起互动，在微博发送微博：因为\____\_\\_\_我从未行动/没有坚持，其实下班/放学后，我想\_\_\_____!  加话题标签#朝九晚六的Lifestyle#并@CAPEChina和我们分享。
 
-[<img class="alignnone  wp-image-6420" alt="96" src="http://hicape.com/wp-content/uploads/2013/05/96.jpg" width="540" height="360" />][7]
+[<img class="alignnone  wp-image-6420" alt="96" src="https://www.capechina.org/wp-content/uploads/2013/05/96.jpg" width="540" height="360" />][7]
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CRGiOVxM/medium.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/CRGjDbRR/medium.jpg
@@ -155,4 +155,4 @@ Terry总结出创客的三种精神：
  [4]: http://pic.yupoo.com/chenluaihr_v/CRGjEeu4/medium.jpg
  [5]: http://weibo.com/terryoy
  [6]: http://pic.yupoo.com/chenluaihr_v/CRGjDcKi/medium.jpg
- [7]: http://hicape.com/wp-content/uploads/2013/05/96.jpg
+ [7]: https://www.capechina.org/wp-content/uploads/2013/05/96.jpg

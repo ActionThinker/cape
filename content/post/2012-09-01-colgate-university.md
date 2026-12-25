@@ -29,7 +29,7 @@ tags:
 **地理位置：**纽约州  
 **校园环境：**乡村
 
-[<img class="alignnone size-full wp-image-4056" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/09/1.jpg" width="580" height="566" srcset="http://hicape.com/wp-content/uploads/2012/09/1.jpg 580w, http://hicape.com/wp-content/uploads/2012/09/1-300x292.jpg 300w, http://hicape.com/wp-content/uploads/2012/09/1-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-4056" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/09/1.jpg" width="580" height="566" srcset="https://www.capechina.org/wp-content/uploads/2012/09/1.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/09/1-300x292.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/09/1-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 <p align="left">
   几个学生正在演一出木偶戏
@@ -93,4 +93,4 @@ tags:
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/09/1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/09/1.jpg

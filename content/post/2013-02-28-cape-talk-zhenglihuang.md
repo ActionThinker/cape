@@ -23,7 +23,7 @@ tags:
   - 黄正骊
 
 ---
-[<img class="alignnone size-full wp-image-4507" alt="talk-1" src="http://www.hicape.com/wp-content/uploads/2012/10/talk-1.jpg" width="610" height="150" srcset="http://hicape.com/wp-content/uploads/2012/10/talk-1.jpg 610w, http://hicape.com/wp-content/uploads/2012/10/talk-1-300x73.jpg 300w" sizes="(max-width: 610px) 100vw, 610px" />][1]
+[<img class="alignnone size-full wp-image-4507" alt="talk-1" src="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg" width="610" height="150" srcset="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg 610w, https://www.capechina.org/wp-content/uploads/2012/10/talk-1-300x73.jpg 300w" sizes="(max-width: 610px) 100vw, 610px" />][1]
 
 &nbsp;
 
@@ -105,6 +105,6 @@ J: 一定会的！由于这次的项目，我也找到了自己的研究课题�
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/10/talk-1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg
  [2]: http://weibo.com/yvettewang
  [3]: http://weibo.com/tedxthegardenbridge

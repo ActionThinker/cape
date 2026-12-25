@@ -46,13 +46,13 @@ By Rebecca Chen
 
 &nbsp;
 
-本文链接：[http://www.hicape.com/2011/09/dada-goodbye-india/  
+本文链接：[https://www.capechina.org/2011/09/dada-goodbye-india/  
 ][1] ‎ 欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][2] **。[  
 ][3] 
 
 阅读更多Rebecca的经历：[Incredible India — 行者无疆，梦开始的地方][4]
 
- [1]: http://www.hicape.com/2011/09/dada-goodbye-india/
+ [1]: https://www.capechina.org/2011/09/dada-goodbye-india/
  [2]: http://weibo.com/rebeccawanyi
  [3]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
- [4]: hicape.com/2011/08/rebecca-india/
+ [4]: https://www.capechina.org/2011/08/rebecca-india/

@@ -26,7 +26,7 @@ tags:
   <b> </b>
 </p>
 
-[<img class="alignnone  wp-image-7052" alt="_MG_5949_副本" src="http://hicape.com/wp-content/uploads/2013/07/MG_5949_副本.jpg" width="570" height="340" srcset="http://hicape.com/wp-content/uploads/2013/07/MG_5949_副本.jpg 2396w, http://hicape.com/wp-content/uploads/2013/07/MG_5949_副本-300x179.jpg 300w, http://hicape.com/wp-content/uploads/2013/07/MG_5949_副本-1024x612.jpg 1024w" sizes="(max-width: 570px) 100vw, 570px" />][1]
+[<img class="alignnone  wp-image-7052" alt="_MG_5949_副本" src="https://www.capechina.org/wp-content/uploads/2013/07/MG_5949_副本.jpg" width="570" height="340" srcset="https://www.capechina.org/wp-content/uploads/2013/07/MG_5949_副本.jpg 2396w, https://www.capechina.org/wp-content/uploads/2013/07/MG_5949_副本-300x179.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/07/MG_5949_副本-1024x612.jpg 1024w" sizes="(max-width: 570px) 100vw, 570px" />][1]
 
 我相信，公益不应是一件小众的事情，而是应该大家都轻松参与到其中。
 
@@ -86,5 +86,5 @@ tags:
 
 有任何疑问和建议，欢迎和我联系探讨：新浪微博 @莫子皓RiceDonate
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/MG_5949_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/MG_5949_副本.jpg
  [2]: http://www.ricedonate.com/

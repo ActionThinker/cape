@@ -28,7 +28,7 @@ tags:
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-7194" alt="IMG_8691_副本" src="http://hicape.com/wp-content/uploads/2013/08/IMG_8691_副本.jpg" width="500" height="333" srcset="http://hicape.com/wp-content/uploads/2013/08/IMG_8691_副本.jpg 500w, http://hicape.com/wp-content/uploads/2013/08/IMG_8691_副本-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
+[<img class="alignnone size-full wp-image-7194" alt="IMG_8691_副本" src="https://www.capechina.org/wp-content/uploads/2013/08/IMG_8691_副本.jpg" width="500" height="333" srcset="https://www.capechina.org/wp-content/uploads/2013/08/IMG_8691_副本.jpg 500w, https://www.capechina.org/wp-content/uploads/2013/08/IMG_8691_副本-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
 
 “<span style="font-family: 宋体;">我常常幻想未来的景象，梦想自己可能会成为的角色，或许是诗人、预言者、画家等等。然而这些都不算什么。对每个人而言，真正的职责只有一个：找到自我。所有其它的路都是不完整的，是人的逃避方式，是对大众理想的懦弱回归，是随波逐流，是对内心的恐惧。</span><span style="font-family: Arial;">”</span>
 
@@ -220,7 +220,7 @@ tags:
 
 旅行表面上的体验是向外寻找快乐，不过因为它能够改变人的观点，让它变成了一个向内的过程，在旅行中，许多观点被颠覆，既定的看法也被一一消磨。旅行让人看到不同生活的可能性，并令人勇于去实现它，旅行也带给人了辩证的态度，以及逐渐清晰的人生方向。
 
-[<img class="alignnone  wp-image-7196" alt="IMG_0410_副本" src="http://hicape.com/wp-content/uploads/2013/08/IMG_0410_副本.jpg" width="300" height="400" srcset="http://hicape.com/wp-content/uploads/2013/08/IMG_0410_副本.jpg 500w, http://hicape.com/wp-content/uploads/2013/08/IMG_0410_副本-225x300.jpg 225w" sizes="(max-width: 300px) 100vw, 300px" />][2]
+[<img class="alignnone  wp-image-7196" alt="IMG_0410_副本" src="https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本.jpg" width="300" height="400" srcset="https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本.jpg 500w, https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本-225x300.jpg 225w" sizes="(max-width: 300px) 100vw, 300px" />][2]
 
 ##### **王泓人都去过了哪儿？**
 
@@ -258,8 +258,8 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/08/IMG_8691_副本.jpg
- [2]: http://hicape.com/wp-content/uploads/2013/08/IMG_0410_副本.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/08/IMG_8691_副本.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本.jpg
  [3]: http://baike.baidu.com/view/2173.htm
  [4]: http://baike.baidu.com/view/2174.htm
  [5]: http://baike.baidu.com/view/7722.htm

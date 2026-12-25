@@ -53,7 +53,7 @@ tags:
 
 **L:** 我们给会员提供相应的服务、产品、优惠，他们中间有的成为了被报道者，有的是报道者。 报道者团队中的成员很多都经过我们的采写培训，有较好的作品。也可能不是我们的会员，因为稿件优秀，我们吸纳进报道者团队。有的本来就是媒体从业人员，或者是喜欢写作的人。我们有一个微信群，给我们写过文章的差不多有一百个人左右吧，活跃的三四十个。有什么好的选题，大家就自己在群里报选题。他们自己可以提出想采访谁。运作起来就像是一个新闻编辑室一样。 每个人也都有沟通交流、认识新朋友的内心需求。在接受了写作、采访的技能培训之后，很多人也都愿意练习、展示作品。我们做的就是激发大家的内心需求，鼓励大家认识自己的同龄人，从而结成新型的人际网络，互相启发，互相帮助。
 
-[<img class="size-full wp-image-9606 aligncenter" src="http://hicape.com/wp-content/uploads/2014/08/p12261038.jpg" alt="p12261038" width="600" height="600" srcset="http://hicape.com/wp-content/uploads/2014/08/p12261038.jpg 600w, http://hicape.com/wp-content/uploads/2014/08/p12261038-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2014/08/p12261038-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2014/08/p12261038-50x50.jpg 50w, http://hicape.com/wp-content/uploads/2014/08/p12261038-125x125.jpg 125w, http://hicape.com/wp-content/uploads/2014/08/p12261038-144x144.jpg 144w" sizes="(max-width: 600px) 100vw, 600px" />][1]
+[<img class="size-full wp-image-9606 aligncenter" src="https://www.capechina.org/wp-content/uploads/2014/08/p12261038.jpg" alt="p12261038" width="600" height="600" srcset="https://www.capechina.org/wp-content/uploads/2014/08/p12261038.jpg 600w, https://www.capechina.org/wp-content/uploads/2014/08/p12261038-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2014/08/p12261038-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/08/p12261038-50x50.jpg 50w, https://www.capechina.org/wp-content/uploads/2014/08/p12261038-125x125.jpg 125w, https://www.capechina.org/wp-content/uploads/2014/08/p12261038-144x144.jpg 144w" sizes="(max-width: 600px) 100vw, 600px" />][1]
 
 **Q：“三明治”的内容很棒，而且也都是志愿者运营，有没有什么内容流程化生产的经验分享？**
 
@@ -63,7 +63,7 @@ tags:
 
 人物采访相对形式简单一些，很多报道者，平时做着相对单一的工作，都想跟不熟悉的人去交流。而且三明治也是一个很好的平台，很多被访人都愿意在这里展示他们在做的事情，增加曝光度。抓住这种心理，我们鼓励大家参与，采访者与被访者成为朋友的几率非常的高。我们也让有经验的报道者，带着新手一起采，给大家学习和写作的机会。 Q&A形式，前面会有一个提纲挈领的文字介绍，后面就是梳理的Q&A文字实录，就会相对容易流程化一些。这种形式的表现力也不差，有它自己的生命力。第三人称有时候会加入作者自己主观的东西，把握不好就容易跑偏。Q&A相对来说是原汁原味的，虽然有编辑过的，但还是很真实的。这也是一种折中和平衡。
 
-[<img class="size-full wp-image-9607 aligncenter" src="http://hicape.com/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg" alt="20140325_152106_meitu_1" width="600" height="450" srcset="http://hicape.com/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg 600w, http://hicape.com/wp-content/uploads/2014/08/20140325_152106_meitu_1-300x225.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][2] [<img class="size-full wp-image-9608 aligncenter" src="http://hicape.com/wp-content/uploads/2014/08/p12333229.jpg" alt="p12333229" width="600" height="600" srcset="http://hicape.com/wp-content/uploads/2014/08/p12333229.jpg 600w, http://hicape.com/wp-content/uploads/2014/08/p12333229-290x290.jpg 290w, http://hicape.com/wp-content/uploads/2014/08/p12333229-300x300.jpg 300w, http://hicape.com/wp-content/uploads/2014/08/p12333229-50x50.jpg 50w, http://hicape.com/wp-content/uploads/2014/08/p12333229-125x125.jpg 125w, http://hicape.com/wp-content/uploads/2014/08/p12333229-144x144.jpg 144w" sizes="(max-width: 600px) 100vw, 600px" />][3]
+[<img class="size-full wp-image-9607 aligncenter" src="https://www.capechina.org/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg" alt="20140325_152106_meitu_1" width="600" height="450" srcset="https://www.capechina.org/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg 600w, https://www.capechina.org/wp-content/uploads/2014/08/20140325_152106_meitu_1-300x225.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][2] [<img class="size-full wp-image-9608 aligncenter" src="https://www.capechina.org/wp-content/uploads/2014/08/p12333229.jpg" alt="p12333229" width="600" height="600" srcset="https://www.capechina.org/wp-content/uploads/2014/08/p12333229.jpg 600w, https://www.capechina.org/wp-content/uploads/2014/08/p12333229-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2014/08/p12333229-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/08/p12333229-50x50.jpg 50w, https://www.capechina.org/wp-content/uploads/2014/08/p12333229-125x125.jpg 125w, https://www.capechina.org/wp-content/uploads/2014/08/p12333229-144x144.jpg 144w" sizes="(max-width: 600px) 100vw, 600px" />][3]
 
 **Q: 为什么会想租下这个房子做故事公园，而不是继续保持线上社区的状态？**
 
@@ -85,6 +85,6 @@ tags:
 
 （图片为三明治提供）
 
- [1]: http://hicape.com/wp-content/uploads/2014/08/p12261038.jpg
- [2]: http://hicape.com/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg
- [3]: http://hicape.com/wp-content/uploads/2014/08/p12333229.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/08/p12261038.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2014/08/20140325_152106_meitu_1.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2014/08/p12333229.jpg

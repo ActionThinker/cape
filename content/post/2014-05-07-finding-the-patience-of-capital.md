@@ -57,4 +57,4 @@ tags:
   </p>
 </div>
 
- [1]: http://hicape.com/2014/04/create-combined-value/
+ [1]: https://www.capechina.org/2014/04/create-combined-value/

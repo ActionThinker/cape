@@ -22,7 +22,7 @@ tags:
   - 四会
 
 ---
-[<img class="alignnone  wp-image-9505" src="http://hicape.com/wp-content/uploads/2014/08/图片72-300x199.jpg" alt="图片7" width="496" height="329" srcset="http://hicape.com/wp-content/uploads/2014/08/图片72-300x199.jpg 300w, http://hicape.com/wp-content/uploads/2014/08/图片72.jpg 700w" sizes="(max-width: 496px) 100vw, 496px" />][1]
+[<img class="alignnone  wp-image-9505" src="https://www.capechina.org/wp-content/uploads/2014/08/图片72-300x199.jpg" alt="图片7" width="496" height="329" srcset="https://www.capechina.org/wp-content/uploads/2014/08/图片72-300x199.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/08/图片72.jpg 700w" sizes="(max-width: 496px) 100vw, 496px" />][1]
 
 这是四会小城的第一次CAPE Meetup活动。这个活动的开端真的如写一篇思绪如泉涌却无从下笔的文章。作为最初发起人的我不断地查看CAPE提供的各种经验文章，当时却无从下手。毕竟，想法和现实有很大的距离。最初，我与一个朋友在咖啡厅商量。我说，既然这个活动要落地四会，那就需要听取民意。我便随机问了一群在咖啡厅娱乐的女孩们。谁知道，她们一听到简单的活动介绍，便反应说：&#8221;噢！说白了便是相亲活动嘛！&#8221;于是，这场CAPE Meetup的筹备以别人的玩笑正式开始。
 
@@ -57,4 +57,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/08/图片72.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/08/图片72.jpg

@@ -44,7 +44,7 @@ tags:
 
 这三个项目有一个共同点，都是针对青年人的乡村社区驻点项目，为期一年。参与此项目的，一般都是在校大学生休学或者是毕业以后的学生，也有工作了几年再参加的，但是都不超过27岁。项目的目的嘛，都是锻炼青年人的基层、社区工作经验，“接接地气”。不同点在于，聚贤社主要强调参与式社区实践，山水强调科学研究观测性质，而友成的内容偏重扶贫，有具体的世行发展项目。
 
-[<img class="alignnone  wp-image-6617" alt="茶子坝" src="http://hicape.com/wp-content/uploads/2013/06/shi配图.jpg" width="498" height="333" srcset="http://hicape.com/wp-content/uploads/2013/06/shi配图.jpg 1187w, http://hicape.com/wp-content/uploads/2013/06/shi配图-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2013/06/shi配图-1024x684.jpg 1024w" sizes="(max-width: 498px) 100vw, 498px" />][1]
+[<img class="alignnone  wp-image-6617" alt="茶子坝" src="https://www.capechina.org/wp-content/uploads/2013/06/shi配图.jpg" width="498" height="333" srcset="https://www.capechina.org/wp-content/uploads/2013/06/shi配图.jpg 1187w, https://www.capechina.org/wp-content/uploads/2013/06/shi配图-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/06/shi配图-1024x684.jpg 1024w" sizes="(max-width: 498px) 100vw, 498px" />][1]
 
 #### **李子坝的茶学士**
 
@@ -152,4 +152,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/06/shi配图.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/06/shi配图.jpg

@@ -25,7 +25,7 @@ tags:
   文/黄泓翔
 </p>
 
- [<img class="alignnone size-full wp-image-6583" alt="h_large_fdX3_716800001c421376" src="http://hicape.com/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg" width="600" height="474" srcset="http://hicape.com/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg 600w, http://hicape.com/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376-300x237.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
+ [<img class="alignnone size-full wp-image-6583" alt="h_large_fdX3_716800001c421376" src="https://www.capechina.org/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg" width="600" height="474" srcset="https://www.capechina.org/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg 600w, https://www.capechina.org/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376-300x237.jpg 300w" sizes="(max-width: 600px) 100vw, 600px" />][1]
 
 时间倒退一年多，那时我还没有成为南方周末等媒体的特约攥稿人和自由记者，只是一个普通的哥伦比亚大学MPA-Development Practice留学生。然而我清晰地记得，写作和分享的激情在那一切约稿开始之前，就已经在内心自我重复了无数遍，执着发酵了好多天——从两年前去南美各地旅行和做社会调查开始，从接触国际发展（International Development）领域开始，从克制不住手中那支炙热的笔开始。而正是CAPE，圆了我创立“发展实践日志系列”（Development Practice Journal）的想法。
 
@@ -101,4 +101,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg

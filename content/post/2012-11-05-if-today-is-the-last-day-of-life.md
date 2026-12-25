@@ -31,7 +31,7 @@ tags:
 当苹果总裁Steve Jobs让人们惊喜的站在了ipad2的发布会上，年前被诊断患有癌症的老人，又一次让世界见证了苹果的奇迹和他自己生命的奇迹。Steve Jobs有一段流传很广的视频“stay hungry, stay foolish”,是他2005年在斯坦福大学毕业典礼上的演讲。其中鼓舞了无数人的是他自己关于生命价值和意义的反省： “如果今天是生命的最后一天，什么是我最想做的事情？”（&#8221;If today were the last day of my life, would I want to do what I am about to do today?&#8221;）“生命是有限的，不要浪费自己的生命去活在别人的生活模式里；追随自己内心的激情和梦想，勇敢做自己。”（Your time is limited, so don&#8217;t waste it living someone else&#8217;s life.And most important, have the courage to follow your heart and intuition. They somehow already know what you truly want to become.）
 
 <p style="text-align: left;" align="center">
-  <a style="text-align: -webkit-auto;" href="http:// hicape.com/wp-content/uploads/2012/11/2-jobs-ipad.jpeg"><img class="alignnone size-full wp-image-4531" style="border-style: initial; border-color: initial;" title="2-jobs-ipad" src="http:// hicape.com/wp-content/uploads/2012/11/2-jobs-ipad.jpeg" alt="" width="560" height="337" srcset="http://hicape.com/wp-content/uploads/2012/11/2-jobs-ipad.jpeg 560w, http://hicape.com/wp-content/uploads/2012/11/2-jobs-ipad-300x180.jpeg 300w" sizes="(max-width: 560px) 100vw, 560px" /></a>
+  <a style="text-align: -webkit-auto;" href="https://www.capechina.org/wp-content/uploads/2012/11/2-jobs-ipad.jpeg"><img class="alignnone size-full wp-image-4531" style="border-style: initial; border-color: initial;" title="2-jobs-ipad" src="https://www.capechina.org/wp-content/uploads/2012/11/2-jobs-ipad.jpeg" alt="" width="560" height="337" srcset="https://www.capechina.org/wp-content/uploads/2012/11/2-jobs-ipad.jpeg 560w, https://www.capechina.org/wp-content/uploads/2012/11/2-jobs-ipad-300x180.jpeg 300w" sizes="(max-width: 560px) 100vw, 560px" /></a>
 </p>
 
 <p style="text-align: left;" align="center">

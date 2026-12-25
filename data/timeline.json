@@ -1,0 +1,47 @@
+{
+  "years": [
+    {"year": "2011", "events": [
+      {"date": "06.13", "title": "CAPE 成立", "text": "陈露与一群年轻人发起 CAPE（全球青年实践网络），网站上线。", "tag": "起点"},
+      {"date": "07.12", "title": "第一批文章上线", "text": "《世界之美 其实触手可及》《旅行本身，已是意义》《在路上》《自己之外，有一个很大的世界》——最初的几位作者写下了 CAPE 开头的几篇文章。", "tag": "内容", "url": "/2011/07/its-easy-to-touch-the-world/"},
+      {"date": "08.04", "title": "顾问委员会成立", "text": "Oliver Ding（TEDtoChina 联合创始人）与小石（新阅读实验室创始人）加入。", "tag": "组织"},
+      {"date": "11.02", "title": "「CAPE 专栏」开张", "text": "赵轩成为第一位专栏作者——她刚刚完成 104 天、五大洲的 Semester At Sea 环球游学。", "tag": "内容", "url": "/2011/07/zhaoxuan/"},
+      {"date": "12", "title": "编辑部成立", "text": "庄巧祎加入，担任主编。", "tag": "组织"}
+    ]},
+    {"year": "2012", "events": [
+      {"date": "04.16", "title": "CAPE Weekly 周刊开放订阅", "text": "每周精选好文章，向订阅者发送。", "tag": "内容"},
+      {"date": "04.23", "title": "「CAPEx」概念提出", "text": "顾问委员会提出 CAPEx 项目概念。", "tag": "组织"},
+      {"date": "06.13", "title": "一周年", "text": "社区扩展到 20 个国家，社交媒体关注者达到 15,000。", "tag": "里程碑"},
+      {"date": "06.20", "title": "第一场 CAPE Meetup", "text": "Keru 在波士顿发起第一场「Meetup with Purpose」——CAPE 线下聚会的起点。", "tag": "Meetup", "url": "/meetup/"},
+      {"date": "07.04", "title": "CAPE Talk 上线", "text": "TEDxYue 策展人小昱加入编辑团队，主持 CAPE Talk 访谈。", "tag": "内容"},
+      {"date": "08", "title": "CAPE Meetup 成为开放品牌", "text": "开始输出服务包，一场青年 Meetup 运动在全国扩展开来。", "tag": "Meetup"},
+      {"date": "12", "title": "Meetup 团队成立", "text": "云端支持团队开始成形。", "tag": "组织"}
+    ]},
+    {"year": "2013", "events": [
+      {"date": "02.26", "title": "Local Caper Director 体系建立", "text": "在 15 个城市招募 20 位 Local Caper，把网络铺向更多二三线城市。", "tag": "组织"},
+      {"date": "03", "title": "支持 iJoin", "text": "20 多个城市、32 场 Meetup，帮助 iJoin 招募咨询师。", "tag": "Meetup"},
+      {"date": "06", "title": "「我是 CAPER，我带来改变」", "text": "30 多位 changemaker 分享自己的故事，关注者增至 30,000。", "tag": "内容"},
+      {"date": "07", "title": "CAPEx 线上访谈播客上线", "text": "打破地域限制的在线分享。", "tag": "内容"},
+      {"date": "09", "title": "CAPE Feature 第一期", "text": "围绕特定议题征集、策展内容。", "tag": "内容"},
+      {"date": "11", "title": "CAPE Walk 首次在深圳发起", "text": "用行走探索城市，认识身边的社区和人。", "tag": "Meetup"},
+      {"date": "全年", "title": "31 个城市，102 场 Meetup", "text": "2013 年度报告：在全球 31 个城市一共举办了 102 场主题 CAPE Meetup；保守估计参加者累计超过 2000 人，活动发起人超过 200 人。", "tag": "Meetup", "url": "/2014/05/cape-meetup-program-2013-annual-report/"}
+    ]},
+    {"year": "2014", "events": [
+      {"date": "01", "title": "「返乡青年」主题月", "text": "15 个城市的 Meetup、线上访谈与专题：600 多人参与。", "tag": "内容"},
+      {"date": "02", "title": "「中国走出去」", "text": "7 场 Meetup 分享，专题同步征稿。", "tag": "内容"},
+      {"date": "05.25", "title": "《CAPE Meetup 2013 年度报告》发布", "text": "一份对 2013 年 102 场 Meetup 的完整复盘。", "tag": "Meetup", "url": "/2014/05/cape-meetup-program-2013-annual-report/"},
+      {"date": "06.12", "title": "CAPE Local：从 Local Caper 到 CAPE Local", "text": "探索社会化的城市协作支持网络。", "tag": "组织", "url": "/2014/06/from-local-caper-to-cape-local/"},
+      {"date": "06.18", "title": "三周年：开一扇窗，搭一座桥", "text": "「分享、连接、行动创造价值」。", "tag": "里程碑", "url": "/2014/06/open-a-window-build-a-bridge/"},
+      {"date": "06.30", "title": "CAPExSG：连结中国大陆与新加坡", "text": "城市小站把一个城市的年轻人连起来。", "tag": "组织", "url": "/2014/06/from-cape-to-capexsg/"}
+    ]},
+    {"year": "2015", "events": [
+      {"date": "03.27", "title": "TEDxNingbo：《让「青年发展」成为重要的社会议题》", "text": "陈露在 TEDxNingbo 年度大会的演讲，讲述一个滑档生与 CAPE 的故事。", "tag": "里程碑", "url": "/2015/03/youth-development/"},
+      {"date": "06.13", "title": "四周年 · CAPE 2.0", "text": "探索以青年为中心的成长支持体系——「因为一个人很孤单，但一群人很温暖！」", "tag": "里程碑", "url": "/2015/06/cape-4-anniversary/"}
+    ]},
+    {"year": "2019", "events": [
+      {"date": "04.19", "title": "最后一篇文章", "text": "《中美跨文化沟通之挑战与机遇》——档案的记录停在了这一天。", "tag": "内容", "url": "/post/2019-04-19-decoding-cross-cultural-communication-between-china-and-the-u.s/"}
+    ]},
+    {"year": "2026", "events": [
+      {"date": "12.25", "title": "十五周年数字档案上线", "text": "首页重做，新增世界足迹、CAPE Meetup 专页、CAPE 视角金句、作者页、影像档案与「从这里开始读」。", "tag": "里程碑", "url": "/"}
+    ]}
+  ]
+}

@@ -31,7 +31,7 @@ tags:
 
 #### **Changemaker:[ ][2]<a href="http://weibo.com/ghostm55" target="_blank">Thomas     </a>**
 
-[<img alt="IMG_4796" src="http://www.hicape.com/wp-content/uploads/2013/02/IMG_4796-1024x680.jpg" width="614" height="408" />][3]
+[<img alt="IMG_4796" src="https://www.capechina.org/wp-content/uploads/2013/02/IMG_4796-1024x680.jpg" width="614" height="408" />][3]
 
 &nbsp;
 
@@ -157,7 +157,7 @@ GitCafe以代码托管为核心业务，提供一系列优质前沿的服务来�
 
 #### **Thomas眼中的自己******
 
-[<img alt="1" src="http://www.hicape.com/wp-content/uploads/2013/02/1.jpg" width="180" height="180" />][8]
+[<img alt="1" src="https://www.capechina.org/wp-content/uploads/2013/02/1.jpg" width="180" height="180" />][8]
 
 假若用三个词来描述自己，Thomas喜欢用：矛盾，现实的理想主义和精神病。
 
@@ -186,9 +186,9 @@ GitCafe以代码托管为核心业务，提供一系列优质前沿的服务来�
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg
  [2]: http://weibo.com/ghostm55
- [3]: http://www.hicape.com/wp-content/uploads/2013/02/IMG_4796.jpg
+ [3]: https://www.capechina.org/wp-content/uploads/2013/02/IMG_4796.jpg
  [4]: https://gitcafe.com/
  [5]: http://www.ecselfellows.org/
  [6]: http://www.shlug.org/
  [7]: http://ghostunix.org/blog
- [8]: http://www.hicape.com/wp-content/uploads/2013/02/1.jpg
+ [8]: https://www.capechina.org/wp-content/uploads/2013/02/1.jpg

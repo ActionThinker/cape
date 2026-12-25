@@ -28,7 +28,7 @@ tags:
 ---
 从7月22日始，本网站将会每周连载从SAS回来的**赵轩**【环球游学】分享专辑《追寻生命之光&#8211;环球游学，那些并不遥远的故事》
 
-<a href="http://hicape.com/2011/07/zhaoxuan/" target="_blank"><strong>关于赵轩</strong></a>
+<a href="https://www.capechina.org/2011/07/zhaoxuan/" target="_blank"><strong>关于赵轩</strong></a>
 
 <a href="http://www.semesteratsea.org/" target="_blank"><strong>关于SAS</strong></a>
 
@@ -65,9 +65,9 @@ tags:
   * [作为女孩的那点小梦想——就这样被改变][6]
   * [三月廿八行船将至故乡有感·当时只道是寻常][7]
   * [Don&#8217;t Take It For Granted][8]
-  * <a title="Don’t Take It For Granted： 所有生活中的“理所当然”，其实都应感谢命运偏爱" href="http://www.hicape.com/2011/08/semester-at-sea-chp2-6/" target="_blank">所有生活中的“理所当然”，其实都应感谢命运偏爱</a>
+  * <a title="Don’t Take It For Granted： 所有生活中的“理所当然”，其实都应感谢命运偏爱" href="https://www.capechina.org/2011/08/semester-at-sea-chp2-6/" target="_blank">所有生活中的“理所当然”，其实都应感谢命运偏爱</a>
   * [Semester At Sea人像剪影：与时光的相遇，是与人的相遇][9]
-  * <a title="夹起你环游过世界的尾巴，留一双探索的眼睛和感恩的心继续生活 ——一个SASer的退化or升华？" href="http://www.hicape.com/2011/08/semester-at-sea-chp2-8/" target="_blank">夹起你环游过世界的尾巴，留一双探索的眼睛和感恩的心继续生活（作者：卢琦）</a>
+  * <a title="夹起你环游过世界的尾巴，留一双探索的眼睛和感恩的心继续生活 ——一个SASer的退化or升华？" href="https://www.capechina.org/2011/08/semester-at-sea-chp2-8/" target="_blank">夹起你环游过世界的尾巴，留一双探索的眼睛和感恩的心继续生活（作者：卢琦）</a>
   * [记我的环球之旅（作者：李雅芝）][10]
 
 **第三章 人在旅途**
@@ -122,14 +122,14 @@ tags:
  [6]: http://capechina.org/2011/08/semester-at-sea-chp2-4/
  [7]: http://capechina.org/2011/08/semester-at-sea-chp2-5/
  [8]: http://capechina.org/2011/08/semester-at-sea-chp2-6/
- [9]: http://hicape.com/2011/08/semester-at-sea-chp2-7/
+ [9]: https://www.capechina.org/2011/08/semester-at-sea-chp2-7/
  [10]: http://capechina.org/2011/09/semester-at-sea-chp2-9/ "记我的环球之旅"
  [11]: http://capechina.org/2011/09/travel-log-0206-if-you-want-others-to-themselves-as-complete-people-need-their-own-as-a-complete-person-first/ "旅行日志0206：如果希望别人把自己当做完整的人，需要自己先把自己当做完整的人"
  [12]: http://www.capechina.org/2011/09/ghana-walden-no-aventure-but-nostalgia/ "加纳散记：没有艳遇，但是留恋"
  [13]: http://www.capechina.org/2011/09/travel-side-story-while-walking-side-nonsense/ "旅行番外篇：边走边看边扯淡"
  [14]: http://www.capechina.org/2011/09/south-africa-tour-wineries/ "南非葡萄酒庄之旅"
  [15]: http://www.capechina.org/2011/10/mauritius-running-account-another-good-stop-but-also-a-beautiful-day/ "毛里求斯流水账：又是美好的一站，又是美好的一天"
- [16]: http://www.hicape.com/2011/10/travel-interleaved-india-incredibles-please-give-me-more-light/ "旅行插叙•印度不思议：请给我更多的光"
+ [16]: https://www.capechina.org/2011/10/travel-interleaved-india-incredibles-please-give-me-more-light/ "旅行插叙•印度不思议：请给我更多的光"
  [17]: http://www.capechina.org/2011/10/travel-log-0310-let-me-prostrate-in-the-good-graces-of-india/ "旅行日志0310：让我匍匐在印度的石榴裙下"
  [18]: http://www.capechina.org/2011/10/1740/ "越南印象•情迷西贡"
  [19]: http://www.capechina.org/2011/10/travel-log-0115-ordinary-day-on-board/ "旅行日志0115：船上平凡的一天"

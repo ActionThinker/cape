@@ -45,7 +45,7 @@ tags:
 
 这种新的革命，区别于传统的组织结构与社会运动方式，并不直接和特定的社会议题做对抗，而是和其他国家的同好联结起来，致力于创造一种“革命后的世界”，她和她的直走团队不仅以类似公社的方式经营起这家不大的店铺，更是将更多青年人的搞怪与创新精神，投入到了传统的街头运动中去。
 
-[<img class="alignnone size-full wp-image-3600" title="SONY DSC" src="http://www.capechina.org/wp-content/uploads/2012/06/13.jpg" alt="" width="640" height="427" srcset="http://hicape.com/wp-content/uploads/2012/06/13.jpg 640w, http://hicape.com/wp-content/uploads/2012/06/13-300x200.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" />][1]
+[<img class="alignnone size-full wp-image-3600" title="SONY DSC" src="http://www.capechina.org/wp-content/uploads/2012/06/13.jpg" alt="" width="640" height="427" srcset="https://www.capechina.org/wp-content/uploads/2012/06/13.jpg 640w, https://www.capechina.org/wp-content/uploads/2012/06/13-300x200.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" />][1]
 
 （庄皓然 摄影）
 

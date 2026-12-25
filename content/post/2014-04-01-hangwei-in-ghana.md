@@ -32,7 +32,7 @@ tags:
   
 如此迷人之景，无奈背后的故事确是血腥又残酷。这座白色城堡是当初贩卖黑奴的大本营，也是如今很多西方黑人的寻根之地。岁月为城堡刻下了斑驳的痕迹，但依然还能想象出加纳最初作为黄金贸易中心的繁荣和往昔贩卖黑奴的悲怆历史。
 
-[<img class="alignnone  wp-image-8545" alt="Hangwei-in-Ghana" src="http://hicape.com/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg" width="480" height="360" srcset="http://hicape.com/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg 800w, http://hicape.com/wp-content/uploads/2014/03/Hangwei-in-Ghana-300x225.jpeg 300w" sizes="(max-width: 480px) 100vw, 480px" />][1]
+[<img class="alignnone  wp-image-8545" alt="Hangwei-in-Ghana" src="https://www.capechina.org/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg" width="480" height="360" srcset="https://www.capechina.org/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg 800w, https://www.capechina.org/wp-content/uploads/2014/03/Hangwei-in-Ghana-300x225.jpeg 300w" sizes="(max-width: 480px) 100vw, 480px" />][1]
 
 （图：李杭蔚在加纳）
 
@@ -66,4 +66,4 @@ tags:
 
 注：本文原文来自于内容合作伙伴《<a href="http://www.chinagoingout.org/archives/773" target="_blank">中南对话</a>》
 
- [1]: http://hicape.com/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg

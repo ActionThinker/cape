@@ -66,5 +66,5 @@ by赵轩
 </p>
 
 <p style="text-align: left;" align="center">
-  赵轩 SAS环球游学 《<a href="hicape.com/2011/07/diaries-zhaoxuan/">追寻生命之光&#8211;环球游学，那些并不遥远的故事</a>》
+  赵轩 SAS环球游学 《<a href="https://www.capechina.org/2011/07/diaries-zhaoxuan/">追寻生命之光&#8211;环球游学，那些并不遥远的故事</a>》
 </p>

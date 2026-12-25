@@ -28,7 +28,7 @@ tags:
  **地理位置：纽约州**  
  **校园环境：城市**
 
-[<img class="alignnone size-full wp-image-3641" title="1" src="http://www.capechina.org/wp-content/uploads/2012/07/1.jpg" alt="" width="580" height="337" srcset="http://hicape.com/wp-content/uploads/2012/07/1.jpg 580w, http://hicape.com/wp-content/uploads/2012/07/1-300x174.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-3641" title="1" src="http://www.capechina.org/wp-content/uploads/2012/07/1.jpg" alt="" width="580" height="337" srcset="https://www.capechina.org/wp-content/uploads/2012/07/1.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/07/1-300x174.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 Cox Hall位于学校由建筑构成的四方形庭院正前方，是詹姆士一世时期建筑的典型代表。
 

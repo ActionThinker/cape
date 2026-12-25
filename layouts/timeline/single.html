@@ -1,0 +1,101 @@
+{{- $tl := hugo.Data.timeline.years -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>编年史 · 2011—2019 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 编年史：2011 年 6 月 13 日成立，第一场 Meetup，31 城 102 场，三周年、四周年……到 2026 年十五周年数字档案。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/timeline/" | relURL }}" class="is-current">编年史</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">编年史 · TIMELINE</p>
+    <h1 class="hero-title">2011 — 2019</h1>
+    <p class="lead">从一篇博文、第一场 Meetup，到 31 城 102 场——CAPE 大事记。</p>
+  </section>
+
+  <nav class="tl-yearnav wrap" aria-label="年份">
+    {{- range $tl }}
+    <a href="#y{{ .year }}">{{ .year }}</a>
+    {{- end }}
+  </nav>
+
+  {{- range $tl }}
+  <section class="tl-year wrap" id="y{{ .year }}">
+    <header class="tl-yhead">
+      <h2>{{ .year }}</h2>
+      <span>{{ len .events }} 件事</span>
+    </header>
+    <ol class="tl-list">
+      {{- range .events }}
+      <li class="tl-item">
+        <span class="tl-date">{{ .date }}</span>
+        <div class="tl-body">
+          <h3>{{ .title }}{{ with .tag }} <em>{{ . }}</em>{{ end }}</h3>
+          <p>{{ .text }}</p>
+          {{- with .url }}
+          <a class="tl-more" href="{{ . }}">查看 <span aria-hidden="true">→</span></a>
+          {{- end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+  {{- end }}
+
+  <p class="mp-note wrap" style="margin:30px 0 70px">想更完整地了解「CAPE 是什么」：<a href="{{ "/why/" | relURL }}">《创办初衷》</a> · <a href="{{ "/about/" | relURL }}">关于 CAPE</a></p>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

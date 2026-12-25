@@ -55,7 +55,7 @@ tags:
 
 &nbsp;
 
-<img class="alignnone size-full wp-image-4857" alt="1" src="http://www.hicape.com/wp-content/uploads/2012/12/12-e1355851204323.jpg" width="640" height="428" /> 
+<img class="alignnone size-full wp-image-4857" alt="1" src="https://www.capechina.org/wp-content/uploads/2012/12/12-e1355851204323.jpg" width="640" height="428" /> 
 
 #### **海绵宝宝**
 
@@ -167,7 +167,7 @@ tags:
 
 #### **关于CAPE Talk——Talk with Changemaker**
 
-CAPE Talk鼓励大家发现和采访身边的<a href="http://www.hicape.com/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+CAPE Talk鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
 &nbsp;
 

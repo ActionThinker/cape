@@ -50,13 +50,13 @@ tags:
 
 说起食，就不得不谈的是土耳其的主妇，据调查大部分土耳其女人们结婚后都做了家庭主妇，丈夫早出晚归工作，心灵手巧的女人们便在家里操持家务，串门聊天喝茶做点心带孩子。虽然悠闲而轻松的他们让我羡慕，但这种“主妇趋势”是越来越少，我问过很多土耳其年轻的女孩子包括家里的姐妹们，她们大多想有自己的工作而不愿像他们的母亲一辈做主妇。这也是土耳其社会一个不小的改变吧。
 
-[<img class="aligncenter size-medium wp-image-1603" title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/110-300x30.jpg" alt="" width="371" height="37" srcset="http://hicape.com/wp-content/uploads/2011/09/110-300x30.jpg 300w, http://hicape.com/wp-content/uploads/2011/09/110.jpg 638w" sizes="(max-width: 371px) 100vw, 371px" />][2]
+[<img class="aligncenter size-medium wp-image-1603" title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/110-300x30.jpg" alt="" width="371" height="37" srcset="https://www.capechina.org/wp-content/uploads/2011/09/110-300x30.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/09/110.jpg 638w" sizes="(max-width: 371px) 100vw, 371px" />][2]
 
 **住**：把房子刷成各种颜色很有爱；依山而建的一个个小房子；铺着羊毛地毯的精致室内
 
 **行**：一个字—贵！从公交和地铁说起，上去就是两里拉（人民币8块多），但是由于人口少，所以很多时候车上都是有空座位滴！两个字—舒服！拿大巴和火车举例：土耳其的大巴系统绝对是你见过的最赞的，里面有像空姐服务员一样的“巴哥”为你时不时送来饮料茶咖啡和水，这还不算，记得我从伊斯坦布尔回到我住的城市kocaeli的（两小时车程）竟然还有无线网提供，但同时价位也是很高差不多60多元人民币的样子。火车上也不是特别拥挤，座位明显比国内的宽敞很多。
 
-[<img class="aligncenter size-medium wp-image-1604" title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/111-300x30.jpg" alt="" width="407" height="40" srcset="http://hicape.com/wp-content/uploads/2011/09/111-300x30.jpg 300w, http://hicape.com/wp-content/uploads/2011/09/111.jpg 648w" sizes="(max-width: 407px) 100vw, 407px" />][3]
+[<img class="aligncenter size-medium wp-image-1604" title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/111-300x30.jpg" alt="" width="407" height="40" srcset="https://www.capechina.org/wp-content/uploads/2011/09/111-300x30.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/09/111.jpg 648w" sizes="(max-width: 407px) 100vw, 407px" />][3]
 
 by  [@李莹莹lynee][4] 
 

@@ -27,7 +27,7 @@ tags:
 公立/私立：私立  
 地理位置：加利福尼亚州  
 校园环境：郊区**  
-[<img class="alignnone size-full wp-image-3801" title="111" alt="" src="http://www.www.hicape.com/wp-content/uploads/2012/07/111.jpg" width="580" height="387" srcset="http://hicape.com/wp-content/uploads/2012/07/111.jpg 580w, http://hicape.com/wp-content/uploads/2012/07/111-300x200.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]  
+[<img class="alignnone size-full wp-image-3801" title="111" alt="" src="http://www.https://www.capechina.org/wp-content/uploads/2012/07/111.jpg" width="580" height="387" srcset="https://www.capechina.org/wp-content/uploads/2012/07/111.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/07/111-300x200.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]  
 **  
 ** 
 
@@ -63,4 +63,4 @@ tags:
 
 &nbsp;
 
- [1]: http://www.www.hicape.com/wp-content/uploads/2012/07/111.jpg
+ [1]: http://www.https://www.capechina.org/wp-content/uploads/2012/07/111.jpg

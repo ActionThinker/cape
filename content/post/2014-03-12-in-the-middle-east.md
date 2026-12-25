@@ -26,7 +26,7 @@ tags:
   文／<a href="http://weibo.com/u/2352911594" target="_blank">敖弦</a>
 </p>
 
-[<img class="alignnone  wp-image-8589" alt="1384284831" src="http://hicape.com/wp-content/uploads/2014/03/1384284831.jpg" width="576" height="382" srcset="http://hicape.com/wp-content/uploads/2014/03/1384284831.jpg 960w, http://hicape.com/wp-content/uploads/2014/03/1384284831-300x199.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" />][1]
+[<img class="alignnone  wp-image-8589" alt="1384284831" src="https://www.capechina.org/wp-content/uploads/2014/03/1384284831.jpg" width="576" height="382" srcset="https://www.capechina.org/wp-content/uploads/2014/03/1384284831.jpg 960w, https://www.capechina.org/wp-content/uploads/2014/03/1384284831-300x199.jpg 300w" sizes="(max-width: 576px) 100vw, 576px" />][1]
 
 一口气看完了自己在伊朗的记的日记，每个细节每个心理活动，像是再把那些回忆记录了一遍，心情难免又复杂了。重听当时听的音乐，听觉加速了脑海中涌动的画面，当时的呼吸，当时的热度。
 
@@ -52,4 +52,4 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2014/03/1384284831.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2014/03/1384284831.jpg

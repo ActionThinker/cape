@@ -47,7 +47,7 @@ tags:
 
 _**<span style="font-size: medium; color: #0000ff;">&#8220;我很喜欢天天都能吸收新知识的感觉。所以，我的实习让我天天都很快乐。&#8221;</span>**_
 
-[<img class="alignnone size-full wp-image-2412" title="2" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/2.jpg" width="720" height="540" srcset="http://hicape.com/wp-content/uploads/2012/02/2.jpg 720w, http://hicape.com/wp-content/uploads/2012/02/2-300x225.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" />][1]
+[<img class="alignnone size-full wp-image-2412" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/2.jpg" width="720" height="540" srcset="https://www.capechina.org/wp-content/uploads/2012/02/2.jpg 720w, https://www.capechina.org/wp-content/uploads/2012/02/2-300x225.jpg 300w" sizes="(max-width: 720px) 100vw, 720px" />][1]
 
 庄巧祎，雪城大学国际关系研究生，本科南京大学对外汉语专业。大三开始给一个联合国退休的大叔做汉语辅导，大四时期加入南大模拟联合国协会。在[联合国经济及社会理事会][2]  （Economic and Social Council， ECOSOC， 经社理事会）秘书处实习。
 
@@ -59,7 +59,7 @@ _Z:_ 经济社会理事会（ECOSOC）是按[联合国宪章][3]成立的一个�
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2411" title="1" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/1-e1328582392268.jpg" width="500" height="375" />][6]
+[<img class="alignnone size-full wp-image-2411" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/1-e1328582392268.jpg" width="500" height="375" />][6]
 
 **G: 是哪些原因促使你选择去联合国ECOSOC组织实习呢？**
 
@@ -89,7 +89,7 @@ _Z:_ 经社理事会是专门讨论经济和社会发展议题的一个委员会
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2414" title="4" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/4-e1328582467252.jpg" width="500" height="375" />][11]
+[<img class="alignnone size-full wp-image-2414" title="4" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/4-e1328582467252.jpg" width="500" height="375" />][11]
 
 **G: 在实习开始前，你对在联合国的实习工作的期望值怎么样？与实际工作又会有一些什么样的差距呢？**
 
@@ -97,7 +97,7 @@ Z: 因为申请很多，竞争激烈，所以大家都有特别高的expectation
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2413" title="3" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/3-e1328582510106.jpg" width="500" height="375" />][12]
+[<img class="alignnone size-full wp-image-2413" title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/3-e1328582510106.jpg" width="500" height="375" />][12]
 
 **G: 想必在你的实习过程中一定困难重重，你遇到过哪些困哪呢？你又是怎么克服的？**
 
@@ -205,7 +205,7 @@ Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个�
 
 &nbsp;
 
-[<img class="alignnone size-full wp-image-2415" title="5" alt="" src="http://www.hicape.com/wp-content/uploads/2012/02/5-e1328582633629.jpg" width="500" height="666" />][20]
+[<img class="alignnone size-full wp-image-2415" title="5" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/5-e1328582633629.jpg" width="500" height="666" />][20]
 
 &nbsp;
 
@@ -249,18 +249,18 @@ Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个�
   </div>
 </div>
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/02/2.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/02/2.jpg
  [2]: http://www.un.org/zh/ecosoc/
  [3]: http://www.un.org/zh/documents/charter/
  [4]: http://www.un.org/en/development/desa/index.htm
  [5]: http://www.unctad.org/
- [6]: http://www.hicape.com/wp-content/uploads/2012/02/1.jpg
+ [6]: https://www.capechina.org/wp-content/uploads/2012/02/1.jpg
  [7]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn1 ""
  [8]: http://www.undg.org/?P=7
  [9]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn2 ""
  [10]: http://www.un.org/zh/cyberschoolbus/modelun/
- [11]: http://www.hicape.com/wp-content/uploads/2012/02/4.jpg
- [12]: http://www.hicape.com/wp-content/uploads/2012/02/3.jpg
+ [11]: https://www.capechina.org/wp-content/uploads/2012/02/4.jpg
+ [12]: https://www.capechina.org/wp-content/uploads/2012/02/3.jpg
  [13]: http://movie.douban.com/subject/1468962/
  [14]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn3 ""
  [15]: http://www.youku.com/playlist_show/id_4540216.html
@@ -268,4 +268,4 @@ Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个�
  [17]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn4 ""
  [18]: http://treatybodyreport.org/
  [19]: http://en.wikipedia.org/wiki/International_Foundation_for_Electoral_Systems
- [20]: http://www.hicape.com/wp-content/uploads/2012/02/5.jpg
+ [20]: https://www.capechina.org/wp-content/uploads/2012/02/5.jpg

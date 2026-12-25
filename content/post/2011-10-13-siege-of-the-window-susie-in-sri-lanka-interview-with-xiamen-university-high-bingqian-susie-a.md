@@ -30,7 +30,7 @@ tags:
 
 &nbsp;
 
-[<img class="aligncenter size-medium wp-image-1813" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg" alt="" width="220" height="300" srcset="http://hicape.com/wp-content/uploads/2011/10/19-220x300.jpg 220w, http://hicape.com/wp-content/uploads/2011/10/19.jpg 313w" sizes="(max-width: 220px) 100vw, 220px" />][1]
+[<img class="aligncenter size-medium wp-image-1813" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg" alt="" width="220" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg 220w, https://www.capechina.org/wp-content/uploads/2011/10/19.jpg 313w" sizes="(max-width: 220px) 100vw, 220px" />][1]
 
 &nbsp;
 
@@ -65,7 +65,7 @@ Susie:
 </p>
 
 <p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/111.jpg"><img class="aligncenter size-medium wp-image-1815" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg" alt="" width="300" height="222" srcset="http://hicape.com/wp-content/uploads/2011/10/111-300x222.jpg 300w, http://hicape.com/wp-content/uploads/2011/10/111.jpg 352w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/10/111.jpg"><img class="aligncenter size-medium wp-image-1815" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg" alt="" width="300" height="222" srcset="https://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/111.jpg 352w" sizes="(max-width: 300px) 100vw, 300px" /></a>
 </p>
 
 <p style="text-align: center;">
@@ -73,7 +73,7 @@ Susie:
 </p>
 
 <p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/112.jpg"><img class="aligncenter size-medium wp-image-1816" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg" alt="" width="300" height="225" srcset="http://hicape.com/wp-content/uploads/2011/10/112-300x225.jpg 300w, http://hicape.com/wp-content/uploads/2011/10/112.jpg 351w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/10/112.jpg"><img class="aligncenter size-medium wp-image-1816" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg" alt="" width="300" height="225" srcset="https://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/112.jpg 351w" sizes="(max-width: 300px) 100vw, 300px" /></a>
 </p>
 
 <p style="text-align: center;">
@@ -81,7 +81,7 @@ Susie:
 </p>
 
 <p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/113.jpg"><img class="aligncenter size-medium wp-image-1817" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg" alt="" width="219" height="300" srcset="http://hicape.com/wp-content/uploads/2011/10/113-219x300.jpg 219w, http://hicape.com/wp-content/uploads/2011/10/113.jpg 274w" sizes="(max-width: 219px) 100vw, 219px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/10/113.jpg"><img class="aligncenter size-medium wp-image-1817" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg" alt="" width="219" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg 219w, https://www.capechina.org/wp-content/uploads/2011/10/113.jpg 274w" sizes="(max-width: 219px) 100vw, 219px" /></a>
 </p>
 
 三米多高的大佛。进寺庙要脱掉鞋子以示尊敬。女性进佛家的寺庙还必须穿裙子。我穿的这条还是host family的妈妈借给我的呢！
@@ -91,7 +91,7 @@ Susie:
 </p>
 
 <p style="text-align: left;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/114.jpg"><img class="aligncenter size-medium wp-image-1818" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg" alt="" width="300" height="223" srcset="http://hicape.com/wp-content/uploads/2011/10/114-300x223.jpg 300w, http://hicape.com/wp-content/uploads/2011/10/114.jpg 418w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+  <a href="http://www.capechina.org/wp-content/uploads/2011/10/114.jpg"><img class="aligncenter size-medium wp-image-1818" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg" alt="" width="300" height="223" srcset="https://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/114.jpg 418w" sizes="(max-width: 300px) 100vw, 300px" /></a>
 </p>
 
 南部的unawatuna是一个小小的海湾。日落黄昏，夕阳将云彩镀金，路边成片的椰子树硕果累累，海面上是年轻人在冲浪戏水，金色的沙滩老夫妻牵手漫步，孩子追逐嬉戏黝黑的肌肤闪着俏皮的光。印度洋湛蓝的开阔胸怀包揽一切浮云，吹散发丝的拂面海风、伴着烛光的咖喱美食和五彩斑斓的海鲜大餐，绝对是你不想错过的奢侈梦境。我忍不住闭上眼睛深深吸了口气，是海水的淡咸和诱人的椰香，还有挚友陪伴身边的幸福的味道。神马？?你说我败金？这里的海滨餐厅开胃红酒+主食+餐后甜点价格也不过500兰卡卢比，折合人民币也不过30元上下！一个“king coconut（椰子王？）”只要20卢比（1.2元人民币），比水还便宜呢！家庭旅馆海景房？带独立卫生间的双人间2000卢比一个晚上，老板还好心地主动让我们五个人挤一间，于是每个人每晚只要400卢比，折合人民币25元！这样的物价，让人想不欢心都不行呀~

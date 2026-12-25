@@ -26,7 +26,7 @@ tags:
   文/李东
 </p>
 
-<img class="alignnone" alt="" src="http://www.hicape.com/wp-content/uploads/2012/05/15-300x300.jpg" width="300" height="300" /> 
+<img class="alignnone" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/15-300x300.jpg" width="300" height="300" /> 
 
 结束第一个学期教学实习的前一天晚上，我凌晨四点才睡，我用最好的手工做了一个五色正十二面体模型准备送给我的Mentor Teacher Ms. Liebov。我有无数的话想对这位于我人生有重大影响的人说，下笔时却泪落千行。一封短信，道不尽我所有的感激和感动。
 

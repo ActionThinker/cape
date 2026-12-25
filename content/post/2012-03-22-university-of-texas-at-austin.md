@@ -28,7 +28,7 @@ tags:
  **地理位置：德克萨斯州**  
  **校园环境：城市**
 
-[<img class="alignnone size-full wp-image-2867" title="德州大学奥斯汀分校" src="http://www.capechina.org/wp-content/uploads/2012/03/德州大学奥斯汀分校.jpg" alt="" width="574" height="381" srcset="http://hicape.com/wp-content/uploads/2012/03/德州大学奥斯汀分校.jpg 574w, http://hicape.com/wp-content/uploads/2012/03/德州大学奥斯汀分校-300x199.jpg 300w" sizes="(max-width: 574px) 100vw, 574px" />][1]
+[<img class="alignnone size-full wp-image-2867" title="德州大学奥斯汀分校" src="http://www.capechina.org/wp-content/uploads/2012/03/德州大学奥斯汀分校.jpg" alt="" width="574" height="381" srcset="https://www.capechina.org/wp-content/uploads/2012/03/德州大学奥斯汀分校.jpg 574w, https://www.capechina.org/wp-content/uploads/2012/03/德州大学奥斯汀分校-300x199.jpg 300w" sizes="(max-width: 574px) 100vw, 574px" />][1]
 
 <a href="http://www.utexas.edu/" target="_blank">德州大学奥斯汀分校</a>（University of Texas at Austin，简写UT），坐落于德克萨斯州首府奥斯汀市。**作为美国南方最富盛名的大学之一，她已拥有了超过一百二十年的历史。**Everything is Bigger in Texas（德州的什么都大一点儿）。这句话在UT无疑得到了完美体现。超过五万名学生，两千多人的师资团队，每天穿梭于主校区的18个学院之间，若要比较校园规模，UT在全美绝对名列前茅。
 

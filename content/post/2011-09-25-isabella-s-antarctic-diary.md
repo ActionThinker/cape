@@ -71,21 +71,21 @@ tags:
 
 【系列南极日记连载文章目录】
 
-  * <a href="http://www.hicape.com/?p=1680" target="_blank">三个月拉到两万美金，我是怎么做到的</a>
-  * <a href="http://www.hicape.com/?p=1683" target="_blank">布宜諾斯艾利斯，拉丁美洲的巴黎？</a>
+  * <a href="https://www.capechina.org/?p=1680" target="_blank">三个月拉到两万美金，我是怎么做到的</a>
+  * <a href="https://www.capechina.org/?p=1683" target="_blank">布宜諾斯艾利斯，拉丁美洲的巴黎？</a>
   * [抵达全球最南端的城市&#8212;乌苏怀亚 居然先跟中东结缘？][1]
   * [第一天的会议，新能源、信息真空和有关此行的意义][2]
-  * <a href="http://www.hicape.com/2011/10/i-antarctic-serial-d-what-is-the-most-important-team/" target="_blank">团队里什么才是最重要</a>
-  * <a href="http://www.hicape.com/2011/10/i-antarctic-serial-e-leave-the-antarctic-try-to-be-brave-and-do-not-try-to-be-brave/" target="_blank">启程南极，逞强与不逞强？</a>
-  * <a href="http://www.hicape.com/2011/11/wo-di-nan-ji-lian-zai-liu-deng-xue-shan/" target="_blank">登雪山</a>
-  * <a href="http://www.hicape.com/2011/11/wo-di-nan-ji-lian-zai-qi-nan-ji-di-xue/" target="_blank">南极的雪</a>
-  * <a href="http://www.hicape.com/2011/11/wo-di-nan-ji-lian-zai-ba-ni-di-kong-ju-shi-shi-me/" target="_blank">你的恐惧是什么？</a>
-  * <a href="http://www.hicape.com/2011/11/wo-di-nan-ji-lian-zai-jiu-zao-gao-zhang-peng-lou-shui/" target="_blank">糟糕！帐篷漏水！</a>
-  * <a href="http://www.hicape.com/2011/12/wo-di-nan-ji-lian-zai-shi-zhong-xi-mo-ca-di-di-yi-ci-wei-ji/" target="_blank">中西摩擦的第一次危机</a>
+  * <a href="https://www.capechina.org/2011/10/i-antarctic-serial-d-what-is-the-most-important-team/" target="_blank">团队里什么才是最重要</a>
+  * <a href="https://www.capechina.org/2011/10/i-antarctic-serial-e-leave-the-antarctic-try-to-be-brave-and-do-not-try-to-be-brave/" target="_blank">启程南极，逞强与不逞强？</a>
+  * <a href="https://www.capechina.org/2011/11/wo-di-nan-ji-lian-zai-liu-deng-xue-shan/" target="_blank">登雪山</a>
+  * <a href="https://www.capechina.org/2011/11/wo-di-nan-ji-lian-zai-qi-nan-ji-di-xue/" target="_blank">南极的雪</a>
+  * <a href="https://www.capechina.org/2011/11/wo-di-nan-ji-lian-zai-ba-ni-di-kong-ju-shi-shi-me/" target="_blank">你的恐惧是什么？</a>
+  * <a href="https://www.capechina.org/2011/11/wo-di-nan-ji-lian-zai-jiu-zao-gao-zhang-peng-lou-shui/" target="_blank">糟糕！帐篷漏水！</a>
+  * <a href="https://www.capechina.org/2011/12/wo-di-nan-ji-lian-zai-shi-zhong-xi-mo-ca-di-di-yi-ci-wei-ji/" target="_blank">中西摩擦的第一次危机</a>
 
 <div>
   注：isabella授权CAPE转载其系列南极日记，欢迎转载，但转载时注明出处。
 </div>
 
- [1]: http://www.hicape.com/2011/10/arrived-at-the-southernmost-city-in-the-world/
- [2]: http://www.hicape.com/2011/10/antarctic-serial-i-c-the-first-day-of-the-meeting-new-energy-information-vacuum-and-the-significance-of-this-trip/
+ [1]: https://www.capechina.org/2011/10/arrived-at-the-southernmost-city-in-the-world/
+ [2]: https://www.capechina.org/2011/10/antarctic-serial-i-c-the-first-day-of-the-meeting-new-energy-information-vacuum-and-the-significance-of-this-trip/

@@ -37,13 +37,13 @@ tags:
 
 当时的想法可不是大家现在看到的港漂种子那么鲜活具体。只是一个非常懵懂的小想法。最开始考虑过做一个博客或者网站，可是很快就意识到我拥有的只是判断资源是否合适的能力，暂时还不具备掌握香港所有资源的能力。因此如果我的想法想要成型，必须要更多的阅历和一个成熟的能够影响他人支持我的想法。
 
-当时正值CAPE推出城市联络负责人招募（<a href="http://hicape.com/2013/02/local-caper/" target="_blank">LCD计划</a>），我便抱着试试看的心态去报了名。CAPE的创始人陈露亲自面试的我，当时我也不知道我哪里来的勇气，把港漂现状、我的想法以及我需要的资源支持非常直接地表达了出来。
+当时正值CAPE推出城市联络负责人招募（<a href="https://www.capechina.org/2013/02/local-caper/" target="_blank">LCD计划</a>），我便抱着试试看的心态去报了名。CAPE的创始人陈露亲自面试的我，当时我也不知道我哪里来的勇气，把港漂现状、我的想法以及我需要的资源支持非常直接地表达了出来。
 
 也许是当时“蝗虫”热刚过，大家对香港的大陆人现状比较了解。露总对我的想法表达了支持，并鼓励我在本地构建团队，思考一下如何开展我们的线上线下活动。
 
 我像是突然被肯定了一样，立马动手在人人网上写了一篇团队招募的文章，并给自己的想法取名叫“港漂种子”。当时毫无经验的我将一篇招募贴写得混乱无比，但是让我惊喜的是，还是有很多的朋友关注了这个理念，并向我发来了或合作或建议的邮件。同时露总给我提供了代表CAPE参加CAPE x iJoin香港宣讲会的资格，我在港大和中大分别做了两次宣讲会，表达了自己的理念和期望。于是经过了一对一的长时间面试和对于每一位成员专业、经验、院校等的分析，在2013年3月，我们团队正式成立了！
 
-[<img class="alignnone  wp-image-7761" alt="QQ20131011-2" src="http://hicape.com/wp-content/uploads/2013/10/QQ20131011-2.png" width="514" height="328" srcset="http://hicape.com/wp-content/uploads/2013/10/QQ20131011-2.png 834w, http://hicape.com/wp-content/uploads/2013/10/QQ20131011-2-300x191.png 300w" sizes="(max-width: 514px) 100vw, 514px" />][1]
+[<img class="alignnone  wp-image-7761" alt="QQ20131011-2" src="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131011-2.png" width="514" height="328" srcset="https://www.capechina.org/wp-content/uploads/2013/10/QQ20131011-2.png 834w, https://www.capechina.org/wp-content/uploads/2013/10/QQ20131011-2-300x191.png 300w" sizes="(max-width: 514px) 100vw, 514px" />][1]
 
 （优悦杂志九月刊港漂种子专题）
 
@@ -148,7 +148,7 @@ tags:
 
 我们为积极推动行动与改变的Founder开辟一个渠道，让他们有机会将自己的创想和行动故事分享给更多伙伴。对于初创项目的Founder，我们希望听到你开启一个项目或者创立一个组织的故事，是什么原因促使了你的这一选择和行动，你希望推动怎样的改变，你的创想和思考又是什么？而对于成熟机构的Founder，我们想听到你如何开创组织的经验和故事，还有你对你从事领域的观察和思考是什么？我们希望通过Founder们的分享，让更多人参与到积极行动与改变的计划之中来，让初创者的项目获得更多关注，让经验者的经验传递的更远。==>>>**[马上投稿][6]**
 
- [1]: http://hicape.com/wp-content/uploads/2013/10/QQ20131011-2.png
+ [1]: https://www.capechina.org/wp-content/uploads/2013/10/QQ20131011-2.png
  [2]: http://pic.yupoo.com/chenluaihr_v/De4KG7nx/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/De4KGxbe/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/De4MTvXQ/medium.jpg

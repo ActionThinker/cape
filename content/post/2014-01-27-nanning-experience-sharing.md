@@ -111,7 +111,7 @@ tags:
 
 在后期邮件中除了表达对大家后续故事的期待，还把收集来的大家想做的事、寻找的资源，比如召集德语、博弈论的学习伙伴、寻适合做厨<span style="font-family: 'Times New Roman';">pa</span><span style="font-family: 宋体;">的场地等，汇总成召集帖附于邮件末尾，方便勾搭。</span>
 
-因为现场知识容量较大，后期回顾文案在多位小伙伴的帮忙下才最终完成，见<a href="http://hicape.com/2014/01/nanning-meetup-review-2/" target="_blank">《【南宁播报】<span style="font-family: 'Times New Roman';">1.19 </span><span style="font-family: 宋体;">美式知识</span><span style="font-family: 'Times New Roman';">“</span><span style="font-family: 宋体;">聚餐</span><span style="font-family: 'Times New Roman';">”</span><span style="font-family: 宋体;">回顾》</span></a>。
+因为现场知识容量较大，后期回顾文案在多位小伙伴的帮忙下才最终完成，见<a href="https://www.capechina.org/2014/01/nanning-meetup-review-2/" target="_blank">《【南宁播报】<span style="font-family: 'Times New Roman';">1.19 </span><span style="font-family: 宋体;">美式知识</span><span style="font-family: 'Times New Roman';">“</span><span style="font-family: 宋体;">聚餐</span><span style="font-family: 'Times New Roman';">”</span><span style="font-family: 宋体;">回顾》</span></a>。
 
 <span style="color: #ff0000;">Tips:</span>
 
@@ -134,7 +134,7 @@ tags:
 关于活动组织，任何建议意见或想法欢迎联系闪闪：<span style="font-family: 'Times New Roman';">Amie201133@gmail.com</span>
 
  [1]: http://www.dijiuke.com/class/view/0000hCa
- [2]: http://hicape.com/ai1ec_event/nanning-1/?instance_id=146
+ [2]: https://www.capechina.org/ai1ec_event/nanning-1/?instance_id=146
  [3]: https://drive.google.com/
  [4]: https://skydrive.live.com/
  [5]: http://www.colorwork.com/#

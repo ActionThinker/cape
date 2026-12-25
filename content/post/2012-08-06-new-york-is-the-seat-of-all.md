@@ -39,7 +39,7 @@ tags:
 
 没有一个城市可以如纽约那样集中财富，并且和过去几百年的历史，<wbr />文明有着千丝万缕的联系。<wbr />乔治华盛顿在这里宣布就任美国第一任总统，纽约证交所，纳斯达克坐落在曼哈顿。大都会博物馆里收藏着古希腊铠甲，埃及墓穴，<wbr />中国壁画，以及数不清的塞尚，莫奈，马蒂斯和毕加索的作品。<wbr />第五大道上陈列着世界最奢侈最时尚的 品牌。所以，慕名而来的人们，无不为高耸入云的摩天大楼惊叹，<wbr />无不为霓虹闪烁的夜色眩晕，无不为光怪陆离的梦想兴奋万分。
 
-[<img class="alignnone size-full wp-image-7350" alt="1" src="http://hicape.com/wp-content/uploads/2012/08/12.jpg" width="580" height="403" srcset="http://hicape.com/wp-content/uploads/2012/08/12.jpg 580w, http://hicape.com/wp-content/uploads/2012/08/12-300x208.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[<img class="alignnone size-full wp-image-7350" alt="1" src="https://www.capechina.org/wp-content/uploads/2012/08/12.jpg" width="580" height="403" srcset="https://www.capechina.org/wp-content/uploads/2012/08/12.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/08/12-300x208.jpg 300w" sizes="(max-width: 580px) 100vw, 580px" />][1]
 
 &nbsp;
 
@@ -51,7 +51,7 @@ tags:
 
 坐在皇后区法拉盛的川菜馆里，四周是操各种方言就餐的华人。<wbr />突然很想问自己：到底有没有外面的世界呢？十八岁的时候，<wbr />我决心要离家看看世界，总觉得外面的 世界无比大，会很精彩，别人在过着我们所不知道的人生。可事实呢？<wbr />在偌大的法拉盛，即使离家千万里，<wbr />许多人过日子也不过是白天在当地的中国餐馆，超市，商店打工，晚上留在屋里或网吧玩电脑，和国内日子相差无几。<wbr />电脑和网络，就是生活全部。周末喝喝早茶，打打麻将，<wbr />整天凑在自己人的圈子里，英文都没有进步甚至开 口都艰难。就像那首歌唱过的那样，“外面的世界很精彩，<wbr />外面的世界很无奈。”光是听到精彩，就觉得激动，至于无奈，<wbr />似乎生存的无奈总是盖过了精彩。或者说，根本没有外面的世界，<wbr />只要把自己包裹在厚厚的外壳里，这个世界其实说穿了，很小很小。
 
-[<img class="alignnone size-full wp-image-7351" alt="2" src="http://hicape.com/wp-content/uploads/2012/08/23.jpg" width="518" height="445" srcset="http://hicape.com/wp-content/uploads/2012/08/23.jpg 518w, http://hicape.com/wp-content/uploads/2012/08/23-300x257.jpg 300w" sizes="(max-width: 518px) 100vw, 518px" />][2]
+[<img class="alignnone size-full wp-image-7351" alt="2" src="https://www.capechina.org/wp-content/uploads/2012/08/23.jpg" width="518" height="445" srcset="https://www.capechina.org/wp-content/uploads/2012/08/23.jpg 518w, https://www.capechina.org/wp-content/uploads/2012/08/23-300x257.jpg 300w" sizes="(max-width: 518px) 100vw, 518px" />][2]
 
 我知道大部分的华人，只要是在大陆生活过一段年岁的华人，<wbr />他们的行为和方式在到达纽约的那一刻就凝固了，<wbr />他们用这种文化的骄傲与坚持表达思乡之情。尽管很 少 有人承认故乡更好。我不知道他们是否生活得精彩，<wbr />可是他们的黑眼圈鱼尾纹告诉我这里即使精彩，<wbr />但是没有家国庇护的个体却是那么的艰辛与沧桑。于是我不解， 为什么那么多人仍然不顾一切，抛妻弃子地涌向这里，<wbr />任由流年偷换呢？
 
@@ -77,5 +77,5 @@ tags:
 
 &nbsp;
 
- [1]: http://hicape.com/wp-content/uploads/2012/08/12.jpg
- [2]: http://hicape.com/wp-content/uploads/2012/08/23.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/08/12.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2012/08/23.jpg

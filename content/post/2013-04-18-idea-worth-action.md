@@ -170,7 +170,7 @@ Isabella最后分享说：**一件事情做专做好，看似遥不可及的事�
 
 第三个进程开始时，时针已经走到了十点。众人分为数小组讨论最为认可的方案，并把它做完整的称述，使全场的气氛达到一个顶点。思想碰撞所触碰的火花已足以头晕目眩，求知欲与表达欲这一刻齐齐依附在每一个人身上。不直抒胸臆的表达，哪里能够善罢甘休。二十分钟的讨论似乎还是太少，不够说不够讲。
 
-<img class="alignnone  wp-image-5526" alt="OLYMPUS DIGITAL CAMERA" src="http:// hicape.com/wp-content/uploads/2013/04/P32905881-1024x682.jpg" width="430" height="286" /> 
+<img class="alignnone  wp-image-5526" alt="OLYMPUS DIGITAL CAMERA" src="https://www.capechina.org/wp-content/uploads/2013/04/P32905881-1024x682.jpg" width="430" height="286" /> 
 
 首先出场的第一个组带着对多元化文化的孜孜追求，谈论了建立信息平台，并最终建成思想文化主题咖啡馆的想法。第二个组以一颗浓郁的校园情怀，产学研一体的打造手绘明信片、马克杯的校园产品工坊。第三个组把自己的梦想推己及人，“Dream your Dream”为您的梦想赞助与跟踪。第四个组让高中生活跃起来，线上线下的交流互动，增添青葱校园光彩。最后一个组，打造组建志愿者信息收集与发布平台，突出者“平台低，受众多”的亮点。
 

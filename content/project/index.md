@@ -17,11 +17,11 @@ duoshuo_thread_id:
 
 &nbsp;
 
-<span style="color: #000000;"><span style="color: #0000ff;"><a href="http://www.chinagoingout.org/" target="_blank"><span style="color: #0000ff;">《中南对话》</span></a></span>由美国哥伦比亚大学的中国毕业生在2013年创立，是首个以国际化背景的中国青年为核心团队，关注“中国走出去”的非官方、客观中英文信息平台，也是首份向中国大众专门呈现非洲、拉美等发展中国家现状的非官方、专业化中文电子杂志。他们希望能够让国人更了解非洲、南美以及中国在那里的足迹，也希望让世界听到更多中国人关于中国“走出去”的思考和声音。阅读<span style="color: #0000ff;"><a href="http://hicape.com/2013/10/china-going-out/" target="_blank"><span style="color: #0000ff;">项目故事</span></a></span></span>
+<span style="color: #000000;"><span style="color: #0000ff;"><a href="http://www.chinagoingout.org/" target="_blank"><span style="color: #0000ff;">《中南对话》</span></a></span>由美国哥伦比亚大学的中国毕业生在2013年创立，是首个以国际化背景的中国青年为核心团队，关注“中国走出去”的非官方、客观中英文信息平台，也是首份向中国大众专门呈现非洲、拉美等发展中国家现状的非官方、专业化中文电子杂志。他们希望能够让国人更了解非洲、南美以及中国在那里的足迹，也希望让世界听到更多中国人关于中国“走出去”的思考和声音。阅读<span style="color: #0000ff;"><a href="https://www.capechina.org/2013/10/china-going-out/" target="_blank"><span style="color: #0000ff;">项目故事</span></a></span></span>
 
 &nbsp;
 
-<span style="color: #000000;">微学英语（微信：westudyenglish）微学英语于2014年1月31日由GJ和Jonathan联合创办，这里提供适合的学习资源，分享有效的学习方法，连接英语对练语伴，是一个最有爱的英语社区。<span style="color: #0000ff;"><a href="http://hicape.com/2014/04/we-study-english/" target="_blank"><span style="color: #0000ff;">阅读项目故事</span></a></span></span>
+<span style="color: #000000;">微学英语（微信：westudyenglish）微学英语于2014年1月31日由GJ和Jonathan联合创办，这里提供适合的学习资源，分享有效的学习方法，连接英语对练语伴，是一个最有爱的英语社区。<span style="color: #0000ff;"><a href="https://www.capechina.org/2014/04/we-study-english/" target="_blank"><span style="color: #0000ff;">阅读项目故事</span></a></span></span>
 
 <div>
 </div>

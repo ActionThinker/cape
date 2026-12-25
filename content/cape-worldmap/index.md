@@ -27,9 +27,9 @@ views:
 
 &nbsp;
 
-<pre><strong>亚洲</strong> |  <a title="Eastern Asia" href="http://www.hicape.org/w/Eastern_Asia">东亚</a> <a title="Southeast Asia" href="http://www.hicape.org/w/Southeast_Asia">东南亚</a> <a title="Southern Asia" href="http://www.hicape.org/w/Southern_Asia">南亚</a> <a title="Central Asia" href="http://www.hicape.org/w/Central_Asia">中亚</a> <a title="Western Asia" href="http://www.hicape.org/w/Western_Asia">西亚</a></pre>
+<pre><strong>亚洲</strong> |  <a title="Eastern Asia" href="https://www.capechina.org/w/Eastern_Asia">东亚</a> <a title="Southeast Asia" href="https://www.capechina.org/w/Southeast_Asia">东南亚</a> <a title="Southern Asia" href="https://www.capechina.org/w/Southern_Asia">南亚</a> <a title="Central Asia" href="https://www.capechina.org/w/Central_Asia">中亚</a> <a title="Western Asia" href="https://www.capechina.org/w/Western_Asia">西亚</a></pre>
 
-<pre><strong>欧洲</strong> |  <a title="Western Europe" href="http://www.capechina.org/w/Western_Europe">西欧</a> <a title="Nordic" href="http://www.hicape.org/w/Nordic">北欧</a> <a title="Central Europe" href="http://www.capechina.org/w/Central_Europe">中欧</a> <a title="Eastern Europe" href="http://www.capechina.org/w/Eastern_Europe">东欧</a> <a title="Southern Europe" href="http://www.capechina.org/w/Southern_Europe">南欧</a></pre>
+<pre><strong>欧洲</strong> |  <a title="Western Europe" href="http://www.capechina.org/w/Western_Europe">西欧</a> <a title="Nordic" href="https://www.capechina.org/w/Nordic">北欧</a> <a title="Central Europe" href="http://www.capechina.org/w/Central_Europe">中欧</a> <a title="Eastern Europe" href="http://www.capechina.org/w/Eastern_Europe">东欧</a> <a title="Southern Europe" href="http://www.capechina.org/w/Southern_Europe">南欧</a></pre>
 
 <pre><strong>美洲</strong> |  <a title="North America" href="http://www.capechina.org/w/North_America">北美</a>  <a title="South America" href="http://www.capechina.org/w/South_America">南美</a> <a title="Central America" href="http://www.capechina.org/w/Central_America">中美</a></pre>
 
@@ -46,6 +46,6 @@ views:
   
 <small>在较大的地图中查看<a style="color: #0000ff; text-align: left;" href="http://maps.google.com/maps/ms?msid=216067325836477220859.0004a93fb927edd4a3fa0&msa=0&ie=UTF8&source=embed&vpsrc=0&ll=65.07213,-92.8125&spn=157.614464,272.109375">CAPE 全球青年实践网络</a></small>
 
- [1]: http://www.hicape.org/w/Portal:Maps "参与资源推荐和编辑"
+ [1]: https://www.capechina.org/w/Portal:Maps "参与资源推荐和编辑"
  [2]: http://site.douban.com/widget/forum/4788010/discussion/41369086/
 

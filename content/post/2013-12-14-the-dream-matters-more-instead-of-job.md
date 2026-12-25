@@ -85,5 +85,5 @@ tags:
 </p>
 
 <p style="text-align: left;" align="center">
-  查看他的文章可以点击：<a href="http://hicape.com/category/column/huanghongxiang/page/2/">http://hicape.com/category/column/huanghongxiang/page/2/</a>
+  查看他的文章可以点击：<a href="https://www.capechina.org/category/column/huanghongxiang/page/2/">https://www.capechina.org/category/column/huanghongxiang/page/2/</a>
 </p>

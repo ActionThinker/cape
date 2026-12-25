@@ -26,7 +26,7 @@ tags:
   - 青年发展
 
 ---
-<img class="alignnone wp-image-10085" style="line-height: 1.5;" src="http://hicape.com/wp-content/uploads/2015/06/封面613二版.jpg" alt="封面613二版" width="676" height="381" srcset="http://hicape.com/wp-content/uploads/2015/06/封面613二版.jpg 900w, http://hicape.com/wp-content/uploads/2015/06/封面613二版-300x169.jpg 300w" sizes="(max-width: 676px) 100vw, 676px" />
+<img class="alignnone wp-image-10085" style="line-height: 1.5;" src="https://www.capechina.org/wp-content/uploads/2015/06/封面613二版.jpg" alt="封面613二版" width="676" height="381" srcset="https://www.capechina.org/wp-content/uploads/2015/06/封面613二版.jpg 900w, https://www.capechina.org/wp-content/uploads/2015/06/封面613二版-300x169.jpg 300w" sizes="(max-width: 676px) 100vw, 676px" />
 
 2011年6月13日到今天，CAPE整好四周年。这四年对于CAPE的伙伴们来说相信有不少的成长，至少在做CAPE的四年里是我二十多年来成长最快的四年。
 

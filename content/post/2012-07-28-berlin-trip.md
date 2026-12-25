@@ -31,7 +31,7 @@ tags:
 
 清晨从沃尔夫斯堡去柏林的火车上，门口碰到一个中年男人。彼时我刚刚喝完一杯咖啡，站在角落里等前面的人陆续坐下。那个男人很优雅地从皮包里拿起一本书，然后不缓不急地站在门口角落那里读起来。德国人热爱阅读，这并不奇怪，我认为这是日耳曼民族在文学、艺术、哲学、法学、物理学、数学等近乎一切人文学科和自然学科都极尽完美的根本，当然，进而包括政治和经济，甚至包括军事。下萨克森州的天气时晴时雨，半个小时的时间只够我写一个星期的计划表，起身下车的时候，他还站在那里。只不过换了一个姿势看窗外的风景，手里捏着一张文件稿。我瞟了一眼，德语的内容我并不完全认识，如果仅从结构看来，像是对一幅艺术作品的认真注脚。
 
-[<img class="alignnone size-full wp-image-3794" title="Goslar小镇" src="http://www.capechina.org/wp-content/uploads/2012/07/Goslar小镇.jpg" alt="" width="670" height="445" srcset="http://hicape.com/wp-content/uploads/2012/07/Goslar小镇.jpg 670w, http://hicape.com/wp-content/uploads/2012/07/Goslar小镇-300x199.jpg 300w" sizes="(max-width: 670px) 100vw, 670px" />][1]
+[<img class="alignnone size-full wp-image-3794" title="Goslar小镇" src="http://www.capechina.org/wp-content/uploads/2012/07/Goslar小镇.jpg" alt="" width="670" height="445" srcset="https://www.capechina.org/wp-content/uploads/2012/07/Goslar小镇.jpg 670w, https://www.capechina.org/wp-content/uploads/2012/07/Goslar小镇-300x199.jpg 300w" sizes="(max-width: 670px) 100vw, 670px" />][1]
 
 <div>
   Goslar小镇：德国随处可见的小镇，这样静谧的天空，<wbr>朋友说，很哲学，很诗人。</wbr>
@@ -41,7 +41,7 @@ tags:
 
 和几个朋友在柏林的咖啡馆聊天，脑海里还是忘不掉刚刚那个诗人般的背影。忽然想起一个在美国的朋友，她完成一件事的效率超乎常人，只要她执意完成。她给我的正面能量是我们一定可以和一些伟大的事情联系到一起，只要无限投入地去做，结果就会很完美。我和朋友们讲起她的故事，朋友们是中德法学方向的研究生，聊到年轻的选择，国内的科班或是刻板教育，以及我们所处的这里，从地缘文化，到民族心理。在德国，我发现我们开始喜欢在一个自由分享的环境里讨论，据理力争。
 
-[<img class="alignnone size-full wp-image-3793" title="Goslar 屋顶" src="http://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶.jpg" alt="" width="670" height="445" srcset="http://hicape.com/wp-content/uploads/2012/07/Goslar-屋顶.jpg 670w, http://hicape.com/wp-content/uploads/2012/07/Goslar-屋顶-300x199.jpg 300w" sizes="(max-width: 670px) 100vw, 670px" />][2]
+[<img class="alignnone size-full wp-image-3793" title="Goslar 屋顶" src="http://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶.jpg" alt="" width="670" height="445" srcset="https://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶.jpg 670w, https://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶-300x199.jpg 300w" sizes="(max-width: 670px) 100vw, 670px" />][2]
 
 Goslar 屋顶： 这是德语“祝你好运”的意思，在一个教Goslar的小镇，<wbr>发现这样的乐趣和祈愿。</wbr>
 

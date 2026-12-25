@@ -32,7 +32,7 @@ tags:
 
 #### **【编者按】**
 
-[<img class="alignnone size-medium wp-image-6393" alt="haiqing" src="http://hicape.com/wp-content/uploads/2013/05/haiqing-300x223.jpg" width="300" height="223" srcset="http://hicape.com/wp-content/uploads/2013/05/haiqing-300x223.jpg 300w, http://hicape.com/wp-content/uploads/2013/05/haiqing.jpg 812w" sizes="(max-width: 300px) 100vw, 300px" />][2]
+[<img class="alignnone size-medium wp-image-6393" alt="haiqing" src="https://www.capechina.org/wp-content/uploads/2013/05/haiqing-300x223.jpg" width="300" height="223" srcset="https://www.capechina.org/wp-content/uploads/2013/05/haiqing-300x223.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/05/haiqing.jpg 812w" sizes="(max-width: 300px) 100vw, 300px" />][2]
 
 初次见到海庆，正是在中山大学熊德龙活动中心的<span style="font-family: 'Times New Roman';">106</span><span style="font-family: 宋体;">室。这个</span><span style="font-family: 'Times New Roman';">106</span><span style="font-family: 宋体;">空间的创始人正忙前忙后，给工作人员交待工作，然后沏好一壶花茶，端到我面前，挠挠头，很腼腆地问我：“要怎么采访呢？我表达能力不好的…”</span>
 
@@ -386,7 +386,7 @@ NGO<span style="font-family: 宋体;">的行业里面分了好多种，他当然
 &nbsp;
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg
- [2]: http://hicape.com/wp-content/uploads/2013/05/haiqing.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2013/05/haiqing.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/CRdPJY5C/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CRdQx3bI/medium.jpg
  [5]: http://pic.yupoo.com/chenluaihr_v/CRdQwdwH/medium.jpg

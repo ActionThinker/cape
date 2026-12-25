@@ -51,7 +51,7 @@ tags:
 
  [1]: http://capechina.org/2011/08/sandy-muth/
  [2]: http://weibo.com/rebeccawanyi
- [3]: hicape.com/2011/08/rebecca-india/
+ [3]: https://www.capechina.org/2011/08/rebecca-india/
  [4]: http://feed.feedsky.com/gypn
  [5]: http://weibo.com/gypn
 

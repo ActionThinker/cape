@@ -30,7 +30,7 @@ tags:
   文/庄巧祎
 </p>
 
-<img class="alignnone wp-image-9382" src="http://hicape.com/wp-content/uploads/2014/07/1.png" alt="1" width="657" height="438" srcset="http://hicape.com/wp-content/uploads/2014/07/1.png 871w, http://hicape.com/wp-content/uploads/2014/07/1-300x200.png 300w" sizes="(max-width: 657px) 100vw, 657px" /> 
+<img class="alignnone wp-image-9382" src="https://www.capechina.org/wp-content/uploads/2014/07/1.png" alt="1" width="657" height="438" srcset="https://www.capechina.org/wp-content/uploads/2014/07/1.png 871w, https://www.capechina.org/wp-content/uploads/2014/07/1-300x200.png 300w" sizes="(max-width: 657px) 100vw, 657px" /> 
 
 之前在策划CAPE走出去专题的时候，我本打算采访齐林，碰上他休假，时间没有约上。但当时一眼看到他照片中的草原、动物、湖泊、部落，那些极具异域风情的人、物、景，我就觉得他是一个对非洲这片土地有感情，而且是个有很多故事的人。这次CAPE帮小高策划“携手拯救非洲象“的系列Meetup，因为深圳场的场地支持伙伴是色界艺廊，中南屋的小伙伴建议说可以给齐林同时办个摄影展，让活动参加者同时可以有视觉感受。
 

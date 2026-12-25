@@ -32,7 +32,7 @@ tags:
 
 而就是今天晚上，万人空巷，家家户户都在翘首以盼木人燃烧起来的那一刻。这个木人长的有些奇特，看不出性别，也没有五官，只有简单的四肢架构。少说也得有二十米高，站在一个巨大的木制圆型高台上面。
 
-[<img class="alignnone  wp-image-7926" alt="QQ20131111-18" src="http://hicape.com/wp-content/uploads/2013/11/QQ20131111-18.png" width="487" height="322" srcset="http://hicape.com/wp-content/uploads/2013/11/QQ20131111-18.png 739w, http://hicape.com/wp-content/uploads/2013/11/QQ20131111-18-300x198.png 300w" sizes="(max-width: 487px) 100vw, 487px" />][1]
+[<img class="alignnone  wp-image-7926" alt="QQ20131111-18" src="https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18.png" width="487" height="322" srcset="https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18.png 739w, https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18-300x198.png 300w" sizes="(max-width: 487px) 100vw, 487px" />][1]
 
 熊熊烈火，就这样燃起来了。这团火，仿佛是宇宙间最纯洁的光芒，在这个神圣的夜里，被送入黑石城中。它放声笑着，舞蹈着，吞吐着红舌，火光冲天，把黑夜里依然弥漫着沙尘的天空都照亮了。
 
@@ -343,7 +343,7 @@ tags:
 
 ![QQ20131111-16][18]
 
- [1]: http://hicape.com/wp-content/uploads/2013/11/QQ20131111-18.png
+ [1]: https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18.png
  [2]: http://pic.yupoo.com/chenluaihr_v/DiNqbbaH/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/DiNqhysN/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/DiNqmgg4/medium.jpg

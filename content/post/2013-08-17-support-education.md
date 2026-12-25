@@ -27,7 +27,7 @@ tags:
 ---
 <div>
   <p dir="ltr">
-    <a href="http://hicape.com/wp-content/uploads/2013/08/支教.jpg"><img class="alignnone size-full wp-image-7292" alt="支教" src="http://hicape.com/wp-content/uploads/2013/08/支教.jpg" width="640" height="461" srcset="http://hicape.com/wp-content/uploads/2013/08/支教.jpg 640w, http://hicape.com/wp-content/uploads/2013/08/支教-300x216.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a>
+    <a href="https://www.capechina.org/wp-content/uploads/2013/08/支教.jpg"><img class="alignnone size-full wp-image-7292" alt="支教" src="https://www.capechina.org/wp-content/uploads/2013/08/支教.jpg" width="640" height="461" srcset="https://www.capechina.org/wp-content/uploads/2013/08/支教.jpg 640w, https://www.capechina.org/wp-content/uploads/2013/08/支教-300x216.jpg 300w" sizes="(max-width: 640px) 100vw, 640px" /></a>
   </p>
   
   <p dir="ltr">

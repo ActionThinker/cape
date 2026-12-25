@@ -424,7 +424,7 @@ tags:
       </p>
       
       <p>
-        这是以joinwee.com上《个人学习部落》这门微课为主题研习材料发起的Meetup，是不是在交际拓展、分享联结甚至知识学习上都勾起了你的尝试欲望？<br /> 如果你也希望围绕某个主题，来一场讨论较为深入的讨论，甚至形成研习小组，可以到www.joinwee.com上选择自己感兴趣的微课，然后在www.hicape.com填写<a href="http://www.mikecrm.com/f.php?t=zn81V5">Meetup发起申请表</a>，就可以得到CAPE团队专员的特殊支持哦。
+        这是以joinwee.com上《个人学习部落》这门微课为主题研习材料发起的Meetup，是不是在交际拓展、分享联结甚至知识学习上都勾起了你的尝试欲望？<br /> 如果你也希望围绕某个主题，来一场讨论较为深入的讨论，甚至形成研习小组，可以到www.joinwee.com上选择自己感兴趣的微课，然后在https://www.capechina.org填写<a href="http://www.mikecrm.com/f.php?t=zn81V5">Meetup发起申请表</a>，就可以得到CAPE团队专员的特殊支持哦。
       </p>
     </div>
     

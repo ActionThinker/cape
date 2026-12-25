@@ -30,7 +30,7 @@ tags:
 粗略的估计肯尼亚只有20﹪的人口生活在有电力和自来水供应的地区，主要集中于首都内罗比(Nairobi)和沿海城市蒙巴萨(Mombasa)。普遍生活在远离城市的乡村地区，大部份都欠缺电力供应和自来水供应。我们今次义工探访的这个村庄，正正就是80%欠缺电力和自来水供应的村庄之一，Kamagap, Nandi, Kenya。Kamagap 位于肯尼亚西南面400公里的一个大约有五百名村民的传统村落。由于不近旅游区，那裹的生活没有半点受旅游业和城市化所影响，是一个纯朴的小村庄。
 
 <p style="text-align: center;">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/4-22/" rel="attachment wp-att-4957"><img class="size-full wp-image-4957 alignnone" alt="4" src="http://www.hicape.com/wp-content/uploads/2013/01/4.jpg" width="491" height="325" srcset="http://hicape.com/wp-content/uploads/2013/01/4.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/4-300x198.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/4-22/" rel="attachment wp-att-4957"><img class="size-full wp-image-4957 alignnone" alt="4" src="https://www.capechina.org/wp-content/uploads/2013/01/4.jpg" width="491" height="325" srcset="https://www.capechina.org/wp-content/uploads/2013/01/4.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/4-300x198.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p style="text-align: center;" align="center">
@@ -60,7 +60,7 @@ tags:
 &nbsp;
 
 <p style="text-align: center;">
-  <img class="size-full wp-image-4958 alignnone" alt="5" src="http://www.hicape.com/wp-content/uploads/2013/01/5.jpg" width="491" height="325" srcset="http://hicape.com/wp-content/uploads/2013/01/5.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/5-300x198.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" />
+  <img class="size-full wp-image-4958 alignnone" alt="5" src="https://www.capechina.org/wp-content/uploads/2013/01/5.jpg" width="491" height="325" srcset="https://www.capechina.org/wp-content/uploads/2013/01/5.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/5-300x198.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" />
 </p>
 
 <p style="text-align: center;" align="center">
@@ -86,7 +86,7 @@ tags:
 </p>
 
 <p style="text-align: left;">
-  <a style="text-align: -webkit-center;" href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/6-10/" rel="attachment wp-att-4959"><img class="size-full wp-image-4959 aligncenter" alt="6" src="http://www.hicape.com/wp-content/uploads/2013/01/6.jpg" width="461" height="615" srcset="http://hicape.com/wp-content/uploads/2013/01/6.jpg 461w, http://hicape.com/wp-content/uploads/2013/01/6-224x300.jpg 224w" sizes="(max-width: 461px) 100vw, 461px" /></a>
+  <a style="text-align: -webkit-center;" href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/6-10/" rel="attachment wp-att-4959"><img class="size-full wp-image-4959 aligncenter" alt="6" src="https://www.capechina.org/wp-content/uploads/2013/01/6.jpg" width="461" height="615" srcset="https://www.capechina.org/wp-content/uploads/2013/01/6.jpg 461w, https://www.capechina.org/wp-content/uploads/2013/01/6-224x300.jpg 224w" sizes="(max-width: 461px) 100vw, 461px" /></a>
 </p>
 
 <p style="text-align: center;" align="center">
@@ -100,7 +100,7 @@ tags:
 &nbsp;
 
 <p style="text-align: center;" align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/7-7/" rel="attachment wp-att-4960"><img class="size-full wp-image-4960 aligncenter" alt="7" src="http://www.hicape.com/wp-content/uploads/2013/01/7.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/7.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/7-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/7-7/" rel="attachment wp-att-4960"><img class="size-full wp-image-4960 aligncenter" alt="7" src="https://www.capechina.org/wp-content/uploads/2013/01/7.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/7.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/7-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p style="text-align: center;" align="center">
@@ -118,7 +118,7 @@ tags:
 在这裹我们没有享有什么外国游客的特权。住的地方跟村民一样，是一间空置了的小木屋。我们一行七人的义工队不想为这裹的村民带来额外的工作量，这三个星期的生活除了要前往附近的小学帮手建设的工作和教学的工作外，每天都要分工处理自己的膳食、用柴起火煮食、打水冲凉洗衣服等等日常家务。
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/8-3/" rel="attachment wp-att-4961"><img class="alignnone size-full wp-image-4961" alt="8" src="http://www.hicape.com/wp-content/uploads/2013/01/8.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/8.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/8-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/8-3/" rel="attachment wp-att-4961"><img class="alignnone size-full wp-image-4961" alt="8" src="https://www.capechina.org/wp-content/uploads/2013/01/8.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/8.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/8-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 &nbsp;
@@ -136,7 +136,7 @@ tags:
 本以为会不习惯这种如此原始的生活，结果到达不到两天的时间，我已经完全习惯了这种没有水没有电，自己打水冲凉自己洗衣服、每天在简陋的柴火上煮食的日子。之前的恐惧和惊讶很快就一扫而空。有时，我的确很佩服自己惊人的适应力。嘻！
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/9-2/" rel="attachment wp-att-4962"><img class="alignnone size-full wp-image-4962" alt="9" src="http://www.hicape.com/wp-content/uploads/2013/01/9.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/9.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/9-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/9-2/" rel="attachment wp-att-4962"><img class="alignnone size-full wp-image-4962" alt="9" src="https://www.capechina.org/wp-content/uploads/2013/01/9.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/9.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/9-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p align="center">
@@ -144,7 +144,7 @@ tags:
 </p>
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/10-3/" rel="attachment wp-att-4963"><img class="alignnone size-full wp-image-4963" alt="10" src="http://www.hicape.com/wp-content/uploads/2013/01/10.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/10.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/10-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/10-3/" rel="attachment wp-att-4963"><img class="alignnone size-full wp-image-4963" alt="10" src="https://www.capechina.org/wp-content/uploads/2013/01/10.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/10.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/10-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p align="center">
@@ -152,7 +152,7 @@ tags:
 </p>
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/11-14/" rel="attachment wp-att-4964"><img class="alignnone size-full wp-image-4964" alt="11" src="http://www.hicape.com/wp-content/uploads/2013/01/11.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/11.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/11-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/11-14/" rel="attachment wp-att-4964"><img class="alignnone size-full wp-image-4964" alt="11" src="https://www.capechina.org/wp-content/uploads/2013/01/11.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/11.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/11-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p align="center">
@@ -160,7 +160,7 @@ tags:
 </p>
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/12-2/" rel="attachment wp-att-4965"><img class="alignnone size-full wp-image-4965" alt="12" src="http://www.hicape.com/wp-content/uploads/2013/01/12.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/12.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/12-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/12-2/" rel="attachment wp-att-4965"><img class="alignnone size-full wp-image-4965" alt="12" src="https://www.capechina.org/wp-content/uploads/2013/01/12.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/12.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/12-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p align="center">
@@ -168,7 +168,7 @@ tags:
 </p>
 
 <p align="center">
-  <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/13-2/" rel="attachment wp-att-4966"><img class="size-full wp-image-4966 aligncenter" alt="13" src="http://www.hicape.com/wp-content/uploads/2013/01/13.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/13.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/13-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+  <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/13-2/" rel="attachment wp-att-4966"><img class="size-full wp-image-4966 aligncenter" alt="13" src="https://www.capechina.org/wp-content/uploads/2013/01/13.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/13.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/13-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p style="text-align: center;" align="center">
@@ -176,7 +176,7 @@ tags:
 </p>
 
 <p style="text-align: left;" align="center">
-   <a href="http://www.hicape.com/2013/01/volunteers-of-kenya-life/attachment/14/" rel="attachment wp-att-4967"><img class="alignnone size-full wp-image-4967 aligncenter" alt="14" src="http://www.hicape.com/wp-content/uploads/2013/01/14.jpg" width="491" height="368" srcset="http://hicape.com/wp-content/uploads/2013/01/14.jpg 491w, http://hicape.com/wp-content/uploads/2013/01/14-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
+   <a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/attachment/14/" rel="attachment wp-att-4967"><img class="alignnone size-full wp-image-4967 aligncenter" alt="14" src="https://www.capechina.org/wp-content/uploads/2013/01/14.jpg" width="491" height="368" srcset="https://www.capechina.org/wp-content/uploads/2013/01/14.jpg 491w, https://www.capechina.org/wp-content/uploads/2013/01/14-300x224.jpg 300w" sizes="(max-width: 491px) 100vw, 491px" /></a>
 </p>
 
 <p style="text-align: center;" align="center">

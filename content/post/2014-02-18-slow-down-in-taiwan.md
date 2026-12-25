@@ -28,7 +28,7 @@ tags:
 
 有一次，偶然在朋友转录的微博中，看到大陆朋友来台湾旅游后的感想。
 
-<img class="alignnone size-full wp-image-8360" style="line-height: 1.5em;" alt="1" src="http://hicape.com/wp-content/uploads/2014/02/1.jpg" width="650" height="436" srcset="http://hicape.com/wp-content/uploads/2014/02/1.jpg 650w, http://hicape.com/wp-content/uploads/2014/02/1-300x201.jpg 300w" sizes="(max-width: 650px) 100vw, 650px" /> 
+<img class="alignnone size-full wp-image-8360" style="line-height: 1.5em;" alt="1" src="https://www.capechina.org/wp-content/uploads/2014/02/1.jpg" width="650" height="436" srcset="https://www.capechina.org/wp-content/uploads/2014/02/1.jpg 650w, https://www.capechina.org/wp-content/uploads/2014/02/1-300x201.jpg 300w" sizes="(max-width: 650px) 100vw, 650px" /> 
 
 访问台湾归来的感叹：很爱台湾，仍有大量的美好的传统在台湾有些缓慢的发展步伐中被传承下来了。感触最深的就是：大陆，可否放慢一些你仓促的步子，一切实在太匆匆！
 

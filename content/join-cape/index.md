@@ -110,7 +110,7 @@ views:
   CAPE网站是一个日益丰富的分享平台。
 </p>
 
-不论你是在旅行、留学、实习、工作，如果你有精彩的故事、独特的体悟、有趣的实践想要分享，都可以提起笔给我们投稿。我们需要的稿件类型可以参见相关<a href="http://hicape.com/about-cape/" target="_blank">栏目介绍</a>。
+不论你是在旅行、留学、实习、工作，如果你有精彩的故事、独特的体悟、有趣的实践想要分享，都可以提起笔给我们投稿。我们需要的稿件类型可以参见相关<a href="https://www.capechina.org/about-cape/" target="_blank">栏目介绍</a>。
 
 <p align="left">
   如果你的故事是连载的话，我们可以为你的故事，制作特色系列。请将稿件发送至capechina2011@gmail.com（请将文章配图一并发给我们）。
@@ -119,7 +119,7 @@ views:
 &nbsp;
 
 <p align="left">
-  <strong>专栏是为</strong><strong>CAPE</strong><strong>的长期贡献者们开设的。</strong>长期的贡献者笔耕不辍地分享他们的故事，让CAPE有了固定的稿源。如果你喜欢码字，心中非常多精彩的故事想分享，而且你也是一个注重承诺的人，愿意长期为CAPE供稿的话，请不要犹豫，<strong><a href="http://www.hicape.com/apply-column/" target="_blank">点击申请成为专栏作者</a></strong>，你需要完成的是，填写一份申请，提供自己常常码字的博客链接。
+  <strong>专栏是为</strong><strong>CAPE</strong><strong>的长期贡献者们开设的。</strong>长期的贡献者笔耕不辍地分享他们的故事，让CAPE有了固定的稿源。如果你喜欢码字，心中非常多精彩的故事想分享，而且你也是一个注重承诺的人，愿意长期为CAPE供稿的话，请不要犹豫，<strong><a href="https://www.capechina.org/apply-column/" target="_blank">点击申请成为专栏作者</a></strong>，你需要完成的是，填写一份申请，提供自己常常码字的博客链接。
 </p>
 
 <p align="left">
@@ -137,11 +137,11 @@ views:
 </p>
 
 <p align="left">
-  参加请点击<a href="http://www.hicape.com/meetup-calendar/" target="_blank">Meetup日历</a>；
+  参加请点击<a href="https://www.capechina.org/meetup-calendar/" target="_blank">Meetup日历</a>；
 </p>
 
 <p align="left">
-  发起Meetup请查看<a href="http://www.hicape.com/cape-meetup/" target="_blank">了解申请要求</a> 。
+  发起Meetup请查看<a href="https://www.capechina.org/cape-meetup/" target="_blank">了解申请要求</a> 。
 </p>
 
 &nbsp;
@@ -159,11 +159,11 @@ views:
 </p>
 
 <p align="left">
-  c.邀请和推荐身边的好友参与我们的<a href="http://www.hicape.com/bbs/forum.php" target="_blank">社区论坛</a>，或者将我们的网站推荐给正在参与各类社会实践的朋友，鼓励他们来<a href="http://www.hicape.com/summit/" target="_blank">CAPE投稿</a>；
+  c.邀请和推荐身边的好友参与我们的<a href="https://www.capechina.org/bbs/forum.php" target="_blank">社区论坛</a>，或者将我们的网站推荐给正在参与各类社会实践的朋友，鼓励他们来<a href="https://www.capechina.org/summit/" target="_blank">CAPE投稿</a>；
 </p>
 
 <p align="left">
-  d.邀请身边的朋友来<a href="http://www.hicape.com/newsletter/" target="_blank">订阅CAPE周刊</a>，参与周刊的编辑，<a href="http://www.hicape.com/bbs/forum.php?mod=forumdisplay&fid=55&filter=typeid&typeid=49" target="_blank">推荐优质内容</a>；
+  d.邀请身边的朋友来<a href="https://www.capechina.org/newsletter/" target="_blank">订阅CAPE周刊</a>，参与周刊的编辑，<a href="https://www.capechina.org/bbs/forum.php?mod=forumdisplay&fid=55&filter=typeid&typeid=49" target="_blank">推荐优质内容</a>；
 </p>
 
 &nbsp;
@@ -183,7 +183,7 @@ views:
 </h4>
 
 <p align="left">
-  目前我们正在梳理青年组织相关的资源，欢迎你加入我们一起梳理，给大家绘制一个<strong><a href="http://hicape.com/w/index.php?title=Youth_Development_Organizations_and_Agencies" target="_blank">青年组织系列资源列表</a></strong>，方便大家便捷的获取资源。
+  目前我们正在梳理青年组织相关的资源，欢迎你加入我们一起梳理，给大家绘制一个<strong><a href="https://www.capechina.org/w/index.php?title=Youth_Development_Organizations_and_Agencies" target="_blank">青年组织系列资源列表</a></strong>，方便大家便捷的获取资源。
 </p>
 
 <p align="left">

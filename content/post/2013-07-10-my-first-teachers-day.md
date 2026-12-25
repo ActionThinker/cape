@@ -24,7 +24,7 @@ tags:
   <span style="font-size: 13px;">文/<a href="http://weibo.com/duoduo4peaceandlove" target="_blank">李佳兴</a></span>
 </p>
 
-[<img class="alignnone  wp-image-7075" alt="1372235534114_100" src="http://hicape.com/wp-content/uploads/2013/07/1372235534114_100.jpg" width="538" height="335" srcset="http://hicape.com/wp-content/uploads/2013/07/1372235534114_100.jpg 896w, http://hicape.com/wp-content/uploads/2013/07/1372235534114_100-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][1]
+[<img class="alignnone  wp-image-7075" alt="1372235534114_100" src="https://www.capechina.org/wp-content/uploads/2013/07/1372235534114_100.jpg" width="538" height="335" srcset="https://www.capechina.org/wp-content/uploads/2013/07/1372235534114_100.jpg 896w, https://www.capechina.org/wp-content/uploads/2013/07/1372235534114_100-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][1]
 
 大四那一年刚开学不久，学校（南京航空航天大学）就开始组建首届西部计划研究生支教团，并面向全校大四学生招募支教志愿者。当时的我，已经积累的四年的公益实践经验，走过了国内不少的地方，并且也远赴非洲加纳做国际义工，公益行动涵盖养老、孤残儿童帮扶、环保、艾滋病预防宣传等多个方面。我坚持着深入社会各个方面去观察，去体会。加之，西藏也是我所向往的圣地。所以当我知道有机会能够赴西藏支教的时候，毫不犹豫的就报名参与了，我也相信自己能够完成支教的任务。
 
@@ -56,7 +56,7 @@ tags:
 
 那时候，第一次站在讲台上的我，面对学生和课堂，还是些许生疏和紧张。而现在，我已经能够记住我两个班级学生们的名字，格桑卓玛、欧珠日顿、强巴卓嘎、白玛央金&#8230;&#8230;。学生们也渐渐喜欢上了我的英语课堂，他们下课后最喜欢的就是围在我的身旁问东问西。我想，在他们心中，对我这个新来的英语老师，已经建立起了信赖吧。
 
-[<img class="alignnone  wp-image-7076" alt="1372235585080_392" src="http://hicape.com/wp-content/uploads/2013/07/1372235585080_392.jpg" width="538" height="335" srcset="http://hicape.com/wp-content/uploads/2013/07/1372235585080_392.jpg 896w, http://hicape.com/wp-content/uploads/2013/07/1372235585080_392-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][2]
+[<img class="alignnone  wp-image-7076" alt="1372235585080_392" src="https://www.capechina.org/wp-content/uploads/2013/07/1372235585080_392.jpg" width="538" height="335" srcset="https://www.capechina.org/wp-content/uploads/2013/07/1372235585080_392.jpg 896w, https://www.capechina.org/wp-content/uploads/2013/07/1372235585080_392-300x187.jpg 300w" sizes="(max-width: 538px) 100vw, 538px" />][2]
 
 我还记得，教师节那天，一走进2班的教室，央啦就冲我挥手，说“老师，过来一下！”。我径直走了过去，学生们围成一圈，双手递给我一个精心包装过的礼盒，并异口同声的说道“老师，教师节快乐！”。其实，之前从来没有想到，学生们会记得给我这个新老师，过教师节。那一刻，我觉得我就是最最幸福的人，学生们告诉我，那是他们每个人用零花钱攒下来给我买的礼物。并且迫不及待的让我打开来，在他们期待的目光下，我拆开了礼盒，一套非常漂亮的玻璃杯。他们还解说道，这是送给我和我的家人一起用的杯子。我被他们的体贴而深深地打动了。作为老师，能被孩子们认可，能被孩子们喜欢，大概是我最大的欣慰。
 
@@ -80,5 +80,5 @@ tags:
 
 Ps：此前佳兴还发起<<a href="http://www.dreamore.com/projects/11153.html" target="_blank">“绿芽关爱行动”——西藏偏远地区儿童卫生清洁习惯养成计划</a>>的众筹项目，为西藏阿里地区儿童捐助“爱心清洁包裹”，为当地青少年开展生理健康教育课堂，培养偏远地区青少年健康生活习惯。
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/1372235534114_100.jpg
- [2]: http://hicape.com/wp-content/uploads/2013/07/1372235585080_392.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/1372235534114_100.jpg
+ [2]: https://www.capechina.org/wp-content/uploads/2013/07/1372235585080_392.jpg

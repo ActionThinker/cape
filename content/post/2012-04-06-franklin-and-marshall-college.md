@@ -29,7 +29,7 @@ tags:
  **公立/私立：私立**  
  **地理位置：宾夕法尼亚州**  
  **校园环境：城市**  
-[<img class="alignnone size-full wp-image-2955" title="F&M" src="http://www.capechina.org/wp-content/uploads/2012/04/FM.jpg" alt="" width="448" height="559" srcset="http://hicape.com/wp-content/uploads/2012/04/FM.jpg 448w, http://hicape.com/wp-content/uploads/2012/04/FM-240x300.jpg 240w" sizes="(max-width: 448px) 100vw, 448px" />][1]
+[<img class="alignnone size-full wp-image-2955" title="F&M" src="http://www.capechina.org/wp-content/uploads/2012/04/FM.jpg" alt="" width="448" height="559" srcset="https://www.capechina.org/wp-content/uploads/2012/04/FM.jpg 448w, https://www.capechina.org/wp-content/uploads/2012/04/FM-240x300.jpg 240w" sizes="(max-width: 448px) 100vw, 448px" />][1]
 
 <a href="http://www.fandm.edu/" target="_blank">富兰克林马歇尔学院</a>（Franklin and Marshall College，简称F&M）是一所历史悠久的文理学院，其实它当初是由两所学院合并而来的，分别是由本杰明•富兰克林捐钱建造的富兰克林学院和以美国历史上最著名的大法官约翰•马歇尔来命名的马歇尔学院。F&M坐落于宾夕法尼亚一个历史悠久的小乡镇——兰卡斯特市，离宾州的首府费城只有不到一小时的路程。在这座小镇里，你常常能看到一些美国建国初期的古老建筑。
 

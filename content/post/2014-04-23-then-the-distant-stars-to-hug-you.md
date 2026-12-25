@@ -33,7 +33,7 @@ tags:
   心理学系毕业后，冯冠佳机一直从事儿童教育。毕业后前两年在培训机构教幼儿英语，后来机缘巧合应聘去孤独症的专门学校做老师。
 </p>
 
-<img class="alignnone wp-image-8818" src="http://hicape.com/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg" alt="zibizheng" width="569" height="380" srcset="http://hicape.com/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-1024x682.jpg 1024w" sizes="(max-width: 569px) 100vw, 569px" /> <!--more-->
+<img class="alignnone wp-image-8818" src="https://www.capechina.org/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg" alt="zibizheng" width="569" height="380" srcset="https://www.capechina.org/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-1024x682.jpg 1024w" sizes="(max-width: 569px) 100vw, 569px" /> <!--more-->
 
 <p style="text-align: left;">
   <strong>Y ：为什么会想到去教自闭症的孩子？教自闭症孩子跟教普通孩子有什么不同，最大的困难是什么？</strong>
@@ -63,7 +63,7 @@ F: 面对不同个体，会用不同方法，对一个人可能也有N 种方法
 
 教学需要藉助不同手段，很多孩子视觉会优于听觉，所以常用图片等，也会结合触觉和温度等等，尽可能让他们有更多的感官体验，促进理解。像之前的专场演出，我们在舞台上贴了很多的图片提示，彩排的时候也有举牌提示。
 
-<img class="wp-image-8819 alignleft" src="http://hicape.com/wp-content/uploads/2014/04/IMG_0048-300x200.jpg" alt="IMG_0048" width="598" height="399" srcset="http://hicape.com/wp-content/uploads/2014/04/IMG_0048-300x200.jpg 300w, http://hicape.com/wp-content/uploads/2014/04/IMG_0048.jpg 1000w" sizes="(max-width: 598px) 100vw, 598px" /> <!--more-->
+<img class="wp-image-8819 alignleft" src="https://www.capechina.org/wp-content/uploads/2014/04/IMG_0048-300x200.jpg" alt="IMG_0048" width="598" height="399" srcset="https://www.capechina.org/wp-content/uploads/2014/04/IMG_0048-300x200.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/04/IMG_0048.jpg 1000w" sizes="(max-width: 598px) 100vw, 598px" /> <!--more-->
 
 **Y: 教育自闭症孩子除了这些方法，还有什么是最重要的？ **
 

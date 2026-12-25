@@ -232,7 +232,7 @@ tags:
 
 [@果壳网][24]<a href="http://weibo.com/verify" target="_blank"><img title="新浪机构认证" src="http://img.t.sinajs.cn/t4/style/images/common/transparent.gif" alt="新浪机构认证" /></a>：【[#轻年计划#][25]大学生知识分享奖学金】如果你有一个专属爱好，且愿分享这份知识和乐趣，果壳愿助你一臂之力。无论你擅长认星星、设计游戏或打水漂，说出想分享的知识，就可以申请果壳奖学金。给梦想一次机会，暂时忘掉现实压力，去做真正爱做的事情，去分享你看到的那些无穷乐趣: <a title="http://site.douban.com/qingplan/" href="http://t.cn/zOB0skA" target="_blank">http://t.cn/zOB0skA</a>
 
-[<img class=" wp-image-3486 alignnone" title="6e53d84fjw1dtoe8331caj" src="http://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg" alt="" width="352" height="494" srcset="http://hicape.com/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg 440w, http://hicape.com/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj-213x300.jpg 213w" sizes="(max-width: 352px) 100vw, 352px" />][26]
+[<img class=" wp-image-3486 alignnone" title="6e53d84fjw1dtoe8331caj" src="http://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg" alt="" width="352" height="494" srcset="https://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg 440w, https://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj-213x300.jpg 213w" sizes="(max-width: 352px) 100vw, 352px" />][26]
 
 &nbsp;
 

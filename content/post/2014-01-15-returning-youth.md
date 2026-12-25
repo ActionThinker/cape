@@ -21,7 +21,7 @@ tags:
   - 返乡青年
 
 ---
-<img class="alignnone size-full wp-image-8202" style="line-height: 1.5em;" alt="fanxiang" src="http://hicape.com/wp-content/uploads/2014/01/fanxiang.jpg" width="705" height="370" srcset="http://hicape.com/wp-content/uploads/2014/01/fanxiang.jpg 705w, http://hicape.com/wp-content/uploads/2014/01/fanxiang-300x157.jpg 300w, http://hicape.com/wp-content/uploads/2014/01/fanxiang-500x261.jpg 500w, http://hicape.com/wp-content/uploads/2014/01/fanxiang-642x336.jpg 642w" sizes="(max-width: 705px) 100vw, 705px" />
+<img class="alignnone size-full wp-image-8202" style="line-height: 1.5em;" alt="fanxiang" src="https://www.capechina.org/wp-content/uploads/2014/01/fanxiang.jpg" width="705" height="370" srcset="https://www.capechina.org/wp-content/uploads/2014/01/fanxiang.jpg 705w, https://www.capechina.org/wp-content/uploads/2014/01/fanxiang-300x157.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/01/fanxiang-500x261.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/01/fanxiang-642x336.jpg 642w" sizes="(max-width: 705px) 100vw, 705px" />
 
 <span style="line-height: 1.5em;">“返乡”有许多含义，假期返乡会友，毕业后返乡工作，再有打拼些年再返乡创业，等等。对于每一个走出自己家乡的人，“返乡”并不是一个陌生的话题。本期CAPE专题将围绕“返乡青年”展开以下三方面讨论：</span>
 

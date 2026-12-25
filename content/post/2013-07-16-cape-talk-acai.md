@@ -27,7 +27,7 @@ tags:
    <strong>文/小昱 </strong>
 </p>
 
-**[<img class="alignnone size-full wp-image-6943" alt="1367932249" src="http://hicape.com/wp-content/uploads/2013/07/1367932249.png" width="240" height="240" srcset="http://hicape.com/wp-content/uploads/2013/07/1367932249.png 240w, http://hicape.com/wp-content/uploads/2013/07/1367932249-50x50.png 50w" sizes="(max-width: 240px) 100vw, 240px" />][1]**
+**[<img class="alignnone size-full wp-image-6943" alt="1367932249" src="https://www.capechina.org/wp-content/uploads/2013/07/1367932249.png" width="240" height="240" srcset="https://www.capechina.org/wp-content/uploads/2013/07/1367932249.png 240w, https://www.capechina.org/wp-content/uploads/2013/07/1367932249-50x50.png 50w" sizes="(max-width: 240px) 100vw, 240px" />][1]**
 
 &nbsp;
 
@@ -83,7 +83,7 @@ MaD的社会企业峰会为阿菜解开了在内心难解的心结，bottle drea
 
 于是，全球社会创新采访的想法应运而生。
 
-[<img class="alignnone  wp-image-6942" alt="5176ddf531879" src="http://hicape.com/wp-content/uploads/2013/07/5176ddf531879.jpg" width="420" height="158" srcset="http://hicape.com/wp-content/uploads/2013/07/5176ddf531879.jpg 700w, http://hicape.com/wp-content/uploads/2013/07/5176ddf531879-300x112.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />][4]
+[<img class="alignnone  wp-image-6942" alt="5176ddf531879" src="https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879.jpg" width="420" height="158" srcset="https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879.jpg 700w, https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879-300x112.jpg 300w" sizes="(max-width: 420px) 100vw, 420px" />][4]
 
 #### **追梦，让梦想照进现实**
 
@@ -121,7 +121,7 @@ MaD的社会企业峰会为阿菜解开了在内心难解的心结，bottle drea
 
 对于受访者的挖掘，阿菜基于MakeSense社区 ，借助滚雪球的方式，进行联系。采访对象的筛选原则是“不采访大牌的，有历史的，成功的NGO组织，要采访新创的社会企业及其创始人的故事”；“对每一个地区社会企业的采访数量不设上限，尽力采访”。而这一系列采访将围绕着四个基本问题展开，那就是——为什么衷情于社会企业？商业模式是什么？期望解决的社会问题是什么？为青年人、青年行动说一段话。
 
-[<img class="alignnone  wp-image-6941" alt="5176d3114c1f2" src="http://hicape.com/wp-content/uploads/2013/07/5176d3114c1f2.jpg" width="360" height="202" srcset="http://hicape.com/wp-content/uploads/2013/07/5176d3114c1f2.jpg 600w, http://hicape.com/wp-content/uploads/2013/07/5176d3114c1f2-300x168.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" />][5]
+[<img class="alignnone  wp-image-6941" alt="5176d3114c1f2" src="https://www.capechina.org/wp-content/uploads/2013/07/5176d3114c1f2.jpg" width="360" height="202" srcset="https://www.capechina.org/wp-content/uploads/2013/07/5176d3114c1f2.jpg 600w, https://www.capechina.org/wp-content/uploads/2013/07/5176d3114c1f2-300x168.jpg 300w" sizes="(max-width: 360px) 100vw, 360px" />][5]
 
 **圆梦，不是终点，而是起点**
 
@@ -198,8 +198,8 @@ MaD的社会企业峰会为阿菜解开了在内心难解的心结，bottle drea
 <embed src="http://player.opengg.me/player.php/sid/XNTMyOTUzMzE2/v.swf" quality="high" width="480" height="400" align="middle" allowScriptAccess="sameDomain" allowFullscreen="true" type="application/x-shockwave-flash">
 </embed>
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/1367932249.png
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/1367932249.png
  [2]: http://weibo.com/woocai
  [3]: http://www.dreamore.com/projects/10910.html
- [4]: http://hicape.com/wp-content/uploads/2013/07/5176ddf531879.jpg
- [5]: http://hicape.com/wp-content/uploads/2013/07/5176d3114c1f2.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879.jpg
+ [5]: https://www.capechina.org/wp-content/uploads/2013/07/5176d3114c1f2.jpg

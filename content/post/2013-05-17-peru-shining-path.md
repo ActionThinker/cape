@@ -25,7 +25,7 @@ tags:
                  文/黄泓翔
 </p>
 
-[<img class="size-full wp-image-6442 aligncenter" alt="original_tcgy_447900010af1125d" src="http://hicape.com/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg" width="205" height="304" srcset="http://hicape.com/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg 205w, http://hicape.com/wp-content/uploads/2013/05/original_tcgy_447900010af1125d-202x300.jpg 202w" sizes="(max-width: 205px) 100vw, 205px" />][1]
+[<img class="size-full wp-image-6442 aligncenter" alt="original_tcgy_447900010af1125d" src="https://www.capechina.org/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg" width="205" height="304" srcset="https://www.capechina.org/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg 205w, https://www.capechina.org/wp-content/uploads/2013/05/original_tcgy_447900010af1125d-202x300.jpg 202w" sizes="(max-width: 205px) 100vw, 205px" />][1]
 
 <p align="center">
   图：光辉道路成员艾迪丝·拉格斯在1980年面对媒体
@@ -388,4 +388,4 @@ tags:
     &nbsp;
   </p>
 
- [1]: http://hicape.com/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg

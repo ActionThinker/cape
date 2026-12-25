@@ -43,7 +43,7 @@ tags:
 
 所以我一直认为**环保的观念在台湾人中间是根深蒂固的，听一些台湾朋友的描述，垃圾分类回收已经成为每一个台湾人不可分割的生活习惯**。也因此，我想当然地认为他们面对大陆的垃圾箱一定会目瞪口呆——和我当时的反应一样，不知道应该把手上这袋垃圾放到哪里才好。可是这些并没有发生，他居然很乐意我们只有“可回收”和“不可回收”两个垃圾筒，甚至不久后他应该也会和我一样——不细看就随手扔进一个垃圾筒。
 
-<img class="alignnone size-full wp-image-2763" title="20094198676837844_副本" src="http://www.capechina.org/wp-content/uploads/2012/03/20094198676837844_副本.jpg" alt="" width="529" height="397" srcset="http://hicape.com/wp-content/uploads/2012/03/20094198676837844_副本.jpg 529w, http://hicape.com/wp-content/uploads/2012/03/20094198676837844_副本-300x225.jpg 300w" sizes="(max-width: 529px) 100vw, 529px" /> 
+<img class="alignnone size-full wp-image-2763" title="20094198676837844_副本" src="http://www.capechina.org/wp-content/uploads/2012/03/20094198676837844_副本.jpg" alt="" width="529" height="397" srcset="https://www.capechina.org/wp-content/uploads/2012/03/20094198676837844_副本.jpg 529w, https://www.capechina.org/wp-content/uploads/2012/03/20094198676837844_副本-300x225.jpg 300w" sizes="(max-width: 529px) 100vw, 529px" /> 
 
 可是，这样的做法，跟台湾社会的文明、秩序、高素质、人性化给我的印象多么不相衬！从此关于台湾和台湾人的记忆就不再是我主观验证得那样完美无缺，而是有了好多小污点。**那一刻，我突然感到心酸和难过。我不禁想到，文明到底是脆弱的，一个大环境去改变一个人的文明是如此轻而易举。**
 

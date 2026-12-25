@@ -29,7 +29,7 @@ tags:
 </p>
 
 <p style="text-align: center;">
-  <a href="http://hicape.com/wp-content/uploads/2014/06/jerusalem_startup_hub_1-e1403359727881.jpg"><img class="alignnone wp-image-9275 size-full" src="http://hicape.com/wp-content/uploads/2014/06/jerusalem_startup_hub_1-e1403359727881.jpg" alt="jerusalem_startup_hub_1" width="640" height="426" /></a>
+  <a href="https://www.capechina.org/wp-content/uploads/2014/06/jerusalem_startup_hub_1-e1403359727881.jpg"><img class="alignnone wp-image-9275 size-full" src="https://www.capechina.org/wp-content/uploads/2014/06/jerusalem_startup_hub_1-e1403359727881.jpg" alt="jerusalem_startup_hub_1" width="640" height="426" /></a>
 </p>
 
 曾经有杂志对全球多个国家形象进行评比打分，以色列由于地处中东，同意自成立以来备受巴以冲突的困扰，大家一直本能地将其等同于伊拉克、巴勒斯坦等阿拉伯国家。其实以色列作为犹太国家，自成立起就有着犹太人的一些特点，科技成果显著。如果你中学足够乖，是个好学生，一定不会忘记初一第二学期世界地理部分，西亚和北非章节中有关“滴水灌溉”和“海水淡化”的小字阅读部分。

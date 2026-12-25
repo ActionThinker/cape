@@ -24,7 +24,7 @@ tags:
   - 苏国睿
 
 ---
-[<img class="alignnone size-full wp-image-4507" alt="talk-1" src="http://www.hicape.com/wp-content/uploads/2012/10/talk-1.jpg" width="610" height="150" srcset="http://hicape.com/wp-content/uploads/2012/10/talk-1.jpg 610w, http://hicape.com/wp-content/uploads/2012/10/talk-1-300x73.jpg 300w" sizes="(max-width: 610px) 100vw, 610px" />][1]
+[<img class="alignnone size-full wp-image-4507" alt="talk-1" src="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg" width="610" height="150" srcset="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg 610w, https://www.capechina.org/wp-content/uploads/2012/10/talk-1-300x73.jpg 300w" sizes="(max-width: 610px) 100vw, 610px" />][1]
 
 <h4 style="text-align: center;">
 </h4>
@@ -53,7 +53,7 @@ tags:
 
 而最近，因为访谈，有机会与苏国睿有更深入的交流。交流中，我深刻地感受到苏国睿是一个踏实的行动派，是一个踏实的完美主义者，更是一个不可多得的踏实的梦想追求者。
 
-[<img class="alignnone size-full wp-image-5577" alt="suguorui" src="http://hicape.com/wp-content/uploads/2013/02/suguorui.jpg" width="290" height="290" srcset="http://hicape.com/wp-content/uploads/2013/02/suguorui.jpg 290w, http://hicape.com/wp-content/uploads/2013/02/suguorui-50x50.jpg 50w" sizes="(max-width: 290px) 100vw, 290px" />][4]
+[<img class="alignnone size-full wp-image-5577" alt="suguorui" src="https://www.capechina.org/wp-content/uploads/2013/02/suguorui.jpg" width="290" height="290" srcset="https://www.capechina.org/wp-content/uploads/2013/02/suguorui.jpg 290w, https://www.capechina.org/wp-content/uploads/2013/02/suguorui-50x50.jpg 50w" sizes="(max-width: 290px) 100vw, 290px" />][4]
 
 **“曲线救国”，追随“环保梦”**
 
@@ -219,7 +219,7 @@ POC是一个帮助旧金山高中亚裔社团筹款组织活动的NGO组织。�
 
 &nbsp;
 
- [1]: http://www.hicape.com/wp-content/uploads/2012/10/talk-1.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg
  [2]: http://weibo.com/suguorui
  [3]: http://ijoin.vjoinunion.org/
- [4]: http://hicape.com/wp-content/uploads/2013/02/suguorui.jpg
+ [4]: https://www.capechina.org/wp-content/uploads/2013/02/suguorui.jpg

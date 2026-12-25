@@ -23,7 +23,7 @@ tags:
   文/周舒
 </p>
 
-<img class="size-full wp-image-7010 alignnone" alt="_990640_smashedphoto300" src="http://hicape.com/wp-content/uploads/2013/07/990640_smashedphoto300.jpg" width="300" height="180" /> 
+<img class="size-full wp-image-7010 alignnone" alt="_990640_smashedphoto300" src="https://www.capechina.org/wp-content/uploads/2013/07/990640_smashedphoto300.jpg" width="300" height="180" /> 
 
 最近，屡屡曝光的未成年人遭受性侵事件不断挑战着全社会的底线，舆论谴责之声此起彼伏。未成年人遭受性侵事件在世界各地都时有发生。不管是政府还是社工，无论采取什么措施，恐怕都很难完全避免此类惨剧的发生。就算性侵犯者被捉拿归案、关进监狱，数年之后仍有刑满释放的一天。面对这种到期出狱的性罪犯，未成年人应得到怎样的保护？对此，美国政府给出了自己的答案。
 
@@ -51,7 +51,7 @@ tags:
 
 1996年6月1日，亚利桑那州通过了亚利桑那版“梅根法”，制定了性罪犯社区通知法。尽管记录显示亚利桑那州早在1939年就出现了有关于性罪犯登记的法律，但以前从未将全部重点都集中在性罪犯这一群体。
 
-[<img class="alignnone size-full wp-image-7011" alt="logo" src="http://hicape.com/wp-content/uploads/2013/07/logo.jpg" width="175" height="131" />][1]
+[<img class="alignnone size-full wp-image-7011" alt="logo" src="https://www.capechina.org/wp-content/uploads/2013/07/logo.jpg" width="175" height="131" />][1]
 
 #### **风险评估与社区通知级别**
 
@@ -101,4 +101,4 @@ tags:
   刑事司法部门 criminal justice agencies
 </div>
 
- [1]: http://hicape.com/wp-content/uploads/2013/07/logo.jpg
+ [1]: https://www.capechina.org/wp-content/uploads/2013/07/logo.jpg

@@ -30,7 +30,7 @@ tags:
 
 昨晚与[@CAPEChina][1] 香港团队[@港漂种子][2] 在舟山联合举办了一场“舟山x香港青年交流：新青年力量”活动，分享了香港和舟山8个青年活动案例。这是与CAPE第三次合作（第一次是2012年10月初[@Actionthinker][3] 来舟山办<a title="10月3、4、5日：三场活动" href="http://www.lifegrowing.me/?p=35" target="_blank">CAPE Meetup“小城青年创意生活”</a>，第二次是5月23日晚我[给Local Caper作线上语音培训][4]），每一次合作都会有许多值得总结的东西，CAPE真是位足够强大的合作伙伴。
 
-[<img class="alignnone size-full wp-image-6843" alt="IMG_0294" src="http://hicape.com/wp-content/uploads/2013/07/IMG_0294.png" width="500" height="333" srcset="http://hicape.com/wp-content/uploads/2013/07/IMG_0294.png 500w, http://hicape.com/wp-content/uploads/2013/07/IMG_0294-300x199.png 300w" sizes="(max-width: 500px) 100vw, 500px" />][5]
+[<img class="alignnone size-full wp-image-6843" alt="IMG_0294" src="https://www.capechina.org/wp-content/uploads/2013/07/IMG_0294.png" width="500" height="333" srcset="https://www.capechina.org/wp-content/uploads/2013/07/IMG_0294.png 500w, https://www.capechina.org/wp-content/uploads/2013/07/IMG_0294-300x199.png 300w" sizes="(max-width: 500px) 100vw, 500px" />][5]
 
 #### **全球化社区与地方社区的合作**
 
@@ -82,7 +82,7 @@ CAPE目前定位为全球化华人青年社区，拥有广泛知名度和国际�
  [2]: http://weibo.com/u/3479487881
  [3]: http://weibo.com/n/ActionThinker
  [4]: http://www.lifegrowing.me/?p=366 "5月23日，CAPE线上分享会"
- [5]: http://hicape.com/wp-content/uploads/2013/07/IMG_0294.png
+ [5]: https://www.capechina.org/wp-content/uploads/2013/07/IMG_0294.png
  [6]: http://weibo.com/oliverding
  [7]: http://weibo.com/ilovesallys
  [8]: http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0172.png

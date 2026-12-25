@@ -28,7 +28,7 @@ tags:
  **地理位置：纽约州**  
  **校园环境：城市**
 
-[<img class="alignnone size-full wp-image-2892" title="哥伦比亚大学" src="http://www.capechina.org/wp-content/uploads/2012/03/哥伦比亚大学.jpg" alt="" width="510" height="330" srcset="http://hicape.com/wp-content/uploads/2012/03/哥伦比亚大学.jpg 510w, http://hicape.com/wp-content/uploads/2012/03/哥伦比亚大学-300x194.jpg 300w" sizes="(max-width: 510px) 100vw, 510px" />][1]
+[<img class="alignnone size-full wp-image-2892" title="哥伦比亚大学" src="http://www.capechina.org/wp-content/uploads/2012/03/哥伦比亚大学.jpg" alt="" width="510" height="330" srcset="https://www.capechina.org/wp-content/uploads/2012/03/哥伦比亚大学.jpg 510w, https://www.capechina.org/wp-content/uploads/2012/03/哥伦比亚大学-300x194.jpg 300w" sizes="(max-width: 510px) 100vw, 510px" />][1]
 
 <a href="http://www.columbia.edu/" target="_blank">哥伦比亚大学</a>（Columbia University，以下简称哥大）建于1754年，当时是根据英王乔治二世的特许令而成立的国王学院，是常青藤联盟成员之一。哥大地处纽约曼哈顿上城，靠近中央公园和哈莱姆区，其医学院与主校园相隔数街区。师资、财力十分雄厚，多数专业排名也位于前列，整体比较均衡，近年综合排名稳定处于前十。
 

@@ -113,7 +113,7 @@ tags:
   </p>
   
   <p>
-    返乡青年专题中山卉的文章：http://hicape.com/2014/02/returning-for-better-fusion/
+    返乡青年专题中山卉的文章：https://www.capechina.org/2014/02/returning-for-better-fusion/
   </p>
   
   <p>

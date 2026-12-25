@@ -44,7 +44,7 @@ tags:
 
 这里有10匹马，30只鸡和火鸡，4头牛，一只卡尔比犬Ellie，若干其他生物，还有一只草泥马！原本是有一对的，前不久另一只草泥马死了，这一只非常伤心，他们把草泥马当做宠物养。它既不能被吃也不能被骑，唯一有利用价值的当属它的毛了，前几天刚刚给它剃完毛，所以现在的发型很酷，据说被剃毛的时候它会哭得像个孩子，满眼泪水。草泥马的镜头感非常好，每当我进到牛圈里挑逗它的时候离好远就会被它发现，然后蹬一双大眼睛直直的看着我，眼神中充满淡淡的忧伤，当我再走近时，它就跑得远远的了。
 
-<a href="http://www.hicape.com/2013/02/helpx-australian-farm-practice/sam_5969/" rel="attachment wp-att-5024"><img class="alignnone  wp-image-5024" alt="SAM_5969" src="http://www.hicape.com/wp-content/uploads/2013/01/SAM_5969.jpg" width="523" height="392" srcset="http://hicape.com/wp-content/uploads/2013/01/SAM_5969.jpg 4608w, http://hicape.com/wp-content/uploads/2013/01/SAM_5969-300x225.jpg 300w, http://hicape.com/wp-content/uploads/2013/01/SAM_5969-1024x768.jpg 1024w" sizes="(max-width: 523px) 100vw, 523px" /></a>
+<a href="https://www.capechina.org/2013/02/helpx-australian-farm-practice/sam_5969/" rel="attachment wp-att-5024"><img class="alignnone  wp-image-5024" alt="SAM_5969" src="https://www.capechina.org/wp-content/uploads/2013/01/SAM_5969.jpg" width="523" height="392" srcset="https://www.capechina.org/wp-content/uploads/2013/01/SAM_5969.jpg 4608w, https://www.capechina.org/wp-content/uploads/2013/01/SAM_5969-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/01/SAM_5969-1024x768.jpg 1024w" sizes="(max-width: 523px) 100vw, 523px" /></a>
 
 &nbsp;
 
@@ -62,7 +62,7 @@ tags:
 
 在农场的第二天，一整天都在下雨，工作仍然很清闲。清晨起来看书听雨，早上喂马，喂鸡，喂狗，马的配食很讲究，不同名字的马有自己的大餐，有些马比如Pluto的大餐里还要加上些药，因为Pluto不喜欢那药的味道所以还要加些糖浆。上午给马看病，我就充当护士，为他们擦防晒霜和维他命E，换绷带。每天的十点左右上午工作归来，必须做的是Have a cup of coffee，这甚至比吃午饭还重要。晚上Town里有圣诞Party，我们准备了沙拉和酒带去。Party是Community组织的，这样邻居们就得以认识彼此。掌管这一方的Counselor 也来体察民情与民同乐。Party归来，我们围坐在沙发上，Judy兴起为我们弹奏一曲，年过半百的她久未碰琴，手指有些僵硬，但是那种气质是抹不去的，然后她还为我们弹竖琴，这场景太温馨。
 
-<a href="http://www.hicape.com/2013/02/helpx-australian-farm-practice/sam_6018/" rel="attachment wp-att-5025"><img class="alignnone  wp-image-5025" alt="SAM_6018" src="http://www.hicape.com/wp-content/uploads/2013/01/SAM_6018.jpg" width="537" height="403" srcset="http://hicape.com/wp-content/uploads/2013/01/SAM_6018.jpg 4608w, http://hicape.com/wp-content/uploads/2013/01/SAM_6018-300x225.jpg 300w, http://hicape.com/wp-content/uploads/2013/01/SAM_6018-1024x768.jpg 1024w" sizes="(max-width: 537px) 100vw, 537px" /></a> <a href="http://www.hicape.com/2013/02/helpx-australian-farm-practice/sam_6107_%e5%89%af%e6%9c%ac/" rel="attachment wp-att-5026"><img class="alignnone  wp-image-5026" alt="SAM_6107_副本" src="http://www.hicape.com/wp-content/uploads/2013/01/SAM_6107_副本.jpg" width="554" height="416" srcset="http://hicape.com/wp-content/uploads/2013/01/SAM_6107_副本.jpg 800w, http://hicape.com/wp-content/uploads/2013/01/SAM_6107_副本-300x225.jpg 300w" sizes="(max-width: 554px) 100vw, 554px" /></a>
+<a href="https://www.capechina.org/2013/02/helpx-australian-farm-practice/sam_6018/" rel="attachment wp-att-5025"><img class="alignnone  wp-image-5025" alt="SAM_6018" src="https://www.capechina.org/wp-content/uploads/2013/01/SAM_6018.jpg" width="537" height="403" srcset="https://www.capechina.org/wp-content/uploads/2013/01/SAM_6018.jpg 4608w, https://www.capechina.org/wp-content/uploads/2013/01/SAM_6018-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/01/SAM_6018-1024x768.jpg 1024w" sizes="(max-width: 537px) 100vw, 537px" /></a> <a href="https://www.capechina.org/2013/02/helpx-australian-farm-practice/sam_6107_%e5%89%af%e6%9c%ac/" rel="attachment wp-att-5026"><img class="alignnone  wp-image-5026" alt="SAM_6107_副本" src="https://www.capechina.org/wp-content/uploads/2013/01/SAM_6107_副本.jpg" width="554" height="416" srcset="https://www.capechina.org/wp-content/uploads/2013/01/SAM_6107_副本.jpg 800w, https://www.capechina.org/wp-content/uploads/2013/01/SAM_6107_副本-300x225.jpg 300w" sizes="(max-width: 554px) 100vw, 554px" /></a>
 
 入夜，晚安，Marapana。
 
@@ -78,7 +78,7 @@ tags:
 
 Jay被Chad在背上狠狠地咬了一口，身上挂着一个明显的流着鲜血的牙印，我们为他处理伤口消毒包扎，这已经不是代养马场了而是动物医院。下午是一个horse day，我、Naud、Emily非常的幸运，怀着无比激动的心情飞身上马。 在Judy的专业指导下我可以在马上穿桩、走八字形、跨越障碍、在马下通过各种手势让它按一定半径转圆圈。马是怎么骑都骑不够的，策马扬鞭红尘做伴，潇潇洒洒。
 
-<a href="http://www.hicape.com/2013/02/helpx-australian-farm-practice/img_3905/" rel="attachment wp-att-5027"><img class="alignnone  wp-image-5027" alt="IMG_3905" src="http://www.hicape.com/wp-content/uploads/2013/01/IMG_3905.jpg" width="558" height="746" srcset="http://hicape.com/wp-content/uploads/2013/01/IMG_3905.jpg 1936w, http://hicape.com/wp-content/uploads/2013/01/IMG_3905-224x300.jpg 224w" sizes="(max-width: 558px) 100vw, 558px" /></a>
+<a href="https://www.capechina.org/2013/02/helpx-australian-farm-practice/img_3905/" rel="attachment wp-att-5027"><img class="alignnone  wp-image-5027" alt="IMG_3905" src="https://www.capechina.org/wp-content/uploads/2013/01/IMG_3905.jpg" width="558" height="746" srcset="https://www.capechina.org/wp-content/uploads/2013/01/IMG_3905.jpg 1936w, https://www.capechina.org/wp-content/uploads/2013/01/IMG_3905-224x300.jpg 224w" sizes="(max-width: 558px) 100vw, 558px" /></a>
 
 晚上我们为他们做了一顿中国大餐，看高加索人拿筷子吃饭的笨拙状态是一件非常有趣的事。Judy经常邀请来自世界各地的helper做饭，这样就能尝到各国的味道。饕餮了中国大餐之后我们去装饰Christmas tree. 那是一棵货真价实的刚刚从院子里砍下的圣诞树，气味清新沁人心脾，我登高把最大的那颗星星挂在了树的顶端。Judy给了我们一个Surprise，提前的圣诞之夜，我想我何德何能，有这么美好的待遇。
 

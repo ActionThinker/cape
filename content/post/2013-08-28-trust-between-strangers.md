@@ -46,7 +46,7 @@ tags:
   </p>
   
   <p>
-     <a href="http://hicape.com/wp-content/uploads/2013/08/qipa.jpg"><img class="alignnone  wp-image-7383" alt="qipa" src="http://hicape.com/wp-content/uploads/2013/08/qipa.jpg" width="550" height="408" srcset="http://hicape.com/wp-content/uploads/2013/08/qipa.jpg 786w, http://hicape.com/wp-content/uploads/2013/08/qipa-300x222.jpg 300w" sizes="(max-width: 550px) 100vw, 550px" /></a>
+     <a href="https://www.capechina.org/wp-content/uploads/2013/08/qipa.jpg"><img class="alignnone  wp-image-7383" alt="qipa" src="https://www.capechina.org/wp-content/uploads/2013/08/qipa.jpg" width="550" height="408" srcset="https://www.capechina.org/wp-content/uploads/2013/08/qipa.jpg 786w, https://www.capechina.org/wp-content/uploads/2013/08/qipa-300x222.jpg 300w" sizes="(max-width: 550px) 100vw, 550px" /></a>
   </p>
   
   <p>
