@@ -595,3 +595,16 @@ section{padding:92px 0;border-top:1px solid var(--rule)}
   .ab-def,.ab-2col{grid-template-columns:1fr}
   .tl-yhead h2{font-size:32px}
 }
+
+/* ============================================================
+   缘起 /why/
+   ============================================================ */
+.why-date{margin-top:16px}
+.why-body{padding-top:26px;padding-bottom:10px}
+.why-body h2{font-size:30px;margin:2em 0 .7em;padding-top:1em;border-top:1px solid var(--rule)}
+.why-body h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.why-body embed{display:none}
+.why-more{width:min(760px,calc(100% - 80px));margin:0 auto;padding-top:26px;padding-bottom:80px}
+@media (max-width:720px){
+  .why-body h2{font-size:25px}
+}
