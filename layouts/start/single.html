@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>从这里开始读 | CAPE 全球青年实践网络</title>
-<meta name="description" content="716 篇文章，从哪读起？CAPE 档案馆为你选了 8 条阅读路径：第一次来、走向世界、间隔年、返乡青年、社会创新、大学、她们、CAPE 的由来。">
+<meta name="description" content="{{ len hugo.Data.posts_meta }} 篇文章，从哪读起？CAPE 档案馆为你选了 8 条阅读路径：第一次来、走向世界、间隔年、返乡青年、社会创新、大学、她们、CAPE 的由来。">
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
 </head>
 <body>
@@ -38,7 +38,7 @@
   <section class="cat-head wrap">
     <p class="kicker">从这里开始读 · START HERE</p>
     <h1 class="hero-title">从这里开始读</h1>
-    <p class="lead">716 篇文章，从哪读起？我们替你选了 8 条路径——每条路，都是一群年轻人当年认真在过的现场。</p>
+    <p class="lead">{{ len hugo.Data.posts_meta }} 篇文章，从哪读起？我们替你选了 8 条路径——每条路，都是一群年轻人当年认真在过的现场。</p>
   </section>
 
   <nav class="sg-toc wrap" aria-label="阅读路径">

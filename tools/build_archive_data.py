@@ -150,6 +150,8 @@ for fn in os.listdir(POSTS):
         continue
     text = read(os.path.join(POSTS, fn))
     head = fm(text)
+    if re.search(r"^draft:\s*true", head, re.M):
+        continue
     parts = text.split("---", 2)
     body = parts[2] if len(parts) > 2 else text
     posts.append({

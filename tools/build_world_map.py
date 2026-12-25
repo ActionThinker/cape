@@ -165,6 +165,9 @@ def read_posts():
             continue
         s = io.open(os.path.join(POSTS, fn), encoding="utf-8", errors="ignore").read()
         parts = s.split("---", 2)
+        head = parts[1] if len(parts) > 2 else ""
+        if re.search(r"^draft:\s*true", head, re.M):
+            continue
         body = parts[2] if len(parts) > 2 else s
         body = re.sub(r"<[^>]+>", " ", body)
         out.append((fn, body))

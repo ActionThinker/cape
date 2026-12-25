@@ -1,0 +1,91 @@
+{{- $posts := where site.RegularPages "Type" "post" -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归档 · {{ len $posts }} 篇文章 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 全球青年实践网络全部 {{ len $posts }} 篇文章，按年份归档：2011 到 2019。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}" class="is-current">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">归档 · ARCHIVE</p>
+    <h1 class="hero-title">归档</h1>
+    <p class="lead">{{ len $posts }} 篇文章，从 2011 年 7 月到 2019 年 4 月。按年份看，或点开某一年。</p>
+  </section>
+
+  <nav class="arc-nav wrap" aria-label="年份">
+    {{- range $posts.GroupByDate "2006" }}
+    <a href="#y{{ .Key }}"><b>{{ .Key }}</b><i>{{ len .Pages }}</i></a>
+    {{- end }}
+  </nav>
+
+  {{- range $posts.GroupByDate "2006" }}
+  <section class="arc-year wrap" id="y{{ .Key }}">
+    <header class="arc-head">
+      <h2>{{ .Key }}</h2>
+      <span>{{ len .Pages }} 篇</span>
+    </header>
+    <ul class="arc-list">
+      {{- range .Pages }}
+      <li><span class="d">{{ .Date.Format "01.02" }}</span><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  <p class="mp-note wrap" style="margin:30px 0 70px">想换个找法？<a href="{{ "/start/" | relURL }}">从这里开始读</a> · <a href="{{ "/categories/" | relURL }}">按主题</a> · <a href="{{ "/writers/" | relURL }}">按作者</a> · <a href="{{ "/search/" | relURL }}">搜索</a></p>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

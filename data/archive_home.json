@@ -1,6 +1,6 @@
 {
  "stats": {
-  "posts": 716,
+  "posts": 715,
   "authors": 237,
   "images": 8567,
   "images_fmt": "8,567",
@@ -36,7 +36,7 @@
   },
   {
    "year": "2016",
-   "count": 5,
+   "count": 4,
    "bar": 6
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "CAPE专栏",
    "desc": "专栏作者的长期书写",
-   "count": 198,
+   "count": 197,
    "url": "/categories/cape%E4%B8%93%E6%A0%8F"
   },
   {
@@ -160,7 +160,7 @@
   },
   {
    "name": "CAPE专栏",
-   "count": 198,
+   "count": 197,
    "url": "/categories/cape%E4%B8%93%E6%A0%8F"
   },
   {
@@ -354,7 +354,7 @@
   },
   {
    "name": "吴孟霖",
-   "count": 25
+   "count": 24
   },
   {
    "name": "周舒",

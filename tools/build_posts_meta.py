@@ -92,11 +92,13 @@ def main():
             continue
         text = read(os.path.join(POSTS, fn))
         head = fm(text)
+        if re.search(r"^draft:\s*true", head, re.M):
+            continue
         parts = text.split("---", 2)
         body = parts[2] if len(parts) > 2 else text
         url = field(head, "url")
         if not url:
-            continue
+            url = "/post/" + fn[:-3].lower().replace(" ", "-") + "/"
         title = field(head, "title")
         date = field(head, "date")[:10]
         excerpt = field(head, "excerpt")
