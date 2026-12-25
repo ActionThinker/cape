@@ -108,7 +108,7 @@ tags:
 </p>
 
 <p>
-<span><img src="http://pic.yupoo.com/chenluaihr_v/DRUAPgpV/VSHNo.jpg" alt="2" /></span>
+<span><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DRUAPgpV/VSHNo.jpg" alt="2" /></span>
 </p>
 
 <p>

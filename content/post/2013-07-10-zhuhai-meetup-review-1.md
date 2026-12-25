@@ -29,7 +29,7 @@ tags:
 
 #### <strong>Part 1. 自我介绍，公益经历或者对参与公益方面的看法</strong>
 
-<img alt="1" src="http://pic.yupoo.com/chenluaihr_v/CZPVVbOY/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="1" src="http://pic.yupoo.com/chenluaihr_v/CZPVVbOY/medium.jpg" data-pinit="registered" />
 
 珠海高校整体有一定的公益氛围，但与社会资源对接较少、可供社会人士参与的不多；另一方面，珠海是个宜居城市，环境优美、生活节奏慢的另一面是城市的创造力、活跃度稍稍欠缺，包括公益领域。<span>NGO</span>资源稀缺，青年文化薄弱，与青年人意气相投的公益实践更是少之又少。本次聚会的朋友大多数是大学生群体，少数是社会人士，这样的身份背景让大家更加有了话题可以分享。自我介绍是为了拉近彼此的距离，对彼此有一个大概的了解。
 
@@ -63,12 +63,12 @@ tags:
 
 #### <strong>Part 2&3.公益行动意向和想法，公益行动的渠道和方式</strong>
 
-<img alt="3" src="http://pic.yupoo.com/chenluaihr_v/CZPVVmVO/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="3" src="http://pic.yupoo.com/chenluaihr_v/CZPVVmVO/medium.jpg" data-pinit="registered" />
 
 经过了自我介绍和对公益的想法环节，大家互相有了初步的认识。聚会的第二环节就是分享大家所知道和参与的一些公益行动。
 
 [@C<span>明天过后</span><span>JW</span>][7]<span>作为珠海地区的发起人向大家介绍了</span><span>DFC</span><span>。</span><span>DFC</span><span>：</span><span>Design for change DFC </span><span>感受，想象，实践，分享，主要针对</span><span>6</span><span>到</span><span>12</span><span>岁的儿童，让孩子发挥自己的想象力，并付诸行动，让世界变得更加美好。作为一名资深公益爱好者，不仅为黑苹果这一专注青年公益，旨在推动社会青年的参与的活动而奔波，还策划了《原野行动》单月</span><span>/</span><span>双月刊，，</span>主要面向农村小学学生，为让他们有更好的教诲接受高等教育的项目而忙碌。
-<img alt="4" src="http://pic.yupoo.com/chenluaihr_v/CZPVVx7i/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="4" src="http://pic.yupoo.com/chenluaihr_v/CZPVVx7i/medium.jpg" data-pinit="registered" />
 
 [@<span>纯</span><span>Doris</span>][4]<span>向我们介绍了当初创建</span><span>BEAN</span><span>时候的故事。几个同样热爱公益的中国人和外国人，为了能向公益事业付出自己的一份力而一起创建了</span><span>BEAN</span><span>，但是由于此团队的特殊性在大家各奔东西之后，这项目也就分崩离析了。</span><span>Doris</span><span>希望通过这次聚会能产出一个项目大家合力而做。</span>
 
@@ -144,7 +144,7 @@ tags:
 
 更多总结，详见珠海Meetup组织者Fay博客：<a href="http://www.samaofay.com/2013/07/04/meeup-summary-1/" target="_blank">http://www.samaofay.com/2013/07/04/meeup-summary-1/</a>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/07/2.jpg
+ [1]: /img/opt/o-a8943025dc.webp
  [2]: http://weibo.com/samaofay
  [3]: http://weibo.com/yandong92
  [4]: http://weibo.com/chundoris

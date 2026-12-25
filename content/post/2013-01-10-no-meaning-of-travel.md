@@ -36,7 +36,7 @@ tags:
 </p>
 
 <p>
-<img alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/CywGFrgq/medium.jpg" /><br /> 听到这句话时我正漂浮在大西洋中心上。窗外是平静如蓝丝绸的海，教室里上着《旅行写作》课，Bruce教授微笑着。这句话像一束光，无数次出现在我脑海里。
+<img loading="lazy" decoding="async" alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/CywGFrgq/medium.jpg" /><br /> 听到这句话时我正漂浮在大西洋中心上。窗外是平静如蓝丝绸的海，教室里上着《旅行写作》课，Bruce教授微笑着。这句话像一束光，无数次出现在我脑海里。
 </p>
 
 <p>
@@ -68,7 +68,7 @@ tags:
 </p>
 
 <p>
-<img alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/CywGZtlP/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/CywGZtlP/medium.jpg" />
 </p>
 
 <p>
@@ -76,31 +76,31 @@ tags:
 </p>
 
 <p>
-<img alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/CywGY39I/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/CywGY39I/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/CywGWjtQ/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/CywGWjtQ/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/CywGTWpz/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/CywGTWpz/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/CywGO7Re/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/CywGO7Re/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/CywGMNzI/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/CywGMNzI/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/CywGKt0R/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/CywGKt0R/medium.jpg" />
 </p>
 
 <p>
-<img alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/CywGI7Pu/medium.jpg" />
+<img loading="lazy" decoding="async" alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/CywGI7Pu/medium.jpg" />
 </p>
 
 <p>
@@ -116,7 +116,7 @@ tags:
 </p>
 
 <p>
-    在香港已数月，除了上课，我会学咏春拳学帆船学各种以前都不会学的东西，常常去听一些没有观众的讲座，生命变得更加不同与舒服。发现当你沉浸在某种状态时，旅行与不旅行已经没有了区别。旅行与写作一样，都是一场自己与内心的沉重对话，而话题始终就只有那些。感谢很多人对《<a href="https://www.capechina.org/category/column/antonio/" target="_blank">在波兰</a>》系列的反馈，让我知道这场对话是有人愿意倾听的。
+    在香港已数月，除了上课，我会学咏春拳学帆船学各种以前都不会学的东西，常常去听一些没有观众的讲座，生命变得更加不同与舒服。发现当你沉浸在某种状态时，旅行与不旅行已经没有了区别。旅行与写作一样，都是一场自己与内心的沉重对话，而话题始终就只有那些。感谢很多人对《<a href="/category/column/antonio/" target="_blank">在波兰</a>》系列的反馈，让我知道这场对话是有人愿意倾听的。
 </p>
 
 <p>

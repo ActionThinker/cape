@@ -64,4 +64,4 @@ tags:
 
 更多美国大学请关注：<a href="http://page.renren.com/601247323" target="_blank">美国本科申请成功谈</a>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/达特茅斯学院.jpg
+ [1]: /img/opt/o-890e0419b8.webp

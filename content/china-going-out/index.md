@@ -11,7 +11,7 @@ duoshuo_thread_id:
   - "1167873763232973579"
 
 ---
-<img src="http://pic.yupoo.com/chenluaihr_v/DKLGaMJz/13tvQQ.jpg" alt="zhuanti" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKLGaMJz/13tvQQ.jpg" alt="zhuanti" />
 
 <p>
   本期主编｜庄巧祎<br /> 编辑｜杨帆，左宇，邱不苑<br /> 封面设计｜小白

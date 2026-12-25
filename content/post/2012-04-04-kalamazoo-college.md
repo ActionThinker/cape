@@ -58,5 +58,5 @@ tags:
 
 更多美国大学请关注：[美国本科申请成功谈][2]
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/04/克拉玛祖学院.jpg
+ [1]: /img/opt/o-a2e23bea16.webp
  [2]: http://page.renren.com/601247323

@@ -70,7 +70,7 @@ tags:
   世界是相互联系的。我们常说要对自己狠一点，要逼一逼自己。什么叫对自己狠一点，逼一逼自己？那不就是像攀岩那样子，将自己置于一个不可以回头的处境，逼自己克服困难和障碍，一直坚持到终点么？当然了，也许用“不可回头的处境”有点言之过重，在这里只想强调，不要给自己寻找借口的机会，坚持下去就是胜利。
 </p>
 
-[<img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/vor2a.jpg" />][3]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/vor2a.jpg" />][3]
 
 <p>
   正如Keledoll所说，如果你喜欢一样东西，那么你就应该坚持，你坚持了，你就有向优秀转变的趋势，就有成功的机会；而这种变优秀所带来的成就感，会给予你继续坚持的冲动，这是一个良性循环。相反，如果你不坚持，那么你就会无意识中，给自己很多借口，直到有一天你恍然大悟，自己最后什么也没有做成；这种挫败感让你很受伤，于是你又找到更多的借口去逃避，最后就形成了一个恶性循环。
@@ -264,7 +264,7 @@ tags:
 
 #### <strong>关于CAPE Talk——Talk with Changemaker</strong>
 
-CAPE Talk鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Chagemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。
+CAPE Talk鼓励大家发现和采访身边的<a href="/changemaker/" target="_blank">Chagemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。
 
 CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 

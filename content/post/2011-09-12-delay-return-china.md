@@ -42,4 +42,4 @@ tags:
 ][2]
 
  [1]: http://weibo.com/rebeccawanyi
- [2]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
+ [2]: /wp-content/uploads/2011/09/%EF%BC%91.jpg

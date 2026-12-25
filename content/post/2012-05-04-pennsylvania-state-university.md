@@ -45,4 +45,4 @@ Penn State的本科教学注重实际运用，高年级课程大多是采用小�
 
 更多美国大学请关注：<a href="http://page.renren.com/601247323" target="_blank">美国本科申请成功谈</a>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/05/宾州州立大学.jpg
+ [1]: /img/opt/o-f0ca59498c.webp

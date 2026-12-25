@@ -30,14 +30,14 @@ tags:
 感谢您阅读我与“<a href="http://www.hkcape.com/" target="_blank">港漂种子</a>”的故事。
 
 <p dir="ltr">
-<a href="http://www.hkcape.com/wp-content/uploads/2013/09/logo.png"><img alt="logo" src="http://www.hkcape.com/wp-content/uploads/2013/09/logo-290x300.png" /></a>
+<a href="http://www.hkcape.com/wp-content/uploads/2013/09/logo.png"><img loading="lazy" decoding="async" alt="logo" src="http://www.hkcape.com/wp-content/uploads/2013/09/logo-290x300.png" /></a>
 </p>
 
 2012年底我任命香港的网域使命青年使者，在我的任期里，有很多的朋友前来咨询我这个项目如何参与以及得到了什么收获。在经历了几次项目资料打包发送后，我意识到了港漂一族对于这方面资源的兴趣，于是萌发了创建一个平台将港漂可以参与的项目汇总提供的想法。
 
 当时的想法可不是大家现在看到的港漂种子那么鲜活具体。只是一个非常懵懂的小想法。最开始考虑过做一个博客或者网站，可是很快就意识到我拥有的只是判断资源是否合适的能力，暂时还不具备掌握香港所有资源的能力。因此如果我的想法想要成型，必须要更多的阅历和一个成熟的能够影响他人支持我的想法。
 
-当时正值CAPE推出城市联络负责人招募（<a href="https://www.capechina.org/2013/02/local-caper/" target="_blank">LCD计划</a>），我便抱着试试看的心态去报了名。CAPE的创始人陈露亲自面试的我，当时我也不知道我哪里来的勇气，把港漂现状、我的想法以及我需要的资源支持非常直接地表达了出来。
+当时正值CAPE推出城市联络负责人招募（<a href="/2013/02/local-caper/" target="_blank">LCD计划</a>），我便抱着试试看的心态去报了名。CAPE的创始人陈露亲自面试的我，当时我也不知道我哪里来的勇气，把港漂现状、我的想法以及我需要的资源支持非常直接地表达了出来。
 
 也许是当时“蝗虫”热刚过，大家对香港的大陆人现状比较了解。露总对我的想法表达了支持，并鼓励我在本地构建团队，思考一下如何开展我们的线上线下活动。
 
@@ -75,7 +75,7 @@ tags:
 
 其实我对于“返乡”的概念的成熟是源于自己的亲身经历——将DFC带到了我家乡宁波。通过CAPE，我在宁波快速发起了一期以DFC孩童创意为主题的Meetup，找到了宁波地区的DFC负责人的合适人选，并圆满地完成了第一期活动。从此我更加奠定了“视野有用论”，它并不为地域和文化束缚，而是一种共识一种思维的存在。
 
-<img alt="无标题" src="http://pic.yupoo.com/chenluaihr_v/De4JeShr/medium.jpg" />
+<img loading="lazy" decoding="async" alt="无标题" src="http://pic.yupoo.com/chenluaihr_v/De4JeShr/medium.jpg" />
 
 （《吵Chaos》第二期 专题报道）
 
@@ -130,7 +130,7 @@ tags:
 
 我们为积极推动行动与改变的Founder开辟一个渠道，让他们有机会将自己的创想和行动故事分享给更多伙伴。对于初创项目的Founder，我们希望听到你开启一个项目或者创立一个组织的故事，是什么原因促使了你的这一选择和行动，你希望推动怎样的改变，你的创想和思考又是什么？而对于成熟机构的Founder，我们想听到你如何开创组织的经验和故事，还有你对你从事领域的观察和思考是什么？我们希望通过Founder们的分享，让更多人参与到积极行动与改变的计划之中来，让初创者的项目获得更多关注，让经验者的经验传递的更远。==>>><strong>[马上投稿][6]</strong>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/10/QQ20131011-2.png
+ [1]: /img/opt/o-dbc5dfed7f.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/De4KG7nx/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/De4KGxbe/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/De4MTvXQ/medium.jpg

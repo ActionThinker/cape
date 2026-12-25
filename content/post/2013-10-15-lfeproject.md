@@ -36,7 +36,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/10/cape封面图.jpg"></a>
+<a href="/img/opt/o-d24aa8573f.webp"></a>
 </p>
 
 <p>
@@ -80,7 +80,7 @@ tags:
 </p>
 
 <p>
-<img alt="成员合集" src="http://pic.yupoo.com/chenluaihr_v/DeOUAkZL/7p1Ia.jpg" />
+<img loading="lazy" decoding="async" alt="成员合集" src="http://pic.yupoo.com/chenluaihr_v/DeOUAkZL/7p1Ia.jpg" />
 </p>
 
 <p>

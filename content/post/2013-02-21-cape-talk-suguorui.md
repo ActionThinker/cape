@@ -24,7 +24,7 @@ tags:
   - 苏国睿
 
 ---
-[<img alt="talk-1" src="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="talk-1" src="/wp-content/uploads/2012/10/talk-1.jpg" />][1]
 
 <p>
   采访者：<a href="http://weibo.com/emiliaxie">小昱</a>
@@ -134,7 +134,7 @@ POC是一个帮助旧金山高中亚裔社团筹款组织活动的NGO组织。�
 
 而民间自发的青年公益行动和组织则可以弥补教育体系的缺陷，甚至这种通过志愿服务而达到的教育能成为与课堂教育、职业教育鼎足而立的教育方式。社会应该对青年公益大大支持，给予培训、导师、资金和资源上的便利。”
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg
+ [1]: /wp-content/uploads/2012/10/talk-1.jpg
  [2]: http://weibo.com/suguorui
  [3]: http://ijoin.vjoinunion.org/
- [4]: https://www.capechina.org/wp-content/uploads/2013/02/suguorui.jpg
+ [4]: /img/opt/o-fb70a937e3.webp

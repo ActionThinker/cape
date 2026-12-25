@@ -86,4 +86,4 @@ Tips：
 
 最后的最后送给接下来做活动的小伙伴们：“没有一点儿疯狂，生活就不值得过。听凭内心的呼声的引导吧，为什么要把我们的每一个行动像一块饼似的在理智的煎锅上翻来覆去地煎熬呢？”Just do it！
 
-注：此文为CAPE Meetup「外面的世界和更多的路-我们能为内蒙古做些什么」主题活动小结，活动召集帖<a href="https://www.capechina.org/ai1ec_event/capemeetup-hhht/?instance_id=" target="_blank">点击此处</a>阅读。
+注：此文为CAPE Meetup「外面的世界和更多的路-我们能为内蒙古做些什么」主题活动小结，活动召集帖<a href="/ai1ec_event/capemeetup-hhht/?instance_id=" target="_blank">点击此处</a>阅读。

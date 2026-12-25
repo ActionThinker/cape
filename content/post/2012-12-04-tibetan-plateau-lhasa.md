@@ -31,7 +31,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2012/12/11.jpg"></a>
+<a href="/img/opt/o-2eb0d28481.webp"></a>
 </p>
 
 <p>

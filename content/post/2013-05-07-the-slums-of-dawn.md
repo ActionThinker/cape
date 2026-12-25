@@ -26,7 +26,7 @@ tags:
 </p>
 
 <h3>
-<strong><img alt="" src="http://pic.yupoo.com/chenluaihr_v/CQckzQST/mSmvt.jpg" /></strong>
+<strong><img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/CQckzQST/mSmvt.jpg" /></strong>
 </h3>
 
 <p>
@@ -66,7 +66,7 @@ tags:
 </p>
 
 <p>
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/CQckvu97/HMtlh.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/CQckvu97/HMtlh.jpg" />
 </p>
 
 <p>

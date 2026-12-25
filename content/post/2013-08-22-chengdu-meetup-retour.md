@@ -33,7 +33,7 @@ tags:
 
 当然，在今天你也会爱上一场创意的集合：由CAPE  Meetup在成都青年公益组织服务中心举办，主题为“返乡活动 共享视野”的Meetup。晚上七点二十分，参与活动的童鞋们陆续签到后，本次活动正式开始，CAPE成都小站的主要负责人刘梓舟主持了本次Meetup。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6ryRRvh/GZvQ8.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6ryRRvh/GZvQ8.png" data-pinit="registered" />
 
 #### 一、破冰环节，消除陌生
 
@@ -43,7 +43,7 @@ tags:
 
 <strong>嘉宾分享一：韩雨筱</strong>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6ryRYoN/vvgkj.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6ryRYoN/vvgkj.png" data-pinit="registered" />
 
 第一位做分享的嘉宾韩雨筱（微博：[筱小兔看世界][1]）来自香港岭南大学，是CAPE X HongKong 的主要负责人，今年六月，她带领着她的团队“港飘种子”完成了一次种子似的播撒之旅，西安、广州、深圳、舟山都留下了这些“种子”的印记，同时他们也在行走中不断衍生新的创意。
 
@@ -53,7 +53,7 @@ tags:
 
 <strong>嘉宾分享二：陈瑞茼</strong>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzfSDl/OwGh6.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzfSDl/OwGh6.png" data-pinit="registered" />
 
 第二位分享嘉宾是来自新加坡国立大学的陈瑞茼，应用数学管理学双修的她，也是2012年中华小姐环球大赛的全球十二强。作为一名成都本地人，“生命不息、折腾不止”的瑞茼也把她在美、法、土耳其三国的国际视野带回到小南街28号——今天提供活动场地的成都青年公益组织服务中心，向成都的小伙伴们分别讲述了这三次在不同大洲发生的奇妙旅行故事。
 
@@ -64,7 +64,7 @@ tags:
 
 <strong>嘉宾分享三：黄凯鹏</strong>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzg10U/5rXex.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzg10U/5rXex.png" data-pinit="registered" />
 
 第三位分享嘉宾，则是来自成都青年公益组织服务中心的中心主任，黄凯鹏MARK，体型魁梧，重量级的凯鹏，带给大家的，当然也是重量级的分享。没有准备PPT，即兴演讲的他第一眼就吸引住了大家。不过他的传奇经历，更是吊足了大伙的胃口。
 
@@ -82,27 +82,27 @@ tags:
 
 首先上场的第一组，来自银行的Dean着向大伙介绍了他们组的创想，黑板上画的一座大房子，有着通往四川与广西各地的六根道路，这些道路分别代表来自成都、彭州、绵阳、德阳以及广西柳州的小伙伴们，他们分别分享了各自对诸如世界公民、黑暗中对话、互联网经济对传统行业冲击、社区支持农业、神经心理学以及传统四川文化等事物的看法，并表示会将自己的观点带回家乡去，讲给小伙伴们听，也鼓励小伙伴们把自己的所见所闻分享出来，激发思维碰撞的火花。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzfnKW/a1n2A.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzfnKW/a1n2A.png" data-pinit="registered" />
 
 第二组的介绍人来自IBM，之前于日本的实习，以及目前的工作，使她逐渐形成了一些关于尊重人性与尊重个人选择的观点，她想将这些观点带到她的家乡——西昌，让更多的人了解到日本这个国家，他们国民的素质，以及他们对文化的尊重。同时她也介绍了其他组员的分享，譬如分享公益活动；通过互联网让更多人更快的获取新闻，了解好玩的事；向家乡人讲述小城镇与大城市的区别，特别是教育上的差距；以及令全场人鼓掌喝彩的——你的家乡并不差，外面的城市不能评定你家乡的好坏。众说纷纭，也是百家争鸣，第二组的陈述将全场气氛带到一个顶峰。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzgcyD/OXhfr.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzgcyD/OXhfr.png" data-pinit="registered" />
 
 第三组来自四川大学的主讲人，以及她所在组的小伙伴们，无一例外都是“吃货”：将学到的烹饪技术带回家乡；让家人收看《舌尖上的中国》 ；学习酒店管理的现金经验，分享乡村教育对残疾人的帮助，大家认真的听着他们的观点，活跃的现场气氛，不仅笑声连连，更是掌声不断。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzghOA/yJeXE.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzghOA/yJeXE.png" data-pinit="registered" />
 
 #### 四、自由讨论、提问与合影
 
 在活动的最后，所有参与活动的同学们都在黑板上留下了微博名与联系方式，自由沟通环节大家都纷纷找到自己最为感兴趣的朋友进行直接交流，也有的同学在Mark的带领下组团参观公益中心的布局情况。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzgntj/JTeub.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzgntj/JTeub.png" data-pinit="registered" />
 
 #### 五、总结寄语
 
 “多背一公斤精神食粮，把它带回家”，相信这样一次Meetup的举办，参加活动的同学一定能在家乡也播撒一片思维的种子，把分享、包容的精神传递到西南部更深远的地方中去！
 
 相关链接：
-<a href="https://www.capechina.org/2013/07/beijing-meetup-review-1/" target="_blank">【CAPE Meetup|北京】6.16如何开展回乡青年行动？”北京聚会回顾</a>
+<a href="/2013/07/beijing-meetup-review-1/" target="_blank">【CAPE Meetup|北京】6.16如何开展回乡青年行动？”北京聚会回顾</a>
 
  [1]: http://weibo.com/u/2613215217

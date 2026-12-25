@@ -27,7 +27,7 @@ tags:
 
 <strong>开发</strong><strong>&</strong><strong>参与的项目：</strong><a title="TEDtoChina" href="http://www.tedtochina.com/" target="_blank">TEDtoChina</a>， <a title="TEDxGuangzhou" href="http://tedxguangzhou.com/" target="_blank">TEDxGuangzhou</a>，<a title="猫头鹰工作室" href="http://maotouying.net/" target="_blank">猫头鹰工作室</a>
 
-[<img alt="7093993813_2a4d626e68-300x199" src="https://www.capechina.org/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="7093993813_2a4d626e68-300x199" src="/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg" />][1]
 
 #### <strong>印象中的</strong><strong>Tony</strong><strong>：</strong>
 
@@ -133,6 +133,6 @@ Tony认为，无论是创业还是做别的事情，需要的是耐心。面对�
 
 #### <strong>关于CAPE Talk</strong>
 
-<a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+<a href="/cape-talk/" target="_blank">CAPE Talk</a>是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg
+ [1]: /wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg

@@ -27,7 +27,7 @@ tags:
 
 这场名为<a href="http://www.cnbloggercamp.org/2012/08/85.html" target="_blank">中文网志CAPE营</a>的小型聚会，围绕着“开放教育，分享文化，博客媒体”而展开，分别有来自软件，金融，新媒体，教育等领域的社会工作者及浙大、浙工大等高校热衷公益和社会创新等20名左右的青年朋友参与了这次聚会。
 
-[<img title="8a842e04jw1dvlvmee111j" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg" />][2]
+[<img loading="lazy" decoding="async" title="8a842e04jw1dvlvmee111j" alt="" src="/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg" />][2]
 
 关于这次聚会，参与者之一董弈同学在会后和我们分享了她在这次聚会后的收获和思考<a href="http://page.renren.com/699149900/note/864683239" target="_blank"><</a><strong><a href="http://page.renren.com/699149900/note/864683239" target="_blank">写在Meetup with purpose之后> </a>：</strong>
 
@@ -224,5 +224,5 @@ tags:
 </div>
 </div>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/08/cnbloggercamp_hangzhou.png
- [2]: https://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg
+ [1]: /img/opt/o-5182981115.webp
+ [2]: /wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg

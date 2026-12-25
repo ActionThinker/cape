@@ -39,7 +39,7 @@ tags:
 
 这全部不是童话故事，是切切实实地成功发生并在今年一个国际年会分享的真实小故事，而做到改变的却是一班平凡､没权没势的小孩子。连续参与了两年的<a href="http://btc.dfcworld.com/" target="_blank">Design For Change(DFC)年会</a>，见证着它的成长，马上回来就打个小小的学习文章，把爱和感动传开吧。
 
-<img alt="IMG_0026" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_0026.jpg" />
+<img loading="lazy" decoding="async" alt="IMG_0026" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_0026.jpg" />
 
 这个年会提倡推动的DFC是一套简单的思维模式，用4个步骤（感受﹑想像﹑行动﹑分享）让小孩子成为主动改变的一员，把心中所想像化为行动去改善小小社区和世界。过去孩子用DFC去改变环境､教育､共融､和平､贫穷､文化..什么问题都有！不论家境､国籍､年纪，只要是他感兴趣，就可以鼓励他发挥想像力去行动！就如今年DFC年会分享的其中一个DFC故事：有几个小学生看见自己学校附近都没有文具可买，做成了老师､学生､家长很多不便，于是竟自发开设了个文具店在学校，学起创业的所有难题，并成功说服校长让学生们自己轮更持续经营下去，令家长和老师们都赞叹不已！
 
@@ -47,11 +47,11 @@ DFC和其他公益组织不一样的地方，在于它不存在施予受的角�
 
 今年来的伙伴可够热闹了！有来自代表不丹､加拿大､中国､哥仑比亚､丹麦､非洲､以色列､日本､澳门､菲律宾､星加坡､西班牙､瑞典､台湾､英国､乌干达､美国的朋友都一起来分享自己国家孩子的行动改变故事呢！
 
-<img alt="1385564_10151604422976991_597214885_n" src="http://www.dfcchina.org/wp-content/uploads/2013/10/1385564_10151604422976991_597214885_n.jpg" />
+<img loading="lazy" decoding="async" alt="1385564_10151604422976991_597214885_n" src="http://www.dfcchina.org/wp-content/uploads/2013/10/1385564_10151604422976991_597214885_n.jpg" />
 
-<img alt="1384175_610044915724242_1195279449_n" src="http://www.dfcchina.org/wp-content/uploads/2013/10/1384175_610044915724242_1195279449_n.jpg" />
+<img loading="lazy" decoding="async" alt="1384175_610044915724242_1195279449_n" src="http://www.dfcchina.org/wp-content/uploads/2013/10/1384175_610044915724242_1195279449_n.jpg" />
 
-<img alt="IMG_0578" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_0578.jpg" />
+<img loading="lazy" decoding="async" alt="IMG_0578" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_0578.jpg" />
 
 在这里，很奇怪，大家明明只是在网络上这两三年间互相打气､分享，明明很多都很少见面什至素未谋面，却开怀拥抱､兴奋莫名，一年比一年的温暖和感动。
 
@@ -75,7 +75,7 @@ P.S. 11月30日是第一届中国区的DFC颁奖典礼，热列筹备中，欢�
 
 中国孩童创意协会：[www.dfcchina.org][3]
 
-<img alt="IMG_9945" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_9945.jpg" />
+<img loading="lazy" decoding="async" alt="IMG_9945" src="http://www.dfcchina.org/wp-content/uploads/2013/10/IMG_9945.jpg" />
 
 DFC种子培训（10.20广州少年宫）回顾视频
 

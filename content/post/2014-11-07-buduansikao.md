@@ -29,7 +29,7 @@ tags:
 <span>文|吴孟霖</span><br /> <span> 编辑|全量</span>
 </p>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg" alt="20141031144554_5463" />][1]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/20141031144554_5463.jpg" alt="20141031144554_5463" />][1]
 
 Steve Jobs曾经说过一句话：「If you do something and it turns out pretty good, then you should go do something else wonderful, not dwell on it for too long. Just figure out what&#8217;s next!」
 
@@ -43,7 +43,7 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 而Google却给人焕然一新的感觉，处处可见的Android装饰，彩色脚踏车还有公司内别的沙滩排球场，让员工可以在开放多元的环境下工作。户外还有很多咖啡厅座椅，如果想要好好享受下午茶时光，走出办公室大门就是一个很棒的选择。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg" alt="20141031142006_1644" />][2]
+[<img loading="lazy" decoding="async" src="/img/opt/o-842e52709d.webp" alt="20141031142006_1644" />][2]
 
 我和几位美国工程师朋友见面，聊聊硅谷经验，普遍认为在美国的学习，让他们蜕变了不少，不仅是专业知识，还有更多对自己的肯定。尤其当老板在进公司数月后，直接交代一件重要人物，如此信任，会让人感到既兴奋又害怕，但在硅谷文化内，却是一件很普通的事。
 
@@ -55,7 +55,7 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 举例来说，在台湾假设A部门提出一个新的应用，B部门同仁并不一定会直接将看到的疑问和建议通知A部门，一来领域不相干，二来怕万一问错问题贻笑对方大牙。但在硅谷不一样，任何部门都有义务思考其他部门的产品，并且欢迎任何建议和问题，即使相当愚蠢，收到问题的人也必须思考，为何别人会这样问。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788-168x300.jpg" alt="20141031141931_1788" />][3]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/20141031141931_1788-168x300.jpg" alt="20141031141931_1788" />][3]
 
 这个文化的差异，除了东西方本质不同外，还有一个原因是效率。有经验的工作者都知道，如果太常被小事打断，有可能降低自身工作效率，而一个工程师，在每天处理忙不完程式开发的同时，还要兼顾[客服]，岂不是一个头两个大，影响自己的进度。因此，亚洲公司在追赶科技领先者的同时，可能无法停下脚步思考[如何让产品更加人性化]。
 
@@ -71,7 +71,7 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 了解更多，可以关注<strong><https://www.facebook.com/travelrick></strong>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2014/11/20141031141931_1788.jpg
- [4]: https://www.capechina.org/wp-content/uploads/2014/11/20141031143457_3912.jpg
+ [1]: /wp-content/uploads/2014/11/20141031144554_5463.jpg
+ [2]: /img/opt/o-842e52709d.webp
+ [3]: /img/opt/o-f65d2cbac2.webp
+ [4]: /img/opt/o-0f43325fce.webp

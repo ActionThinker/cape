@@ -34,7 +34,7 @@ tags:
   其实我就是AIESEC的项目匹配过来的，匹配过的孩子都知道，北美西欧由于小语种由于护照由于各种原因会很难，我们亚太区孩子找到个中东欧的都觉得很不错了。加上匹配的时间长久完全是一场耐力战，这时正好土耳其给了我橄榄枝，我也就乐的过来。所以三个月以后的现在，我还会和我的突尼斯室友开玩笑说 ”what’s the point that you gave up Austria, I gave up the US. And we came to the damn city and became roommate?”这就是命运吧，或者说是缘分。
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2666057.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgV33jGMsBn5PfCdQmAsCKKkPW4TzBgYEE=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2666057.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgV33jGMsBn5PfCdQmAsCKKkPW4TzBgYEE=.jpg" alt="" /></a>
 老房子
 
 <p>
@@ -54,7 +54,7 @@ tags:
 </p>
 
 <p>
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiI3SKOh3NgLvloa+Vv7xuxUHlv1VqVSmE=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiI3SKOh3NgLvloa+Vv7xuxUHlv1VqVSmE=.jpg" alt="" />
 </p>
 
 <p>
@@ -66,7 +66,7 @@ tags:
 </p>
 
 <p>
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiA2Wofm2kxsCEfDzTMUm0rN2dpWsS80u4=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiA2Wofm2kxsCEfDzTMUm0rN2dpWsS80u4=.jpg" alt="" />
 </p>
 
 <p>

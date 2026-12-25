@@ -34,7 +34,7 @@ tags:
 
 在天全河支流喇叭河，据杨师介绍，有位河北老板开了个煤矿，该处煤质量很高，加工成活性炭销路遍及大小自来水厂和污水处理厂，可以卖到一万一吨，但这个厂常常夜里排放洗煤水，让河道显得很脏。
 
-<img alt="____ p1" src="http://pic.yupoo.com/chenluaihr_v/DnuOQ1eP/X1jxo.jpg" />
+<img loading="lazy" decoding="async" alt="____ p1" src="http://pic.yupoo.com/chenluaihr_v/DnuOQ1eP/X1jxo.jpg" />
 
 <p>
   （配图：高原上比比皆是的矿山深刻加剧了生态危机；摄于青海省玉树州囊谦县）
@@ -58,7 +58,7 @@ tags:
 
 过康定上折多山口，沿路有很多年轻人在骑车，不由得畅想起和女友未来在这段路上骑行的情景。不过路很不错，而且让人大松一口气得是干妈到了四千米还都没有任何不适的感觉。我陪她爬上了四千三百五十米的经幡寺。风吹幡动，父母恩情难忘啊。这不正是整六个月前在峨眉山金顶留下的字句吗？
 
-<img alt="____ p2" src="http://pic.yupoo.com/chenluaihr_v/DnuP8JaG/5WWXw.jpg" />
+<img loading="lazy" decoding="async" alt="____ p2" src="http://pic.yupoo.com/chenluaihr_v/DnuP8JaG/5WWXw.jpg" />
 
 <p>
   （配图：川藏线骑行的小伙伴。摄于四川甘孜州雅江县）
@@ -80,7 +80,7 @@ tags:
 
 今天最幸福的一段是在康宁寺，蓝天白云，巴曲在远处汇入金沙江，海拔三千三的高山坝子上，草场悠然，康藏孩子们在欢快地踢着足球。那是一幅绝美的画卷，我把小熊拿出来放在大家系好的哈达树上、还有贴着“横断山研究会”和“记录江河”标识的车上，一通猛拍。
 
-<img alt="____ p3" src="http://pic.yupoo.com/chenluaihr_v/DnuOhoKf/6uNhE.jpg" />
+<img loading="lazy" decoding="async" alt="____ p3" src="http://pic.yupoo.com/chenluaihr_v/DnuOhoKf/6uNhE.jpg" />
 
 <p>
   （配图：风吹幡动，父母恩情难忘。摄于巴塘河汇入金沙江口，康宁寺／甘孜州巴塘县）
@@ -110,7 +110,7 @@ tags:
 
 今天走的地方，在江达县北部一些澜沧江的支流末梢，辫状水系非常发育，河心洲上有大量灌木群落。这是和很多地方如支流下游和干流上的沙洲明显不同之处。
 
-<img alt="____ p6" src="http://pic.yupoo.com/chenluaihr_v/DnuPPso7/b397O.jpg" />
+<img loading="lazy" decoding="async" alt="____ p6" src="http://pic.yupoo.com/chenluaihr_v/DnuPPso7/b397O.jpg" />
 
 <p>
   （图：澜沧江上游蛇曲水系充分发育；摄于西藏昌都地区江达县）
@@ -120,7 +120,7 @@ tags:
 
 草原鼠害的天敌有狼、鹰和猞猁等。但它们受到的威胁是过度打猎、食用毒鼠后中毒等。
 
-<img alt="____ p7" src="http://pic.yupoo.com/chenluaihr_v/DnuPcdT1/92taC.jpg" />
+<img loading="lazy" decoding="async" alt="____ p7" src="http://pic.yupoo.com/chenluaihr_v/DnuPcdT1/92taC.jpg" />
 
 <p>
   （图：草原鼠洞密布，敢问帐篷支在哪里？摄于青海省玉树州玉树县）
@@ -142,7 +142,7 @@ tags:
 
 今天白天大部分时间完全就是在和陷车搏斗。到藏族家院，都是女的在守家，男的或许都出去放牧了，牦牛，白羊群中间杂黑羊一头，藏獒会追着你跑。印象很深刻的是在快到多玛乡的时候，在我们大喊「扎西德勒」之后，只有一个小女孩儿戴着面罩，用藏语给我们讲解多玛乡的位置或它有多大。我们送给她一盒绿箭口香糖后，她摘下了面罩，向我们示好，热情地给我们说了很多话，可惜我们听不懂。
 
-<img alt="____ p9" src="http://pic.yupoo.com/chenluaihr_v/DnuQTJKz/11MlZ8.jpg" />
+<img loading="lazy" decoding="async" alt="____ p9" src="http://pic.yupoo.com/chenluaihr_v/DnuQTJKz/11MlZ8.jpg" />
 
 <p>
   （配图：没完没了的陷车。摄于青海省玉树州杂多县，广袤的长江当曲源头草原）
@@ -174,13 +174,13 @@ tags:
 
 刚到沱沱河那晚和长江源保护站志愿者一起吃火锅，杨师宣布了更改的行程计划──本期不再进入长江源，而由青藏线往北到不冻泉，沿楚玛尔河下到曲麻莱县，沿秋智乡上黄河源约古宗列曲，沿扎陵湖、鄂陵湖北岸下玛曲县，经阿尼玛卿山北麓观察玛卿岗日的北坡冰川，然后北上拉加峡，经果洛州府玛沁县下到久治县，远眺年保玉则雪山，经阿坝、黑水，岷江河谷的茂县、汶川返回成都。
 
-<img alt="____ p12-2" src="http://pic.yupoo.com/chenluaihr_v/DnuRi8pM/GbPjm.jpg" />
+<img loading="lazy" decoding="async" alt="____ p12-2" src="http://pic.yupoo.com/chenluaihr_v/DnuRi8pM/GbPjm.jpg" />
 
 <p>
   （图：江源该怎样来保护？摄于长江当曲源，青海玉树州治多县）
 </p>
 
-<img alt="____ p12-1" src="http://pic.yupoo.com/chenluaihr_v/DnuR6l63/B2KGW.jpg" />
+<img loading="lazy" decoding="async" alt="____ p12-1" src="http://pic.yupoo.com/chenluaihr_v/DnuR6l63/B2KGW.jpg" />
 
 <p>
   （图：紧依长江正源沱沱河的绿色江河保护站。图底为李京燕师在江边采集水样）
@@ -193,7 +193,7 @@ tags:
 鹰架上的鹰散发着无限的魅力，志在远方，经日翱翔。
 
 <p>
-<img alt="_____________________" src="http://pic.yupoo.com/chenluaihr_v/DnuSwtA4/wE0nO.jpg" />
+<img loading="lazy" decoding="async" alt="_____________________" src="http://pic.yupoo.com/chenluaihr_v/DnuSwtA4/wE0nO.jpg" />
 </p>
 
 早上从不冻泉出发，沿着楚玛尔河南下，第一个岔口往多采村，第二个往勒池的岔口或许是经我的一番鼓动，杨老师决定往通天河畔的勒池走。我们依次翻越了两座山口，并行的山中间夹着的是通天河的左岸支流那曲（藏语意为黑色的河）。快到通天河前，有一个大卡车陷在路上的沟里，周围的草地沙化已经很严重，我们开车到右边探路，陆风车选择了一处稍短小的坡，可是一下去就被陷住，林林总总往前往后挪步，我们也不知道挖了几方沙丘。这边我随徐爷开着皮卡绕到大卡车前进方向的左边，有一条坡度约为30度的草皮沙丘约莫可以通过，可是一尝试，就又陷住。熟悉的如浓猪骨汤一般的离合片摩擦气味四散开来。众人又弄了将近两个小时，还破坏了一米来长的公路路基，终于把车子搞了上来。在这过程中，突然还挖到了一泡据说是熊屎一样的东西，海鲜腥加上臭鸡蛋味让疲惫的众人不觉一醒。
@@ -218,7 +218,7 @@ tags:
 
 再往前开，我们来到了一座寺庙小城，黄色的墙，有些类似北京四合院大门的民居房门，胡同窄小，屋舍俨然，颜色鲜艳有沙漠地区风格，七拐八拐和前车走散。余光看徐爷戴着墨镜一副苍狼相，拿着手台的我恍然间觉得我们也有点美国大兵的气质，不过当前深陷囹吾，与前车沟通不上。周围场景又像巴格达，胡同间突然插来一辆皮卡或是拖拉机，让人进退维谷。说笑间走过平静的街巷，来到一处窄路绝壁上，平台上，远望是黄河。
 
-<img alt="____ p16" src="http://pic.yupoo.com/chenluaihr_v/DnuRRtOI/ooCp9.jpg" />
+<img loading="lazy" decoding="async" alt="____ p16" src="http://pic.yupoo.com/chenluaihr_v/DnuRRtOI/ooCp9.jpg" />
 
 <p>
   （小城「巴格达」，令我们进退维谷。摄于青海海南州同德县）

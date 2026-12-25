@@ -31,7 +31,7 @@ tags:
 下午三点出发转到la rambla上的calle de hospital，沿街走了几分钟，来到了一个特别不起眼的印度庙门前。说是庙，其实就是一件普通的街边商业门面，只是不经商改作他用而已。朋友说，今天带你吃免费午餐。
 
 进门之后才知道，这里应该就是rambla上各种开店卖小哨的印度人的大本营了，一个穿着宽松的白色衣服头上裹着橙色头巾的男人负责着这里的一切。简单的宗教陈设和规定，给人的宗教色彩并不严重。这里每天提供免费的三餐，很多巴塞罗那的印度人、流浪者或者squater都会来这里，把自己的脚洗干净，戴上头巾，女孩子裹好自己穿短裤露出的膝盖，对所供的神明进行简单的祭拜，便获得免费的纯素食物。吃饭的地方分两个区域，一个只能有男性落座，另一个区域则可以男女混坐，满屋的咖喱飘香和夹杂着印地语英语西语的语言，气氛有点肃穆但十分融洽。此外，这里还提供免费的西班牙语课程，供印度人带来的家属或其他人掌握基本的西语会话。
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkhxWf0nByQAR/D8heNsR456WDWH6MWdNHc=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkhxWf0nByQAR/D8heNsR456WDWH6MWdNHc=.jpg" alt="" />
 
 （不知道能不能拍，所以没拍里面）
 
@@ -46,10 +46,10 @@ tags:
 
 （山顶的城堡，原来是squat，后来它的主人，一个德国老太太让警察来把squater都赶走了。）
 
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgW8UwhyejO+lRAEZItWr8OamvA0N/Xegk=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgW8UwhyejO+lRAEZItWr8OamvA0N/Xegk=.jpg" alt="" />
 
 （回收的鱼子酱，有时候真的吃的很不错……）
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgh0GMMeUoU0Jz/nzECYdTuqTx6A1zwqEA=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkgh0GMMeUoU0Jz/nzECYdTuqTx6A1zwqEA=.jpg" alt="" />
 （巴塞罗那随处可见的涂鸦，当然这个是画的比较精细的了~）
 
 很佩服squater们创造的这个世界。这个世界有点诡异，有点叛逆，但是却也让人敬佩——看似虚无的理想主义在这些人心中爆棚，他们抛弃国际抛弃身份的生活在一起。很多时候，这些叛逆的青春的张力和现世规则的约束相比有些不堪一击，自由的梦想往往不能如期而至，诸如滞留西班牙的墨西哥男生永远无法合法的回到自己家里，被流浪狗咬到的西班牙男生永远付不起疫苗的费用，可这并不妨碍他们为自己坚信不疑的想法活着。当一本本用回收的打印机和回收的打印纸印出的小册子在他们之间流传开的时候，出其不意的哲学观点激起一轮轮讨论，自然生活的指南攻略也在被人主动遵守。共享是他们的原则，自由是他们的追求，简约的生活为他们腾出了更多思考和艺术的空间，这些看似违背主流生活节奏的生活方式，却提醒着人们去更多的反思自己的人生。

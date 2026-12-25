@@ -36,7 +36,7 @@ tags:
 
 <div>
 <p>
-<img alt="2" src="http://pic.yupoo.com/chenluaihr_v/DldD2FXZ/medium.jpg" />
+<img loading="lazy" decoding="async" alt="2" src="http://pic.yupoo.com/chenluaihr_v/DldD2FXZ/medium.jpg" />
 </p>
 
 <h4>
@@ -48,7 +48,7 @@ tags:
 </p>
 
 <p>
-<img alt="3" src="http://pic.yupoo.com/chenluaihr_v/DldD3HRu/medium.jpg" />
+<img loading="lazy" decoding="async" alt="3" src="http://pic.yupoo.com/chenluaihr_v/DldD3HRu/medium.jpg" />
 </p>
 
 <p>
@@ -57,7 +57,7 @@ tags:
 </div>
 
 <div>
-<a href="https://www.capechina.org/wp-content/uploads/2013/11/4.jpeg"><img alt="4" src="https://www.capechina.org/wp-content/uploads/2013/11/4.jpeg" /></a>
+<a href="/wp-content/uploads/2013/11/4.jpeg"><img loading="lazy" decoding="async" alt="4" src="/wp-content/uploads/2013/11/4.jpeg" /></a>
 </div>
 
  [1]: http://pic.yupoo.com/chenluaihr_v/DldD2fFK/medium.jpg

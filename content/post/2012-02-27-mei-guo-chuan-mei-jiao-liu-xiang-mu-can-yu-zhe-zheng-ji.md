@@ -54,7 +54,7 @@ tags:
 
 数字媒体是关于科技的，美国的科技又被认为是全球领先。facebook、google、apple都来源于美国。但还有太多的高科技我们不了解，他们深刻地影响了美国和全世界。
 
-<img alt="" src="http://fmn.rrimg.com/fmn056/20120226/2335/b_large_aQcM_44b30000fe6d1263.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://fmn.rrimg.com/fmn056/20120226/2335/b_large_aQcM_44b30000fe6d1263.jpg" />
 
 <strong>iCommu</strong>的时间是五月一日至七日，地点是<strong>纽约</strong>和<strong>华盛顿</strong>。费用需要自己去承担，但我们要一同拉赞助、找公司、联系住处。我们去住宾馆，也去住青年旅店；我们去看曼哈顿，也去看贫民窟。因为它们都是“美国”，<strong>我们要看到一个立体的美国文化。</strong>
 
@@ -104,7 +104,7 @@ tags:
 
 （申请的话务必记得附件给我们两份文件哦&#8211;申请表和个人简历）
 
-<img alt="" src="http://fmn.rrimg.com/fmn057/20120227/0040/b_large_RieB_0884000023c1121a.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://fmn.rrimg.com/fmn057/20120227/0040/b_large_RieB_0884000023c1121a.jpg" />
 
 <strong>【后记】</strong>
 
@@ -116,9 +116,9 @@ tags:
 
 ——<a href="http://weibo.com/graceruiqing" target="_blank">@Grace苘</a>
 
- <img alt="" src="http://fmn.rrimg.com/fmn065/20120226/2335/b_large_5aiI_5dc300016466121b.jpg" />
+ <img loading="lazy" decoding="async" alt="" src="http://fmn.rrimg.com/fmn065/20120226/2335/b_large_5aiI_5dc300016466121b.jpg" />
 
-<strong><img alt="" src="http://fmn.rrimg.com/fmn059/20120226/2335/b_large_o0Js_7f08000046251260.jpg" /></strong>
+<strong><img loading="lazy" decoding="async" alt="" src="http://fmn.rrimg.com/fmn059/20120226/2335/b_large_o0Js_7f08000046251260.jpg" /></strong>
 
 This is the so-called USA&#8230;
 

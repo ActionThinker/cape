@@ -26,7 +26,7 @@ tags:
   文/吴孟霖
 </p>
 
-[<img title="藍色清真寺" src="http://www.capechina.org/wp-content/uploads/2012/03/%E8%97%8D%E8%89%B2%E6%B8%85%E7%9C%9F%E5%AF%BA-1024x768.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="藍色清真寺" src="/wp-content/uploads/2012/03/%E8%97%8D%E8%89%B2%E6%B8%85%E7%9C%9F%E5%AF%BA-1024x768.jpg" alt="" />][1]
 
 旅行，是为了探索这个世界，用不同的角度，体验发生在另外一个角落的故事。在一个没有人认识你的国度，开始一段认识自己的旅程。
 
@@ -58,4 +58,4 @@ tags:
 
 <strong>一里拉，不仅是生活中的一部份，更是一种生活态度。直到现在，我都一直保有它，它让我学会惜福、学会感恩，学会谦卑。</strong>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/%E8%97%8D%E8%89%B2%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg
+ [1]: /wp-content/uploads/2012/03/%E8%97%8D%E8%89%B2%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg

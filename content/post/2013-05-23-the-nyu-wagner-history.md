@@ -58,7 +58,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/05/F7DFAD453D7C4AB17058DAD3EB9B149EB0C0147C3C40D_500_332.jpg"></a>
+<a href="/img/opt/o-bef1638e66.webp"></a>
 </p>
 
 <p>

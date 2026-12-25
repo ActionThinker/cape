@@ -32,7 +32,7 @@ tags:
 </p>
 
 <p>
-<a title="72小时书店合影" href="http://www.yupoo.com/photos/chenluaihr/92985388/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SFNaf/medish.jpg" alt="72小时书店合影" /></a><br /> 在荒岛，遇见有趣好玩的人和事。在这里，阅读是最高的信仰。
+<a title="72小时书店合影" href="http://www.yupoo.com/photos/chenluaihr/92985388/"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/DZ0SFNaf/medish.jpg" alt="72小时书店合影" /></a><br /> 在荒岛，遇见有趣好玩的人和事。在这里，阅读是最高的信仰。
 </p>
 
 #### <strong>缘起</strong>
@@ -50,7 +50,7 @@ tags:
 后来，我们逐步将话题扩大，包括阅读、真人图书、英语角等活动。虽然图书馆是公益性的，参与者全部是志愿者，没有任何报酬。但每一个人，都在活动中收获颇多，包括遇见好玩的人，有趣的事情，以及好的图书。
 
 <p>
-<a title="真人图书" href="http://www.yupoo.com/photos/chenluaihr/92985398/"><img src="http://pic.yupoo.com/chenluaihr/DZ0Te7Ey/medish.jpg" alt="真人图书" /></a><br /> 真人图书
+<a title="真人图书" href="http://www.yupoo.com/photos/chenluaihr/92985398/"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/DZ0Te7Ey/medish.jpg" alt="真人图书" /></a><br /> 真人图书
 </p>
 
 <strong>创新和发展</strong>
@@ -96,19 +96,19 @@ tags:
 【飞行安全知识】中山机场（雄鹰公司）具有6000多小时飞行经验的飞行员，前战斗机维修师，给小伙伴们讲讲飞行安全知识，活动吸引了100多名市民参与。
 
 <p>
-<a title="飞行那些事活动现场" href="http://www.yupoo.com/photos/chenluaihr/92985391/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SWIMT/medish.jpg" alt="飞行那些事活动现场" /></a><br /> 飞行那些事活动现场
+<a title="飞行那些事活动现场" href="http://www.yupoo.com/photos/chenluaihr/92985391/"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/DZ0SWIMT/medish.jpg" alt="飞行那些事活动现场" /></a><br /> 飞行那些事活动现场
 </p>
 
 【拯救非洲象】毕业于耶鲁大学的自然保护学者高煜芳，分享非洲象保护和象牙贸易背后的故事。
 
 <p>
-<a title="荒岛课堂：携手拯救非洲象" href="http://www.yupoo.com/photos/chenluaihr/92985392/"><img src="http://pic.yupoo.com/chenluaihr/DZ0T3HUb/medish.jpg" alt="荒岛课堂：携手拯救非洲象" /></a><br /> 荒岛课堂：携手拯救非洲象
+<a title="荒岛课堂：携手拯救非洲象" href="http://www.yupoo.com/photos/chenluaihr/92985392/"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/DZ0T3HUb/medish.jpg" alt="荒岛课堂：携手拯救非洲象" /></a><br /> 荒岛课堂：携手拯救非洲象
 </p>
 
 72小时书店，是一场大型公益读书活动。目前举办过一期，包括公益课堂、组织展示、心理课堂、沙龙、阅读分享会、二手图书交换等内容。
 
 <p>
-<a title="通宵电影" href="http://www.yupoo.com/photos/chenluaihr/92985396/"><img src="http://pic.yupoo.com/chenluaihr/DZ0TbKj3/medish.jpg" alt="通宵电影" /></a><br /> 通宵电影
+<a title="通宵电影" href="http://www.yupoo.com/photos/chenluaihr/92985396/"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/DZ0TbKj3/medish.jpg" alt="通宵电影" /></a><br /> 通宵电影
 </p>
 
 联系方式：微信/微博：中山达达熊荒岛图书馆（微博/微信二维码）

@@ -45,7 +45,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DKHqzMBM/pKDac.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKHqzMBM/pKDac.png" alt="" />
 </p>
 
 <p>

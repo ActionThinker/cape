@@ -25,7 +25,7 @@ tags:
   文/吴孟霖
 </p>
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2012/03/17-e1332958103381.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2012/03/17-e1332958103381.jpg" alt="" />][1]
 
 我狠少再重返一座相同的城市，总觉得世界狠大，要去的地方狠多，如果可以的话，希望多增加一些旅行版图，希望各大城市都有自己的足跡。
 
@@ -48,7 +48,7 @@ tags:
 
 她是我在法国中第二个遇到的朋友，淡淡的广东腔，虽然乡音已不是特别明显，但流利的中文，还是让我感到非常温馨。
 
-[<img title="2" src="http://www.capechina.org/wp-content/uploads/2012/03/25-e1332958342994.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2012/03/25-e1332958342994.jpg" alt="" />][2]
 
 巴黎，如果只有一天的时间，你会想去哪裡？塞纳河畔、奥赛美术馆、凯旋门、巴黎铁塔、…太多美丽的景点顿时浮出脑海，想要走马看花，又觉得行程狠赶、想要只去几个地方，又觉得有些可惜。几番思考后，决定先到塞纳河畔，感受一下法国人轻鬆的氛围，接著再做打算。
 
@@ -56,7 +56,7 @@ tags:
 
 路边自行车骑士正在喝水休息，露天咖啡座挤满享受美好日光的人们，内含番茄馅的法国长条麵包垂涎欲滴，大大的Haagen-Dazs招牌下服务生正在整理桌椅，路旁卖纪念品的摊贩垂掛各式T-Shirt，还有土耳其最熟悉的中东沙威玛。走进巷弄内，越是传统，也越贴近当地生活。
 
-[<img title="3" src="http://www.capechina.org/wp-content/uploads/2012/03/32-e1332958495642.jpg" alt="" />][3]
+[<img loading="lazy" decoding="async" title="3" src="/wp-content/uploads/2012/03/32-e1332958495642.jpg" alt="" />][3]
 
 找了一间法式餐厅，学起欧洲人在路旁大快朵颐，看著来往的游客，也看著不断出门招呼的服务生，我拿起Ipad，开始整理法国的一切。此时服务生见状，问我：「Is this Ipad2?」带著有些好奇的眼神，把玩了起来，并热情地说要用IPAD一起合照，不知道下次再访时，他会不会记得我呢？
 
@@ -72,10 +72,10 @@ tags:
 
 我即将再次寻找旅行的感觉，一周后，巴黎见…
 
-[<img title="5" src="http://www.capechina.org/wp-content/uploads/2012/03/51-e1332958648273.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" title="5" src="/wp-content/uploads/2012/03/51-e1332958648273.jpg" alt="" />][5]
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/17-e1332958103381.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/03/25.jpg
- [3]: http://www.capechina.org/wp-content/uploads/2012/03/32.jpg
- [4]: http://www.capechina.org/wp-content/uploads/2012/03/41.jpg
- [5]: http://www.capechina.org/wp-content/uploads/2012/03/51.jpg
+ [1]: /wp-content/uploads/2012/03/17-e1332958103381.jpg
+ [2]: /img/opt/o-dc80616a4c.webp
+ [3]: /img/opt/o-03b7110ab0.webp
+ [4]: /img/opt/o-cdfcd25b03.webp
+ [5]: /img/opt/o-2db5d52146.webp

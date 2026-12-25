@@ -34,7 +34,7 @@ tags:
 
 <strong>1、破冰环节–关于“想做但是还未做的事情”</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DU1GTgj3/uRZXG.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DU1GTgj3/uRZXG.png" alt="" />
 
 Snow师姐非常贴心地记录下了所有讲者想做而没有做的事情，主要有极大类，包括蹦极、西藏、写一本关于东莞的书等等，最劲爆的是一个女生说的裸泳和一个男生说的到野外吃虫子。其实很多兴趣爱好都是相通的，也鼓励大家分享结束后找到志趣相同的之后一起行动。分享环节大家都很活跃，所以导致有点超出时间限制，这个也是主办方做得不够的。
 

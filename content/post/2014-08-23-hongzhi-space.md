@@ -37,7 +37,7 @@ tags:
 
 #### <strong>仅10个月，鸿芷1.0便成往事</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/E0hOQkN4/2kkPw.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E0hOQkN4/2kkPw.png" alt="" />
 
 <p>
 <em><span>鸿人们，还记得我们的鸿芷1.0吗？</span></em>
@@ -69,7 +69,7 @@ tags:
 
 #### <strong>公共空间，一梦六年</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/E0hOPG1l/kDrIF.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E0hOPG1l/kDrIF.jpg" alt="" />
 
 <p>
 <em><span>鸿芷2.0从一间电线裸露的毛坯房变成了温馨时尚的公益空间</span></em>
@@ -81,7 +81,7 @@ tags:
 
 > 从2009年到2012年，从一个地方到另一个地方， 80页厚厚的笔记记录了一个公共空间背后所有的心血。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/E0hOQ6ll/96Wcf.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E0hOQ6ll/96Wcf.png" alt="" />
 
 <p>
 <span><i>“鸿门秘籍”十字箴言：创业勤为径，圆梦苦作舟 </i></span>
@@ -91,7 +91,7 @@ tags:
 
 #### <strong>钱背后是铁打的商业逻辑</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/E0hOPUor/gV3Pr.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E0hOPUor/gV3Pr.jpg" alt="" />
 
 <p>
 <span><i>数月奔波，小柔参与见证了鸿芷从左到右的蜕变</i></span>

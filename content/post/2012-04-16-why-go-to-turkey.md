@@ -31,25 +31,25 @@ tags:
 
 但有件事情，我告诉自己，当下不做，以后可能就没机会做了，那就是「国际志工」。
 
-<img src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3ztcWU66gKID9rndX2/z13H6uTz/jhhowU=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3ztcWU66gKID9rndX2/z13H6uTz/jhhowU=.jpg" alt="" />
 
 「我们要参加国际志工计划？」这是我问自己的第一个问题。加入AIESEC这么久，和很多来自不同国家的人交流，所见的人事物都丰富了阅历，也加深自己对于世界的思考。然而，什么是真正的世界？地球另一边的人又在做些什么？<strong>这些资讯只能从新闻报导和别人的经验中得知，但它是片面的，唯有亲自接触，才能够体会不同文化之美。因此，我决定踏出第一步。</strong>
 
 在长达半年的准备期中，有几道关卡，其中最重要的是英文能力证明及面试。英文考试有狠多管道可以选，压力并没有那么大，面试却是一项挑战，因为它不仅测试你的英文能力，更要测验遇到危机时的临场反应。毕竟出国后，有狠多不可预测的情况，如果不能先有心理准备，出国后可能无法适应当地的生活。
 
-<img src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3wSxz5iOgbAO8pTXCoilgGSJM9if77BgsQ=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3wSxz5iOgbAO8pTXCoilgGSJM9if77BgsQ=.jpg" alt="" />
 
 印象中主考官提出了一个问题「万一志工服务的工作和想像中不同，那你会怎么面对？」他解释道，因为每个国家的风情不同，难免会造成期望上的落差，训练自己解决问题的能力将是评审团考量的关键。我思索了三秒，回答说：「适当的沟通可以帮助解决问题，但心态上也必须有所调整，所谓『入境随俗』，我们是以服务的心态过来，就意味著要在不会造成当地人困扰的情况下，扮演好自己的角色。」
 
 或许是因为这一席话，让我顺利通过面试。但熟知这段话却变成了两个月异国生活的准则。
 
-<img src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3w3faJ9IoUBjiQPJR2bnDYKWa3qqmeBikY=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3w3faJ9IoUBjiQPJR2bnDYKWa3qqmeBikY=.jpg" alt="" />
 
 六年前的现在，我一如往常般打开电子信箱，看到一封标题為「Congratulation!」的信，再往后看寄信者，是一位来自土耳其的朋友。此时我的心情非常兴奋，因为申请近两个月的AIESEC国际志工交换计划终于快有结果。这是一个透过在异地生活的方式，体验不同文化的机会。得知土耳其伊斯坦堡分会愿意接受我后，我高兴的跑去跟父母说：「爸、妈，我要去土耳其了！」
 
 「什么？你要去中东国家，你不怕危险吗？」这句话浇了我一头冷水，一直在心中萦绕，也让我陷入举棋不定的状态。我打开电脑，开始搜寻土耳其的相关资料，从文化、风俗民情、到近年来内部政治形态，无不仔细阅读。同时参考了某些网友的土耳其日誌，发现那裡真的是一个狠漂亮的地方，不仅有悠久的历史，更有丰富的自然景观。土耳其人亲切和善的态度，以及不羈世的价值观，也深深令人著迷。
 
-<img src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3zxCcqsQoVhmSdaBcyVgWavm5CBtUzMdV8=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3zxCcqsQoVhmSdaBcyVgWavm5CBtUzMdV8=.jpg" alt="" />
 
 然而，当我浏览网络新闻时，打入关键字土耳其和伊斯坦堡，却发现一些爆炸案的消息，加上媒体大力渲染后，感觉非常严重。似乎一不小心就会遇到爆炸案，加上传闻中的禽流感，种种负面的消息，无形中让我产生极大的阴影。
 

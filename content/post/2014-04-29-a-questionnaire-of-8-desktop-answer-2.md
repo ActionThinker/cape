@@ -25,7 +25,7 @@ tags:
 <strong>文/黄辉生</strong>
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmP47q/aPG6P.jpg" alt="图3" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmP47q/aPG6P.jpg" alt="图3" />
 
 图3：摄于Ho觅艺文实验所，那段时间，台湾民间正在进行反核四运动。
 
@@ -51,7 +51,7 @@ tags:
 
 6.请你对当代青年人说一句话？
 行动、面对，解决所有问题。
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmReAg/mqXPI.jpg" alt="图4" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmReAg/mqXPI.jpg" alt="图4" />
 
 图4：Ho觅艺文实验所的大招牌，一整栋楼都是，霸气！
 
@@ -109,7 +109,7 @@ P.S.阿豪去年来过成都，当时倒是没有交流这部分的思考。原�
 
 6.请你对当代青年人说一句话？
 坦率诚实，勿忘初衷。细观生活，体察社会。
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmUCiN/ajBKd.jpg" alt="图5" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmUCiN/ajBKd.jpg" alt="图5" />
 
 图5：第一次造访，唐青姐不在。而这张卡片让我决定一定要见到她
 
@@ -137,7 +137,7 @@ P.S.阿豪去年来过成都，当时倒是没有交流这部分的思考。原�
 
 P.S.唐青古物商行是台北很有名的一家慈善商店，主营二手家具，其实店里什么宝贝都有。位于台北市罗斯福路一段83巷17号。
 网站：<http://aprilsgoodie.wix.com/aprilsgoodies>
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmXhJt/qPcsP.jpg" alt="图6" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmXhJt/qPcsP.jpg" alt="图6" />
 
 图6：唐青古物商行的商业模式图！直接贴墙上，好喜欢这海报的复古风
 
@@ -257,4 +257,4 @@ P.S..马修是一位高调的同志，关注青年性别议题及两岸四地社
 
 8.马修：再不疯狂，90后就真的老了。
 
-链接：<a href="https://www.capechina.org/2014/04/a-questionnaire-of-8-desktop-answer/" target="_blank">一份问卷的8种台式回答（1）</a>
+链接：<a href="/2014/04/a-questionnaire-of-8-desktop-answer/" target="_blank">一份问卷的8种台式回答（1）</a>

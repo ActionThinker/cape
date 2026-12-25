@@ -37,4 +37,4 @@ IWECI系列的三篇连载，是作者庄巧祎在参加了“国际妇女地球
 
 如果您对环保议题感兴趣，欢迎继续向我们投稿，<strong>[点击专题征稿][1]</strong><span><strong><span>，了解详情。</span></strong></span>
 
- [1]: https://www.capechina.org/2013/11/green-youth/
+ [1]: /2013/11/green-youth/

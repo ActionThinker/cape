@@ -228,7 +228,7 @@ def main():
         pts = []
         for lon, lat in ring:
             x, y = proj(lon, lat)
-            pts.append("%.1f,%.1f" % (x, y))
+            pts.append("%d,%d" % (round(x), round(y)))
         return "M" + "L".join(pts) + "Z"
 
     def feat_d(f):
@@ -299,8 +299,8 @@ def main():
         else:
             cx, cy = centroid(r["feature"])
         rr = 3.2 + 14.0 * math.sqrt(r["posts"] / maxp)
-        bub.append('<circle cx="%.1f" cy="%.1f" r="%.1f" class="bub"><title>%s · %d 篇</title></circle>'
-                   % (cx, cy, rr, r["name"], r["posts"]))
+        bub.append('<circle cx="%d" cy="%d" r="%d" class="bub"><title>%s · %d 篇</title></circle>'
+                   % (round(cx), round(cy), round(rr), r["name"], r["posts"]))
 
     # 地图标签（anchor, dx, dy）—— 欧洲气泡挤，把标签错开摆放
     LABELS = {
@@ -326,8 +326,8 @@ def main():
         else:
             cx, cy = centroid(r["feature"])
         anchor, dx, dy = LABELS[r["name"]]
-        labels.append('<text x="%.1f" y="%.1f" text-anchor="%s" class="bl">%s %d 篇</text>'
-                      % (cx + dx, cy + dy, anchor, r["name"], r["posts"]))
+        labels.append('<text x="%d" y="%d" text-anchor="%s" class="bl">%s %d 篇</text>'
+                      % (round(cx + dx), round(cy + dy), anchor, r["name"], r["posts"]))
 
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" role="img" '
            'aria-label="CAPE 文章提及国家分布地图">'

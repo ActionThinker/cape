@@ -192,7 +192,7 @@ tags:
 </div>
 
 <div>
-<a href="http://imgur.com/LPuAF"><img title="Hosted by imgur.com" src="http://i.imgur.com/LPuAF.jpg" alt="" /></a><br /> 我将这张照片称为“朝霞与渔民”
+<a href="http://imgur.com/LPuAF"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/LPuAF.jpg" alt="" /></a><br /> 我将这张照片称为“朝霞与渔民”
 </div>
 
 <div>
@@ -201,25 +201,25 @@ tags:
 
 <div>
 <p>
-<a href="http://imgur.com/0hjtS"><img title="Hosted by imgur.com" src="http://i.imgur.com/0hjtS.jpg" alt="" /></a><br /> 这是梨花女子大学令人震撼的图书馆，这些都是半地下的，左边的楼里洋溢着温馨的台灯光。
+<a href="http://imgur.com/0hjtS"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/0hjtS.jpg" alt="" /></a><br /> 这是梨花女子大学令人震撼的图书馆，这些都是半地下的，左边的楼里洋溢着温馨的台灯光。
 </p>
 
 <div>
 </div>
 
 <div>
-<a href="http://imgur.com/gcxVw"><img title="Hosted by imgur.com" src="http://i.imgur.com/gcxVw.jpg" alt="" /></a><br /> 这是韩国釜山札嘎其鱼市的摊位，烤鳗鱼，虾，蟹，一盆10000韩币。
+<a href="http://imgur.com/gcxVw"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/gcxVw.jpg" alt="" /></a><br /> 这是韩国釜山札嘎其鱼市的摊位，烤鳗鱼，虾，蟹，一盆10000韩币。
 </div>
 
 <div>
 </div>
 
 <div>
-<a href="http://imgur.com/uBPbp"><img title="Hosted by imgur.com" src="http://i.imgur.com/uBPbp.jpg" alt="" /></a><br /> 这是泡菜炒饭噢，很好吃。
+<a href="http://imgur.com/uBPbp"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/uBPbp.jpg" alt="" /></a><br /> 这是泡菜炒饭噢，很好吃。
 </div>
 
 <p>
-<a href="http://imgur.com/xxzFh"><img title="Hosted by imgur.com" src="http://i.imgur.com/xxzFh.jpg" alt="" /></a><br /> 釜山的海。
+<a href="http://imgur.com/xxzFh"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/xxzFh.jpg" alt="" /></a><br /> 釜山的海。
 </p>
 
 </div>

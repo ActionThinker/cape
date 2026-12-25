@@ -42,7 +42,7 @@ tags:
 
 记得在义工聚集的Hotel Maria，有人在天台上写“在加尔各答学会爱”，我在加尔各答的十七天，也学会了“To love and serve&#8221;。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/05/天台-副本.jpg" alt="天台 副本" />][1]
+[<img loading="lazy" decoding="async" src="/img/opt/o-afce3f7a1b.webp" alt="天台 副本" />][1]
 
 #### <strong>（一）原来我没那么坚强</strong>
 
@@ -80,7 +80,7 @@ tags:
 
 #### （三）学着面对不幸 
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/05/036_副本-300x200.jpg" alt="036_副本" />][2]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/05/036_副本-300x200.jpg" alt="036_副本" />][2]
 
 垂死之家的病人大部分是被家人遗弃在火车站，被修女之家火车救济站的义工救助来到垂死之家的。因为印度教中相信因果报应，所以他们的家人相信这些病人得重病是因为前世作孽，再加上家里可能已经没有条件住院，做临终的护理，就将他们遗弃在人流密集的火车站，便撒手不管了。
 
@@ -104,5 +104,5 @@ tags:
 
 编辑：杨帆
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/05/天台-副本.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2014/05/036_副本.jpg
+ [1]: /img/opt/o-afce3f7a1b.webp
+ [2]: /img/opt/o-90313a017f.webp

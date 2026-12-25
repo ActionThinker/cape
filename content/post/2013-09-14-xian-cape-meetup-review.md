@@ -44,7 +44,7 @@ tags:
 
 听完了程钰琛的介绍，大家把目光集中在了今天的召集人刘勖的身上。刘勖首先为我们介绍了他的大致情况。刘勖在今年6月从吉林大学行政学院国际政治系与行政管理系毕业后，即将进入北京大学政府管理学院中外政治制度专业继续攻读硕士学位。大学的四年时间里，他曾创建吉林大学ICU模拟联合国协会与大学精神联合会，在大二赴台湾政治大学政治系交换学习，也曾长期担任吉林大学民主管理委员会行政学院学生代表。用他自己的话来讲就是“不断地尝试用轻松的方式来谈论自己的专业知识”，也就是政治学的内容。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D8Tp6mYR/dJ5CH.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D8Tp6mYR/dJ5CH.png" data-pinit="registered" />
 
 之后，刘勖为大家播放了一段成立“大学精神联合会”时的宣传视频。视频以采访学生为主，询问每一位学生“你的梦想是什么”，“你是怎么认识大学的”，“你期待大学带给你怎样的变化”，随后刘勖也向在座的每一位朋友提出了一个问题：
 
@@ -166,7 +166,7 @@ C.我们通过自身的努力如何才能改善身边大学现状
 
 行政部门：冗杂的体系和低效
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D8Tpb6k7/sTJWC.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D8Tpb6k7/sTJWC.png" data-pinit="registered" />
 
 学生自身：失去动力和自我定位
 
@@ -186,6 +186,6 @@ C.我们通过自身的努力如何才能改善身边大学现状
 
 最后大合照：
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D8TqUDUr/WJxrG.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D8TqUDUr/WJxrG.png" data-pinit="registered" />
 
  

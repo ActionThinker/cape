@@ -47,7 +47,7 @@ Semester At Sea让你更相信自己，让你眼中的世界变得更小。既�
 
 2011.05.07
 
-阅读更多赵轩[《追寻生命之光——环球游学，那些并不遥远的故事》](http:// capechina.org/2011/07/diaries-zhaoxuan/)
+阅读更多赵轩[《追寻生命之光——环球游学，那些并不遥远的故事》](/2011/07/diaries-zhaoxuan/)
 
  [2]: http://weibo.com/semesteratsea
 

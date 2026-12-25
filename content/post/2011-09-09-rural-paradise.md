@@ -36,13 +36,13 @@ tags:
 
 从相识到相恋，从友情到爱情。一切似乎都那么的传奇和不可思议。好像有种魔力拉着我一步步放下内心所有的负担，全心享受人生，体会最真挚的情感。现在回忆起来，这段恋爱更如同印度人信奉的圣水一样，洗涤着我的灵魂，让我体验到生命中最真挚的情感。爱情之所以美好，是因为它可以不产生于物质基础之上。
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/14-300x187.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/09/14-300x187.jpg" alt="" />][1]
 
 本文链接：<http://www.capechina.org/2011/09/rural-paradise/>
 欢迎大家关注Rebecca的微博<strong>[@海绵毛毛胖大星][2]</strong>。
 
 阅读更多Rebecca的经历：[Incredible India &#8212; 行者无疆，梦开始的地方][3]
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/14.jpg
+ [1]: /img/opt/o-9a3ca71dda.webp
  [2]: http://weibo.com/rebeccawanyi
- [3]: https://www.capechina.org/2011/08/rebecca-india/
+ [3]: /2011/08/rebecca-india/

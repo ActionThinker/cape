@@ -31,7 +31,7 @@ CAPE，致力于成为一个青年发展的社区分享平台，让年轻人们�
 
 如果你有长期写作的打算，你可以申请成为我们的“专栏作者”。
 
-查看当前CAPE专栏作者列表，<a href="http://www.capechina.org/columnist/" target="_blank">点击</a>
+查看当前CAPE专栏作者列表，<a href="/columnist/" target="_blank">点击</a>
 
 >>>>>>>>>>>>>>>>>>>>>
 

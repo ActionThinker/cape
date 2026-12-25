@@ -27,7 +27,7 @@ tags:
 ---
 <div>
 <p dir="ltr">
-<a href="https://www.capechina.org/wp-content/uploads/2013/08/支教.jpg"></a>
+<a href="/img/opt/o-856b7065b8.webp"></a>
 </p>
 
 <p dir="ltr">

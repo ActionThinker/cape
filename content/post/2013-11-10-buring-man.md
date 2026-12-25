@@ -32,7 +32,7 @@ tags:
 
 而就是今天晚上，万人空巷，家家户户都在翘首以盼木人燃烧起来的那一刻。这个木人长的有些奇特，看不出性别，也没有五官，只有简单的四肢架构。少说也得有二十米高，站在一个巨大的木制圆型高台上面。
 
-[<img alt="QQ20131111-18" src="https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18.png" />][1]
+[<img loading="lazy" decoding="async" alt="QQ20131111-18" src="/img/opt/o-6d6f13d800.webp" />][1]
 
 熊熊烈火，就这样燃起来了。这团火，仿佛是宇宙间最纯洁的光芒，在这个神圣的夜里，被送入黑石城中。它放声笑着，舞蹈着，吞吐着红舌，火光冲天，把黑夜里依然弥漫着沙尘的天空都照亮了。
 
@@ -327,7 +327,7 @@ tags:
 
 ![QQ20131111-16][18]
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/11/QQ20131111-18.png
+ [1]: /img/opt/o-6d6f13d800.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/DiNqbbaH/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/DiNqhysN/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/DiNqmgg4/medium.jpg

@@ -27,7 +27,7 @@ tags:
 </p>
 
 <p dir="ltr">
-<img title="1" src="http://www.capechina.org/wp-content/uploads/2012/04/11-1024x592.png" alt="" />
+<img loading="lazy" decoding="async" title="1" src="/img/opt/o-6559959300.webp" alt="" />
 </p>
 
 <p dir="ltr">
@@ -75,7 +75,7 @@ tags:
 </p>
 
 <p>
-    注册和使用国际沙发客网站（CouchSurfing）都是免费的。不过在注册成功以后，可以选择是否捐款，最低为10美金，如果捐款以后，会收到一张邮寄的卡，卡上有一个序列号，用这个序列号在官方网站验证以后，你在CouchSurfing的主页右上角会有一个绿色的勾显示你已经被Verified（见下图右上角），我们说，有绿色勾的人通常得到回复并且愿意被提供沙发的几率会高于没有的人，这个从网络使用安全的角度考虑，是非常容易理解的。可笔者在英国第一次使用沙发旅行的时候就是没有验证的，也同样得到沙发主Sam的回复并成功实现了第一次沙发旅行，所以即使不捐款，也都是有可能体验沙发旅行的。<a href="http://www.capechina.org/wp-content/uploads/2012/04/2.png"><img title="2" src="http://www.capechina.org/wp-content/uploads/2012/04/2-1024x385.png" alt="" /></a>
+    注册和使用国际沙发客网站（CouchSurfing）都是免费的。不过在注册成功以后，可以选择是否捐款，最低为10美金，如果捐款以后，会收到一张邮寄的卡，卡上有一个序列号，用这个序列号在官方网站验证以后，你在CouchSurfing的主页右上角会有一个绿色的勾显示你已经被Verified（见下图右上角），我们说，有绿色勾的人通常得到回复并且愿意被提供沙发的几率会高于没有的人，这个从网络使用安全的角度考虑，是非常容易理解的。可笔者在英国第一次使用沙发旅行的时候就是没有验证的，也同样得到沙发主Sam的回复并成功实现了第一次沙发旅行，所以即使不捐款，也都是有可能体验沙发旅行的。<a href="/img/opt/o-7dfc5abc5a.webp"><img loading="lazy" decoding="async" title="2" src="/img/opt/o-cb385a955f.webp" alt="" /></a>
 </p>
 
 <p>
@@ -111,7 +111,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/04/3.png"><img title="3" src="http://www.capechina.org/wp-content/uploads/2012/04/3-1024x443.png" alt="" /></a>
+<a href="/img/opt/o-22bf709b00.webp"><img loading="lazy" decoding="async" title="3" src="/img/opt/o-785999aa89.webp" alt="" /></a>
 </p>
 
 <p>
@@ -123,7 +123,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/04/4.png"><img title="4" src="http://www.capechina.org/wp-content/uploads/2012/04/4-1024x239.png" alt="" /></a>
+<a href="/wp-content/uploads/2012/04/4.png"><img loading="lazy" decoding="async" title="4" src="/img/opt/o-0222330897.webp" alt="" /></a>
 </p>
 
 <p>
@@ -135,7 +135,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/04/5.png"><img title="5" src="http://www.capechina.org/wp-content/uploads/2012/04/5-1024x395.png" alt="" /></a>
+<a href="/img/opt/o-c0b543d75b.webp"><img loading="lazy" decoding="async" title="5" src="/img/opt/o-74922719c3.webp" alt="" /></a>
 </p>
 
 <p>

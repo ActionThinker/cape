@@ -34,7 +34,7 @@ tags:
 <span>文/苏国睿</span>
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKGMUTPU/tPVF6.jpg" alt="p_large_Ey0i_375o017013" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGMUTPU/tPVF6.jpg" alt="p_large_Ey0i_375o017013" />
 
 过去10年中国的各大石油企业纷纷开展了全球油气资产并购，现在全球并购市场的热点话题往往是中国油公司的新并购交易。而在中国石油企业“走出去”的10年前，马来西亚、韩国、日本、泰国等国家的油公司已经开始了国际化征途。我在过去数年一直在做各亚洲企业对外拓展的有关的管理咨询项目，涉及的主要话题是中国的石油企业国际化能力建设和战略拓展，东南亚石油企业的国外化风险管理及管理体系的构建等，也因为这样我到过北美、欧洲、中东、澳洲、东南亚等多个国家开展咨询项目。频繁的移动让我处于国内企业与国际企业过渡过程中企业所面临的管理方法、经营理念、人员能力、文化转型的挑战，也让我认识到了全球化大环境下秉承的国际商务原则和商业运行方法。
 
@@ -76,7 +76,7 @@ tags:
 
 #### <strong>作者介绍：</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKGMV09O/VlNyL.jpg" alt="p_large_uPzy_3e04000104755c3f" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGMV09O/VlNyL.jpg" alt="p_large_uPzy_3e04000104755c3f" />
 
 苏国睿现为全球领先的油田服务企业斯伦贝谢旗下的<a href="sbc.slb.com" target="_blank">斯伦贝谢管理咨询公司</a>的咨询顾问，主要为全球能源企业提供战略和营运方面的分析和建议。他曾于美国、中国、澳大利亚、马来西亚、新加坡和叙利亚等国家为多个石油天然气企业提供咨询服务。
 

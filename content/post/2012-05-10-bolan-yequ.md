@@ -31,16 +31,16 @@ tags:
 
 这篇是关于天命。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578079.360633283" target="_blank"><img alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T13PaZK98fQSgc60jVDS1ATlsdA2Yl8J0=.jpg" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578079.360633283" target="_blank"><img loading="lazy" decoding="async" alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T13PaZK98fQSgc60jVDS1ATlsdA2Yl8J0=.jpg" /></a>
 
 收到很多邮件，关于旅行的资金、时间及社会的压力等。想说的是决心毅力和创意的思维，当你真心想做一件事后，你会找到千万种方法；当你不想做一件事后，你会找千万种理由。这句话陪伴我度过了无数个难熬的日日夜夜，那些看似轻松获得的东西其实背后是执着的坚守。其实，梦想和现实从而就未曾对立，关键是运用创意的思维找到实现的办法。
 
 生活就是一出荒诞的黑色幽默剧，你现在失去和放弃的，在将来会以某种方式获得。现在拥有的，有可能会失去。世事讲求缘分，平和之心不计得失，抱有信念，专注于手中之事，坚持，一切水到渠成。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578081.360633283" target="_blank"><img alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RGz59iScrM+m9VLhAkDg8Q2Mu5rl9b370=.jpg" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578081.360633283" target="_blank"><img loading="lazy" decoding="async" alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RGz59iScrM+m9VLhAkDg8Q2Mu5rl9b370=.jpg" /></a>
 
 在波兰南部的古城克拉科夫，看到了这样的场景。母子二人没有悲悯的姿态而是快乐平等地表演，歌声充满着爱和温暖。一路上看见很多这样的街头艺术家，相比那些大人物天天谈论着“成功男士女士的三十条经验二十条法则十条规律”，他们更让人尊敬。欣慰的是，即使生活如此不易，世上还是有值得热爱的东西，每当你想起时就会热血沸腾。那么恭喜你。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578082.360633283" target="_blank"><img alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3So63zRATbq6E3jOExGEiQ8gcNQyCM2JBE=.jpg" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2578082.360633283" target="_blank"><img loading="lazy" decoding="async" alt="" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3So63zRATbq6E3jOExGEiQ8gcNQyCM2JBE=.jpg" /></a>
 
 旅居欧洲的历经改变我最大的不是饮食娱乐习惯而是生活工作态度。在此之前，我有着清晰的工作规划，积极参加各种职业比赛，撰写大本职业生涯规划书：多少岁进入某个光鲜亮丽的行业，然后花多少年达到某个职位，拿多少薪水，时间过程后备方案精确到无懈可击。现在看来实在可笑，生活太多变化，随遇而安，人生轨迹又岂能规划和预料。
 

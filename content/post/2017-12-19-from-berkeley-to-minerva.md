@@ -20,7 +20,7 @@ tags:
   - 梁晓帆
 
 ---
-[<img src="https://www.capechina.org/wp-content/uploads/2017/12/1-1024x351.png" alt="" />][1]
+[<img loading="lazy" decoding="async" src="/img/opt/o-be49e617b7.webp" alt="" />][1]
 
 <p>
   文／梁晓帆
@@ -34,7 +34,7 @@ tags:
 
 然而这样“简单”的她，对于教育这件事情有着自己独特的思考和见解，她宿舍的墙上贴着每天的安排和学期的三大目标，她每天睡前都会留半个小时给自己进行自我反思，她的技能点里Self-regulation（自律能力）排第二位，高中她创办了Junior Ivy高中生公益组织（基于高中生的信息交流平台），她两年修完了伯克利的社会学学位。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2017/12/2-1024x625.png" alt="" />][2]
+[<img loading="lazy" decoding="async" src="/img/opt/o-c00944f8eb.webp" alt="" />][2]
 
 她打开电脑给我看她高中时候打篮球的照片，费了老半天劲我才从一群短头发的女生中认出她。她说那时候的自己一直在思考性别的事情，关于自己到底是不是“假小子”。因为她发现，喜欢篮球的女生大多是短头发、有着所谓男孩子性格的女生。她还发现，历届的体育部部长包括她自己，都是属于社会所普遍认为的“假小子”类型的女生。
 
@@ -42,7 +42,7 @@ tags:
 
 关于对教育的思考，她说那已经是后来的事情了。无论是初中还是高中，她一直都是“别人家的孩子”，患着“好学生综合症”的人。她参加没有人愿意参加的长跑比赛，凭着一股韧劲拿到第一名；她三次面试体育部被刷下来，却始终相信自我效能，即相信自己能做到就是能做到，最后成为体育部的部长，甚至最后成为了学生会主席；她也曾是一个会把分数和自我价值挂钩、把分数和自己喜怒哀乐挂钩的学生，于是在被推着走的中国教育体系中努力想考一个好的分数；<strong>她也曾和大多数中国学生一样，一到周末就去补习数学英语，不停歇地接受信息，却鲜有时间停下来进行自我思考。</strong>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2017/12/3-1024x673.png" alt="" />][3]
+[<img loading="lazy" decoding="async" src="/img/opt/o-2de54089ae.webp" alt="" />][3]
 
 然而高二的一个经历，把她引向了对于教育的思考。当时的一节课里，老师在她的班上播放了一节哈佛关于Justice的公开课，她被里面的内容深深的吸引了。于是她给自己定下目标每周看一到两个章节，用了一个多月的时间，她把所有的课都看完了。这是她第一次给自己额外的布置作业，第一次自学体制规定外的东西，这种自主性学习让她感觉收获非常大。她也由此开始思考学习到底是个什么东西。
 
@@ -66,9 +66,9 @@ Alternative Education的出发点就是Self-centered Education（以自我为中
 
 <span>封面图来自Minerva官网</span>
 
- [1]: https://www.capechina.org/wp-content/uploads/2017/12/1.png
- [2]: https://www.capechina.org/wp-content/uploads/2017/12/2.png
- [3]: https://www.capechina.org/wp-content/uploads/2017/12/3.png
+ [1]: /img/opt/o-a87ceb72e4.webp
+ [2]: /img/opt/o-f2df5deed2.webp
+ [3]: /img/opt/o-cbb1e0fbb4.webp
  [4]: https://www.minerva.kgi.edu/
  [5]: https://en.wikipedia.org/wiki/Alternative_education
  [6]: https://mp.weixin.qq.com/s/0rra0jBAN1N2oNcZdZBcnQ##

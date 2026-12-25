@@ -69,6 +69,6 @@ tags:
 Design For Change全球最大的孩童创意行动: <a href="www.dfcworld.com" target="_blank">www.dfcworld.com</a>
 河滨学校: <a href="www.schoolriverside.com" target="_blank">www.schoolriverside.com</a>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/11/561671_10151043752401991_1689518037_n-e1352956771413.jpg
+ [1]: /img/opt/o-90f8e68345.webp
  [2]: http://i.imgur.com/JVdFO.jpg "Hosted by imgur.com"
  [3]: http://imgur.com/JVdFO

@@ -51,7 +51,7 @@ Meeting with Professor Yunus, along with interns and visitors all over the world
 
 这就是每周一次的Center Meeting, 这些孟加拉妇女五个一组，正在开会。旁为印度探访者。
 
-<img title="Hosted by imgur.com" src="http://i.imgur.com/Jiz12l.jpg" alt="" />
+<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/Jiz12l.jpg" alt="" />
 
 这是在Center Meeting上借款人正在还installment,这名男子是Grameen的Center Manager
 
@@ -73,7 +73,7 @@ Meeting with Professor Yunus, along with interns and visitors all over the world
 
 这个就是其木材加工厂和其员工
 
-<img title="Hosted by imgur.com" src="http://i.imgur.com/wWl7cl.jpg" alt="" />
+<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/wWl7cl.jpg" alt="" />
 
 这种就是一个普通的房子，有些村民就是靠Housing Loan,才住上的
 

@@ -31,11 +31,11 @@ tags:
 
 我和布迪笑的喘不上气，开始帮他把衣服拿进来，都冰冰的，于是他也有了借口慢慢起床，等我们在外面把钉子拆掉、绳子卸掉，才慢悠悠地挪出帐外。他一出来，才发现别人帐篷都卸掉了，只剩我们的依然“屹立”。在众人的努力下，五分钟后基本就把支撑棍子都取下、折好，另外五分钟把帐篷合上，叠好，放入袋子。在一系列总结后，有的人留下来玩史上第一场南极冰上橄榄球，我这个在雪地上已经再也挪动不了的一个箭步踏上第一辆来的橡皮艇，毫不留恋地带着睡袋、睡垫和背包奔向我的早餐和热水澡&#8212;&#8212;&#8211;我的船！
 
-[<img title="111" src="http://www.capechina.org/wp-content/uploads/2011/11/111.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="111" src="/wp-content/uploads/2011/11/111.jpg" alt="" />][1]
 睡在外面的人戏称这是是挖了冰洞的棺材
-[<img title="2222" src="http://www.capechina.org/wp-content/uploads/2011/11/2222.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="2222" src="/wp-content/uploads/2011/11/2222.jpg" alt="" />][2]
 
-<span>固定帐篷需要用力用脚去踩，不然半夜帐篷就飞走咯！<br /> </span>[<img title="3333" src="http://www.capechina.org/wp-content/uploads/2011/11/3333.jpg" alt="" />][3]
+<span>固定帐篷需要用力用脚去踩，不然半夜帐篷就飞走咯！<br /> </span>[<img loading="lazy" decoding="async" title="3333" src="/wp-content/uploads/2011/11/3333.jpg" alt="" />][3]
 
 终于大功告成，我们的帐篷，其实很小&#8230;&#8230;
 
@@ -43,6 +43,6 @@ by 高梓清
 
 2011-05-26
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/11/111.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2011/11/2222.jpg
- [3]: http://www.capechina.org/wp-content/uploads/2011/11/3333.jpg
+ [1]: /wp-content/uploads/2011/11/111.jpg
+ [2]: /wp-content/uploads/2011/11/2222.jpg
+ [3]: /wp-content/uploads/2011/11/3333.jpg

@@ -51,7 +51,7 @@ tags:
 
 [![][5]][6]
 
-<strong>注：</strong>本文系CAPE专栏作者La Isla Bonita，她现为美国卡内基梅隆大学公共政策与管理专业的研究生。热衷于国际发展（International Development )事业，相信技术与知识能够改变世界上很多人的命运。希望在有生之年能够创办自己的NGO，并拥有自己的国际发展基金会。在印度、马来西亚、墨西哥有过实习与游学的经历。今年暑假，还阴差阳错地去了太平洋岛国——库克群岛的外交部实习。目前的专栏内容，主要是与大家分享在库克群岛实习的见闻与感受。欢迎大家持续关注<a href="http://www.capechina.org/category/column/la-isla-bonita/" target="_blank">本专栏</a>。
+<strong>注：</strong>本文系CAPE专栏作者La Isla Bonita，她现为美国卡内基梅隆大学公共政策与管理专业的研究生。热衷于国际发展（International Development )事业，相信技术与知识能够改变世界上很多人的命运。希望在有生之年能够创办自己的NGO，并拥有自己的国际发展基金会。在印度、马来西亚、墨西哥有过实习与游学的经历。今年暑假，还阴差阳错地去了太平洋岛国——库克群岛的外交部实习。目前的专栏内容，主要是与大家分享在库克群岛实习的见闻与感受。欢迎大家持续关注<a href="/category/column/la-isla-bonita/" target="_blank">本专栏</a>。
 
  [1]: http://i.imgur.com/ks4U8l.jpg "Hosted by imgur.com"
  [2]: http://imgur.com/ks4U8

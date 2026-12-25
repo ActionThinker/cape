@@ -137,7 +137,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/123.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/123.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/123.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -161,7 +161,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2011/10/25.jpg" alt="" /></a>
+<a href="/img/opt/o-219027f105.webp"><img loading="lazy" decoding="async" title="2" src="/img/opt/o-219027f105.webp" alt="" /></a>
 </p>
 
 <p>
@@ -169,7 +169,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg"><img title="3" src="http://www.capechina.org/wp-content/uploads/2011/10/3.jpg" alt="" /></a><br /> 登顶后的风景，是慰劳辛勤和汗水的最高赏赐。没有团队帮助我走过难行小径，我便不会到达这里。从高处看下乌苏怀亚的风光，将永远刻在脑海中。
+<a href="/img/opt/o-c3b9ef9cc1.webp"><img loading="lazy" decoding="async" title="3" src="/img/opt/o-c3b9ef9cc1.webp" alt="" /></a><br /> 登顶后的风景，是慰劳辛勤和汗水的最高赏赐。没有团队帮助我走过难行小径，我便不会到达这里。从高处看下乌苏怀亚的风光，将永远刻在脑海中。
 </p>
 
 </div> </div>
@@ -180,6 +180,6 @@ tags:
 </p>
 
 <p>
-                                                                                更多请阅读：<a href="http://www.capechina.org/2011/09/isabella-s-antarctic-diary/">Isabella的南极日记</a>
+                                                                                更多请阅读：<a href="/2011/09/isabella-s-antarctic-diary/">Isabella的南极日记</a>
 </p>
 </div>

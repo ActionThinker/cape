@@ -215,7 +215,7 @@ by  [@李莹莹lynee][1]
 欢迎发表评论，参与“[CAPEchian][4]”的讨论，或者在[新浪微博][5]上面关注我们。
 
  [1]: http://weibo.com/lynee272727
- [2]: http://www.capechina.org/2011/07/yingying-in-turkey/
+ [2]: /2011/07/yingying-in-turkey/
  [3]: http://feed.feedsky.com/capechina
  [4]: http://groups.google.com/d/forum/CAPEchina
  [5]: http://weibo.com/capechina

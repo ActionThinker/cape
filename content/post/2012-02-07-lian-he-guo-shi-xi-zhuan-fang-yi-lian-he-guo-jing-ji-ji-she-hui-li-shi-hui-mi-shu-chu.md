@@ -53,7 +53,7 @@ _G_<strong>: 能跟我们简单介绍一下经社理事会以及你在经社理�
 
 _Z:_ 经济社会理事会（ECOSOC）是按[联合国宪章][3]成立的一个理事会，主要是为成员国提供一个讨论（哪类事务的）平台，协调14个联合国专门机构。ECOSOC每年开一次会议，并因为专门机构总部多在欧洲，会议总是一年在纽约总部，一年在日内瓦。  ECOSOC的日常工作由[秘书处DESA][4]（department of Economic and Social affairs）来处理，所以DESA平时工作比较多，审报告、准备会议等等。各个地区、各个功能组织都得给它送材料，秘书处先过目，开会时就可以交由理事会决定是否通过。我的主要工作内容，就是帮助ECOSOC秘书处记录每天的会议，跟踪谈判进程，第二天交前一天的记录报告。会议从7月初到7月底。而6月份，则可以幸福地在Palais des Nations（万国宫）会场里到处晃荡，去听各种会，学习新知识，还帮<strong>UNCTAD</strong>（[联合国贸易和发展会议][5]）做了一份关于IT技术在发展中国家教育发展中的使用情况的备忘录。
 
-[<img title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/1-e1328582392268.jpg" />][6]
+[<img loading="lazy" decoding="async" title="1" alt="" src="/wp-content/uploads/2012/02/1-e1328582392268.jpg" />][6]
 
 <strong>G: 是哪些原因促使你选择去联合国ECOSOC组织实习呢？</strong>
 
@@ -79,13 +79,13 @@ _Z:_ 经社理事会是专门讨论经济和社会发展议题的一个委员会
 
 <http://www.cnie.org.cn/www/NewsInfo.asp?NewsId=296>；）
 
-[<img title="4" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/4-e1328582467252.jpg" />][11]
+[<img loading="lazy" decoding="async" title="4" alt="" src="/wp-content/uploads/2012/02/4-e1328582467252.jpg" />][11]
 
 <strong>G: 在实习开始前，你对在联合国的实习工作的期望值怎么样？与实际工作又会有一些什么样的差距呢？</strong>
 
 Z: 因为申请很多，竞争激烈，所以大家都有特别高的expectation，但是其实，很多时候，实习生都只有机会做一些很简单的工作，最后很失望。而对于另外一些人，抱着networking（建立人脉）的目的进来，往往都会有很多收获，因为实在是很多有意思的人在这里出没。还有就是带着一个专门的课题来研究，也可以有很多收获。联合国是个每天生产大量报告，大量知识的地方，而Palais des Nations大楼的图书馆有好多书！
 
-[<img title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/3-e1328582510106.jpg" />][12]
+[<img loading="lazy" decoding="async" title="3" alt="" src="/wp-content/uploads/2012/02/3-e1328582510106.jpg" />][12]
 
 <strong>G: 想必在你的实习过程中一定困难重重，你遇到过哪些困哪呢？你又是怎么克服的？</strong>
 
@@ -149,7 +149,7 @@ Z: 在欧洲的几趟出行真的很赞，意大利，法国，西班牙。碰�
 
 Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个月，申请实习，又搬回雪城，又搬到DC，不停地在变化着生活的位置。我想可能生活的动荡搬迁想来也是对心灵的历练吧。
 
-[<img title="5" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/5-e1328582633629.jpg" />][20]
+[<img loading="lazy" decoding="async" title="5" alt="" src="/wp-content/uploads/2012/02/5-e1328582633629.jpg" />][20]
 
 <div>
 <hr size="1" />
@@ -188,18 +188,18 @@ Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个�
 </div>
 </div>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/02/2.jpg
+ [1]: /img/opt/o-99a425ee64.webp
  [2]: http://www.un.org/zh/ecosoc/
  [3]: http://www.un.org/zh/documents/charter/
  [4]: http://www.un.org/en/development/desa/index.htm
  [5]: http://www.unctad.org/
- [6]: https://www.capechina.org/wp-content/uploads/2012/02/1.jpg
+ [6]: /img/opt/o-41ff56aea6.webp
  [7]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn1 ""
  [8]: http://www.undg.org/?P=7
  [9]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn2 ""
  [10]: http://www.un.org/zh/cyberschoolbus/modelun/
- [11]: https://www.capechina.org/wp-content/uploads/2012/02/4.jpg
- [12]: https://www.capechina.org/wp-content/uploads/2012/02/3.jpg
+ [11]: /wp-content/uploads/2012/02/4.jpg
+ [12]: /img/opt/o-d754d5bb19.webp
  [13]: http://movie.douban.com/subject/1468962/
  [14]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn3 ""
  [15]: http://www.youku.com/playlist_show/id_4540216.html
@@ -207,4 +207,4 @@ Z: 在雪城呆了一年，去了欧洲，然后在纽约开心晃荡了一个�
  [17]: file:///C:/Users/ActionThinker/Desktop/UN%E9%87%87%E8%AE%BF/%E5%AE%9A%E7%A8%BF/UN%E5%AE%9E%E4%B9%A0%E4%B8%93%E9%A2%98%E6%8A%A5%E9%81%93-%E5%B7%A7%E7%A5%8E-final.doc#_ftn4 ""
  [18]: http://treatybodyreport.org/
  [19]: http://en.wikipedia.org/wiki/International_Foundation_for_Electoral_Systems
- [20]: https://www.capechina.org/wp-content/uploads/2012/02/5.jpg
+ [20]: /img/opt/o-1cf950bb63.webp

@@ -135,27 +135,27 @@ X：许多同学如果暂时不能安排3到6个月实习的，可以考虑在�
 
 <https://careers.un.org/lbw/home.aspx?viewtype=IP>
 
-[<img title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/11-e1328674778143.jpg" />][2]
+[<img loading="lazy" decoding="async" title="1" alt="" src="/wp-content/uploads/2012/02/11-e1328674778143.jpg" />][2]
 
-[<img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/21-e1328674870992.jpg" />][3]
+[<img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/02/21-e1328674870992.jpg" />][3]
 
 <span>UN大楼里面的展览</span>
 
-[<img title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/31-e1328674984645.jpg" />][4]
+[<img loading="lazy" decoding="async" title="3" alt="" src="/wp-content/uploads/2012/02/31-e1328674984645.jpg" />][4]
 
 <span>UN里面组织的音乐会</span>
 
-[<img title="5" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/51-e1328676675944.jpg" />][5]
+[<img loading="lazy" decoding="async" title="5" alt="" src="/wp-content/uploads/2012/02/51-e1328676675944.jpg" />][5]
 
 <span>同事与上司（左二）</span>
 
-[<img title="6" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/6-e1328676754879.jpg" />][6]
+[<img loading="lazy" decoding="async" title="6" alt="" src="/wp-content/uploads/2012/02/6-e1328676754879.jpg" />][6]
 
 <span>与实习生们的周末</span>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/02/41.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2012/02/11.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2012/02/21.jpg
- [4]: https://www.capechina.org/wp-content/uploads/2012/02/31.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2012/02/51.jpg
- [6]: https://www.capechina.org/wp-content/uploads/2012/02/6.jpg
+ [1]: /img/opt/o-d968331b71.webp
+ [2]: /wp-content/uploads/2012/02/11.jpg
+ [3]: /wp-content/uploads/2012/02/21.jpg
+ [4]: /img/opt/o-35f2fd8779.webp
+ [5]: /wp-content/uploads/2012/02/51.jpg
+ [6]: /img/opt/o-281d6326a0.webp

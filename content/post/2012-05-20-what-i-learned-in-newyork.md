@@ -87,10 +87,10 @@ Keep going, don’t settle. 每天都充满挑战，所以不能停止战斗。�
 
 [][1]
 
-[<img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg" />][2]
+[<img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/05/24.jpg" />][2]
 
 注：作者乃哥伦比亚大学教育学院在读研究生，大家可以关注其<a href="http://page.renren.com/601402771" target="_blank">人人公共主页</a>或微博关注[@纽约女教师][3]，获知更多分享。
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/05/12.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2012/05/24.jpg
+ [1]: /img/opt/o-a76a7a2f4a.webp
+ [2]: /wp-content/uploads/2012/05/24.jpg
  [3]: http://weibo.com/n/%E7%BA%BD%E7%BA%A6%E5%A5%B3%E6%95%99%E5%B8%88

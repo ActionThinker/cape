@@ -2,6 +2,7 @@
 {{- $w := dict "posts" slice -}}
 {{- range hugo.Data.writers -}}{{ if eq .name $name }}{{ $w = . }}{{ end }}{{ end -}}
 {{- $posts := $w.posts -}}
+{{- $opt := hugo.Data.img_opt -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -52,7 +53,7 @@
       {{- range first 4 $posts }}
       {{- $mm := index hugo.Data.posts_meta .u }}
       <a class="cat-pick" href="{{ .u }}">
-        {{- if $mm }}{{- if $mm.cover }}<figure><img src="{{ $mm.cover }}" alt="" loading="lazy"></figure>{{ end }}{{- end }}
+        {{- if $mm }}{{- if $mm.cover }}<figure><img src="{{ or (index $opt $mm.cover) $mm.cover }}" alt="" loading="lazy"></figure>{{ end }}{{- end }}
         <p class="meta">{{ replace .d "-" "." }}</p>
         <h3>{{ .t }}</h3>
       </a>

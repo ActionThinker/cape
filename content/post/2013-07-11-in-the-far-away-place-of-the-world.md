@@ -47,7 +47,7 @@ tags:
 </p>
 
 <p>
-<img alt="" src="http://photo.yupoo.com/chenluaihr/CYaDu6K1/medish.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://photo.yupoo.com/chenluaihr/CYaDu6K1/medish.jpg" />
 </p>
 
 <p>
@@ -63,7 +63,7 @@ tags:
 </p>
 
 <p>
-<img alt="" src="http://photo.yupoo.com/chenluaihr/CYaD3XjD/medish.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://photo.yupoo.com/chenluaihr/CYaD3XjD/medish.jpg" />
 </p>
 
 <p>

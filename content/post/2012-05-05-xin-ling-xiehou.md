@@ -29,22 +29,22 @@ tags:
 那一天，跟我同寝室的小朋友，到家后打了电话给我，「帅哥哥，我忘了你叫什么名字，所以就叫你帅哥哥，没想到你真的有接电话耶！」
 
 「以后有问题都可以打给我哟！」我笑笑地说，内心有一股莫名的感动。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560014.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3REKolRxUfeuvx0FjxgiScCg6zxsO3c9gE=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560014.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3REKolRxUfeuvx0FjxgiScCg6zxsO3c9gE=.jpg" alt="" /></a>
 
 他们回家的路，狠遥远，但充满喜悦。隔天，老师传了简讯给我，她说孩子狠想念我，回到学校后变得非常积极，一心想要完成科展，甚至还主动提了许多问题，希望可以寻求我的解答。
 
 这是一种正向的改变吗？还记得孩子刚到台北的第一天，生涩害羞，上台自我介绍时，每个人都只能简单说个两句，就愣在台上了，有些人甚至连名字都说得狠小声，还要老师帮忙补充，或是请他说大声一点，大家才能听到。也许是对新环境感到陌生，也许受不了都市的距离感，怀念起老家的田野风光，或者只是因为台下都是新面孔，不由自主地紧张起来。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560015.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3S52H50txkg/9/wJ/9s24Tk15BM7az24wk=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560015.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3S52H50txkg/9/wJ/9s24Tk15BM7az24wk=.jpg" alt="" /></a>
 
 这是第一天的孩子，来自台湾偏远的城镇，有原住民小孩、最远还有来自小琉球的学生，他们共同的目的就是来台北科教馆学习科展。希望在小小的心灵中，种下一颗科学的种子。而我，就是当天小小志工的一员。
 
 还记得小时候，我曾经参加许多科展比赛，当时每个人都要做，而且蔚為风气，下课后、放假时，总要挤在教室内或者同学家，讨论不同的想法，甚至要算数学，求出最佳解。当时只知道是一种过程，或者当作是一个功课，其实没有想太多，糊里糊涂，做出一个看似不错的结果后，交给老师，大概也就结束了。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560016.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SBzqxlCe3nwxyT0V+Uf4P6n+//ngGk9n0=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560016.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SBzqxlCe3nwxyT0V+Uf4P6n+//ngGk9n0=.jpg" alt="" /></a>
 
 后来研究所时，才知道这是一个研究的过程，从一开始的发想、找资料、实验、计算、到最后的结果，都是一脉相承的。而这个训练，可以让逻辑思考更清晰，也能够从中体会茅舍顿开的享受。所以当有机会担任科展志工时，就觉得只要有时间，一定要重温旧梦，也希望可以带给孩子不同的思维。
 
 我的学生来自彰化民权国小，那是一个靠海的乡村，我没去过，也不知道有多远，但可以感受到他们和都市的孩子不一样，有点天真、也有点自然，对一切的事物感到好奇，喜欢和陌生人接触，也喜欢在自己的世界中自由奔跑。一看到科教馆的各种物理装置，只要能够动手操作的，马上衝向前去，或者拉著我的手，问我可不可以带他们去参观，丝毫不觉得我们才认识两天。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560017.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SeHZgTHtb2giW4MMKD7JS+Wees8Vty7Y0=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2560017.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SeHZgTHtb2giW4MMKD7JS+Wees8Vty7Y0=.jpg" alt="" /></a>
 
 那是一种不做作的感觉，一旦熟了，就记在心里。
 

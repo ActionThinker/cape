@@ -130,8 +130,8 @@ tags:
 
 #### <strong>CAPE Talk——Talk with Changemaker</strong>
 
-<a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+<a href="/cape-talk/" target="_blank">CAPE Talk</a>鼓励大家发现和采访身边的<a href="/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2013/06/6e2bfa60jw1e4bjc7l2ptj20hs0dcwfp.jpg
+ [2]: /img/opt/o-215b3fe996.webp
  [3]: http://weibo.com/u/1848375904

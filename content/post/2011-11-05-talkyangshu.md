@@ -24,7 +24,7 @@ tags:
 
 ---
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2011/11/p_large_LadA_20c70001171a126a.jpg"><img alt="p_large_LadA_20c70001171a126a" src="https://www.capechina.org/wp-content/uploads/2011/11/p_large_LadA_20c70001171a126a.jpg" /></a>
+<a href="/img/opt/o-f1319da8ad.webp"><img loading="lazy" decoding="async" alt="p_large_LadA_20c70001171a126a" src="/img/opt/o-f1319da8ad.webp" /></a>
 </p>
 
 <p>

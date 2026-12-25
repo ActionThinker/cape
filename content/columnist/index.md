@@ -17,11 +17,11 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 微博：<a href="http://www.weibo.com/2174601124" target="_blank">@不靠谱仔</a>       博客：<a href="http://blog.sina.com.cn/u/2174601124" target="_blank">Joy的美国生活</a>
 
-查看专栏文章：<a href="https://www.capechina.org/category/peoples/column/joy/" target="_blank">点击</a>
+查看专栏文章：<a href="/category/peoples/column/joy/" target="_blank">点击</a>
 
 >>>>>
 
-[<img title="2" src="https://www.capechina.org/wp-content/uploads/2011/10/21.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2011/10/21.jpg" alt="" />][1]
 
 <strong>赵轩</strong>
 
@@ -37,11 +37,11 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 博客：<a href="http://xuan-littleworld.blogspot.com/" target="_blank">One New Thing a Day</a>
 
-查看专栏文章：<a title="赵轩" href="https://www.capechina.org/category/peoples/column/zhaoxuan/" target="_blank">点击</a>
+查看专栏文章：<a title="赵轩" href="/category/peoples/column/zhaoxuan/" target="_blank">点击</a>
 
 >>>>
 
-[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1111.jpg" alt="" />][2]<strong>叶芊林</strong>
+[<img loading="lazy" decoding="async" title="111" src="/wp-content/uploads/2011/10/1111.jpg" alt="" />][2]<strong>叶芊林</strong>
 
 中国人民大学国民经济管理专业学生，在台湾当交换生至明年1月。从九月开始在博客连载台湾纪事，记录一个大陆人眼里的台湾社会，而之后会有一些专访及青年实践的经验之谈与CAPE的读者分享。她热爱公益，每到一个地方，都要加入当地的NGO当志愿者，了解它的运行机制和现状。她希望有一天能和她的朋友们在中国建立一个真正的NGO，成为民间力量的代表。
 
@@ -63,7 +63,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-<strong>[<img title="Rick" src="https://www.capechina.org/wp-content/uploads/2011/10/Rick-e1330754244582.jpg" alt="" />][3]吴孟霖</strong>
+<strong>[<img loading="lazy" decoding="async" title="Rick" src="/wp-content/uploads/2011/10/Rick-e1330754244582.jpg" alt="" />][3]吴孟霖</strong>
 
 台湾大学电信研究所毕业/新加坡南洋理工大学交换学生，2003年前往韩国首尔参加AIESEC亚洲区年度大会，从此展开十年的旅行生活，2006年前往土耳其志工服务，写了一百多篇文章，并整理成《土耳其进行曲》一书。喜欢旅行，视旅行为生活的一部份，喜欢摄影及写作，希望用亲身经历，让更多人看到生命的故事。理工出身的他，有着文人气质的热情，至今已完成七百多篇文章，内容涵盖旅行、文化、管理、艺术以及当今社会成功人士的经验谈。
 
@@ -77,7 +77,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>
 
-<strong>[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1113-e1332781034989.jpg" alt="" />][4]Antonio在路上</strong>
+<strong>[<img loading="lazy" decoding="async" title="111" src="/wp-content/uploads/2011/10/1113-e1332781034989.jpg" alt="" />][4]Antonio在路上</strong>
 
 香港中文大学硕士，Na+<span>创办者，环球航海，旅居游学</span><span>17</span><span>国。</span>
 
@@ -91,7 +91,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-[<img title="11" src="https://www.capechina.org/wp-content/uploads/2011/10/1114.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" title="11" src="/wp-content/uploads/2011/10/1114.jpg" alt="" />][5]
 
 <strong>董弈</strong>
 
@@ -109,7 +109,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-<strong>[<img title="p_large_H5MX_577f00000d2b1262" src="https://www.capechina.org/wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg" alt="" />][6]La Isla Bonita</strong>
+<strong>[<img loading="lazy" decoding="async" title="p_large_H5MX_577f00000d2b1262" src="/wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg" alt="" />][6]La Isla Bonita</strong>
 
 现为美国卡内基梅隆大学公共政策与管理专业的研究生。热衷于国际发展（International Development )事业，相信技术与知识能够改变世界上很多人的命运。希望在有生之年能够创办自己的NGO，并拥有自己的国际发展基金会。
 
@@ -123,7 +123,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-[<img title="wenying" src="https://www.capechina.org/wp-content/uploads/2011/10/wenying.jpg" alt="" />][7]
+[<img loading="lazy" decoding="async" title="wenying" src="/wp-content/uploads/2011/10/wenying.jpg" alt="" />][7]
 
 <strong>潘文颖</strong>
 
@@ -147,14 +147,14 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
   >>>>>
 </p>
 
-若想申请成为专栏作者，请<span><strong><span><a href="https://www.capechina.org/apply-column/" target="_blank">点击申请</a></span></strong></span>
+若想申请成为专栏作者，请<span><strong><span><a href="/apply-column/" target="_blank">点击申请</a></span></strong></span>
 
 >>>>>
 
- [1]: https://www.capechina.org/wp-content/uploads/2011/10/21.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2011/10/1111.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2011/10/Rick.jpg
- [4]: https://www.capechina.org/wp-content/uploads/2011/10/1113.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2011/10/1114.jpg
- [6]: https://www.capechina.org/wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg
- [7]: https://www.capechina.org/wp-content/uploads/2011/10/wenying.jpg
+ [1]: /wp-content/uploads/2011/10/21.jpg
+ [2]: /wp-content/uploads/2011/10/1111.jpg
+ [3]: /wp-content/uploads/2011/10/Rick.jpg
+ [4]: /wp-content/uploads/2011/10/1113.jpg
+ [5]: /wp-content/uploads/2011/10/1114.jpg
+ [6]: /wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg
+ [7]: /wp-content/uploads/2011/10/wenying.jpg

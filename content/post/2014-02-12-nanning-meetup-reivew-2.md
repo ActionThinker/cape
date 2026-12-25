@@ -48,7 +48,7 @@ tags:
 
 （注：以下是基于报名表信息的筛选后的参与者数据，不含工作人员和旁听者，除了个别缺席，基本符合实际。）
 
-<img alt="1" src="http://pic.yupoo.com/chenluaihr_v/DwUVS5l2/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="1" src="http://pic.yupoo.com/chenluaihr_v/DwUVS5l2/medium.jpg" data-pinit="registered" />
 
 ### 二．活动概况
 
@@ -56,11 +56,11 @@ tags:
 
 这次根据活动身份给大家准备了不同颜色的名牌，我们工作人员在写自己名牌的时候就开始想着带头把它写得更有趣些吧，也鼓励参与者们来设计自己的名牌。这样让大家从名字开始就有一个轻松开心的氛围，所以你在现场你就看到了以下各种卖萌的名字：
 
-<img alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DwUTSapH/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DwUTSapH/medium.jpg" data-pinit="registered" />
 
 由于现场已经分好小组，所以破冰环节是让小组PK回答问题，可以让同组成员更快地互相熟悉并产生联系感。小组根据PK名次还有小礼物哦，下面这组就是PK的winner，你知道让他们那么惊喜的礼物是什么吗，哈哈！
 
-<img alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DwUTWACy/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DwUTWACy/medium.jpg" data-pinit="registered" />
 
 <strong>2.“返乡故事”和“视野共享”7分钟分享摘要</strong>
 
@@ -76,7 +76,7 @@ tags:
 
 第四位分享者是Shyvee，在港漂工作之余建立了社会创新平台Change365，她说受传统思想影响，我们的专业、职业等各种因素很大程度上决定了发展的固定路线，生活虽然安稳，但我们需要思考，到底怎么样的生活，怎么样的自己才是自己最想要的。所以他们访问了很多人，去追问让其发生改变的力量，并创立了Change365，致力于促进年轻人不断进步，共同成长。Change365通过微沙龙、微聚会、微专栏、微记录等子项目，帮助都市年轻人以小成本的方式寻找到志友，通过对话和文字交流分享，打造除了工作和生活的第三张名片。
 
-<img alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DwUVYFpr/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DwUVYFpr/medium.jpg" data-pinit="registered" />
 
 <strong>3.小组交流和讨论摘要</strong>
 
@@ -88,7 +88,7 @@ tags:
 
 目前在南京念大三的谭雯雯为大家推荐了TEDx主题活动， 青年志为期7天的思奔活动和在香格里拉“见”与“行”的青年活动，这些活动上许多记者、公益人和高僧会一起分享生活见闻和人生真义等有价值的东西。从台湾交换回来的斯元重点分享了两岸青年和活动的对比，他说相比于台湾青年，他觉得大陆青年人很有活力。而台湾有很多专业的交流平台，多与国际接轨。在华东政法念法律博士的王琢还未返乡，她主要分享了自己从高三到考上博士的这段“失败-成功-失败-成功”的历程，觉得很多的未知都隐藏了各种契机，也许是失败了才让人想办法冲到命运前面。在广西艺术学院任教的黄妍分享了自己在北京新东方的学习经历，北方人对待学习和自己将来发展的强烈重视和刻苦精神让她也励志要成为一名勤奋、早起早睡和幽默的人。已返乡1年半的青睐说返乡是希望获得工作与生活的平衡，但回来也要适应外地与家乡的环境的差距，想要成为一名时尚买手的她也正为此在努力。
 
-<img alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DwUW48lf/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DwUW48lf/medium.jpg" data-pinit="registered" />
 
 <strong>第二小组</strong>
 
@@ -96,25 +96,25 @@ tags:
 
 Cherry在7分钟分享后也加入第二组的讨论，因此在“视野共享”环节，小组交流协助者敏哥特意以此为话题，让大家根据在外游历的经验，就“真人图书”在南宁的未来寄予建议和讨论。LUKE主要谈了在未来“真人图书”影响力扩大后，同质化项目的影响和防范。而郭飔然认为，纯公益性质的项目在中国的生存现况并不乐观，建议Cherry可以考虑以公益的目的，以商业的运营模式去支撑整个项目的发展。
 
-<img alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DwUW8vVH/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DwUW8vVH/medium.jpg" data-pinit="registered" />
 
 <strong>第三小组</strong>
 
 目前在南宁中国工商银行担任贵金属产品经理的覃颖谈到她的返乡故事说，大学曾带实践团前往北部湾考察，就“嗅”到南宁与东盟十国有很大发展前景，且南宁也是自己的家，所以她决定返乡。在中国人寿任职业经理人赵婉媚说她很喜欢返乡后的生活，在南宁有一份稳定的工作的同时也可以到外地去旅游放松心情，开拓视野。曾在沈阳念书的Zoe说在外念书可以接触到五湖四海的人，但思乡心切，所以她还是决定回到南宁读研。外语教师周颂薇则说返乡是因想念家人的怀抱加上觉得胆量还不足，但她正考虑出去勇敢的闯一闯。在“视野共享”环节，从贵港来的大白分享了她参加2014香港MaD年会的精彩内容，鼓励大家多参加这一类似的青年活动。虽还是大二学生但活动经验很丰富的罗壹分享了他参加过的活动，包括CEP、Co—China、夏令营、雷励，他说毕业后想把在外地学到的东西领略到的事物资源共享给家乡，走出去是为了更好的引进来。
 
-<img alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/DwUWcK2N/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/DwUWcK2N/medium.jpg" data-pinit="registered" />
 
 <strong>第四组</strong>
 
 山东农业大学大二的学生韦竣钟说自己一直关注大学生返乡、支教、劳工方面的问题，自己假期也在江西和广东对农民工的做了相关的调研活动，他说为了能帮助返乡的劳工以及让自己的返乡真正能推动家乡的发展，所以希望能带回外乡先进东西再凭着自己对家乡深入的了解推动家乡发展。7分钟分享者Shyvee说实现跨地域视野共享不能照搬自己在外乡学到看到的而是要使它们本土化，整合国际视野与乡土文化才能促发展，她还举了在乡村教育促进会的例子说明如何更好地本土化。从事快递行业的James和在CSA社区协力农业领域事务的王向党都认为南宁的活动还是太少，希望以后能像这次Meetup一样，能有一个持续的网络或平台让大家实现资源交流和共享。
 
-<img alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DwUWhmwN/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DwUWhmwN/medium.jpg" data-pinit="registered" />
 
 <strong>第五组</strong>
 
 12年返乡，现在是一名记者的小乔在大学期间曾经去到美国和日本交流，她提到全球视野，唯有在踏出故乡，亲临异地、异国，经历思维碰撞后才可形成。正在北影进修导演的志军希望用外面带来的广阔视野为本地的奋斗打开广阔的可能与优势，他打算明年回南宁，开一家微电影工作室，从事与微电影有关的工作。爱旅游的“沙发客”思思还未返乡，她认为一线城市的机会和视野很重要，见识更多先进事物才能提高自己思考的层次。在武汉读大四的学生曾辉在大二时便只身北漂，帮助清华大学做研究，在思科实习，参与思科与国开行合作的智慧城市项目。他认为在南宁，老一辈人推崇的进入体制内、求稳定的观念，当权者思想滞后等问题会对年轻一辈选择适合自己的职业、充分实现人生价值还是有一定的阻碍。所以从外面带回的广阔视野的另一重要性还体现在可以让年青人在做选择时更清醒和坚定。在北大毕业现在发改委工作的陈桥说，当他为广西农村经济发展规划写白皮书，为广西农村十二五经济做评估时，那种为社会农业发展做出贡献的成就感是任何物质都替代不了的，对他而言，选择返乡，是实现了个人价值与社会价值的统一。
 
-<img alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/DwUWm6g5/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/DwUWm6g5/medium.jpg" data-pinit="registered" />
 
 ### 三.小组协助者有感
 
@@ -134,4 +134,4 @@ Cherry在7分钟分享后也加入第二组的讨论，因此在“视野共享�
 
 去年的Meetup回顾中，我写到“相信建立联系和交流只是第一步，更重要的是促进视野和资源的共享，让改变和创造切实地发生，让即使身处小城的青年们，也能看到更多的可能性。”，而这次Meetup，发起人由我自己扩展到5位，有两位新增的伙伴就参加过第一次的Meetup，工作团队从2人扩展到15人，报名人数也翻了一倍。内容上我们增加了“视野共享”这一环节，分享了正在行动者的故事，并鼓励每位参与者交流自己的在外经历，以及关于视野共享的资源和建议。我很高兴看到我们在朝自己想要的方向进步，很高兴在返乡路上遇到越来越多有共鸣的朋友。希望通过我们的Meetup，能让大家感到“家”的温暖不仅来自安全感，也来自有着同样背景和志趣的小伙伴，来自虽然未知、但同样是有机遇、可探索可期待改变发生的未来。
 
-<img alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/DwUWr9mc/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/DwUWr9mc/medium.jpg" data-pinit="registered" />

@@ -63,10 +63,10 @@ tags:
 </p>
 
 <p>
-    晚上吃饭，专门点这里的特产&#8212;“帝王蟹”。<br /> <a href="http://www.capechina.org/wp-content/uploads/2011/10/124.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/124.jpg" alt="" /></a><br /> 大家散会后去喝酒，气氛很轻松，大家都很开心地熟络起来，其中还有求婚插曲。
+    晚上吃饭，专门点这里的特产&#8212;“帝王蟹”。<br /> <a href="/wp-content/uploads/2011/10/124.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/124.jpg" alt="" /></a><br /> 大家散会后去喝酒，气氛很轻松，大家都很开心地熟络起来，其中还有求婚插曲。
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/26.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2011/10/26.jpg" alt="" /></a><br /> 注意Gavin嘴上的伤，这已经是好了很多的时候拍的了。<br /> <a href="http://www.capechina.org/wp-content/uploads/2011/10/31.jpg"><img title="3" src="http://www.capechina.org/wp-content/uploads/2011/10/31.jpg" alt="" /></a><br /> 在船上，两个女生搞怪装晕船装吐！<br /> <a href="http://www.capechina.org/wp-content/uploads/2011/10/4.jpg"><img title="4" src="http://www.capechina.org/wp-content/uploads/2011/10/4.jpg" alt="" /></a><br /> 后面是我们的船，要离岸了，天气晴好。
+<a href="/wp-content/uploads/2011/10/26.jpg"><img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2011/10/26.jpg" alt="" /></a><br /> 注意Gavin嘴上的伤，这已经是好了很多的时候拍的了。<br /> <a href="/wp-content/uploads/2011/10/31.jpg"><img loading="lazy" decoding="async" title="3" src="/wp-content/uploads/2011/10/31.jpg" alt="" /></a><br /> 在船上，两个女生搞怪装晕船装吐！<br /> <a href="/wp-content/uploads/2011/10/4.jpg"><img loading="lazy" decoding="async" title="4" src="/wp-content/uploads/2011/10/4.jpg" alt="" /></a><br /> 后面是我们的船，要离岸了，天气晴好。
 </p>
 </div>

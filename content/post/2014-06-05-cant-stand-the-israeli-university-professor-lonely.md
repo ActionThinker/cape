@@ -52,4 +52,4 @@ Cross-cultural Negotiation的老师在中国住了7年，以色列威兹曼研�
 作者简介：习婉钰，“歪打正着”进了一所传统犹太大学Bar-Ilan University 的International MBA班，正体验着现代以色列的科技与创业文化，她将持续为CAPE读者分享更多关于以色列的观察及故事。
 编辑：杨帆
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/06/1_副本.png
+ [1]: /img/opt/o-ad1e9979ec.webp

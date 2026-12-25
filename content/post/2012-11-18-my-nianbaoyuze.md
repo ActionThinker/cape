@@ -29,7 +29,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2012/11/5f013ed4x7b0b9f4ec80e690.jpg"></a>
+<a href="/img/opt/o-acb27f508d.webp"></a>
 </p>
 
 <p>
@@ -103,5 +103,5 @@ tags:
 </div>
 
 <div>
-<a href="http://imgur.com/g2CSv"><img title="Hosted by imgur.com" src="http://i.imgur.com/g2CSv.jpg" alt="" /></a>
+<a href="http://imgur.com/g2CSv"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/g2CSv.jpg" alt="" /></a>
 </div>

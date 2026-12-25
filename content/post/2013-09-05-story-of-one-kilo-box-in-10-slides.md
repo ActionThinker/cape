@@ -38,7 +38,7 @@ tags:
 
 #### <strong>1、教育活动人力资源投入分析（2月）</strong>
 
-<img title="教育人力资源投入.013" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%95%99%E8%82%B2%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E6%8A%95%E5%85%A5.013-300x225.jpg" />
+<img loading="lazy" decoding="async" title="教育人力资源投入.013" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%95%99%E8%82%B2%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E6%8A%95%E5%85%A5.013-300x225.jpg" />
 
 这是在盒子春季交流会上做的演示中的一页，它将主要的教育人力资源（老师、在地NGO、短期支教者）放入一个2×2矩阵中，形象地说明了为什么支教（长期或短期）及教师培训这样的活动不太可能真正为乡村教育带来改变，因为相比于乡村教育的总需求量，这些活动要么覆盖面太小，要么单个成本太高。虽然到最后你总可以说，“我们试验好了就交给政府接手，由政府推动”——但这种假设本身就值得怀疑。姑且不论这个政府是否可信，在世界范围内，趋势是越来越多的公办事业转入民营。如果民间自己可以直接做得好（或者更创新、又或者更有效率），为什么还要指望政府？反过来，如果在民间充分自由的前提下都无法自己做好，那你怎么相信这事情交给政府就会能做好了呢？不过是思维上的偷懒而已。
 
@@ -46,7 +46,7 @@ tags:
 
 #### <strong>2、一公斤盒子构成（2月）</strong>
 
-<img title="一公斤盒子构成.029" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E4%B8%80%E5%85%AC%E6%96%A4%E7%9B%92%E5%AD%90%E6%9E%84%E6%88%90.029-300x225.jpg" />
+<img loading="lazy" decoding="async" title="一公斤盒子构成.029" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E4%B8%80%E5%85%AC%E6%96%A4%E7%9B%92%E5%AD%90%E6%9E%84%E6%88%90.029-300x225.jpg" />
 
 在最初一批盒子发放下去后，我们收到一些志愿者的反馈：盒子很好用，可是它似乎只适合一次性的使用，如何才能让它应用到持续的日常教学中呢？
 
@@ -56,7 +56,7 @@ tags:
 
 #### <strong>3、智能手机模式（2月）</strong>
 
-<img title="手机模型.030" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%89%8B%E6%9C%BA%E6%A8%A1%E5%9E%8B.030-300x225.jpg" />
+<img loading="lazy" decoding="async" title="手机模型.030" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%89%8B%E6%9C%BA%E6%A8%A1%E5%9E%8B.030-300x225.jpg" />
 
 在这张Slide里，一公斤盒子中的三个元素教学材料、使用指南和活动卡片分别在智能手机中找到了对应的类比物：教学材料相当于智能手机的硬件，使用指南相当于操作系统，而活动卡片则相当于APPs（应用程序）。
 
@@ -64,7 +64,7 @@ tags:
 
 #### <strong>4、改变互动（5月）</strong>
 
-<img title="改变互动关系.016" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%94%B9%E5%8F%98%E4%BA%92%E5%8A%A8%E5%85%B3%E7%B3%BB.016-300x225.jpg" />
+<img loading="lazy" decoding="async" title="改变互动关系.016" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%94%B9%E5%8F%98%E4%BA%92%E5%8A%A8%E5%85%B3%E7%B3%BB.016-300x225.jpg" />
 
 在我们的认识里，一公斤盒子不是一盒教学材料，也不仅仅是一个（或多个）课件，实际上，我们把它看作改变课堂互动的工具。
 
@@ -76,7 +76,7 @@ tags:
 
 #### <strong>5、从边缘进入（5月）</strong>
 
-<img title="边缘进入.032" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E8%BE%B9%E7%BC%98%E8%BF%9B%E5%85%A5.032-300x225.jpg" />
+<img loading="lazy" decoding="async" title="边缘进入.032" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E8%BE%B9%E7%BC%98%E8%BF%9B%E5%85%A5.032-300x225.jpg" />
 
 这张Slide描绘了一公斤盒子未来的可能发展路径——它目前在哪里，将往哪个方向走，最后如何覆盖住整个矩阵——我们期望一公斤盒子首先在农村学校的素质教育实践中扎下根来，然后将这些方法和工具扩展到城市学校和农村学校的应试科目上。同时，我们认为还存在一种可能性：掌握了工具和方法的人们（老师和学生）可以参与到本地社区的事物中去。
 
@@ -86,7 +86,7 @@ tags:
 
 #### <strong>6、墙中洞实验（2月）</strong>
 
-<img title="教育可以自组织.068" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%95%99%E8%82%B2%E5%8F%AF%E4%BB%A5%E8%87%AA%E7%BB%84%E7%BB%87.068-300x225.jpg" />
+<img loading="lazy" decoding="async" title="教育可以自组织.068" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E6%95%99%E8%82%B2%E5%8F%AF%E4%BB%A5%E8%87%AA%E7%BB%84%E7%BB%87.068-300x225.jpg" />
 
 这个大概是我今年讲得最多的故事。印度教授Sugata Mitra曾经做过一系列有名的“墙中洞”实验：他在印度、尼泊尔等国家的村庄中放置电脑，这些电脑不是放在学校里，而是安装在村庄里的一面墙上，乡村的学生可以自由地使用这些电脑，并且在整个过程中没有任何老师的干预或指导。结果让人惊讶，在没有辅导的情况下，这些孩子居然很快地学会了上网。
 
@@ -94,7 +94,7 @@ Sugata Mitra教授的<a href="http://anzhu.net/?p=1938" target="_blank">实验</
 
 #### <strong>7、作品的进化（5月）</strong>
 
-<img title="进化.052" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E8%BF%9B%E5%8C%96.052-300x225.jpg" />
+<img loading="lazy" decoding="async" title="进化.052" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E8%BF%9B%E5%8C%96.052-300x225.jpg" />
 
 随着时间的推移，使用一公斤盒子的作品会变得越来越精巧。以手工盒子为例，最开始只是平面的拼贴画，几个月后开始出现3D元素，半年后3D作品已经发展得非常复杂了——最右一张作品，是一个班的同学集体创作出来的“海底世界”，旧纸盒制作的背景前面，是“悬浮”在“水里”的各种鱼类和螃蟹，而且它们还是可以移动的。
 
@@ -108,7 +108,7 @@ Sugata Mitra教授的<a href="http://anzhu.net/?p=1938" target="_blank">实验</
 
 #### <strong>8、形成关键洞察</strong>
 
-<img title="关键洞察.025" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E5%85%B3%E9%94%AE%E6%B4%9E%E5%AF%9F.025-300x225.jpg" />
+<img loading="lazy" decoding="async" title="关键洞察.025" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E5%85%B3%E9%94%AE%E6%B4%9E%E5%AF%9F.025-300x225.jpg" />
 
 这是我们在设计健康盒子过程中的一张照片。在研究学生的个人卫生习惯时，我们让老师分享他们的发现。一开始，观点大多将注意力放到学生个人身上，如缺少卫生常识教育、卫生用品缺乏等等。如果停留于此，我们设计出来的可能是一套卫生常识课程，又或者是一个学生个人卫生用品包。
 
@@ -120,7 +120,7 @@ Sugata Mitra教授的<a href="http://anzhu.net/?p=1938" target="_blank">实验</
 
 #### <strong>9、产品策略（11月）</strong>
 
-[<img title="爱聚产品策略.029" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E7%88%B1%E8%81%9A%E4%BA%A7%E5%93%81%E7%AD%96%E7%95%A5.029-300x225.jpg" />][1]
+[<img loading="lazy" decoding="async" title="爱聚产品策略.029" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E7%88%B1%E8%81%9A%E4%BA%A7%E5%93%81%E7%AD%96%E7%95%A5.029-300x225.jpg" />][1]
 
 又是一个2×2矩阵，只不过它不是针对现有的状况，而是针对未来的。
 
@@ -138,7 +138,7 @@ Sugata Mitra教授的<a href="http://anzhu.net/?p=1938" target="_blank">实验</
 
 #### <strong>10、穷人是值得信任的（11月）</strong>
 
-[<img title="穷人是值得信任的.013" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E7%A9%B7%E4%BA%BA%E6%98%AF%E5%80%BC%E5%BE%97%E4%BF%A1%E4%BB%BB%E7%9A%84.013-300x225.jpg" />][2]
+[<img loading="lazy" decoding="async" title="穷人是值得信任的.013" alt="" src="http://anzhu.net/wp-content/uploads/2013/01/%E7%A9%B7%E4%BA%BA%E6%98%AF%E5%80%BC%E5%BE%97%E4%BF%A1%E4%BB%BB%E7%9A%84.013-300x225.jpg" />][2]
 
 社会创新在最近是个热门的词。但一个令人担忧的趋势是，人们会把它表面化和工具化。所谓表面化，是指将社会创新等同于new idea，或者一个新产品，而不是以最终的社会影响作为目标，这导致了一系列很酷的社会创新产品以<a href="http://anzhu.net/?p=1814" target="_blank">失败</a>作为收场。而工具化，是仅仅把创新作为一种方法或者一套流程，而忽略了它背后所蕴含的价值观和批判性。
 

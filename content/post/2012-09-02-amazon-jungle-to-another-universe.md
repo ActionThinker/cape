@@ -100,4 +100,4 @@ tags:
 
 今天，Wajapi人是否也在走上同样的道路呢？如果说此刻在亚马逊腹地还存在着完全不同于我们认知的宇宙，还存在着人类重新认识自身重新思考世界的可能性，那么，二十年后呢？
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/09/11.jpg
+ [1]: /img/opt/o-9bbff4209e.webp

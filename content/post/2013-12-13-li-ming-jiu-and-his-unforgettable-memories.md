@@ -35,7 +35,7 @@ tags:
   李明玖（我们常叫他Ming），以及他的团队伙伴们目前主持绿色畅饮成都的日常活动，本月23日结束了约翰内斯堡全球公民社会会议之旅的他，27日又受邀参与由四川大学与德国特利尔应用科技大学合作的”土地可持续利用研讨会”，作为成都城市河流研究会（以下简称河研会）的前国际志愿者，现为河研会外籍国际关系专家，以及成都绿色畅饮的组织者，他的日程安排的满当当的，以至于CAPE成都早有采访他的计划，也是数次约访后才得到应允，今天就让我们一起听听这位成长背景迥异的青年人，他对环保与社会参与，都想说些什么？
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DnhcQNDO/fFNbq.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DnhcQNDO/fFNbq.jpg" />
 
 _<strong>绿色畅饮成都团队合影，右为李明玖</strong>_
 

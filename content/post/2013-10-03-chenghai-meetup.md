@@ -204,11 +204,11 @@ l  出一本书，教人做工艺品。
 
 l  做澄海地区的美食地图。
 
-[<img alt="4" src="https://www.capechina.org/wp-content/uploads/2013/10/41.png" />][4]
+[<img loading="lazy" decoding="async" alt="4" src="/wp-content/uploads/2013/10/41.png" />][4]
 
 一个下午，三个小时，结束的时候大家仍意犹未尽。后来在反馈表上，许多人都觉得希望时间能够更长。当天参加者有一位是澄海电台“梦起红头船”的负责人，他带着我们把这个话题带进演播室，带到公众面前，跟公众一起讨论。然而，一次活动终究有限。本次主题是“本土文化行动”，重点仍在行动上。回去之后，我们建立了QQ群作为大家项目沟通和资源共享整合的平台，也希望未来可以看来更多关于本土文化行动。
 
  [1]: http://pic.yupoo.com/chenluaihr_v/DcVPV7iv/8d6V7.png
  [2]: http://pic.yupoo.com/chenluaihr_v/DcVNM9zq/3p5gB.png
  [3]: http://pic.yupoo.com/chenluaihr_v/DcVPqIBd/zxX7M.png
- [4]: https://www.capechina.org/wp-content/uploads/2013/10/41.png
+ [4]: /wp-content/uploads/2013/10/41.png

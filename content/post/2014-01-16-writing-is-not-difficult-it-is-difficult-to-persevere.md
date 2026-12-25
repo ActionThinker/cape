@@ -27,7 +27,7 @@ tags:
 <b> </b> 文/吴孟霖
 </p>
 
-<img alt="20140113-02" src="http://pic.yupoo.com/chenluaihr_v/Dstv4UbV/B6bEX.jpg" />
+<img loading="lazy" decoding="async" alt="20140113-02" src="http://pic.yupoo.com/chenluaihr_v/Dstv4UbV/B6bEX.jpg" />
 
 <p>
   前些日子，接受东森财经新闻主播路怡珍的邀请，参加一个网络号召的《写手取暖会》，初闻名字感觉有点奇怪，不过其实就是邀请喜欢写作的朋友，一同分享这条路上的学习想法。

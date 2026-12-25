@@ -41,7 +41,7 @@ tags:
 </p>
 
 <p>
-<img alt="聚会大合照" src="http://pic.yupoo.com/chenluaihr_v/CEkf3Gjk/medium.jpg" /><br /> （摄影by晨风）
+<img loading="lazy" decoding="async" alt="聚会大合照" src="http://pic.yupoo.com/chenluaihr_v/CEkf3Gjk/medium.jpg" /><br /> （摄影by晨风）
 </p>
 
 <p>
@@ -137,7 +137,7 @@ tags:
 </p>
 
 <p>
-<img alt="公共空间案例分享" src="http://pic.yupoo.com/chenluaihr_v/CEkeUULs/medium.jpg" />
+<img loading="lazy" decoding="async" alt="公共空间案例分享" src="http://pic.yupoo.com/chenluaihr_v/CEkeUULs/medium.jpg" />
 </p>
 
 <p>
@@ -325,7 +325,7 @@ tags:
 </p>
 
 <p>
-    这部分内容是我去香港途中见到@Carrie_茄而 ，她给我做的介绍和分享内容，大家详细参考@Carrie_茄而 的文章：“梦想分享-写给关爱中国和香港小孩未来的人”<a href="https://www.capechina.org/2013/02/dfc-2013/">https://www.capechina.org/2013/02/dfc-2013/</a>
+    这部分内容是我去香港途中见到@Carrie_茄而 ，她给我做的介绍和分享内容，大家详细参考@Carrie_茄而 的文章：“梦想分享-写给关爱中国和香港小孩未来的人”<a href="/2013/02/dfc-2013/">https://www.capechina.org/2013/02/dfc-2013/</a>
 </p>
 
 <p>
@@ -365,7 +365,7 @@ tags:
 </p>
 
 <p>
-    Share:将行动与更多的人分享。<br /> <img alt="深圳聚会讨论" src="http://pic.yupoo.com/chenluaihr_v/CEkf3Spq/medium.jpg" />
+    Share:将行动与更多的人分享。<br /> <img loading="lazy" decoding="async" alt="深圳聚会讨论" src="http://pic.yupoo.com/chenluaihr_v/CEkf3Spq/medium.jpg" />
 </p>
 
 <p>
@@ -377,7 +377,7 @@ tags:
 </p>
 
 <p>
-<img alt="QQ截图20130218002705" src="http://pic.yupoo.com/chenluaihr_v/CEkeTHT1/medium.jpg" />
+<img loading="lazy" decoding="async" alt="QQ截图20130218002705" src="http://pic.yupoo.com/chenluaihr_v/CEkeTHT1/medium.jpg" />
 </p>
 
 <p>

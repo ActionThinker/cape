@@ -30,7 +30,7 @@ tags:
 </div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaU769/medium.jpg" alt="1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaU769/medium.jpg" alt="1" />
 </div>
 
 <div>
@@ -47,7 +47,7 @@ tags:
 </div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaTYDR/medium.jpg" alt="2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaTYDR/medium.jpg" alt="2" />
 </div>
 
 <div>
@@ -114,7 +114,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaUc5R/medium.jpg" alt="3" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaUc5R/medium.jpg" alt="3" />
 </p>
 
 <p>
@@ -162,7 +162,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaUmY9/medium.jpg" alt="4" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaUmY9/medium.jpg" alt="4" />
 </p>
 
 <p>
@@ -194,7 +194,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaUdel/medium.jpg" alt="5" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaUdel/medium.jpg" alt="5" />
 </p>
 
 <p>
@@ -306,7 +306,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaUFfw/medium.jpg" alt="6" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaUFfw/medium.jpg" alt="6" />
 </p>
 
 <p>
@@ -370,7 +370,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaV1MK/medium.jpg" alt="8" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaV1MK/medium.jpg" alt="8" />
 </p>
 
 <p>
@@ -378,7 +378,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/ErdaV75T/medium.jpg" alt="9" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/ErdaV75T/medium.jpg" alt="9" />
 </p>
 
 <p>

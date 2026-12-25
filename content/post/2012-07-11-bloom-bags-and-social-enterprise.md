@@ -55,7 +55,7 @@ Bloom Bags是一个当地以公平贸易为主题的手工包包品牌。这个�
 
 然而最后，另外7个单身妈妈让她留了下来，不仅留下来，还在暹粒开了自己的guest house和cafe。“生命只有一次， I should do something just follow my heart。她坐在即将开业的咖啡馆里告诉我。
 
-[<img title="2" src="http://www.capechina.org/wp-content/uploads/2012/07/21.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2012/07/21.jpg" alt="" />][2]
 
 （摄于bloom cafe楼上的小型workshop）
 
@@ -83,5 +83,5 @@ Bloom现在已经有几种不同的生产形式，2个工厂，一个商店，�
 
 柬埔寨的NGO已经比较发达，他们集中了大量的孤儿、弱势儿童、妇女进行语言教育和技能培育（有时候这种NGO甚至变成一种产业，虚有其表的NGO通过网站宣传引入了大量的外国投资。）教育很重要，但是光靠教育，并没有办法让这个国家真正而直接的实现自立。很多家境不好的妇女在NGO的培训下拥有了技能，却仍然只能回到家里维持家务，照看孩子，或者进入工厂接受剥削。因此在这里，和教育同样重要的是教育后的终端：公平贸易的机制、合理的工作待遇、以及有尊严的工作机会。
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/07/11.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/07/21.jpg
+ [1]: /img/opt/o-0db0f6d072.webp
+ [2]: /wp-content/uploads/2012/07/21.jpg

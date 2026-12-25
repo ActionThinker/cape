@@ -30,7 +30,7 @@ tags:
 
 嘉倩，89年出生的上海女孩，五年半前开始旅欧留学，在荷兰、爱尔兰、西班牙闯荡，两年里出版了两本书。回国后的她找到了一份英国外交部的稳定工作，却在今年年初毅然离开 “朝九晚五”的办公室，用自己的积蓄在全国四处游走，开始她的“交换梦想”活动。她说，从小到大都想当作家；她说，兜兜转转还是回到最初的梦想；她说，想做一个听故事和写故事的人，试探活着的可能性。
 
-[<img alt="uaatheo" src="https://www.capechina.org/wp-content/uploads/2013/12/uaatheo.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="uaatheo" src="/wp-content/uploads/2013/12/uaatheo.jpg" />][1]
 
 初识嘉倩是在微博上看到她的随笔《荷兰，我会想念你》，记录着身在巴塞罗那的她想念着荷兰的各种点滴：永远晚点但方便出行的火车，荷兰语的“吐痰音”g，下雨时不打伞的荷兰人，无处不在的自行车，运河两岸如同积木一样的红色房屋…… 那时的第一感觉这是一个心思细腻，善于观察生活的女孩。
 
@@ -95,5 +95,5 @@ tags:
 
 注：本文来自内容合作伙伴<<a href="http://helanonline.cn/article/7066" target="_blank">荷兰在线</a>>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/12/uaatheo.jpg
+ [1]: /wp-content/uploads/2013/12/uaatheo.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/DpLchi6e/3Tdu7.jpg

@@ -52,7 +52,7 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/pSqZa"><img title="Hosted by imgur.com" src="http://i.imgur.com/pSqZal.jpg" alt="" /></a>
+<a href="http://imgur.com/pSqZa"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/pSqZal.jpg" alt="" /></a>
 </p>
 
 [![][3]][4]

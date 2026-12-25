@@ -111,6 +111,6 @@ Suka，一个21岁的斐济女孩，将在接下来的三周陪同我，开始�
 
 文/ActionThinker
 
- [1]: https://www.capechina.org/
+ [1]: /
  [2]: http://www.greenwaychina.org/index.php/zh/haiwai/oceania/fiji.html
 

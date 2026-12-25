@@ -24,7 +24,7 @@ tags:
 
 ---
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/03/419913_10150595813518583_704913582_9272924_1088048701_n.jpg"><img title="419913_10150595813518583_704913582_9272924_1088048701_n" src="http://www.capechina.org/wp-content/uploads/2012/03/419913_10150595813518583_704913582_9272924_1088048701_n-300x200.jpg" alt="" /></a>
+<a href="/img/opt/o-dda9d97ca1.webp"><img loading="lazy" decoding="async" title="419913_10150595813518583_704913582_9272924_1088048701_n" src="/wp-content/uploads/2012/03/419913_10150595813518583_704913582_9272924_1088048701_n-300x200.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -44,7 +44,7 @@ tags:
 ECSA（EcuaCorriente）原先是一家加拿大公司，2010年开始被中铁集团与铜陵有色合资的中铁建铜冠公司收购，成为厄瓜多尔最大的中资矿业公司。
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/03/16.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2012/03/16.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/03/16.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2012/03/16.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -68,7 +68,7 @@ ECSA（EcuaCorriente）原先是一家加拿大公司，2010年开始被中铁�
 对于中国员工而言，签字那天是提心吊胆的，生怕当晚会受到袭击。当笔者向费丽莎谈及为什么占领后就没有任何后续更没有去袭击中国员工时，她笑：“何必呢？我们的目的就是让大家知道这个矿业并不是像总统想宣传的那样美好，接下来，我们要用合法的手段来斗争，毕竟本来不对的就是我们总统，他违法了。”<strong>激进而非暴力，眼球战术和法律途径并用，是厄瓜多尔激进NGO的信条。</strong>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/03/24.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2012/03/24.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/03/24.jpg"><img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2012/03/24.jpg" alt="" /></a>
 </p>
 
 <p>

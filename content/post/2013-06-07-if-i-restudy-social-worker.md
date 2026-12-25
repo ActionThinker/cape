@@ -23,7 +23,7 @@ tags:
 
 ---
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/06/配图.jpg"></a>
+<a href="/img/opt/o-dd6dbdb91c.webp"></a>
 </p>
 
 <p>

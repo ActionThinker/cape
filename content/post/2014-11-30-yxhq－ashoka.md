@@ -27,11 +27,11 @@ tags:
 
 Ashoka是全球最大的社会创新者联盟，其CEO Diana女士亲自接待了我们，项目官员为我们详细讲述了Ashoka Fellow的挑选、辅助项目的理念与严密流程，以及在世界各国的项目合作。
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4oPL6/medish.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4oPL6/medish.jpg" alt="" />][1]
 
 4个普通的年轻人,代表中国青年精英走访包括大自然保护协会（TNC）、盖茨基金会、哈佛大学、世界自然基金会（WWF）。这是中国公益领域首次大型环球考察计划，而全球最大的社会创新者联盟——Ashoka,也是他们在美国的重要一程。
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4NBDK/medish.jpg" alt="logo" />][2]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4NBDK/medish.jpg" alt="logo" />][2]
 Ashoka是1980年在美国华盛顿成立的社会企业家培育组织，
 这些社会企业家被称为益创家（Ashoka Fellow），
 他们致力于为当今世界最紧迫的社会问题提供解决方案。
@@ -47,7 +47,7 @@ Ashoka是1980年在美国华盛顿成立的社会企业家培育组织，
 <strong>·  印象•Ashoka</strong>
 <strong>_1. Ashoka的理念：发现创变者并加速其成长_</strong>
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4nz0q/medish.jpg" alt="" />][3]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4nz0q/medish.jpg" alt="" />][3]
 
 创变者（changemaker）是一个比较抽象的概念——通过创造力改变世界。
 Ashoka在全球各地发现创变者，是一个社会企业家培育组织。它的愿景是希望这种改变可以影响全世界。
@@ -55,7 +55,7 @@ Ashoka认为，人才天生具备创变者的能力，后天可以进行加速�
 
 <strong>_2.Ashoka：30多年孕育出3000多名社会企业家_</strong>
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4btxN/medish.jpg" alt="" />][4]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4btxN/medish.jpg" alt="" />][4]
 
 Ashoka每年投入三千多万美元从资金以及专业技术上支持社会企业家创业，三十多年来，已经孕育出3000多名社会企业家，遍布全球七十多个国家，以他们的原创构想，服务全世界超过三百万人；五年内，留任率高达97％，93％成功达到创业目标。Ashoka孕育人才与新事业的成功率，远远超过《财富杂志》五百强企业里的任何一家。
 
@@ -75,7 +75,7 @@ Ashoka最核心的竞争力是人才和选拔和培养网络。选择最主要�
 
 _<strong>4. Ashoka Fellow 举例</strong>_
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4kYoZ/medish.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4kYoZ/medish.jpg" alt="" />][5]
 
 孟加拉的一位农村教师Ibrahim Sobhan，发现现有的教学方式有很大问题和后果，穷困家庭的孩子回家需要劳动，没有时间和地方做家庭作业，回校后因为没做作业或做错了自尊心受辱，所以辍学率高。
 
@@ -87,7 +87,7 @@ _<strong>4. Ashoka Fellow 举例</strong>_
 
 <strong>5. Ashoka与中国</strong>
 
-[<img src="http://pic.yupoo.com/chenluaihr/EdE4K0uc/medish.jpg" alt="CEO" />][6]
+[<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr/EdE4K0uc/medish.jpg" alt="CEO" />][6]
 AshokaCEO：Diana女士
 
 Ashoka已将目光指向中国，计划在中国寻找到100位优秀的社会企业家。Ashoka认为中国的一个潜在的大市场，但是还没有开发，因为还在行基础网络的建设。探访中CEO表示愿意与腾迅合作，共同开发，已经约定了下次到中国拜访。

@@ -91,7 +91,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/14.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/14.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/12/14.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/12/14.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -99,11 +99,11 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/15.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/15.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/12/15.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/12/15.jpg" alt="" /></a>
 </p>
 
 <p>
-      看看我后面那只罪恶的手&#8230;<br /> <a href="http://www.capechina.org/wp-content/uploads/2011/12/16.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/16.jpg" alt="" /></a>
+      看看我后面那只罪恶的手&#8230;<br /> <a href="/img/opt/o-cb7d48e638.webp"><img loading="lazy" decoding="async" title="1" src="/img/opt/o-cb7d48e638.webp" alt="" /></a>
 </p>
 
 <p>
@@ -111,7 +111,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/17.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/17.jpg" alt="" /></a>
+<a href="/img/opt/o-a00ba94c3c.webp"><img loading="lazy" decoding="async" title="1" src="/img/opt/o-a00ba94c3c.webp" alt="" /></a>
 </p>
 
 <p>
@@ -119,7 +119,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/18.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/18.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/12/18.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/12/18.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -127,7 +127,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/19.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/12/19.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/12/19.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/12/19.jpg" alt="" /></a>
 </p>
 
 <p>

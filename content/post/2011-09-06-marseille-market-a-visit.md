@@ -37,7 +37,7 @@ tags:
 欢迎发表评论，参与“[CAPEchina][4]”的讨论，或者在[新浪微博][5]|[人人][6]|[豆瓣][7]上面关注我们。
 
  [1]: http://weibo.com/huiwei93113
- [2]: http://www.capechina.org/2011/07/sandy-in-kenya/
+ [2]: /2011/07/sandy-in-kenya/
  [3]: http://feed.feedsky.com/capechina
  [4]: http://groups.google.com/d/forum/CAPEchina
  [5]: http://weibo.com/capechina

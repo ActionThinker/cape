@@ -27,7 +27,7 @@ tags:
   文<span>/</span><span>邓家怡</span><span>Carrie(</span><span>中国</span><span>DFC </span><span>发起人</span><span>)</span>
 </p>
 
-<img src="https://www.capechina.org/wp-content/uploads/2013/03/222-1024x556.jpg" alt="222" />
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2013/03/222-1024x556.jpg" alt="222" />
 
 #### <strong>学校让<span>DFC </span><span>吃闭门羹？</span></strong>
 
@@ -216,6 +216,6 @@ tags:
 
 Design for Change是由印度河滨学校的瑟吉校长（Kiran Bir Sethi）发起的一个鼓励儿童发挥创造力，成为change maker的非盈利项目。在她受邀于 TED分享[DFC成果][1]后，引起全球响应。2011年全球有超过二十五个国家参与，2012年共有近四十个国家投入这个项目中。
 
-<a href="http://www.dfcworld.com/dfc/china/" target="_blank">DFC China</a>创始人Carrier在CAPE上分享她的故事，大家可以点击查看<a href="https://www.capechina.org/category/topic-and-discussion/every-child-can-%E6%AF%8F%E4%B8%AA%E5%AD%A9%E5%AD%90%E9%83%BD%E8%83%BD/" target="_blank">Every Child Can</a>专栏。
+<a href="http://www.dfcworld.com/dfc/china/" target="_blank">DFC China</a>创始人Carrier在CAPE上分享她的故事，大家可以点击查看<a href="/category/topic-and-discussion/every-child-can-%E6%AF%8F%E4%B8%AA%E5%AD%A9%E5%AD%90%E9%83%BD%E8%83%BD/" target="_blank">Every Child Can</a>专栏。
 
  [1]: http://v.youku.com/v_show/id_XMzM2MTYwMTQ4.html

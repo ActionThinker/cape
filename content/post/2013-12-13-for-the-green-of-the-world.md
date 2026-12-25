@@ -37,7 +37,7 @@ tags:
 
 #### <strong>拾烟蒂活动想起那些机车造成的”创伤”</strong>
 
-<img alt="1.拾烟蒂活动" src="http://pic.yupoo.com/chenluaihr_v/DnjaohnG/mZLVT.jpg" />
+<img loading="lazy" decoding="async" alt="1.拾烟蒂活动" src="http://pic.yupoo.com/chenluaihr_v/DnjaohnG/mZLVT.jpg" />
 
 虽然我的环保意识很早就开始，但真正参与行动其实是升大学前夕。那时facebook上有项串连活动，希望大家动手捡起街道上无所不在的烟蒂，把它们排成一个字词，并说明想排它的原因。于是二话不说，我也去捡了一袋烟蒂，排成”创”这个字。
 
@@ -49,7 +49,7 @@ _“__看到”创”这个字，你会想到什么？创意？创造？还是__
 
 #### <strong>宝岛净乡团：原来净滩也可以是种热血</strong>
 
-<img alt="2.热血净滩" src="http://pic.yupoo.com/chenluaihr_v/DnjaopsJ/zefz7.jpg" />
+<img loading="lazy" decoding="async" alt="2.热血净滩" src="http://pic.yupoo.com/chenluaihr_v/DnjaopsJ/zefz7.jpg" />
 
 <p>
 <i>“世界上最美的风景，是守护美景的心。</i>“<b><i></i></b>
@@ -65,7 +65,7 @@ _“__看到”创”这个字，你会想到什么？创意？创造？还是__
 
 #### <strong>马路快闪：躺着呼吁关切南极冰融</strong>
 
-<img alt="3.马路快闪" src="http://pic.yupoo.com/chenluaihr_v/DnjaptUW/yjRJm.jpg" />
+<img loading="lazy" decoding="async" alt="3.马路快闪" src="http://pic.yupoo.com/chenluaihr_v/DnjaptUW/yjRJm.jpg" />
 
 <p>
 <i>“地球最大的威胁，就是你相信别人会去拯救她。”</i><b><i></i></b>
@@ -95,7 +95,7 @@ _“__看到”创”这个字，你会想到什么？创意？创造？还是__
 
 #### <strong>台湾垃圾分类：没你想象中那么美</strong>
 
-<img alt="4.乱到爆垃圾桶" src="http://pic.yupoo.com/chenluaihr_v/Dnjap0OT/106awc.jpg" />
+<img loading="lazy" decoding="async" alt="4.乱到爆垃圾桶" src="http://pic.yupoo.com/chenluaihr_v/Dnjap0OT/106awc.jpg" />
 
 参加过几回净滩和回收志工服务，我对生活中的垃圾问题也愈来愈重视，尤其是最频繁活动的校园。
 
@@ -107,7 +107,7 @@ _“__看到”创”这个字，你会想到什么？创意？创造？还是__
 
 #### <strong>遇见“不同凡响”  找到改变的动力</strong>
 
-<img alt="5.Net Impact" src="http://pic.yupoo.com/chenluaihr_v/DnjaqcEU/58nEo.jpg" />
+<img loading="lazy" decoding="async" alt="5.Net Impact" src="http://pic.yupoo.com/chenluaihr_v/DnjaqcEU/58nEo.jpg" />
 
 对垃圾分类现状的疑问，或者说是气愤，一直存在我心里，每回看到相似情形，不免又是一阵抱怨。然幸运的是，在去年刚踏入大学不久就在facebook上逛到了一个特别的社团——台大不同凡响社。
 
@@ -119,7 +119,7 @@ _“__看到”创”这个字，你会想到什么？创意？创造？还是__
 
 #### <strong>加入Reyouth青生活  立志成为changemaker</strong>
 
-<img alt="6.Reyouth" src="http://pic.yupoo.com/chenluaihr_v/Dnjar5Vc/lXXN0.png" />
+<img loading="lazy" decoding="async" alt="6.Reyouth" src="http://pic.yupoo.com/chenluaihr_v/Dnjar5Vc/lXXN0.png" />
 
 在社团里，我们实践社会创新的方式是透过加入不同项目，和一群新伙伴们进行为期一学期到一年甚至更长的计划，利用社课之余的时间一起集思广益，思考如何为我们的生活周遭带来改变，形式可以是设计一款游戏、举办一个例行性节日、带大家用旅行的方式认识社会议题……任何你想进行的创意点子都能在项目里实现。而对环保十分关注的自己理所当然地加入相关的项目——ReYouth青生活。
 
@@ -127,7 +127,7 @@ ReYouth顾名思义就是“Reuse”和“Youth”的结合，以青年的手为
 
 说了这么多，那么ReYouth的具体实践是什么呢？可以说是由一块块手工肥皂开始的。
 
-<img alt="7.手工肥皂" src="http://pic.yupoo.com/chenluaihr_v/Dnjar8Wv/8Yssi.jpg" />
+<img loading="lazy" decoding="async" alt="7.手工肥皂" src="http://pic.yupoo.com/chenluaihr_v/Dnjar8Wv/8Yssi.jpg" />
 
 校园中，总是可以看到公布栏上不停换上新的海报，学生餐厅里一桶又一桶的食用废油，又或者是回收桶里一只只用过的牛皮纸袋，这些看似八竿子打不着的东西本该就顺着它们短暂的使用期限而逝去的，但当他们结合在一起——一则新的故事产生了。
 
@@ -151,7 +151,7 @@ ReYouth顾名思义就是“Reuse”和“Youth”的结合，以青年的手为
 
 #### <strong>以环保为志业的“那默默的一群”</strong>
 
-<img alt="8.反核游行" src="http://pic.yupoo.com/chenluaihr_v/Dnj99LpS/TkIkA.jpg" />
+<img loading="lazy" decoding="async" alt="8.反核游行" src="http://pic.yupoo.com/chenluaihr_v/Dnj99LpS/TkIkA.jpg" />
 
 一直很喜欢一篇国中（注：初中）课文“那默默的一群”，内容详尽描写着清道夫朴实的风范，有了这些小人物才让社会变得美好。
 

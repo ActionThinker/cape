@@ -42,7 +42,7 @@ tags:
 </p>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E9I2FXWC/medium.jpg" alt="照片1 暖场（向全场介绍）(1)" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E9I2FXWC/medium.jpg" alt="照片1 暖场（向全场介绍）(1)" />
 </div>
 
 <p>
@@ -78,7 +78,7 @@ tags:
 </p>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E9I2I1QV/medium.jpg" alt="照片2 嘉宾1分享(2)" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E9I2I1QV/medium.jpg" alt="照片2 嘉宾1分享(2)" />
 </div>
 
 <div>
@@ -131,7 +131,7 @@ Wendy说，支教活动比较适合掌握专业教学方法的大学生参与。
 在互动环节中我们设置了头脑风暴，让大家探讨如何解决在实际公益行动中遇到的问题的同时，也提出可能在本土社区进行实践的公益方案。一开始我们采取了小组讨论的形式，随着讨论的升温，大家也积极打破小组分界，开始与在场地更多人分享自己的想法和主张。
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E9I2K3QT/medium.jpg" alt="照片4 头脑风暴小组讨论(4)" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E9I2K3QT/medium.jpg" alt="照片4 头脑风暴小组讨论(4)" />
 </div>
 
 <strong>让公益主张更加实际</strong>
@@ -159,7 +159,7 @@ Wendy说，支教活动比较适合掌握专业教学方法的大学生参与。
 这次不少参加者本身也有过参与社区公益的经验，既有希望建立线上线下结合的学习社群的汕大学生，也有着在本地组织读书会的老师，还有的在专业义教机构工作过，活动场地提供方——里仁书吧（微信公众号：LRBOOKBAR）的创办人陈宁也来到了现场参与互动。她讲述了自己辞职回到汕头创业的经历。作为一个主打读书分享和文化创意的空间，里仁书吧之前也举办过一些读书和分享的活动，希望更多的潮汕青年能够一起来分享自己的实践与思考，共聚改变与创新的力量。
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E9I1UdjI/medium.jpg" alt="照片6 合照(6)" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E9I1UdjI/medium.jpg" alt="照片6 合照(6)" />
 </div>
 
 <div>

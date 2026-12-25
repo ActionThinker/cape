@@ -55,4 +55,4 @@ This is truly a phenomenal event. 强大的嘉宾阵容，不仅仅是演讲嘉�
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: https://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

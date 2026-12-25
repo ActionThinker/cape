@@ -23,7 +23,7 @@ views:
 ---
 
 [
-<img alt="ico" src="https://www.capechina.org/wp-content/themes/maestro/assets/img/share/rss.png" />
+<img loading="lazy" decoding="async" alt="ico" src="/wp-content/themes/maestro/assets/img/share/rss.png" />
 Subscribe
 To RSS Feed
 ][1]{.rss}

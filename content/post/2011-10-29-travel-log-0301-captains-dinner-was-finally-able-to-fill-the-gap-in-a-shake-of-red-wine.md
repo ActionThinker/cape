@@ -83,4 +83,4 @@ Captain Dinner也就是西餐那一套啦，你的座位前放着用花体字印
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

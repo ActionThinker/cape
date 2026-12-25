@@ -73,4 +73,4 @@ S虽不能代表以色列，但却能够折射出一点，那就是以色列这�
 
 多么多年过去了，我很想给当年那个幼儿园老师讲这个以色列花衬衣IT屌丝的故事。不知道那个老师现在冬天会不会穿雪纺小花裙配性感小皮靴，或者还是大棉裤加“解放军牌UGG”？
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/06/the-israeli-entrepreneur.png
+ [1]: /img/opt/o-cc564e15f5.webp

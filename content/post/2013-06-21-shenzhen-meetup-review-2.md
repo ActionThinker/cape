@@ -142,4 +142,4 @@ CAPE<span>（</span><span>https://www.capechina.org</span><span>）：CAPE是一
  [7]: http://pic.yupoo.com/chenluaihr_v/CX7oBGFQ/medium.jpg
  [8]: http://pic.yupoo.com/chenluaihr_v/CX7oBNav/medium.jpg
  [9]: http://pic.yupoo.com/chenluaihr_v/CX7oJCuF/medium.jpg
- [10]: https://www.capechina.org/wp-content/uploads/2013/06/图片10.jpg
+ [10]: /img/opt/o-34634bf91c.webp

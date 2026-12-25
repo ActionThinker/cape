@@ -164,6 +164,6 @@ tags:
 
 在西安，在CAPE，我们搭建起这样一个平台，将青年的力量召集，让青年的力量凝聚，让我们每一个人做出有益于自身，有益于社会的改变。青年力量，你我共享。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D0XRdfKF/UjHnP.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D0XRdfKF/UjHnP.png" data-pinit="registered" />
 
  

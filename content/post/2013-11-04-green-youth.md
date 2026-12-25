@@ -23,7 +23,7 @@ tags:
 
 ---
 <p dir="ltr">
-<a href="https://www.capechina.org/wp-content/uploads/2013/11/11.jpg"></a>
+<a href="/img/opt/o-b1f6cbd9a6.webp"></a>
 </p>
 
 气候变化、垃圾回收、绿色清洁能源、改变生活方式、物种保育&#8230;&#8230;你身边是否有朋友总是把这样的环保词汇挂在嘴边？或者你就是这么一个人？

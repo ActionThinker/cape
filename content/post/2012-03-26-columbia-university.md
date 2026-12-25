@@ -55,5 +55,5 @@ tags:
 
 更多美国大学请关注：[美国本科申请成功谈][2]
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/哥伦比亚大学.jpg
+ [1]: /img/opt/o-793d63bc35.webp
  [2]: http://page.renren.com/601247323

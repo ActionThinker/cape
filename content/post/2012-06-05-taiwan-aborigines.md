@@ -44,14 +44,14 @@ tags:
 从去年国片《<a href="http://movie.douban.com/subject/3993559/" target="_blank">赛德克巴莱</a>》红到发紫，到今年3月20日兰屿原住民参与反核游行，原住民一次次穿行于你我的生活中。只要你不是视而不见、充耳不闻的人，原住民的身影、原住民的声音，不再是浮现在想像中，而是真切地透过电影、透过麦克风传递在我们耳际间、脑海中，烙印在我们的心里。
 
 曾经的我，对于「原住民」这三个字的印象，或多或少停留在历史教科书上的侵略与被侵略、利用与被利用的叙述中，抑或定格在文学作品中对日月潭描写时，略微轻描淡写几笔带过的原住民文化陈述。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2703701.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDAr5CENcNg3asPugk3n/2OCd52YMx6GRGE=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2703701.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDAr5CENcNg3asPugk3n/2OCd52YMx6GRGE=.jpg" alt="" /></a>
 
 进一步沉思，原住民真得离我那么远吗？
 
 我开始寻找答案。从选择学校「原住民文化认同」通识课开始，我与原住民关系渐行渐近，有了一段剪不断的关系。
 
 我是新闻系的学生，每周都要练习撰写新闻稿。而素材的选择，我连续数次都聚焦在原住民议题上。我将「原住民文化认同」户外课程和新闻稿叠在同一个时间轴上的点，这样我即可获得修课学分，又可完成作业，不失为两全其美的做法。故对原住民的关注和了解，当时心态上实属半自愿半被迫。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2703702.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBryIiIZKrmbcwrWhZD45FufJaqlOiAWb4=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2703702.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBryIiIZKrmbcwrWhZD45FufJaqlOiAWb4=.jpg" alt="" /></a>
 
 然而正是为了撰写新闻稿，我访谈一个又一个的原住民，融入一场又一场的原住民表演。当现场场景描写透过我的笔尖转述成新闻的字符，当访谈的对话透过深思熟虑安插在段落的始末，我觉得自己已不再是当时仅为了完成新闻工作的心态接触原住民，而是发自内心想让更多人知道原住民的生活和心声。而正正因为新闻工作者需要长时间的观察与多面向的访谈，自己也得益于此能更深刻认识原住民文化、了解原住民议题核心，体会原住民的生活之美。
 

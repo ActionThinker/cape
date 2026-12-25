@@ -29,13 +29,13 @@ tags:
 
 对很多家长及小朋友来说，无疑读书是为了争取良好成绩、争取良好成绩是为了升学。校长海星认为：「考试主导的教育制度，反而令小朋友丧失学习动机。」考试主导意味着为小朋友设定了某年纪必须学会什么，却忽视了每个小朋友的能力及天资有别。达不到班级水平的同学感挫败；而「达标」的小朋友则对学习变得消极。考试主导酿成强大压抑，使小朋友容易变得反叛。他指责香港教育制度：「根本没有从小朋友角度出发。」
 
-[<img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/lE98t.png" />][1]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/lE98t.png" />][1]
 
 <strong>「教育本意应为驱动小朋友自发性学习」</strong>
 
 香港的乡师自然学校除了教授中英数等基本知识外，更重视培育小朋友的实践生活知识和发挥创意。例如学校教授小朋友烹任技巧，从中学习食物的营养知识，让小朋友了解在什么季节宜吃什么。小朋友既学会注重健康饮食，又能自己煮食，真正终生受用。
 
-[<img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/0a4q2.png" />][2]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/0a4q2.png" />][2]
 
 <strong>「创意的教学，单从数学问题可见一斑」</strong>
 
@@ -43,7 +43,7 @@ tags:
 
 <strong>「最大成就感」</strong>
 
-除了看着小朋友正向转变，从抗拒学习变得积极。校长海星：「最感动的是毕业生回来任教师，把理念承传下去。」 [<img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/wto1f.png" />][3]
+除了看着小朋友正向转变，从抗拒学习变得积极。校长海星：「最感动的是毕业生回来任教师，把理念承传下去。」 [<img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/wto1f.png" />][3]
 
 <strong>「梦想可以卑微」</strong>
 

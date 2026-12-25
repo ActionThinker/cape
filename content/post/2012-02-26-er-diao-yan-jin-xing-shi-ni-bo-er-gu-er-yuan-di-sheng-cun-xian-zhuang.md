@@ -173,7 +173,7 @@ tags:
 </p>
 
 <p>
-    了解更多：<a href="https://www.capechina.org/2012/02/wo-men-neng-gou-zuo-shi-me-yi-ge-zhong-guo-da-xue-sheng-di-ni-bo-er-gong-yi-diao-yan/">我们能够做什么——一个中国大学生的尼泊尔公益调研</a>
+    了解更多：<a href="/2012/02/wo-men-neng-gou-zuo-shi-me-yi-ge-zhong-guo-da-xue-sheng-di-ni-bo-er-gong-yi-diao-yan/">我们能够做什么——一个中国大学生的尼泊尔公益调研</a>
 </p>
 
 <div>

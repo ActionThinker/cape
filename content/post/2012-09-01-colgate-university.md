@@ -77,4 +77,4 @@ tags:
 
 还需要提及的一件事就是突袭者队（Raiders），柯尔盖特有出色的Division I球队（Division I是美国校际体育比赛的最高级，相当于足球里的“甲级”）。所以在太无聊的时候去为突袭者加油助威也是一个好选择。相应地，我们这里也有很多免费的运动器材。
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/09/1.jpg
+ [1]: /img/opt/o-1cba614704.webp

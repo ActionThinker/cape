@@ -25,7 +25,7 @@ tags:
    文/@杏小主&希佳
 </p>
 
-<img alt="shenzhen-222-1" src="http://pic.yupoo.com/chenluaihr_v/DBaVdsWD/ycf7y.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="shenzhen-222-1" src="http://pic.yupoo.com/chenluaihr_v/DBaVdsWD/ycf7y.png" data-pinit="registered" />
 
 转眼就是2014年了，CAPE深圳14年的第一场Meetup围绕着青年自组织的话题展开。这是CAPE深圳的第9场活动，也是2014年的第一场，作为一个CAPE Meetup实践模式已经成熟的城市，在活动流程上，我们基本已经得心应手，现在更重要的就是形成规模化的行动模式和社会影响力，这也是我们本次“青年自组织”活动主题的由来（详细的活动宣传文案，请点击[阅读][1]）。
 
@@ -43,7 +43,7 @@ tags:
 
 （PS：本次分享，我们采用了“纸条写下说给自组织的话语与建议”的形式，在分享开始之前，我们就为大家提供了共书写的小纸条和笔，大家在聆听分享同时，就可以将自己想对这个组织说的话、提出的建议以及问题写在纸条上，在分享结束后交给他们带回去，这不仅大大节省了现场的交流时间，通过事后的反馈，参加者发散的思维和挑战性的问题也给了这些正在发展的自组织更多的方向与空间去思考和探索。）
 
-<img alt="shenzhen-222-2" src="http://pic.yupoo.com/chenluaihr_v/DBaVfvD6/kwYXh.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="shenzhen-222-2" src="http://pic.yupoo.com/chenluaihr_v/DBaVfvD6/kwYXh.png" data-pinit="registered" />
 
 <strong>【分享一】混日子——关键词：实验</strong>
 
@@ -103,7 +103,7 @@ DFC还为我们提供了视频案例。第一个是在广州“我和单车有�
 
 牙牙剧社是由深圳本土的一群热爱戏剧的青年创办的平民剧社，目前主要致力于“一人一故事”的推广。
 
-<img alt="shenzhen-222-6" src="http://pic.yupoo.com/chenluaihr_v/DBaVoJiy/NJRlX.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="shenzhen-222-6" src="http://pic.yupoo.com/chenluaihr_v/DBaVoJiy/NJRlX.png" data-pinit="registered" />
 
 （“一人一故事”剧场：舞者通过现场将观众口述的故事从新演义，来表达“我们在认真聆听你的故事，并通过我们的理解把他演出来给你看”的形式，尊重、理解、认同，甚至口述者本身将故事讲出来就是一种治愈。）
 
@@ -167,7 +167,7 @@ DFC还为我们提供了视频案例。第一个是在广州“我和单车有�
 
 <span><strong> <span>工作坊讨论</span></strong></span>
 
-<img alt="shenzhen-222-8" src="http://pic.yupoo.com/chenluaihr_v/DBaVleu9/s1UWu.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="shenzhen-222-8" src="http://pic.yupoo.com/chenluaihr_v/DBaVleu9/s1UWu.png" data-pinit="registered" />
 
 茶歇结束后，我们进入分组讨论环节。在这个环节我们准备了一张“小树成长图”：小树苗逐渐成长，从绿芽到大树、到开花结果、再到播撒种子的示意图，意味着一个自组织从实验阶段到规模化的整个过程。大家跟着主持人的指示，用便利贴把自己对不同阶段的问题贴在“小树成长图”对应的区域里。随后大家根据自己喜好和关注的自组织发展问题自行选择集体讨论。最后各组对最为共性的问题交流和碰撞，讨论结果整理在一张彩色卡纸上，讨论结束后分享。
 
@@ -251,4 +251,4 @@ TEDx王赛——规模化的代价是自组织只能单一的、专注的做最�
 
 ……
 
- [1]: https://www.capechina.org/ai1ec_event/cape-meetup-shenzhen/?instance_id=
+ [1]: /ai1ec_event/cape-meetup-shenzhen/?instance_id=

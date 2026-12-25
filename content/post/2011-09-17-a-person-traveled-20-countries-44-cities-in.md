@@ -113,4 +113,4 @@ tags:
 
 更多请浏览鲍方的[一个人走过的20个国家，44座城市][1]
 
- [1]: http://www.capechina.org/2011/09/a-person-traveled-20-countries-44-cities/
+ [1]: /2011/09/a-person-traveled-20-countries-44-cities/

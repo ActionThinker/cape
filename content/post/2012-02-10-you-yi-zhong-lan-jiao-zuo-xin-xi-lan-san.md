@@ -68,7 +68,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic10.jpg"><img title="pic10" src="http://www.capechina.org/wp-content/uploads/2012/02/pic10-e1328762449672.jpg" alt="" /></a>
+<a href="/img/opt/o-4fe358034f.webp"><img loading="lazy" decoding="async" title="pic10" src="/wp-content/uploads/2012/02/pic10-e1328762449672.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -92,7 +92,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic11.jpg"><img title="pic11" src="http://www.capechina.org/wp-content/uploads/2012/02/pic11-e1328762489668.jpg" alt="" /></a>
+<a href="/img/opt/o-517ff51a77.webp"><img loading="lazy" decoding="async" title="pic11" src="/wp-content/uploads/2012/02/pic11-e1328762489668.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -104,7 +104,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic12.jpg"><img title="pic12" src="http://www.capechina.org/wp-content/uploads/2012/02/pic12-e1328762534744.jpg" alt="" /></a>
+<a href="/img/opt/o-1720099eb7.webp"><img loading="lazy" decoding="async" title="pic12" src="/wp-content/uploads/2012/02/pic12-e1328762534744.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -112,7 +112,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic13.jpg"><img title="pic13" src="http://www.capechina.org/wp-content/uploads/2012/02/pic13-e1328762571416.jpg" alt="" /></a>
+<a href="/img/opt/o-528831ea40.webp"><img loading="lazy" decoding="async" title="pic13" src="/wp-content/uploads/2012/02/pic13-e1328762571416.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -132,7 +132,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic14.jpg"></a>
+<a href="/img/opt/o-379d380f88.webp"></a>
 </p>
 
 <p>
@@ -144,7 +144,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic15.jpg"><img title="pic15" src="http://www.capechina.org/wp-content/uploads/2012/02/pic15-e1328762665730.jpg" alt="" /></a>
+<a href="/img/opt/o-b5b2075a89.webp"><img loading="lazy" decoding="async" title="pic15" src="/wp-content/uploads/2012/02/pic15-e1328762665730.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -156,7 +156,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic16.jpg"><img title="pic16" src="http://www.capechina.org/wp-content/uploads/2012/02/pic16-e1328762697455.jpg" alt="" /></a>
+<a href="/img/opt/o-c304fe7b50.webp"><img loading="lazy" decoding="async" title="pic16" src="/wp-content/uploads/2012/02/pic16-e1328762697455.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -168,7 +168,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic17.jpg"><img title="pic17" src="http://www.capechina.org/wp-content/uploads/2012/02/pic17-e1328762752204.jpg" alt="" /></a>
+<a href="/img/opt/o-b4d2c689b9.webp"><img loading="lazy" decoding="async" title="pic17" src="/wp-content/uploads/2012/02/pic17-e1328762752204.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -176,7 +176,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic18.jpg"><img title="pic18" src="http://www.capechina.org/wp-content/uploads/2012/02/pic18-e1328762789628.jpg" alt="" /></a>
+<a href="/img/opt/o-fa9615a4ad.webp"><img loading="lazy" decoding="async" title="pic18" src="/wp-content/uploads/2012/02/pic18-e1328762789628.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -192,9 +192,9 @@ tags:
 </p>
 
 <p>
-      点击阅读：<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
+      点击阅读：<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
 </p>
 
 <p>
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/">有一种蓝，叫做新西兰（二）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/">有一种蓝，叫做新西兰（二）</a>
 </p>

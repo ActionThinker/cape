@@ -45,7 +45,7 @@ tags:
 
 最后还和小伙伴们进行了阅读之我见的交流。在交流的过程中也和大家讨论了内蒙古本地文化的危机和如何去改变这一现状，我试图传达的是通过自我发展和探索进而为家乡的发展和本地区文化的保护作出自己的贡献这样一种发展方向。当然也是为了号召更多内蒙古的小伙伴能够不要隔断与故土的联系，山不辞土，故能成其高。
 
-<img alt="2.9呼和浩特1" src="http://pic.yupoo.com/chenluaihr_v/DyrXdPBS/11MFtj.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="2.9呼和浩特1" src="http://pic.yupoo.com/chenluaihr_v/DyrXdPBS/11MFtj.png" data-pinit="registered" />
 
 <span>第二位分享者</span>是华南农业大学不走寻常路的牛牛同学。他坚信思想是在行走中产生的，所以在分享的过程中无时无刻不在走动着，拉近与大家的距离。学习？什么是学习？牛湛分享了他对学习的看法：真正的学习或许不是学校中所谓的学习，而是基于自主的深入式学习；为了获得更高层次的体验，学习这一成本也是很有必要的。他也提出了这样的观点：我们总要站在巨人的身上才能看得更远，为了获得新的成就，对社会已有知识的储备是必要的。如此一来，和现在这样一个科技飞速发展，信息大爆炸的时代相比，古人在某一领域做出新的成就就要比现代人容易一些了。
 
@@ -53,11 +53,11 @@ tags:
 
 沈童鞋推荐的自由行<span>机票订购</span>网：easyjet（欧洲）emirates（请提前至少两个月关注）；<span>住宿</span>：booking.com（境外游）；<span>签证，行程安排</span>：穷游锦囊，玛蜂窝
 
-<img alt="2.9呼和浩特2" src="http://pic.yupoo.com/chenluaihr_v/DyrXeTk4/mjAwg.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="2.9呼和浩特2" src="http://pic.yupoo.com/chenluaihr_v/DyrXeTk4/mjAwg.png" data-pinit="registered" />
 
 <span>第四位分享者</span>是已经工作了的王睿敏学姐。她在报名时就有点担心地问我“我是不是有点儿老啊？”，可是青年绝不是指高中生、大学生，已经工作了的人更是青年、社会的中坚力量。睿敏姐讲述了自己如何从一所内蒙古的普通大学在到处都是靠关系、走后门的环境下一步步凭借自己的努力走到托克公司的上海总部的，她展示给我们了努力的价值和意义。有的时候，努力或许只是为了对得起自己，对得起最初的梦想而已。更重要的是，睿敏姐身上有年轻人应有的好奇、勇敢、闯劲儿，而不是在还应为梦想奋斗的时候就早早放弃自己，被这个社会所改变，以“相亲”、“结婚”、“生子”为主旋律。
 
-<img alt="2.9呼和浩特3" src="http://pic.yupoo.com/chenluaihr_v/DyrXfUZC/6ThPZ.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="2.9呼和浩特3" src="http://pic.yupoo.com/chenluaihr_v/DyrXfUZC/6ThPZ.png" data-pinit="registered" />
 
 <strong>后续IMYC项目</strong>
 
@@ -75,4 +75,4 @@ tags:
 
 注：IMYC活动QQ群：230904178，微信群二维码：
 
-<img alt="2.9呼和浩特4" src="http://pic.yupoo.com/chenluaihr_v/DyrXg3jC/ww9To.png" />
+<img loading="lazy" decoding="async" alt="2.9呼和浩特4" src="http://pic.yupoo.com/chenluaihr_v/DyrXg3jC/ww9To.png" />

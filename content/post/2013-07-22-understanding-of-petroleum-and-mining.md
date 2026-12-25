@@ -37,7 +37,7 @@ tags:
 </p>
 
 <h4>
-<a href="https://www.capechina.org/wp-content/uploads/2013/07/Pao_de_acucar.jpg"></a>
+<a href="/img/opt/o-a3196912d5.webp"></a>
 </h4>
 
 <h4>

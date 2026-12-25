@@ -24,7 +24,7 @@ tags:
 
 ---
 
-[<img alt="IMG_1880" src="http://zhetengyouth.com/wp-content/uploads/2013/04/IMG_1880-940x626.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="IMG_1880" src="http://zhetengyouth.com/wp-content/uploads/2013/04/IMG_1880-940x626.jpg" />][1]
 
 采访/编辑 朱晶晶（[@Estrella1314][2]）
 

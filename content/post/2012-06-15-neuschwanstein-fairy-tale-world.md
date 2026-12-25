@@ -27,7 +27,7 @@ tags:
   文/吴孟霖
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692360.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjxOuxJ6bqiicnMCGm/FWkfWZNLabxjN7U=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692360.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjxOuxJ6bqiicnMCGm/FWkfWZNLabxjN7U=.jpg" alt="" /></a>
 
 很久很久以前就曾经听说，一座如童话世界般的城堡，是喜欢旅行的朋友一定要去造访的景点。每当有朋友到德国游玩时，总是不忘在Facebook放上几张新天鹅堡的照片，甚至买了一年四季不同风情的明信片，送给亲朋好友，让大家一同体验城堡之美。
 
@@ -40,7 +40,7 @@ tags:
 上了火车后，我们开始日文、英文加上汉字混杂着交谈，用我破烂的日文，试着想要表达某些意思，Kobayashi的英文不错，所以每次当我发音不标准时，他便用英文问我，是不是想要说某某意思，八九不离十，我也因此复习了不少日文用法及单字。
 
 一路上，聊了许多大学生的话题，例如：音乐、戏剧、社团等等，让原先只能看窗外的旅行，增添不少色彩。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692361.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiF6RoHnXUKnS94K2gz8kzclVmetKqndhA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692361.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiF6RoHnXUKnS94K2gz8kzclVmetKqndhA=.jpg" alt="" /></a>
 
 三小时候，我们抵达Fussen，此时已经有许多游客排队等候公车，准备前往新天鹅堡。当时应该不是德国旅游的旺季，而且也不是假日，慕名而来的人就已经不计可数，更离谱的是，在新天鹅堡的售票处，长长的人龙，完全不知何时才能买得到票。原来，城堡内有总量管制，每一梯次有不同语言的导览，选好语言后还要再选时间，如果这个时间还有餘额的话，游客才能入场，不然就只好选择其他陌生语言的场次。此外，如果有网路购票，就不必现场排队，可以直接领票，方便许多。
 
@@ -51,18 +51,18 @@ tags:
 见到心目中的新天鹅堡，有种百闻不如一见的感觉，城堡建在峻峭山壁上，一条溪水往山谷流去，非常壮观。乳白色的大理石，红色和黄色的纹路，让整座城堡看起来雄伟气派。城堡外悬掛国王路德维希二世展览的巨幅海报，上头写着时间日期及展览内容，虽然看不太懂，但也感受到这个景点的独特魅力。
 
 集合的时间到了，同梯次旅客纷纷到红面墙的入口处集合，古色古香的大门，彷彿即将带领游客穿越古今，前往十九世纪的德国。走进城堡内，映入眼帘的是一段马赛克地砖的长廊，转个弯，开始进入国王的世界。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692358.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjK0nDV68sktP8oRNpjuG3Xrw7KJ5gueXA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692358.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjK0nDV68sktP8oRNpjuG3Xrw7KJ5gueXA=.jpg" alt="" /></a>
 
 由于城堡内无法拍摄，无法具体用照片描述里面的震撼，但光用想像就可以知道内部典雅的艺术，宫廷式的摆设，从大厅、餐厅、书房到卧室，一一显现路德维希二世的野心及梦幻。这座费时十七年的城堡，风格取自中世纪德国骑士城堡，他希望将天鹅堡建成传说中的幻想世界。可惜国王逝世时，城堡尚未完工，没能亲眼见到成果。
 
 如今，有幸能够一窥究竟，也是一种缘分。参观时间约两小时左右，我们走到出口，不免俗的有一个纪念品专店以及咖啡简餐，琳瑯满目的新天鹅堡照片，是这裡的招牌，一年四季皆有不同美景，春天生意盎然、夏天清新热情、秋天繽纷色彩、冬天冰清雪白，蒐集完四种风情的照片，虽然无法一一亲眼见证，但已经很有眼福。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692357.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjtMrgM5upGW4Ei384iDJKHNJ411scRMFQ=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692357.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjtMrgM5upGW4Ei384iDJKHNJ411scRMFQ=.jpg" alt="" /></a>
 
 纪念品小店外是新天鹅堡的阳台，很多人来这裡拍摄山谷之美，放眼望去，前方有一座美丽的湖泊，群山环绕，晶莹剔透。湖光水色，让城堡更添几番童话色彩，有种王子与公主在这裡过着幸福快乐生活的感觉，如果没有它，整个风景会少了一点协调之美，或许也不会如此吸引人吧！
 
 我猜想城堡下方流过的河流，应该来自这座湖泊，难怪有股凉爽的感觉！
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692359.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiZrHuN/bOHkiiVqd/NUA4B8FpgYy/GEXE=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2692359.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkiZrHuN/bOHkiiVqd/NUA4B8FpgYy/GEXE=.jpg" alt="" /></a>
 
 走出城堡，所有人都前往空中长廊，这是连接两座山谷的步道，非常坚固，完全没有摇晃的感觉。从正中间往新天鹅堡望去，可以看到城堡全景，是来这裡的游客一定要去的地方。这是一段上坡的山路，正当我们兴致勃勃準备前往拍照时，天空开始飘起毛毛细雨，我与Kobayashi有点沮丧，心想：这个时间点还真巧。
 

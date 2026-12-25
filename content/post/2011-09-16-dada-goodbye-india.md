@@ -48,7 +48,7 @@ By Rebecca Chen
 
 阅读更多Rebecca的经历：[Incredible India — 行者无疆，梦开始的地方][4]
 
- [1]: https://www.capechina.org/2011/09/dada-goodbye-india/
+ [1]: /2011/09/dada-goodbye-india/
  [2]: http://weibo.com/rebeccawanyi
- [3]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
- [4]: https://www.capechina.org/2011/08/rebecca-india/
+ [3]: /wp-content/uploads/2011/09/%EF%BC%91.jpg
+ [4]: /2011/08/rebecca-india/

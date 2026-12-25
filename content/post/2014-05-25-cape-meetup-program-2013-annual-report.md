@@ -21,7 +21,7 @@ tags:
 
 ---
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03.png"><img src="https://www.capechina.org/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png" alt="cape2013年度总结" /></a>
+<a href="/img/opt/o-418fa1af96.webp"><img loading="lazy" decoding="async" src="/wp-content/uploads/2015/01/屏幕快照-2015-01-25-下午11.01.03-300x115.png" alt="cape2013年度总结" /></a>
 </p>
 
 <p>

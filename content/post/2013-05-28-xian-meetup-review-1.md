@@ -119,7 +119,7 @@ AIESEC的意外结束并没有打乱刘若楠对人生道路的追求，既然AI
 
 <strong>关注CAPE西安</strong>：微博<a href="http://weibo.com/u/3271360694" target="_blank">@CAPE西安</a>；人人公共主页<a href="http://page.renren.com/601731870" target="_blank">@CAPE西安</a>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/05/4.jpg
+ [1]: /img/opt/o-eff186cee4.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/CTutiy8y/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/CTuugvEa/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CTuugPUL/medium.jpg

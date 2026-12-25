@@ -67,14 +67,14 @@ tags:
 欢迎发表评论，参与“全球青年实践网络”的讨论，或者在[新浪微博][11]上面关注我们！
 
  [1]: http://weibo.com/rebeccawanyi
- [2]: http://capechina.org/2011/08/rebecca-india-departure/ "起航篇"
- [3]: http://www.capechina.org/2011/09/incredible-india-2/
- [4]: http://www.capechina.org/2011/09/24-hours-in-mumbai-adventures/
- [5]: http://www.capechina.org/2011/09/railway-station-meet-by-chance/ "火车站的不期而遇"
- [6]: http://www.capechina.org/2011/09/rural-paradise/ "乡村世外桃源"
- [7]: http://www.capechina.org/2011/09/to-be-a-real-indian/ "真正开始做一个印度平民"
- [8]: http://www.capechina.org/2011/09/luggage-was-stolen/ "行李被偷，警察局大哭反遭调戏"
- [9]: http://www.capechina.org/2011/09/dada-goodbye-india/
+ [2]: /2011/08/rebecca-india-departure/ "起航篇"
+ [3]: /2011/09/incredible-india-2/
+ [4]: /2011/09/24-hours-in-mumbai-adventures/
+ [5]: /2011/09/railway-station-meet-by-chance/ "火车站的不期而遇"
+ [6]: /2011/09/rural-paradise/ "乡村世外桃源"
+ [7]: /2011/09/to-be-a-real-indian/ "真正开始做一个印度平民"
+ [8]: /2011/09/luggage-was-stolen/ "行李被偷，警察局大哭反遭调戏"
+ [9]: /2011/09/dada-goodbye-india/
  [10]: http://feed.feedsky.com/gypn
  [11]: http://weibo.com/gypn
 

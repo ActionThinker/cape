@@ -27,10 +27,10 @@ tags:
 
 9.23，凉爽的天气，在一栋两层的小咖啡店里，CAPE Meetup来到武汉，与来自高校、公益界和创业界的十多名靠谱青年就“跨界青年”这一话题进行了分享与交流。
 
-[<img src="http://farm9.staticflickr.com/8451/8026639709_85fed8b77e.jpg" alt="6" />][1]
+[<img loading="lazy" decoding="async" src="http://farm9.staticflickr.com/8451/8026639709_85fed8b77e.jpg" alt="6" />][1]
 （咖啡店里小小的黑板）
 
-[<img src="http://farm9.staticflickr.com/8029/8026641552_96cccee354.jpg" alt="5" />][2]
+[<img loading="lazy" decoding="async" src="http://farm9.staticflickr.com/8029/8026641552_96cccee354.jpg" alt="5" />][2]
 （最后温馨的大合照）
 
 对于“什么是跨界青年”，作为发起人的简丹给出了自己的理解。
@@ -61,4 +61,4 @@ tags:
 
  [1]: http://www.flickr.com/photos/capechina/8026639709/ "Flickr 上 CAPEchina 的 6"
  [2]: http://www.flickr.com/photos/capechina/8026641552/ "Flickr 上 CAPEchina 的 5"
- [3]: http://www.capechina.org/cape-meetup/
+ [3]: /cape-meetup/

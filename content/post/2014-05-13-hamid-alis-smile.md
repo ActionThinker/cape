@@ -39,7 +39,7 @@ tags:
 
 两点一线成为我生活的全部，当每天数次虔诚的祷告声成为生活的主旋律，本文的主角渐渐地进入了我的视野。哈米德.阿里（Hamid Ali） 21岁，18岁加入巴基斯坦军队，一名普通的士兵，来自白沙瓦地区（Peshawar），一个虔诚穆斯林教徒。这是起初我对这位普通士兵的全部了。由于每日单调的生活，让闲暇时分与阿里的聊天成为生活的重要部分。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/05/文章配图1_副本-300x237.jpg" alt="哈米德 阿里的微笑 配图1" />][1]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/05/文章配图1_副本-300x237.jpg" alt="哈米德 阿里的微笑 配图1" />][1]
 
 <strong>沈：你担心目前巴基斯坦的安全形势吗？</strong>
 
@@ -70,7 +70,7 @@ Ali: 我觉得很幸福，两个哥哥都过的很好。大哥阿米尔在中国
 
 就这样，中巴友谊传承至今。作为早期中国走出去的代表，中巴贸易为今天一个“国际化”中国打下了良好的基础。更确切的讲，中国走出去是有历史的，只是今天的中国，步子迈得更大，胸膛挺得更直。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/05/文章配图3_副本-265x300.jpg" alt="文章配图3_副本" />][3]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/05/文章配图3_副本-265x300.jpg" alt="文章配图3_副本" />][3]
 
 所以，“中国走出去”是传统，更需要我们这一代人传承和发扬。我有幸能够加入中国走出去的大潮中，在自己的技术贸易领域为国家做出一点力所能及的贡献。而自己的力量是有限的。非常感谢CAPE能提供这样的平台，让更多的我们这一代人了解真实的世界，成为具有全球视野的“世界公民”，继而亲身加入走出去的浪潮中，触碰有形的世界、分享无限的精彩。
 
@@ -81,6 +81,6 @@ Ali: 我觉得很幸福，两个哥哥都过的很好。大哥阿米尔在中国
     2014.5.1于柬埔寨.金边
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/05/文章配图1_副本.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2014/05/文章配图2.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2014/05/文章配图3_副本.jpg
+ [1]: /img/opt/o-99c753428f.webp
+ [2]: /wp-content/uploads/2014/05/文章配图2.jpg
+ [3]: /img/opt/o-1fc84e54d2.webp

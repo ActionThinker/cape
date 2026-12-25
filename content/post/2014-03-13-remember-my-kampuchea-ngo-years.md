@@ -72,7 +72,7 @@ Thanet是一个感情丰富的人，豪爽外放而且乐于交流，一个男�
   写于巴黎蒙马特
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/03/1.jpg
+ [1]: /img/opt/o-1b4432c4d8.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/DBtQT9xb/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/DBtQHJzj/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/DBtQV9Ie/medium.jpg

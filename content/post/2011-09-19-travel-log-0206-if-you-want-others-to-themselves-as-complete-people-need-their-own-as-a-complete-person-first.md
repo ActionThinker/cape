@@ -48,5 +48,5 @@ Takoradi，Ghana（加纳）。GMT 0:00。04°53.2N，001°44.4W。
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][2]》
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/17.jpg
- [2]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /img/opt/o-5dfa528c34.webp
+ [2]: /2011/07/diaries-zhaoxuan/

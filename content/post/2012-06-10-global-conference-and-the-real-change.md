@@ -32,7 +32,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/06/Everest-1921.jpg"><img title="Everest  1921" src="http://www.capechina.org/wp-content/uploads/2012/06/Everest-1921.jpg" alt="" /></a><a href="http://www.capechina.org/wp-content/uploads/2012/06/Everest-2007.jpg"></a>
+<a href="/wp-content/uploads/2012/06/Everest-1921.jpg"><img loading="lazy" decoding="async" title="Everest  1921" src="/wp-content/uploads/2012/06/Everest-1921.jpg" alt="" /></a><a href="/img/opt/o-9ea45041f7.webp"></a>
 </p>
 
 <p>

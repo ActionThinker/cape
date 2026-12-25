@@ -38,7 +38,7 @@ tags:
 
 “你好，我是辰雨，来自聚思（中美清洁能源合作组织），一个加速中国绿色化进程的非盈利公益机构……”。自从2010年夏天开始，当我遇到能源专家、中国驻联合国大使、大型企业CEO以及世界各地（美国、瑞士、中国、英国、瑞典等）杰出的学者们时，就是这样自我介绍的。
 
-<img title="photo-media" alt="" /><img src="http://pic.yupoo.com/chenluaihr_v/Dijz258B/14XG4D.jpg" alt="large_DK0H_533000005864125d" />
+<img loading="lazy" decoding="async" title="photo-media" alt="" /><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/Dijz258B/14XG4D.jpg" alt="large_DK0H_533000005864125d" />
 （每个看似幸运的人背后都付出不一般的汗水）
 
 #### <strong>1. 将暑期实习转变为终身的使命</strong>
@@ -63,13 +63,13 @@ tags:
 
 <strong>当志愿者和聚思的动力一致了，当我们把集体的资源一起整合，</strong> <strong>我们通过创新、合作和高效率而达成规模</strong>。激励30个志愿者做项目比有工资的项目难很多，很多志愿者来聚思做项目是因为他们的努力可以看到直观的效果，他们的研究会被用在我们的培训教材上, 聚思让大家的一技之长有发挥之处。因此，我学习到了很多人类心理学的知识，学会找到志愿者不由自主也会去做的项目。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/Dijz2m0A/X1AjS.jpg" alt="large_46Fe_6336000109471190" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/Dijz2m0A/X1AjS.jpg" alt="large_46Fe_6336000109471190" />
 
-<img title="photo-media" alt="" /> 聚思造就了我，为我打开了许多我无法想象的大门，唯有努力工作才能配得上她。
+<img loading="lazy" decoding="async" title="photo-media" alt="" /> 聚思造就了我，为我打开了许多我无法想象的大门，唯有努力工作才能配得上她。
 
 #### <strong>2.</strong><strong>我和聚思的邂逅</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/Dijz1nd8/btpVO.jpg" alt="original_tyi5_4a850001099f1191" /> <strong><img title="photo-media" alt="" /></strong>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/Dijz1nd8/btpVO.jpg" alt="original_tyi5_4a850001099f1191" /> <strong><img loading="lazy" decoding="async" title="photo-media" alt="" /></strong>
 （图为： 2010年北京 聚思中美清洁能源论坛）
 
 自从我在Hochkiss中学选修了AP环境科学后，我的老师莫里尔先生经常带我们去森林、岩洞和水处理厂实地考察，我对大自然产生了兴趣。当我注意到我的接待家庭将菜皮食物残渣堆肥以及在家里安装双层门窗以便节约能源后，我才意识到在日常生活中我们也可以做一些对环境有益的事情。
@@ -82,9 +82,9 @@ tags:
 
 当时聚思只招研究生和大三以上的本科生。我大胆的咨询如何才能在大二到聚思做实习，伊丽莎白鼓励我要积极主动去体现自己的价值。我找到了将聚思和普大语言项目(PULP)联系起来的方法，那就是聚思可以给学习英语、韩语和其他语言的学生提供很好的实践机会。因为在那个时候，翻译特别的重要。在经过了主动献力做项目和几个月的等待之后，我得到了聚思的实习机会，走上一条永不回头的征程。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" />][2]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" />][2]
 
-（聚思x群硕和悦社区<a href="http://www.heyuecity.com/" target="_blank">www.heyuecity.com</a>团队）<strong><img title="photo-media" alt="" /></strong>
+（聚思x群硕和悦社区<a href="http://www.heyuecity.com/" target="_blank">www.heyuecity.com</a>团队）<strong><img loading="lazy" decoding="async" title="photo-media" alt="" /></strong>
 
 #### <strong>3.我在聚思所学到的</strong>
 
@@ -156,8 +156,8 @@ Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
 <strong>“If I can I must, if you can, please do. “</strong>
 
-<a href="https://www.capechina.org/2013/11/green-youth/" target="_blank"><img src="http://pic.yupoo.com/chenluaihr_v/DijDDYL5/PazsX.jpg" alt="345" /></a>
+<a href="/2013/11/green-youth/" target="_blank"><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DijDDYL5/PazsX.jpg" alt="345" /></a>
 
  [1]: http://rrurl.cn/339f74
- [2]: https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg
+ [2]: /wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg
  [3]: http://rrurl.cn/niIbmM

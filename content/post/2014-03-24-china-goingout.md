@@ -115,4 +115,4 @@ tags:
   如果你对此专题有任何的想法或者建议，你可以向本期责任主编庄巧祎发送邮件交流（邮箱：zhuangqiaoyi@gmail.com）。
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/03/zouchuqu.jpg
+ [1]: /img/opt/o-08e6f72fd4.webp

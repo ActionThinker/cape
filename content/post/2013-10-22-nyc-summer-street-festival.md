@@ -46,7 +46,7 @@ tags:
 </p>
 
 <p>
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gusJM/x6hwW.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gusJM/x6hwW.jpg" />
 </p>
 
 <p>
@@ -58,14 +58,14 @@ tags:
 </p>
 
 <p>
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gvjfH/Lsyad.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gvjfH/Lsyad.jpg" />
 </p>
 
 <p dir="ltr">
   出了隧道，我们看到好多跑步、骑车的纽约客，沿着派克大道，此次活动的赞助商们也在路边积极“摆摊”。比如纽约的Crunch健身中心的员工就在街边介绍他们的项目，而且还有免费的舞蹈和健身课，下城的攀岩墙是由著名户外运动品牌REI赞助的，游客们可以一试身手。下城的索道滑行也是一个市民们喜爱的项目。你还可以免费租一辆自行车，沿着派克大道看人群看风景，这个也是此次的一个赞助商Bicycle Habitat提供的福利。路上还设置了亲子区，好多小朋友们在人造“海滩”上坐吊床。有机食品超市Whole food也是赞助商，他们也在中城有一块可以供游客野餐的地方，游客可以在那里购买有机食品。在街上走着，跑步、骑自行车、滑旱冰的人群不断移动，热闹非凡。
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gtIt3/J6IkQ.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Df3gtIt3/J6IkQ.jpg" />
 
 <p>
   （图片来自网络）

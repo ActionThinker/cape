@@ -70,7 +70,7 @@ tags:
 
 ![图片7][7]
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/06/图片1.jpg
+ [1]: /img/opt/o-740d5f9a3b.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/CUpU3RGo/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/CUpU3Hnu/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CUpU4gDn/medium.jpg

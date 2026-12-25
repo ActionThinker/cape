@@ -43,7 +43,7 @@ tags:
 
 从一个对于新闻摄影、运用premiere 专业视频软件不熟悉的我，到驾轻就熟的基本操作者。我真要感谢这门课程，让我初步掌握这些专业技能，同时教会我自己处理事情的决心和毅力。
 
-[<img title="Hosted by imgur.com" src="http://i.imgur.com/UuIVvl.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/UuIVvl.jpg" alt="" />][1]
 
 在《文化一周》实习时发表的文章
 
@@ -71,7 +71,7 @@ tags:
 
 教导我“基础摄影”这门课程的陈敏明老师是台湾著名的空中摄影师，他熟悉台湾地理，简直就是一部活的GPS导航系统，当摄影家看起来挺酷，背后的代价却很大。为了资助陈老师远赴日本留学深造摄影艺术，他的父亲卖掉了家里的一大片土地，从这点可看出台湾的家庭对子女的培养也是极“花血本”。归国后的陈敏明在机缘巧合下开始航空拍摄的工作，他不仅熟知摄影专业知识，对于空拍所需的另一技能—气候地理知识，也堪称专家级人物。
 
-[<img title="Hosted by imgur.com" src="http://i.imgur.com/4d1xc.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/4d1xc.jpg" alt="" />][2]
 
 陈敏明老师上在校园给同学上摄影课
 
@@ -116,7 +116,7 @@ tags:
 在文大这一学期，我过得舒心自在，想起在樱花盛开的初春来到“文大”，到如今炎热的夏季，我对文大面容印象却是：它常常蒙着一层雾、刮着一缕风，时而明媚、时而阴雨不定。
 
 然而这样的气候很清新宜人，一卷一卷的狂风吹走了过去的疲惫，带来了新鲜的气息。
-[<img title="Hosted by imgur.com" src="http://i.imgur.com/o1J3Ll.jpg" alt="" />][3]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/o1J3Ll.jpg" alt="" />][3]
 “文大”春季粉嫩的樱花
 
 为了赶回中国办理7月份去美国的签证，我临时决定提前离开学校。还未告别对我一直照顾有加的师长和朋友，我就乘着计程车从文大的后山盘旋而下，看着“文大”标志性的金色屋檐离我越来越远，我望了又望，想将它印在我的脑海中。文大的师生多么可爱，仍记得课堂上的欢笑、同学之间礼貌的微笑、讲座中一颗颗认真的仰望着的脑袋。望着“文大”就这么渐渐消失在眼前，我下一次回来，就不知是何时了。再见了，文大。

@@ -43,5 +43,5 @@ by 李雅芝（SAS Spring 2010） 复旦大学08级
 本文链接： [http://www.capechina.org/2011/09/semester-at-sea-chp2-9/
 ][1] 阅读更多赵轩[《追寻生命之光——环球游学，那些并不遥远的故事》][2]
 
- [1]: http://www.capechina.org/2011/09/semester-at-sea-chp2-9/
+ [1]: /2011/09/semester-at-sea-chp2-9/
  [2]: ../2011/08/2011/07/diaries-zhaoxuan/

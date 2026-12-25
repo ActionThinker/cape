@@ -24,7 +24,7 @@ tags:
   文/MY2I
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700848.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDAUNKYcKBWuoMWhnfmVuCRZEXYBw93pQOA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700848.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDAUNKYcKBWuoMWhnfmVuCRZEXYBw93pQOA=.jpg" alt="" /></a>
 
 姑姑，最近都好吧？
 
@@ -47,13 +47,13 @@ tags:
 </p>
 
 没有去过高级的地方，没有看到太有钱的人，我们见到的普通人居多，但印度的穷人应该是比中国多，他们看上去物质状态不是很好，经常能看见衣着破烂的乞丐，老人、妇女、儿童在都有。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700850.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDmUYAp5LCalc+4ezDJnXIUKXGNC21NOuA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700850.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDmUYAp5LCalc+4ezDJnXIUKXGNC21NOuA=.jpg" alt="" /></a>
 
 一个卖各种东西的市场
 
 印度很多地方看上去比中国要落后，比如他们的一些城市甚至是大城市看上去都很旧，很多的街道和建筑物都是已经保留了很多年的，市政的公共设施很多也很陈旧，印象深刻的有到处可见的旧公共车、旧火车、旧邮筒；我们去过的一所学校还是在过去城堡的皇宫中上课，我们去的那天他们正在考试；在班加罗尔曾经走过一条又宽又长的街道，里面挤满了各式各样买杂七杂八东西的买卖的人，大部分人看上去都很脏，街道也不平坦，到处有黑色的积水。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700851.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBKCe8ZP7DI0KJWH/R5nGaWhezGXiDwD/Q=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700851.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBKCe8ZP7DI0KJWH/R5nGaWhezGXiDwD/Q=.jpg" alt="" /></a>
 
 印度首都德里的大广场等于是北京的天安门
 
@@ -77,7 +77,7 @@ tags:
 
 这件事情也使我强化了一点认识，即：军人/警察应该是社会中公共秩序的维护者。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700852.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDQjkeUJ9tCvrj/NGQKuzB1x7y3oY9MU5Y=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700852.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDQjkeUJ9tCvrj/NGQKuzB1x7y3oY9MU5Y=.jpg" alt="" /></a>
 
 最左边的女士就是送我们食物的家庭的母亲
 还有，在班加罗尔的一个公园，那天是一个星期六的傍晚，我们是坐很长时间公共车后逛到这个公园的，公园很大，也是开放的，少转一会后，我们就在一块大石头前坐下，旁边的平地上有印度一大家人，有位老奶奶，还有对印度夫妻，他们带着有5、6个小孩，印度虽然不搞计划生育，但感觉也不像全是他们的孩子，猜测也许是邻居或亲戚的。他们丈夫和妻子带着几个孩子打一种印度的棒球，据说这种球是印度的国球，类似我们中国的乒乓球。那位老奶奶和另外几个孩子在一块大布上坐着，他们带了很多吃的，老奶奶在那里张罗吃的东西。
@@ -91,7 +91,7 @@ tags:
 据说，在某个进入印度的边界线上，立着一块大牌子，上面写着“欢迎来到世界上最大的民主国家”，这至少表明印度人还是对自己的民主制度挺自豪的，在去印度之前也在书上看到过，说印度的电视业也非常发达，只要愿意任何人都可以办电视台，电视的节目也很开放，可以谈论任何政治话题，社会问题。当然印度人比中国人更保守与传统一些，如果有涉及色情的内容会立即被举报，法院会做裁决的。而电视台之间为了竞争，也会把节目搞的五花八门，据说有些讨论社会问题的节目，会根据讨论的需要，不断的邀请社会各界人士参与进来，辩的不亦说乎，听的聚精会神，并经常能引发对 一些社会问题的共识。可惜我们在印度每天跑的都是筋疲力尽，在有电视的地方几乎也都没有怎么看，当然听不懂也是一个问题。
 
 不过在街头还是看见过一些与他们政治有关的情景，有一次晚上出来吃饭，在一条挺热闹的街上，街边停着一辆大车，后面车厢的挡板都放下来，在靠近驾驶室一端的后车厢摆着三、四排椅子，坐满了人；车尾的一端空着，上面站着一个人，向车尾后的人讲话；在车尾后面整整齐齐摆放着有十几排椅子，也满满坐着有百十号人，旁边还站了不少人，他们是在听台上人的讲话，也不知道在讲什么，不过这种社会活动想来应该是与社会或政治问题有关系。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700853.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDWlFSwQ+3vktr43+QFeoSg6Cw3sgsRgqA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700853.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDWlFSwQ+3vktr43+QFeoSg6Cw3sgsRgqA=.jpg" alt="" /></a>
 
 <p>
   小镇寺庙旁边，三个人在台上讲话
@@ -102,20 +102,20 @@ tags:
 虽说这是一片与中国连接在一起的土地，但毕竟跨越了很长的距离，并且两国又是在一种相对封闭的状态中各自生存，在文化背景、生活细节、思想和行为方式、甚至身体语言（印度人会用快速的短摇头表示赞同）上还是有着很大的差别，也因此几乎在印度的每一天每一时都在经历着不同的事物，感受着不同的氛围。所以回想起来，值得细细体味的情节真是太多了：
 
 <p>
-<img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBmoAf8vbNfaPwVAucsv0UkmXw1edKzbzQ=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDBmoAf8vbNfaPwVAucsv0UkmXw1edKzbzQ=.jpg" alt="" />
 </p>
 
 <p>
   参加班加罗尔的城市漫步活动
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700856.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDF5C4j5sx045yLSEss1tNR/VnyjvepctA=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700856.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDDF5C4j5sx045yLSEss1tNR/VnyjvepctA=.jpg" alt="" /></a>
 
 <p>
   我们坐在茶厂老板办公桌对面和他说话
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700857.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDC3JvxyZEGRZZ6J+6jD/ziK7Rc9wVYCNF0=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2700857.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDC3JvxyZEGRZZ6J+6jD/ziK7Rc9wVYCNF0=.jpg" alt="" /></a>
 
 这里是在菩提伽耶，这棵树叫菩提树，2500年前，释迦摩尼是在这棵树下觉悟的，觉悟也就是成佛。
 

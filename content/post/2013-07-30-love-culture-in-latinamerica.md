@@ -35,7 +35,7 @@ tags:
   昨天下午，代表智利中右党派参加今年智利总统大选的候选人隆盖拉（Pablo Longueira）向外界宣布，他将正式退出竞选。消息一出，令智利各界感到震惊，这一决定距他在预选举中战胜同为右翼党派参选人的Andres Allamand还不到20天。昨天由隆盖拉的一个儿子出面向公众发布这个消息，他十分黯然的说，“我们的父亲病了。预选举之后，他休息了几天，但随后他的健康状况又恶化了，他的抑郁症已经被确诊了。” 媒体纷纷讨论他的小儿子的癌症是令他产生抑郁症的原因。据说这个儿子曾经有过癌症，被治好了，但最近发现又有所恶化，而且已经到了晚期。<!--more-->
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D2lzvaLI/KDrQg.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D2lzvaLI/KDrQg.jpg" />
 
 跟智利的朋友讨论起来这个事儿，我是满脸的质疑。堂堂一个国家的总统候选人、担任过国家的经济部长、和军事独裁者皮诺切特一同打天下的政治家，因为儿子的癌症就抑郁了？当我表达我的不信时，朋友不屑的说，“我觉得可信，因为他也是人。”我又反驳，“可是他有8个孩子！”“那也有可能，在拉美人们的家庭观念是很重的。”然后还煞有介事的发了一条facebook状态：Lo humano esta siempre por arriba de lo politico（人始终在政治之上）。
 

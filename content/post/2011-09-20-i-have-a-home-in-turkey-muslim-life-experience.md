@@ -37,7 +37,7 @@ tags:
 
 全家成员分别是爸爸妈妈，五个女儿，一个儿子（土耳其政府鼓励每个家庭至少三个孩子）&#8212;-除已婚的大姐和哥哥和我们不住在一起，剩下的爸妈和四个姐妹和我share a house，在这里生活的50天，我们有太多美好而难忘的故事…
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/112-300x223.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/09/112-300x223.jpg" alt="" />][1]
 
 爸爸已退休但仍常外出工作，全家的经济开支都靠他，所以常常是早出晚归，也特别辛苦。
 
@@ -69,6 +69,6 @@ by  [@李莹莹lynee][2]
 
 专题[《土耳其——无法形容的美好》][3]
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/112.jpg
+ [1]: /img/opt/o-5c485d8c9f.webp
  [2]: http://weibo.com/lynee272727
- [3]: http://www.capechina.org/2011/07/yingying-in-turkey/
+ [3]: /2011/07/yingying-in-turkey/

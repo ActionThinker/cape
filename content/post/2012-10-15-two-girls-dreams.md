@@ -61,7 +61,7 @@ tags:
 
 #### <strong>第一场国际分享会——我是制片人蔡韵</strong>
 
-<img alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/CRlWRToq/WEYBw.jpg" />
+<img loading="lazy" decoding="async" alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/CRlWRToq/WEYBw.jpg" />
 
 （图为蔡韵在台北做分享会）
 

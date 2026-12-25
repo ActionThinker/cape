@@ -42,7 +42,7 @@ by 赵轩
 
 好困，就不废话了。说两点今天的番外篇：
 
-1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img title="2" src="http://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg" alt="" />][1]
+1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2011/09/22-300x104.jpg" alt="" />][1]
 
 左图右数第三个是我们的extended family mum，气场惊人。大概比我高一点。第一天参加pizza party的时候我穿着拖鞋就过去了，完全被其气场镇住——披肩连衣裙高跟鞋，保守估计也要比我高一头，我心里暗暗尖叫，“so goreous!”
 
@@ -84,5 +84,5 @@ Paul今年都快50了，虽然外国人和中国人比起来普遍有点显老�
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][2]》
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/22.jpg
- [2]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /wp-content/uploads/2011/09/22.jpg
+ [2]: /2011/07/diaries-zhaoxuan/

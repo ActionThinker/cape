@@ -23,7 +23,7 @@ tags:
 
 ---
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2014/07/dreamore.png"></a>
+<a href="/img/opt/o-1b41c1f2d6.webp"></a>
 </p>
 
 <p>

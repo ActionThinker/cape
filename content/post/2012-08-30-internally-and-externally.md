@@ -27,7 +27,7 @@ tags:
 
 位于台北的忠孝东路附近的华山1914文创园区，类似于北京的798艺术区，成都的东区公园，是真假文艺青年都可以共存的一小块文化创意自由绽放的土地。
 
-[<img title="111" src="http://www.capechina.org/wp-content/uploads/2012/08/111-1024x730.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="111" src="/img/opt/o-3e0c89360f.webp" alt="" />][1]
 
 此行来听一个讲座，书法名家董阳孜X五月天主唱阿信，主题是书法与乐章的碰撞。台湾妹子追星的热情太过强烈，长长的队伍是清一色女同胞，我想书法的吸引力应该远不及阿信的个人号召力吧。台北的降温总是没有预警，早上明媚的阳光才探出头不久，又淅淅沥沥下起小雨，阴雨绵绵不绝的感觉像极了家乡成都。
 
@@ -43,7 +43,7 @@ tags:
 
 在我交换的这个大学里，同龄人很多都不是用最新款的手机，一般都只具有简单的功能，更多的时候他们是捧着课外书或者活跃在运动场和社团，热情开朗，充满活力和自信。几乎每个人上大学之后就自己解决生活费，在快餐兼职店员，周末骑着机车穿越大半个市区做家教。也许大部分时候我们印象里熟识的是台湾综艺里，黏着厚假睫毛略显花瓶的女艺人，但是不要小看，还有一群内外兼修的台妹、小哥，正在发展成为一支极具竞争力的生力军。
 
-[<img title="222" src="http://www.capechina.org/wp-content/uploads/2012/08/222-e1346348276374.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="222" src="/img/opt/o-7e661800f3.webp" alt="" />][2]
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/08/111.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/08/222.jpg
+ [1]: /img/opt/o-453b07a2b9.webp
+ [2]: /img/opt/o-82312fbc8f.webp

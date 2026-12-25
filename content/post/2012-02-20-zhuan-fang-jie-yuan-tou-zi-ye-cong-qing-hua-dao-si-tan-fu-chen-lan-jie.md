@@ -33,7 +33,7 @@ tags:
 
 拥有炫目如励志小说一般的学习和职业生涯，陈斓杰却丝毫没有那种因为自视优秀而让人感到的距离感。他回答起问题来条理清晰又干练风趣，一脸“事实不就是这么简单吗？”的笑容显得自信而亲切。虽然工作忙绿，他却非常愿意贡献自己不多的休闲时间，刚从泰国出差归来就到NUS uTown 接受CAPE的采访。说起他在清华，斯坦福的紧张学习，在高盛时参与新东方，百度上市的初试锋芒，以及现在中天资本的选择和转变，他淡然地笑笑，诚恳地说“光环仅存在于外人的眼光里，真实经历过就明白这些都很平凡。”
 
-[<img title="CAPE Singapore" src="http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore-e1329705533872.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="CAPE Singapore" src="/wp-content/uploads/2012/02/CAPE-Singapore-e1329705533872.jpg" alt="" />][1]
 
 <span><strong>“杰”“出”美利坚</strong></span>
 
@@ -55,7 +55,7 @@ tags:
 
 <strong>在国外，不同的文化更加交融，环境更加复杂，学会用不同的角度看问题，学会独立思考</strong>。另外在不同的B.school价值观也是非常也不一样的，我也只对斯坦福了解得更多一些，在Stanford，最受尊敬的人是创业者，斯坦福的人相信，“If you do not do start ups you are making a life-time mistake。”不过这本身就是个很片面的观点，不是? 斯坦福同学聚会，大家见面谈论的是，“诶，你知道XX又做了个新公司”,久而久之也成了peer pressure。 其他的学校创业氛围没有这么浓，比如在沃顿，做金融的人更多，他们认为创业者大多会失败，创业者是因为找不到工作才去创业的。
 
-[<img title="OLYMPUS DIGITAL CAMERA" src="http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore-21.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="OLYMPUS DIGITAL CAMERA" src="/img/opt/o-616940ae9c.webp" alt="" />][2]
 
 <span><strong> </strong><strong>“斓”珊处，狮城依旧</strong></span>
 
@@ -95,6 +95,6 @@ tags:
 
 <span><strong><br /> </strong></span>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore-21.jpg
- [3]: http://www.capechina.org/2012/02/zhuan-fang-jie-yuan-tou-zi-ye-cong-qing-hua-dao-si-tan-fu-chen-lan-jie-er/
+ [1]: /wp-content/uploads/2012/02/CAPE-Singapore.jpg
+ [2]: /img/opt/o-616940ae9c.webp
+ [3]: /2012/02/zhuan-fang-jie-yuan-tou-zi-ye-cong-qing-hua-dao-si-tan-fu-chen-lan-jie-er/

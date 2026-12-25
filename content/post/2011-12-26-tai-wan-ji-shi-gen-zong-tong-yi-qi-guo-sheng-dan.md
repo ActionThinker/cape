@@ -30,13 +30,13 @@ tags:
 
 说到这个，在台湾加油讃总部内的办公室里，挂着的倒数牌子上不是写着“距离大选还有\*\*天”，而是“距离连任还有\*\*天”，这是振奋士气的一种方式吧！
 
-[<img title="DSCN4891" src="http://www.capechina.org/wp-content/uploads/2011/12/DSCN4891.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="DSCN4891" src="/img/opt/o-ecc1071728.webp" alt="" />][1]
 
 对于台湾人来说，圣诞节还是行宪纪念日，所以他们把这次圣诞节合称做“宪诞节”。所以第一个活动，是小马哥跟我们玩问答游戏，问的都是一些跟台湾宪法、时事有关的问题。途中小马哥几度卖萌，走到我们面前问我们问题，我不禁被他的气场“震慑”到。
 
 接下来是一个很特殊的合唱团上台唱歌，小马哥跟我们一起坐在场下听。这个合唱团的小朋友都是患了一些病导致一定程度的身体障碍。混身长满了肿瘤、面部骨头增生、全身肌肉萎缩……这些病我只在电视上听说过，没想到在圣诞节前夕，他们就这样站在我面前，站在一场算得上政治活动的舞台上表演，我隐隐约约觉得不对劲，有点心酸和无奈。
 
-<img title="配图" src="http://www.capechina.org/wp-content/uploads/2011/12/配图.jpg" alt="" />
+<img loading="lazy" decoding="async" title="配图" src="/img/opt/o-1914baac47.webp" alt="" />
 
 演唱之前，小朋友们被要求一一介绍自己，包括说出自己患的是什么病。其中有一个小女孩，她连自己病症的全称都说不出来，看起来很紧张，眼巴巴地看着她的老师，然后老师告诉我们，她的病跟盆骨有关，导致不能正常走路。我有注意这时候的马总统，他很专注地在看歌词，因为一会儿他会被邀上去跟小朋友们一起合唱，很明显他没有充分准备，此时刚拿到歌词就在预习中。
 
@@ -54,9 +54,9 @@ tags:
 
 回想整个活动，除了看见小马哥的激动，我更多的感受是负面的。我不愿意去想，马总统认识这群小孩子吗？真的关心过他们吗？毕竟，他那么忙，毕竟，他虽然给他们戴上平安符，除此之外他可能没正眼看过他们。我知道，这不是政治的逻辑。所以，我只是微微感到心疼，所以，我只是希望有一天，能有一群真正的听众来听他们的天籁之音。
 
-[<img title="DSCN4912" src="http://www.capechina.org/wp-content/uploads/2011/12/DSCN4912-1024x768.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="DSCN4912" src="/img/opt/o-4b6cf31d70.webp" alt="" />][2]
 
 全世界圣诞快乐！！
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/12/DSCN4891.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2011/12/DSCN4912.jpg
+ [1]: /img/opt/o-ecc1071728.webp
+ [2]: /img/opt/o-58c175d5c7.webp

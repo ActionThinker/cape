@@ -57,7 +57,7 @@ tags:
 
 ## 一起开始的旅程
 
-[<img alt="IMGP2732" src="https://www.capechina.org/wp-content/uploads/2013/08/IMGP2732.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="IMGP2732" src="/img/opt/o-56e1da7874.webp" />][1]
 
 清早起来，我们一起去集市上买了各种鸡蛋、胡萝卜、洋葱、起司、馕、酸奶和各种香料之后，就向着首都比什凯克出发了。
 
@@ -165,4 +165,4 @@ tags:
 
 远方的泊露和松雁，你们在哪儿，你们还好吗？
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/08/IMGP2732.jpg
+ [1]: /img/opt/o-56e1da7874.webp

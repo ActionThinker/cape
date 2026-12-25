@@ -44,4 +44,4 @@ Semester At Sea，就是要这样潜移默化地改变你，把你的头脑推�
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

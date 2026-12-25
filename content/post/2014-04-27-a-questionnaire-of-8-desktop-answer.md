@@ -26,7 +26,7 @@ tags:
 <strong> 文/黄辉生</strong>
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmLDmq/g3xEa.jpg" alt="图1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmLDmq/g3xEa.jpg" alt="图1" />
 
 图1：夜幕即将降临的台北CBD
 
@@ -179,7 +179,7 @@ Emma 女 自由业 社会政策科学所 彰化人 28岁
 6.请你对当代青年人说一句话？
 分享热情!坚持你的原动力!
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DHYmOo4H/15CPCx.jpg" alt="图2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DHYmOo4H/15CPCx.jpg" alt="图2" />
 
 图2：每周五在自由广场前都有反核路演。图为四支笔乐团live
 

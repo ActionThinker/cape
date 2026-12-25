@@ -52,4 +52,4 @@ tags:
 
 更多美国大学请关注：<a href="http://page.renren.com/601247323" target="_blank">美国本科申请成功谈</a>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/德州大学奥斯汀分校.jpg
+ [1]: /img/opt/o-68e0f31561.webp

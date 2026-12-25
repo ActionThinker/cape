@@ -132,7 +132,7 @@ tags:
 
 旅行表面上的体验是向外寻找快乐，不过因为它能够改变人的观点，让它变成了一个向内的过程，在旅行中，许多观点被颠覆，既定的看法也被一一消磨。旅行让人看到不同生活的可能性，并令人勇于去实现它，旅行也带给人了辩证的态度，以及逐渐清晰的人生方向。
 
-[<img alt="IMG_0410_副本" src="https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本.jpg" />][2]
+[<img loading="lazy" decoding="async" alt="IMG_0410_副本" src="/wp-content/uploads/2013/08/IMG_0410_副本.jpg" />][2]
 
 ##### <strong>王泓人都去过了哪儿？</strong>
 
@@ -162,8 +162,8 @@ tags:
 
 马拉维 赞比亚 纳米比亚 博茨瓦纳 南非
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/08/IMG_8691_副本.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2013/08/IMG_0410_副本.jpg
+ [1]: /img/opt/o-e13e888ce7.webp
+ [2]: /wp-content/uploads/2013/08/IMG_0410_副本.jpg
  [3]: http://baike.baidu.com/view/2173.htm
  [4]: http://baike.baidu.com/view/2174.htm
  [5]: http://baike.baidu.com/view/7722.htm

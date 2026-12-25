@@ -39,4 +39,4 @@ by  [@李莹莹lynee][1]
 专题[《土耳其——无法形容的美好》][2]
 
  [1]: http://weibo.com/lynee272727
- [2]: http://www.capechina.org/2011/07/yingying-in-turkey/
+ [2]: /2011/07/yingying-in-turkey/

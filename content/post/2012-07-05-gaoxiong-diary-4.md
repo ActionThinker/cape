@@ -31,7 +31,7 @@ tags:
 <div>
 </div>
 
-[<img title="Hosted by imgur.com" src="http://i.imgur.com/Hyx3Y.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/Hyx3Y.jpg" alt="" />][1]
 
 <div>
 <span><span>（摄于中正纪念堂前的自由广场）</span></span>
@@ -153,7 +153,7 @@ tags:
 
 [![][12]][13]
 
-[<img title="Hosted by imgur.com" src="http://i.imgur.com/pfNLA.jpg" alt="" />][14]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/pfNLA.jpg" alt="" />][14]
 
 [![][15]][16]
 

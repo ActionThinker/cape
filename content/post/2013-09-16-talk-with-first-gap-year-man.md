@@ -54,6 +54,6 @@ tags:
 
 注：本文来自CAPE内容合作伙伴<<a href="https://helanonline.cn/" target="_blank">荷兰在线</a>>。
 
-ps，<a title="9月CAPE专题征文：间隔年" href="https://www.capechina.org/2013/09/gap-year/" target="_blank">9月CAPE专题征文：间隔年</a>正在进行中，欢迎和我们分享你的间隔年故事！
+ps，<a title="9月CAPE专题征文：间隔年" href="/2013/09/gap-year/" target="_blank">9月CAPE专题征文：间隔年</a>正在进行中，欢迎和我们分享你的间隔年故事！
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/09/sun1_fu_ben_.jpg
+ [1]: /img/opt/o-268afd7116.webp

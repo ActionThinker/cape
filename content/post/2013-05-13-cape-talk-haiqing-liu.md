@@ -30,7 +30,7 @@ tags:
 
 #### <strong>【编者按】</strong>
 
-[<img alt="haiqing" src="https://www.capechina.org/wp-content/uploads/2013/05/haiqing-300x223.jpg" />][2]
+[<img loading="lazy" decoding="async" alt="haiqing" src="/wp-content/uploads/2013/05/haiqing-300x223.jpg" />][2]
 
 初次见到海庆，正是在中山大学熊德龙活动中心的<span>106</span><span>室。这个</span><span>106</span><span>空间的创始人正忙前忙后，给工作人员交待工作，然后沏好一壶花茶，端到我面前，挠挠头，很腼腆地问我：“要怎么采访呢？我表达能力不好的…”</span>
 
@@ -260,7 +260,7 @@ NGO<span>的行业里面分了好多种，他当然也知道环保，知道反�
 行动，胜于一切言语。<span>Action! To be a change maker !</span>
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2013/05/haiqing.jpg
+ [2]: /img/opt/o-0361328713.webp
  [3]: http://pic.yupoo.com/chenluaihr_v/CRdPJY5C/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/CRdQx3bI/medium.jpg
  [5]: http://pic.yupoo.com/chenluaihr_v/CRdQwdwH/medium.jpg

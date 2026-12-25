@@ -41,17 +41,17 @@ tags:
 
 后来加入对话的来自阿布达比的达拉，是阿联酋第一个踏上南极项目的女性，非常的不容易。在后来几天的对话中才发现，在中东相对保守的地区，她离过婚，生了五个小孩，一生充满传奇。在听过Robert的讲座后，也跟我一般，拉了几家公司的赞助过来，其中媒体支持有《美国国家地理杂志》（这是我爸最爱的杂志之一，我们家书架有几排，我从小看着里面花花绿绿的未知世界，引发了很多思考，也充满感叹和向往）。她的经历被提起的时候，总是被她轻描淡写地带过。所谓智慧与阔达，不过这般。
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn046/20110331/1900/b_large_a2Mb_51150005f4c65c44.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn046/20110331/1900/b_large_a2Mb_51150005f4c65c44.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
 
 抵达乌苏怀亚的第一个清晨，从窗外看出去，很干净很清新，让人心旷神怡。
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110331/1900/b_large_8BVl_0c8b00042ccd5c40.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110331/1900/b_large_8BVl_0c8b00042ccd5c40.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
 
 我的室友Amal, 美丽大方的中东女性，事业有成，家庭幸福，现供职世界最大型的能源贸易公司之一
 
 &#8212;Vitol.稍后的文章会介绍她的演讲，敬请期待。
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn048/20110331/1920/b_large_wCs1_6c87000878425c42.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn048/20110331/1920/b_large_wCs1_6c87000878425c42.jpg" alt="我的南极日志连载（二）抵达全球最南端的城市---乌苏怀亚 居然先跟中东结缘？&#8221;" />
 
 一生漂泊的阿布，来自沙地阿拉伯，在英国出生长大，目前供职于Shell，每两年一调，他说一调职就等于升职，听上去倒也不错。
 
@@ -61,4 +61,4 @@ by isabella
 
 更多请阅读：[Isabella的南极日记][1]
 
- [1]: http://www.capechina.org/2011/09/isabella-s-antarctic-diary/
+ [1]: /2011/09/isabella-s-antarctic-diary/

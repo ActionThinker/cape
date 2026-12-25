@@ -20,7 +20,7 @@ tags:
   - 朱健刚
 
 ---
-<span><a href="https://www.capechina.org/wp-content/uploads/2013/05/67feeb49gdcbb3e2d4b426901.jpg"><span></span></a></span>
+<span><a href="/img/opt/o-c1e68a04f5.webp"><span></span></a></span>
 
 > <span>我不觉得有不满的青年就是愤青，愤青总有一种过度愤怒的情绪，是很难与之理性对话的，他们的语言和行动也都具有暴力倾向。年轻人对社会不公有不满情绪，这很正常，因为他们期望个体在社会中能够被理解和尊重。</span><span>——朱建刚</span>
 
@@ -71,7 +71,7 @@ tags:
 
 <span><strong>赢未来：公民课开展已有8年了，回首来看，你觉得它带来了哪些改变？<br /> 朱健刚：</strong>教育是个循序渐进的过程，尤其是公民意识的培养，它对人们的影响很难有一个具体的成效去衡量。不能说有多少人上完课后，发起了一些活动，就证明课程是成功的。但听到某些同学把在课堂上学到的理论用于社会实践，并取得了不错的反响，我还是为他们感到高兴。公民社会不只是一种社会结构或者要实现某种功能，它应该是一种团结凝聚，也是一群义气相加的朋友彼此激励、共同成长的过程。我期待有更多理性、包容的公民出现，他们具有非暴力心态、权责意识和志愿精神。</span>
 
-<span> </span><span><a href="http://photo.blog.sina.com.cn/showpic.html#blogid=67feeb490102east&url=http://s4.sinaimg.cn/orignal/67feeb49gdcbb401b3b73" target="_blank"><img title="专访朱健刚：构建公民社会，关键在青年" alt="专访朱健刚：构建公民社会，关键在青年" src="http://s4.sinaimg.cn/mw690/67feeb49gdcbb401b3b73&690" name="image_operate_21641368596628593" /></a></span>
+<span> </span><span><a href="http://photo.blog.sina.com.cn/showpic.html#blogid=67feeb490102east&url=http://s4.sinaimg.cn/orignal/67feeb49gdcbb401b3b73" target="_blank"><img loading="lazy" decoding="async" title="专访朱健刚：构建公民社会，关键在青年" alt="专访朱健刚：构建公民社会，关键在青年" src="http://s4.sinaimg.cn/mw690/67feeb49gdcbb401b3b73&690" name="image_operate_21641368596628593" /></a></span>
 
 <h4>
 <strong>谈公民社会：相信青年和跨界的力量</strong>

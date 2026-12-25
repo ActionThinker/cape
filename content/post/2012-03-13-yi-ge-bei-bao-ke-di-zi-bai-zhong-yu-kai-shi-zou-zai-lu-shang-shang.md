@@ -48,11 +48,11 @@ Lonely Planet的作者托尼惠勒曾说过，“如果你决定要出发，那�
 
 新港；
 
-[<img title="DSC_1105" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_11051.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="DSC_1105" src="/img/opt/o-1210cdc861.webp" alt="" />][1]
 
 和传说中的小美人鱼。
 
-[<img title="DSC_1165" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_11651.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="DSC_1165" src="/img/opt/o-a4e3ac28a1.webp" alt="" />][2]
 
 之后的几个月每个四周都在筹划，出行，休整，赶课程四个状态中度过。
 
@@ -64,15 +64,15 @@ Lonely Planet的作者托尼惠勒曾说过，“如果你决定要出发，那�
 
 阳光洒在布鲁塞尔大广场上，布鲁塞尔唯一不坑爹的地方。
 
-[<img title="DSC_0592" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_05921.jpg" alt="" />][3]
+[<img loading="lazy" decoding="async" title="DSC_0592" src="/img/opt/o-83775c595a.webp" alt="" />][3]
 
 布拉格和它的历史给人一股沉重忧郁的感觉，而且这座城市的故事素来与爱情有关。
 
-[<img title="DSC_1030" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1030.jpg" alt="" />][4]
+[<img loading="lazy" decoding="async" title="DSC_1030" src="/img/opt/o-3910e3788c.webp" alt="" />][4]
 
 传说中人骨教堂很小，在如此狭小的空间中，成千的人骨做成的艺术品，展示着死亡带来的肃穆、恐惧和美丽。
 
-[<img title="DSC_0092" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0092.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" title="DSC_0092" src="/img/opt/o-2f04de1f83.webp" alt="" />][5]
 
 <strong>4月</strong>
 
@@ -82,15 +82,15 @@ Lonely Planet的作者托尼惠勒曾说过，“如果你决定要出发，那�
 
 [][6]
 
-[<img title="DSC_1152" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1152.jpg" alt="" />][7]
+[<img loading="lazy" decoding="async" title="DSC_1152" src="/img/opt/o-15649c14af.webp" alt="" />][7]
 
 卢浮宫朋友对艺术作品的讲解让我感到自己很没文化，只能看看皇室展品的奢华。
 
-[<img title="DSC_1321" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1321.jpg" alt="" />][8]
+[<img loading="lazy" decoding="async" title="DSC_1321" src="/img/opt/o-b37629fa6d.webp" alt="" />][8]
 
 夏宫枫丹白露，一如曾经看过的一本书上画的美丽安谧。
 
-[<img title="DSC_0623" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0623.jpg" alt="" />][9]
+[<img loading="lazy" decoding="async" title="DSC_0623" src="/img/opt/o-5d09ad1077.webp" alt="" />][9]
 
 <strong>6月</strong>
 
@@ -98,22 +98,22 @@ Lonely Planet的作者托尼惠勒曾说过，“如果你决定要出发，那�
 
 峡湾的风景算得上是壮丽。
 
-[<img title="DSC_0556" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0556.jpg" alt="" />][10]
+[<img loading="lazy" decoding="async" title="DSC_0556" src="/img/opt/o-f6bbda1306.webp" alt="" />][10]
 
 祈祷峰的悬崖上，大自然之下，人便显得渺小许多。
 
-[<img title="DSC_1536" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_15361.jpg" alt="" />][11]
+[<img loading="lazy" decoding="async" title="DSC_1536" src="/img/opt/o-813ad5136a.webp" alt="" />][11]
 
 待续··· ···
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_11051.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_11651.jpg
- [3]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_05921.jpg
- [4]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_1030.jpg
- [5]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0092.jpg
- [6]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_1266.jpg
- [7]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_1152.jpg
- [8]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_1321.jpg
- [9]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0623.jpg
- [10]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0556.jpg
- [11]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_15361.jpg
+ [1]: /img/opt/o-1210cdc861.webp
+ [2]: /img/opt/o-a4e3ac28a1.webp
+ [3]: /img/opt/o-83775c595a.webp
+ [4]: /img/opt/o-3910e3788c.webp
+ [5]: /img/opt/o-2f04de1f83.webp
+ [6]: /img/opt/o-e487f280ad.webp
+ [7]: /img/opt/o-15649c14af.webp
+ [8]: /img/opt/o-b37629fa6d.webp
+ [9]: /img/opt/o-5d09ad1077.webp
+ [10]: /img/opt/o-f6bbda1306.webp
+ [11]: /img/opt/o-813ad5136a.webp

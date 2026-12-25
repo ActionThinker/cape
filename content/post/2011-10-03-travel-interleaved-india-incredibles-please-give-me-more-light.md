@@ -120,4 +120,4 @@ SAS航海日记了，我最喜欢的就是写“番外篇”了，其次是“�
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

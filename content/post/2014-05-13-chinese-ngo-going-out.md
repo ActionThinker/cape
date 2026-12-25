@@ -29,7 +29,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2014/05/屏幕快照-2014-05-13-0.51.05.png"></a>
+<a href="/img/opt/o-864268aaea.webp"></a>
 </p>
 
 <p>

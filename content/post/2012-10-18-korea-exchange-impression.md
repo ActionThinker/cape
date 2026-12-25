@@ -44,7 +44,7 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/l5E8z"><img title="Hosted by imgur.com" src="http://i.imgur.com/l5E8zl.jpg" alt="" /></a>
+<a href="http://imgur.com/l5E8z"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/l5E8zl.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -61,7 +61,7 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/rn6ng"><img title="Hosted by imgur.com" src="http://i.imgur.com/rn6ngl.jpg" alt="" /></a>
+<a href="http://imgur.com/rn6ng"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/rn6ngl.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -82,7 +82,7 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/vmPal"><img title="Hosted by imgur.com" src="http://i.imgur.com/vmPall.jpg" alt="" /></a>
+<a href="http://imgur.com/vmPal"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/vmPall.jpg" alt="" /></a>
 </p>
 
 <p>

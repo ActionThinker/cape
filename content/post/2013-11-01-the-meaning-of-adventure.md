@@ -76,4 +76,4 @@ tags:
 
 “不要追求成功。追求卓越，成功自然会追着你。”有个人在电影里笑着这么说。
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/10/large_VpD0_624f0000854e1260.jpg
+ [1]: /img/opt/o-2bbdadbab8.webp

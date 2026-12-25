@@ -32,13 +32,13 @@ tags:
 
 <span><strong>庄巧祎：“我很喜欢天天都能吸收新知识的感觉。所以，我的实习让我天天都很快乐。”   </strong></span>
 
-阅读专访：<a href="https://www.capechina.org/2012/02/lian-he-guo-shi-xi-zhuan-fang-yi-lian-he-guo-jing-ji-ji-she-hui-li-shi-hui-mi-shu-chu/" target="_blank">联合国实习专访（一）——联合国经济及社会理事会秘书处</a>
+阅读专访：<a href="/2012/02/lian-he-guo-shi-xi-zhuan-fang-yi-lian-he-guo-jing-ji-ji-she-hui-li-shi-hui-mi-shu-chu/" target="_blank">联合国实习专访（一）——联合国经济及社会理事会秘书处</a>
 
 <span><strong>徐思捷：“联合国的实习是非常难忘的经历，有机会去了解国际组织的内部运作以及与积累和各种不同文化的人交流的经验，对自己来说，是一个每天都在学习的过程。 ”</strong></span>
 
-阅读专访：<a href="https://www.capechina.org/2012/02/lian-he-guo-shi-xi-zhuan-fang-er-lian-he-guo-xie-hui-shi-jie-lian-he-hui/" target="_blank">联合国实习专访（二）——联合国协会世界联合会</a>
+阅读专访：<a href="/2012/02/lian-he-guo-shi-xi-zhuan-fang-er-lian-he-guo-xie-hui-shi-jie-lian-he-hui/" target="_blank">联合国实习专访（二）——联合国协会世界联合会</a>
 
-*联合国系统（United Nations System）是一个比法律意义上的联合国组织更大的一个国际组织体系，包括联合国和与其有特殊联系的一些独立的政府间国际组织等外围机构。附联合国系统架构图：[<img title="2" alt="" src="http://www.capechina.org/wp-content/uploads/2012/02/22.jpg" />][1]
+*联合国系统（United Nations System）是一个比法律意义上的联合国组织更大的一个国际组织体系，包括联合国和与其有特殊联系的一些独立的政府间国际组织等外围机构。附联合国系统架构图：[<img loading="lazy" decoding="async" title="2" alt="" src="/img/opt/o-5c3788935f.webp" />][1]
 
 关于UN及其他UN相关国际组织实习岗位信息：
 
@@ -48,4 +48,4 @@ tags:
 
 <https://careers.un.org/lbw/home.aspx?viewtype=IP>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/02/22.jpg
+ [1]: /img/opt/o-5c3788935f.webp

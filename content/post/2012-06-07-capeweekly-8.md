@@ -53,7 +53,7 @@ tags:
 
 [@新浪读书][4]：专栏作家加藤嘉一新书《致困惑中的年轻人》首次针对年轻人最为关注的求学、生活、奋斗、人生、未来、理想等话题，以自己特殊的身份和经历，与年轻人分享自己的观点和感受。
 
-<img title="11" src="http://www.capechina.org/wp-content/uploads/2012/06/11-e1339039624700.jpg" alt="" />
+<img loading="lazy" decoding="async" title="11" src="/wp-content/uploads/2012/06/11-e1339039624700.jpg" alt="" />
 
 我们摘录了一部分在新浪微博发起的微访谈互动问答，与大家一起探讨和思考。
 
@@ -151,9 +151,9 @@ tags:
 
 ### <strong>活动/项目推荐</strong>
 
-[@果壳网][24]<a href="http://weibo.com/verify" target="_blank"><img title="新浪机构认证" src="http://img.t.sinajs.cn/t4/style/images/common/transparent.gif" alt="新浪机构认证" /></a>：【[#轻年计划#][25]大学生知识分享奖学金】如果你有一个专属爱好，且愿分享这份知识和乐趣，果壳愿助你一臂之力。无论你擅长认星星、设计游戏或打水漂，说出想分享的知识，就可以申请果壳奖学金。给梦想一次机会，暂时忘掉现实压力，去做真正爱做的事情，去分享你看到的那些无穷乐趣: <a title="http://site.douban.com/qingplan/" href="http://t.cn/zOB0skA" target="_blank">http://t.cn/zOB0skA</a>
+[@果壳网][24]<a href="http://weibo.com/verify" target="_blank"><img loading="lazy" decoding="async" title="新浪机构认证" src="http://img.t.sinajs.cn/t4/style/images/common/transparent.gif" alt="新浪机构认证" /></a>：【[#轻年计划#][25]大学生知识分享奖学金】如果你有一个专属爱好，且愿分享这份知识和乐趣，果壳愿助你一臂之力。无论你擅长认星星、设计游戏或打水漂，说出想分享的知识，就可以申请果壳奖学金。给梦想一次机会，暂时忘掉现实压力，去做真正爱做的事情，去分享你看到的那些无穷乐趣: <a title="http://site.douban.com/qingplan/" href="http://t.cn/zOB0skA" target="_blank">http://t.cn/zOB0skA</a>
 
-[<img title="6e53d84fjw1dtoe8331caj" src="http://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg" alt="" />][26]
+[<img loading="lazy" decoding="async" title="6e53d84fjw1dtoe8331caj" src="/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg" alt="" />][26]
 
 <strong>[@以色列计划][27]</strong><strong>：</strong>[#教育#][28] 中国留学生的好机会——由 [@以色列-亚洲中心][29] 主办的、2012/13年度“以色列-亚洲领导能力项目”申请正式启动，该项目旨在培养下一代推动以亚关系的领军人物。入选者将与以色列精英交流，参访各大企业。
 
@@ -197,18 +197,18 @@ tags:
  [14]: http://weibo.com/n/OliverDing
  [15]: http://s.weibo.com/weibo/%25E4%25BA%2591%25E6%2599%25BA%25E6%2585%25A7
  [16]: http://s.weibo.com/weibo/TED
- [17]: http://www.capechina.org/2012/05/remember-the-first-american-class-that-i-love/
- [18]: http://www.capechina.org/2012/06/new-york-unspoken-rule/
- [19]: http://www.capechina.org/2012/05/first-cs-experience/
- [20]: http://www.capechina.org/2012/06/wellesley-college/
- [21]: http://www.capechina.org/2012/05/walk-in-taiwan-1/
- [22]: http://www.capechina.org/2012/06/walk-in-taiwai-2/
- [23]: http://www.capechina.org/2012/06/walk-in-taiwan-3/
+ [17]: /2012/05/remember-the-first-american-class-that-i-love/
+ [18]: /2012/06/new-york-unspoken-rule/
+ [19]: /2012/05/first-cs-experience/
+ [20]: /2012/06/wellesley-college/
+ [21]: /2012/05/walk-in-taiwan-1/
+ [22]: /2012/06/walk-in-taiwai-2/
+ [23]: /2012/06/walk-in-taiwan-3/
  [24]: http://weibo.com/guokr42 "果壳网"
  [25]: http://s.weibo.com/weibo/%25E8%25BD%25BB%25E5%25B9%25B4%25E8%25AE%25A1%25E5%2588%2592
- [26]: http://www.capechina.org/wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg
+ [26]: /wp-content/uploads/2012/06/6e53d84fjw1dtoe8331caj.jpg
  [27]: http://weibo.com/theisraelproject "以色列计划"
  [28]: http://s.weibo.com/weibo/%25E6%2595%2599%25E8%2582%25B2
  [29]: http://weibo.com/n/%E4%BB%A5%E8%89%B2%E5%88%97-%E4%BA%9A%E6%B4%B2%E4%B8%AD%E5%BF%83
- [30]: http://www.capechina.org/newsletter/
+ [30]: /newsletter/
  [31]: http://weibo.com/capechina

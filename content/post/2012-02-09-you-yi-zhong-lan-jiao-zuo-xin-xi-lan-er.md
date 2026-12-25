@@ -59,7 +59,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic6.jpg"><img title="pic6" src="http://www.capechina.org/wp-content/uploads/2012/02/pic6-e1328761937812.jpg" alt="" /></a>
+<a href="/img/opt/o-e0f98821b5.webp"><img loading="lazy" decoding="async" title="pic6" src="/wp-content/uploads/2012/02/pic6-e1328761937812.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -71,7 +71,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic7.jpg"><img title="pic7" src="http://www.capechina.org/wp-content/uploads/2012/02/pic7-e1328761979752.jpg" alt="" /></a>
+<a href="/img/opt/o-0f401b7f13.webp"><img loading="lazy" decoding="async" title="pic7" src="/wp-content/uploads/2012/02/pic7-e1328761979752.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -83,7 +83,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic8.jpg"><img title="pic8" src="http://www.capechina.org/wp-content/uploads/2012/02/pic8-e1328762019243.jpg" alt="" /></a>
+<a href="/img/opt/o-d13e6a2e19.webp"><img loading="lazy" decoding="async" title="pic8" src="/wp-content/uploads/2012/02/pic8-e1328762019243.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -95,7 +95,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic9.jpg"></a>
+<a href="/img/opt/o-833fffe4eb.webp"></a>
 </p>
 
 <p>
@@ -103,7 +103,7 @@ tags:
 </p>
 
 <p>
-    点击阅读：<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
+    点击阅读：<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
 </p>
 
 <p>

@@ -37,7 +37,7 @@ tags:
 在出版手续了解清楚后，雯静和伊尔莎就开始着手绘本的编写：雯静负责画插图和中文部分，伊尔莎负责荷兰文部分。她们将第一本书的主题定为“动物”，她俩根据自己和周围朋友学习中文和荷兰语的经验，将单词和语法的学习融入到看图说画中去。书中图文并茂地介绍了20种常见动物的中荷文叫法，每种动物还配有三句由短至长的造句，每个句子不仅包含动物的名称，而且还演示了各种语法在句子中的运用，如形容词、副词、比较级等等。雯静说，写这本书足足用了她们半年的时间，每一幅画要不停地修改再修改，每一个句子要不停的推敲再推敲。“关于插画的风格，我会征求伊尔莎的意见，因为中国和荷兰人喜欢的画风会有一些不同，我会尽量使它符合两国读者的口味。另外，伊尔莎也会把书给她两岁的女儿试读，如果小朋友能看懂、很喜欢，那表示我们做对了。”
 
 <div>
-<img title="中文百宝箱" alt="中文百宝箱" src="https://helanonline.cn/sites/helanonline.nl/files/styles/article_content/adaptive-image/public/wp_20131009_002.jpg?itok=N1UPGvtX" /></p>
+<img loading="lazy" decoding="async" title="中文百宝箱" alt="中文百宝箱" src="https://helanonline.cn/sites/helanonline.nl/files/styles/article_content/adaptive-image/public/wp_20131009_002.jpg?itok=N1UPGvtX" /></p>
 
 <div>
 <div>

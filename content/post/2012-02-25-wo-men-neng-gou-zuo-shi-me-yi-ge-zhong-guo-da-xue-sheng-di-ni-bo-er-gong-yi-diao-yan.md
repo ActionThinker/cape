@@ -35,7 +35,7 @@ tags:
 
 【编者按：第一次关注炜乐，是因为跟他一起参加了“科技教育交流协会”(<a href="http://www.teccultures.org/main/" target="_blank">TECC</a>，Technology & Education: Connecting Cultures)的TPR支教项目。他是甘肃泾川的领队，我在安徽分队。无论我们承不承认，第一次支教，似乎都会把我们放在一个道德高地上，而对当地的需求不那么重视。当时在人人网上看到炜乐写的领队日志，听他讲述他们在甘肃遇到的问题和他的思考，我突然意识到“志愿者”这个身份本身就是一个很多人没有弄清楚的命题。今年寒假，准备去尼泊尔当志愿者的炜乐，在听到很多负面评价以后，决定换一种方式去实践，总结他接触NGO一年以来的思考。我们很高兴看到，他没有在失望之后停下脚步，而是又一次提出这个问题并去寻找答案。炜乐迈出了我们许多人想迈出的一步，我们也希望更多的人加入这场头脑风暴。】
 
- <img title="V" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/V1.jpg" />
+ <img loading="lazy" decoding="async" title="V" alt="" src="/wp-content/uploads/2012/02/V1.jpg" />
 
 <strong>引言：</strong>
 
@@ -49,7 +49,7 @@ tags:
 
 <span>我希望通过1月31日到2月14日共15天的尼泊尔之行，解答这些疑问。</span>
 
-<img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/25-e1330162638126.jpg" />
+<img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/02/25-e1330162638126.jpg" />
 
 <div>
 </div>
@@ -65,10 +65,10 @@ tags:
 </div>
 
 <div>
-<a href="https://www.capechina.org/2012/02/yi-yuan-qi-wo-wei-shi-me-qu-ni-bo-er/" target="_blank">（一） 缘起——我为什么去尼泊尔？</a>
+<a href="/2012/02/yi-yuan-qi-wo-wei-shi-me-qu-ni-bo-er/" target="_blank">（一） 缘起——我为什么去尼泊尔？</a>
 </div>
 
-## <span><a href="https://www.capechina.org/2012/02/er-diao-yan-jin-xing-shi-ni-bo-er-gu-er-yuan-di-sheng-cun-xian-zhuang/" target="_blank">（二）调研进行时——尼泊尔孤儿院的生存现状</a></span>
+## <span><a href="/2012/02/er-diao-yan-jin-xing-shi-ni-bo-er-gu-er-yuan-di-sheng-cun-xian-zhuang/" target="_blank">（二）调研进行时——尼泊尔孤儿院的生存现状</a></span>
 
 陆续发布，敬请期待！
 

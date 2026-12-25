@@ -83,7 +83,7 @@ CAPEx测试计划后来增加了CAPExNYC和CAPExSG两个聚点。整个计划定
  [2]: http://capexboston.com/?p=1
  [3]: http://capexboston.com/
  [4]: http://capexboston.com/?p=5
- [5]: http://capechina.org/category/cape-meetup/
+ [5]: /category/cape-meetup/
  [6]: http://www.xinsinian.com/development/purposeparty/
  [7]: http://www.purposemeetup.com/
  [8]: http://swordi.com/wp-content/uploads/2013/06/cape1st_i-wish.png

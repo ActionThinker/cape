@@ -49,7 +49,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/12/配图1.jpg"></a>
+<a href="/img/opt/o-17eea42c95.webp"></a>
 </p>
 
 <p>

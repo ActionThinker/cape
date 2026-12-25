@@ -37,7 +37,7 @@ tags:
 
 和几个朋友在柏林的咖啡馆聊天，脑海里还是忘不掉刚刚那个诗人般的背影。忽然想起一个在美国的朋友，她完成一件事的效率超乎常人，只要她执意完成。她给我的正面能量是我们一定可以和一些伟大的事情联系到一起，只要无限投入地去做，结果就会很完美。我和朋友们讲起她的故事，朋友们是中德法学方向的研究生，聊到年轻的选择，国内的科班或是刻板教育，以及我们所处的这里，从地缘文化，到民族心理。在德国，我发现我们开始喜欢在一个自由分享的环境里讨论，据理力争。
 
-[<img title="Goslar 屋顶" src="http://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="Goslar 屋顶" src="/img/opt/o-baa67cccc9.webp" alt="" />][2]
 
 Goslar 屋顶： 这是德语“祝你好运”的意思，在一个教Goslar的小镇，发现这样的乐趣和祈愿。
 
@@ -49,5 +49,5 @@ Goslar 屋顶： 这是德语“祝你好运”的意思，在一个教Goslar的
 
 于是，我想起了洪堡大学，想起了那个在火车上看书的德国人。认识的人，了解的事。他们自由并寂寞着，追寻着……
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/07/Goslar小镇.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/07/Goslar-屋顶.jpg
+ [1]: /img/opt/o-783304f7d6.webp
+ [2]: /img/opt/o-baa67cccc9.webp

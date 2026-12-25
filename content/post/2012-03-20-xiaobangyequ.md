@@ -34,35 +34,35 @@ tags:
 
 有时候会在特殊的时间遇见特别的人，从而发现生命中的很多联系与巧合。6个室友来自不同的国家有着令人好奇的经历：Marianna来自加里宁格勒，富布赖特全奖学者；Sara来自意大利，会说西班牙、意大利、英语、波兰语四种语言，有自己的电子乐队；Juliana来自西班牙，曾在阿根廷与伦敦读书；Muh来自埃及，曾在卢布林工作；Amanda来自巴西，名副其实的Party Queen。Azsua来自日本，华沙大学交换生。
 
-[<img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/23.jpg" />][2]
+[<img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/03/23.jpg" />][2]
 
 几个人深度交谈是很大的慰藉和温暖，每个人的经历都是一段传说。忽然发现当一个人有自己的信念抑或信仰，哪怕再微不足道，但是确实实实在在地去行动，这个人身上就会散发一种光。不需要任何认可，这种光就确确实实地存在着。<strong>就像他们一样，勇敢地去追求真心喜欢的事物，自由选择间隔年，28岁读大学，选择所谓“冷门”专业，人均掌握三门外语</strong>。他们自由自在地超越国界探寻世界，没有相机和适合的装备就可以四处旅行，因为资金并不是阻碍旅行的因素。<strong>真正限制自己的，永远也只能是自己。</strong>
 
-[<img title="3" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/31-e1332262405215.jpg" />][3]
+[<img loading="lazy" decoding="async" title="3" alt="" src="/wp-content/uploads/2012/03/31-e1332262405215.jpg" />][3]
 
-[<img title="4" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/4-e1332262466579.jpg" />][4]
+[<img loading="lazy" decoding="async" title="4" alt="" src="/wp-content/uploads/2012/03/4-e1332262466579.jpg" />][4]
 
 华沙在二战中几乎整城被毁，现在的建筑都是幸存居民依靠回忆一点点重建的。在Old Town的城堡上，十几个人一起俯瞰夜间的华沙，那是从未有过的盛大触动。Muh跟我说他讨厌战争，他希望make a change，我说我明白，我的国家也有沉重的历史。但是我相信我们确实可以做点什么 ，这也是为什么我们几个人千里迢迢来这里的原因。
 
-[<img title="5" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/5-e1332262521750.jpg" />][5][<img title="6" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/6-e1332262578775.jpg" />][6]
+[<img loading="lazy" decoding="async" title="5" alt="" src="/wp-content/uploads/2012/03/5-e1332262521750.jpg" />][5][<img loading="lazy" decoding="async" title="6" alt="" src="/wp-content/uploads/2012/03/6-e1332262578775.jpg" />][6]
 
 这是华沙的Palace of Culture and Science，是城内最高的建筑。但是大部分波兰人都不喜欢，因为它是由苏联人设计有着斯大林式建筑风格。二战给波兰带来的伤痛至今仍未散去。在肖邦公园，大批乌鸦盘旋在上空。一瞬间我像是回到了二战时期的波兰，四处硝烟弥漫，城市上空传荡着久不散去的警报声。
 
-[<img title="7" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/7-e1332262672365.jpg" />][7]
+[<img loading="lazy" decoding="async" title="7" alt="" src="/wp-content/uploads/2012/03/7-e1332262672365.jpg" />][7]
 
 在这样的夜里睡去。
 
-[<img title="8" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/8-e1332262720504.jpg" />][8]
+[<img loading="lazy" decoding="async" title="8" alt="" src="/wp-content/uploads/2012/03/8-e1332262720504.jpg" />][8]
 
-[<img title="9" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/9-e1332262773227.jpg" />][9]
+[<img loading="lazy" decoding="async" title="9" alt="" src="/wp-content/uploads/2012/03/9-e1332262773227.jpg" />][9]
 
 又在这样的黎明中醒来。
 
-[<img title="10" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/10-e1332262815998.jpg" />][10]
+[<img loading="lazy" decoding="async" title="10" alt="" src="/wp-content/uploads/2012/03/10-e1332262815998.jpg" />][10]
 
-[<img title="11" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/111-e1332262857821.jpg" />][11]
+[<img loading="lazy" decoding="async" title="11" alt="" src="/wp-content/uploads/2012/03/111-e1332262857821.jpg" />][11]
 
-[<img title="12" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/121-767x1024.jpg" />][12]
+[<img loading="lazy" decoding="async" title="12" alt="" src="/img/opt/o-8500bcfe0a.webp" />][12]
 
 有时会去肖邦博物馆坐一个下午，聆听那些穿越几个世纪的琴声。声音穿过原野、树林、农田、城镇带着只属于那个年代、那片土地的旋律、音韵，最终抵达你的心。肖邦的音乐是有画面感的，他用音符搭建了一个庞大的世界。
 
@@ -70,7 +70,7 @@ tags:
 
 我们需要能够打败时间的文字，穿越光阴的影像，和自由的生活。
 
-[<img title="13" alt="" src="https://www.capechina.org/wp-content/uploads/2012/03/131-e1332263011200.jpg" />][13]
+[<img loading="lazy" decoding="async" title="13" alt="" src="/wp-content/uploads/2012/03/131-e1332263011200.jpg" />][13]
 
 曾经一度不喜欢看到“成功”“成功学”“意义”“价值”等词。洪荒宇宙，并不是所有事情都能承载价值和意义，这些词的定义也不应该被标准化。对于很多人事，不必过于执着，保持内心清净，不争输赢。因为轻饶世界里，岁月才是最大的赢家。
 
@@ -82,18 +82,18 @@ tags:
 
 欢迎大家在新浪微博上和我互动：<a href="http://weibo.com/antoniozhu" target="_blank">@Antonio在路上</a>
 
-阅读：<a href="https://www.capechina.org/2012/03/hey-mr-curiosity/" target="_blank">在波兰，奏起肖邦的夜曲（一）</a>
+阅读：<a href="/2012/03/hey-mr-curiosity/" target="_blank">在波兰，奏起肖邦的夜曲（一）</a>
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/03/15.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2012/03/23.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2012/03/31.jpg
- [4]: https://www.capechina.org/wp-content/uploads/2012/03/4.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2012/03/5.jpg
- [6]: https://www.capechina.org/wp-content/uploads/2012/03/6.jpg
- [7]: https://www.capechina.org/wp-content/uploads/2012/03/7.jpg
- [8]: https://www.capechina.org/wp-content/uploads/2012/03/8.jpg
- [9]: https://www.capechina.org/wp-content/uploads/2012/03/9.jpg
- [10]: https://www.capechina.org/wp-content/uploads/2012/03/10.jpg
- [11]: https://www.capechina.org/wp-content/uploads/2012/03/111.jpg
- [12]: https://www.capechina.org/wp-content/uploads/2012/03/121.jpg
- [13]: https://www.capechina.org/wp-content/uploads/2012/03/131.jpg
+ [1]: /wp-content/uploads/2012/03/15.jpg
+ [2]: /wp-content/uploads/2012/03/23.jpg
+ [3]: /wp-content/uploads/2012/03/31.jpg
+ [4]: /img/opt/o-2af8696fb7.webp
+ [5]: /wp-content/uploads/2012/03/5.jpg
+ [6]: /wp-content/uploads/2012/03/6.jpg
+ [7]: /img/opt/o-81e8ad84d4.webp
+ [8]: /wp-content/uploads/2012/03/8.jpg
+ [9]: /wp-content/uploads/2012/03/9.jpg
+ [10]: /wp-content/uploads/2012/03/10.jpg
+ [11]: /wp-content/uploads/2012/03/111.jpg
+ [12]: /img/opt/o-375e0e6414.webp
+ [13]: /wp-content/uploads/2012/03/131.jpg

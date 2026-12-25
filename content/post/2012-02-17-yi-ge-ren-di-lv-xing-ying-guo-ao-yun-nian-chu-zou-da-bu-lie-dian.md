@@ -28,7 +28,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/15.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2012/02/15-e1329441583896.jpg" alt="" /></a>
+<a href="/img/opt/o-d13ceb899b.webp"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2012/02/15-e1329441583896.jpg" alt="" /></a>
 </p>
 
 二零一二年的二月十一号抵达大不列颠后的第十二天,阳光很明媚,在纸上上圈圈叉叉给自己列了一张to-do list，打开书桌边的小窗开始了新的一天.

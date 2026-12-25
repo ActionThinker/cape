@@ -44,7 +44,7 @@ tags:
 
 抱着这个想法，所以在这三个星期里我选择了不教他们英文、不教他们数学或其他常规的知识，而是把我的游历、香港﹣世界另一边，生活的文化一一告诉他们。即使他们没有机会去见识这个世界，什至从没有离开过自己的村庄，去看看自己的国家。透过跟他们接触，起码可以让他们知道世界另一角落的人是怎样的生活着。三个星期的相处，不经不觉间，我们之间亦产生了感情。黑与白，在这刻似乎已经没有什么介蒂，也没有什么种族偏见。
 
-[<img title="kenya_volunteer" alt="kenya volunteer ［八十後環遊世界］阿牛在肯亞做義工的覺悟" src="http://www.travelqna.org/travel/wp-content/uploads/2012/11/kenya_volunteer.jpg" />][1]
+[<img loading="lazy" decoding="async" title="kenya_volunteer" alt="kenya volunteer ［八十後環遊世界］阿牛在肯亞做義工的覺悟" src="http://www.travelqna.org/travel/wp-content/uploads/2012/11/kenya_volunteer.jpg" />][1]
 
 <strong>关于Voltra义游</strong>
 

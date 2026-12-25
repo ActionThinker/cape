@@ -27,7 +27,7 @@ tags:
   文/潘美怡
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586597.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SGLP8FXXzfGePadwQMQTFiHGzdNpIcC5k=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586597.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SGLP8FXXzfGePadwQMQTFiHGzdNpIcC5k=.jpg" alt="" /></a>
 
 <span><span>（垦丁的天气</span></span><span><span>） </span></span>
 
@@ -91,10 +91,10 @@ tags:
 <span><span>DAY 1 </span></span><span><span>）</span></span><span><span>: </span></span><span><span>下午三点从恒春出发→小湾→船帆石→砂岛（中间在小酒吧停留半个小时晚饭，在酒吧认识一对外出度假的俊男美女新婚</span></span><span><span>Couple </span></span><span><span>和一位叫忠宪大哥的</span></span><span><span>bartender </span></span><span><span>，还尝了他自己做的意式鱼丸汤，喝过三小杯</span></span><span><span>38 </span></span><span><span>度的白酒，继续前往春呐现场）→鹅銮鼻（</span></span><span><span>7 </span></span><span><span>：</span></span><span><span>25 </span></span><span><span>抵达）→春天呐喊现场（台湾最南点）→ </span></span><span><span>11 </span></span><span><span>：</span></span><span><span>00 </span></span><span><span>多回到民宿聊天2</span></span>（不可缺少的沙滩）
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586598.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RI7XTKG1XAbThPbfoL10mfd7GbkSFuUdU=.jpg" alt="" /></a>
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586599.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3S+4EaIV6MtlnWkspsXinRpwbDs9BG1BPs=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586598.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RI7XTKG1XAbThPbfoL10mfd7GbkSFuUdU=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586599.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3S+4EaIV6MtlnWkspsXinRpwbDs9BG1BPs=.jpg" alt="" /></a>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586600.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Qa7Hj0ZmGFhGiwO92OKHJLUCG6jD6W290=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586600.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Qa7Hj0ZmGFhGiwO92OKHJLUCG6jD6W290=.jpg" alt="" /></a>
 <span><span>（偶遇的小朋友）</span></span>
 
 <div>
@@ -104,19 +104,19 @@ tags:
 <div>
 </div>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586601.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TAS0KpMv4TqfOQE2jaK8Ah8YFR9R8VLkI=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586601.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TAS0KpMv4TqfOQE2jaK8Ah8YFR9R8VLkI=.jpg" alt="" /></a>
 
 <span><span>DAY 3 </span></span><span><span>）：早上</span></span><span><span>10 </span></span><span><span>点出发邮局→写明信片→ </span></span><span><span>11 </span></span><span><span>：</span></span><span><span>30 </span></span><span><span>海生馆→ </span></span><span><span>18 </span></span><span><span>：</span></span><span><span>45 </span></span><span><span>鹅銮鼻日落→垦丁春呐→ </span></span><span><span>23:10</span></span><span><span>分回到民宿</span></span>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586602.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TSXmYns7cHCEeu64c9SuTCbNXAdUDmExY=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586602.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TSXmYns7cHCEeu64c9SuTCbNXAdUDmExY=.jpg" alt="" /></a>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586603.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SIAS1bYgZLZkJgPsm0RvUo+VuewOo5m18=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586603.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SIAS1bYgZLZkJgPsm0RvUo+VuewOo5m18=.jpg" alt="" /></a>
 
 <span><span>后壁湖浮潜是非常值得推荐的项目，试想想五颜六色珊瑚礁和形状各异的小丑在距离你面前</span></span><span><span>5cm </span></span><span><span>以</span></span><span><span>3D </span></span><span><span>的样子呈现，就好像你被扔进了海洋馆的鱼缸一样，反正我是已经被吓到说不出话来了，太震撼了。</span></span>
 
 <span><span>写这篇日记的时候，刚好看到新闻，发生一起</span></span>[<span><span>外地女生在春呐遭到性侵</span></span>][1]<span><span>的事件，不过我觉得旅行真的很讲运气，他们露营的地方本来并不是规定的露营点，因此很危险，再者，发生第一次骚扰就应该马上离开原地，而不是继续留下来。</span><span>虽然我有去春呐现场，但是我听完想听的几只乐队之后，就马上离开现场，不再四处乱晃，为的就是不遇上这些人。</span></span>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586604.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QNC5550VvrzsOW7InMY+6T2CdwYli9iu0=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2586604.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QNC5550VvrzsOW7InMY+6T2CdwYli9iu0=.jpg" alt="" /></a>
 
 <span><span>总而言之，自己一个人去玩也可以非常开心，</span></span> <span><span>要相信这个世界好的人总是比坏的人多的，但是也要格外注意安全，接纳别人的同时多留个心眼，祝各位在旅行的时候一切安好。</span></span>
 

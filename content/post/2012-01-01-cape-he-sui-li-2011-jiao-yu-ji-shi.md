@@ -32,7 +32,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/TED.jpg"><img title="TED" src="http://www.capechina.org/wp-content/uploads/2012/01/TED.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/TED.jpg"><img loading="lazy" decoding="async" title="TED" src="/wp-content/uploads/2012/01/TED.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -48,7 +48,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/kehan.jpg"><img title="kehan" src="http://www.capechina.org/wp-content/uploads/2012/01/kehan.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/kehan.jpg"><img loading="lazy" decoding="async" title="kehan" src="/wp-content/uploads/2012/01/kehan.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -68,7 +68,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/青fanqi.jpg"><img title="青fanqi" src="http://www.capechina.org/wp-content/uploads/2012/01/青fanqi.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/青fanqi.jpg"><img loading="lazy" decoding="async" title="青fanqi" src="/wp-content/uploads/2012/01/青fanqi.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -84,7 +84,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/taobao.jpg"><img title="taobao" src="http://www.capechina.org/wp-content/uploads/2012/01/taobao.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/taobao.jpg"><img loading="lazy" decoding="async" title="taobao" src="/wp-content/uploads/2012/01/taobao.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -100,7 +100,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/laoluo.jpg"><img title="laoluo" src="http://www.capechina.org/wp-content/uploads/2012/01/laoluo.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/laoluo.jpg"><img loading="lazy" decoding="async" title="laoluo" src="/wp-content/uploads/2012/01/laoluo.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -144,7 +144,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/caijing.jpg"><img title="caijing" src="http://www.capechina.org/wp-content/uploads/2012/01/caijing.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/caijing.jpg"><img loading="lazy" decoding="async" title="caijing" src="/wp-content/uploads/2012/01/caijing.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -170,7 +170,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/梁文道.jpg"><img title="梁文道" src="http://www.capechina.org/wp-content/uploads/2012/01/梁文道.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/梁文道.jpg"><img loading="lazy" decoding="async" title="梁文道" src="/wp-content/uploads/2012/01/梁文道.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -190,7 +190,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/anxin.jpg"><img title="anxin" src="http://www.capechina.org/wp-content/uploads/2012/01/anxin.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/anxin.jpg"><img loading="lazy" decoding="async" title="anxin" src="/wp-content/uploads/2012/01/anxin.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -206,7 +206,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/黄油.jpg"><img title="黄油" src="http://www.capechina.org/wp-content/uploads/2012/01/黄油.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/黄油.jpg"><img loading="lazy" decoding="async" title="黄油" src="/wp-content/uploads/2012/01/黄油.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -222,7 +222,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/01/kuailexiaotaozi.jpg"><img title="kuailexiaotaozi" src="http://www.capechina.org/wp-content/uploads/2012/01/kuailexiaotaozi.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2012/01/kuailexiaotaozi.jpg"><img loading="lazy" decoding="async" title="kuailexiaotaozi" src="/wp-content/uploads/2012/01/kuailexiaotaozi.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -349,8 +349,8 @@ tags:
 </div>
 
 <p>
-  欢迎投稿给我们，投稿邮箱：capechina2011@gmail.com，也可以直接在论坛专题<a href="http://capechina.org/bbs/forum.php?mod=viewthread&tid=76#lastpost" target="_blank">【征集】我的2011纪事</a>进行跟帖。
+  欢迎投稿给我们，投稿邮箱：capechina2011@gmail.com，也可以直接在论坛专题<a href="/bbs/forum.php?mod=viewthread&tid=76#lastpost" target="_blank">【征集】我的2011纪事</a>进行跟帖。
 </p>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/01/主题图片.jpg
+ [1]: /img/opt/o-d3e8d13fc4.webp
  [2]: http://weibo.com/jiaojianli

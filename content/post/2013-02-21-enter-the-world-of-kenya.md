@@ -84,7 +84,7 @@ tags:
   肯亚之旅，对我的意义重大，不只是为了看风景、看动物大迁徙、生活体验。更重要的是，我想从肯亚之旅，找回我人生旅途上的指南针。每个人最后想去的终点都不同，但在漫长的旅途上，有人会因为被途中的绿洲所吸引，终身留了下来，忘记了自己憧憬想去的终点；有人在途中发现了金矿，为了让自己走更远的路，决定暂时加入淘金行业，一开始只想添加少少盘川再上路。最后被他淘出了个大金山，金山的重量拖垮他双腿，他再也走不动了，金山的光芒亦令他忘记了当初想去的地方。
 </p>
 
- [<img alt="图片3" src="https://www.capechina.org/wp-content/uploads/2013/02/图片3.jpg" />][3]
+ [<img loading="lazy" decoding="async" alt="图片3" src="/img/opt/o-1358178ede.webp" />][3]
 
 <p>
   肯尼亚之旅，愿可再次唤醒我沉睡了的魄力和对生命的热情。
@@ -100,4 +100,4 @@ tags:
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CERNK1kd/medium.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/CERO7HTv/medium.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2013/02/图片3.jpg
+ [3]: /img/opt/o-1358178ede.webp

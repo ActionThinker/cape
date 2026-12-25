@@ -58,4 +58,4 @@ Kelman的演讲缘起于一个故事。正如很多美国人一样，他来自�
 
 活动名称：中国未来领导精英2011暑假美国项目
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/02/13-e1329113265449.jpg
+ [1]: /img/opt/o-22152c9d29.webp

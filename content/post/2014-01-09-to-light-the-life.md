@@ -26,7 +26,7 @@ tags:
   文/庄巧祎
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DrH4gdt1/OPGM3.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DrH4gdt1/OPGM3.jpg" />
 
 和小娟姐姐相识，是在好友推荐的一家叫Tea Drunk的小茶馆。小茶馆就在纽约东村，店面窄小，但布置精致，看得出各种茶具摆设十分用心。老板娘腾姐姐，是我朋友的校友，曾在金融行业工作，辞职创业。因为刚开业，她以前的同事和朋友们纷纷来帮忙。小娟姐姐就是其中之一。
 

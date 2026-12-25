@@ -159,9 +159,9 @@ Tea Drunk老板娘腾姐姐
 #### <strong>什么是CAPE Meetup?</strong>
 
 <p>
-<a href="https://www.capechina.org/cape-meetup/" target="_blank">CAPE Meetup</a>是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。
+<a href="/cape-meetup/" target="_blank">CAPE Meetup</a>是一种新颖的聚会方式。遵循Meetup with Purpose的聚会理念，帮助青年人快速地在一个城市召集和组织一场主题式聚会和沙龙。通过主题聚会的方式，结交关注该话题的朋友，分享彼此的故事和经历，从而相互启发，推动跨界合作与行动创造。
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/12/22.jpg
+ [1]: /img/opt/o-ce60413e8e.webp
  [2]: http://pic.yupoo.com/chenluaihr_v/Dmqy1YAx/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/Dmqy2Ctc/medium.jpg

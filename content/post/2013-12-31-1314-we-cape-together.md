@@ -40,4 +40,4 @@ CAPE将1314和你在一起！
 
 _{<span>微调查</span>｝<a href="http://mp.weixin.qq.com/mp/appmsg/show?__biz=MjM5NTAwODEwMA==&appmsgid=100012355&itemidx=4&sign=840967a2aa97641273f7bc2309ab0115#wechat_redirect" target="_blank">我眼中的CAPE，我希望2014的CAPE是&#8230; &#8230;</a> (<a href="http://51qiangda.com/forms/52c2e114b3e57c5d2d0001ba" target="_blank">点击</a>）_
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/12/QQ20140101-1.png
+ [1]: /img/opt/o-985f94dc3f.webp

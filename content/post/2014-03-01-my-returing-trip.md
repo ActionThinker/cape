@@ -59,4 +59,4 @@ tags:
   流水账般地回忆了一回我的返乡之旅。愿你也在这旅途上。
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/02/CAPE-Meetup1.jpg
+ [1]: /img/opt/o-100d7ba124.webp

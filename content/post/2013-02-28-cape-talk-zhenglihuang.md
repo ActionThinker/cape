@@ -23,7 +23,7 @@ tags:
   - 黄正骊
 
 ---
-[<img alt="talk-1" src="https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="talk-1" src="/wp-content/uploads/2012/10/talk-1.jpg" />][1]
 
 <p>
 <strong>Changemaker:<a href="http://weibo.com/u/1409039984" target="_blank">黄正骊</a>                采访者：<a href="http://weibo.com/yvettewang" target="_blank">Yvette Wang</a></strong>
@@ -31,7 +31,7 @@ tags:
 
 #### <strong>【编者按】</strong>
 
-<img alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/MG_9637-300x200.jpg" /> 在上海青公馆见到黄正骊，她穿着绿色小外套，打着红色长围巾，正神采洋溢地说着和肯尼亚的第一次亲密接触。非洲大草原的羚羊大象，悬崖边的日出美景对这位同济建筑系在读女博士来说，都比不过最大贫民窟－基贝拉的世界精彩。
+<img loading="lazy" decoding="async" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/MG_9637-300x200.jpg" /> 在上海青公馆见到黄正骊，她穿着绿色小外套，打着红色长围巾，正神采洋溢地说着和肯尼亚的第一次亲密接触。非洲大草原的羚羊大象，悬崖边的日出美景对这位同济建筑系在读女博士来说，都比不过最大贫民窟－基贝拉的世界精彩。
 
 这个仅仅3平方公里的长条区域挤着超过70万人口，木制结构的临时房屋紧紧地挨着，电线东倒西歪地架在树枝上，最近的一个水库用于洗衣早已浑浊不清，但是基贝拉的孩子还是每天扛着塑料水桶去盛水。100多年逐渐形成的最大贫民窟，承载着许多人的梦想，有些人就此安家，有些人脱离贫穷走向了小康，更多的人看到城市的繁荣而不断地涌进基贝拉。
 
@@ -43,7 +43,7 @@ J: 其实也有点偶然，当时同济正在招募去联合国人居署的实�
 
 <strong>Y: 为什么会不断有人涌向基贝拉？他们追寻的梦想是什么？</strong>
 
-<strong><a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-14_zpsb708291b.jpg" target="_blank"><img title="Zhengli visual" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-14_zpsb708291b-300x201.jpg" /></a></strong>J: 虽然说基贝拉的人均收入低于1美金／每天，但相对于许多人在故乡的收入而言还是不错的，许多人在基贝拉生活节省但在家乡建了自己的屋子，就和我们常说的农民工来城市发展是相近的。在深圳也有类似这样的问题，只是在我们国家是纵向发展的，在肯尼亚是横过来的。所以我很反对贫民窟这种说法，许多国家都提到贫民窟是城市毒瘤，可是这么多人，这么多年不断发展壮大，难道一定是毒瘤吗？在基贝拉，已经有了许多学校，小卖铺，小吃店，这里正不断形成自己的生态。
+<strong><a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-14_zpsb708291b.jpg" target="_blank"><img loading="lazy" decoding="async" title="Zhengli visual" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-14_zpsb708291b-300x201.jpg" /></a></strong>J: 虽然说基贝拉的人均收入低于1美金／每天，但相对于许多人在故乡的收入而言还是不错的，许多人在基贝拉生活节省但在家乡建了自己的屋子，就和我们常说的农民工来城市发展是相近的。在深圳也有类似这样的问题，只是在我们国家是纵向发展的，在肯尼亚是横过来的。所以我很反对贫民窟这种说法，许多国家都提到贫民窟是城市毒瘤，可是这么多人，这么多年不断发展壮大，难道一定是毒瘤吗？在基贝拉，已经有了许多学校，小卖铺，小吃店，这里正不断形成自己的生态。
 
 <strong>Y: 妳在演讲里提到采访的两家住户，正巧都是女性。通常我们想象贫民窟这种人流混杂的地方，女性是弱势中的弱势，妳觉得呢？</strong>
 
@@ -51,7 +51,7 @@ J: 虽然说贫民窟是比较复杂，不过它已经在实践中摸索出了�
 
 <strong>Y: 在非洲也有许多的国际公益组织已经运作很多年了，妳觉得是不是有良好的变化？对当地人来说，最需要帮助的是什么？</strong>
 
-<strong><a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-13_zps8996e5ff.jpg" target="_blank"><img title="Zhengli visual" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-13_zps8996e5ff-300x201.jpg" /></a></strong>J: 其实我当初去到肯尼亚以为会安排我住在贫民窟，但结果没有，我们和联合国的同事住在了所谓的富人区，和贫民窟差不多是城市的两端，很多联合国的官员很少踏足过市中心（贫民窟在市中心边缘）。我后来发现，其实任何的组织，一旦大了就会有许多问题，最容易出现的就是形式主义。象贫民窟这样的课题，也有各种各样的组织前赴后继地去了解，提供解决方案，但是最常出现的问题就是几年过去，慈善经费因为各种原因中断了，于是解决方案就消失了，问题又再次出现。就像我们以前遇到过的问题，当援助把资金和设备撤走之后，当地人又一无所有，这根本的问题是从来没有人告诉当地人应当如何思考解决问题。当地人没有学会技术，那么问题永远是暂时被掩盖了。从我看到的情况来说，非洲援助最需要的还是技术，往小里说，只要掌握了实用的技术，每个人都可以赚取合理的报酬，脱离贫困。
+<strong><a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-13_zps8996e5ff.jpg" target="_blank"><img loading="lazy" decoding="async" title="Zhengli visual" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/02/Zhenglivisual-13_zps8996e5ff-300x201.jpg" /></a></strong>J: 其实我当初去到肯尼亚以为会安排我住在贫民窟，但结果没有，我们和联合国的同事住在了所谓的富人区，和贫民窟差不多是城市的两端，很多联合国的官员很少踏足过市中心（贫民窟在市中心边缘）。我后来发现，其实任何的组织，一旦大了就会有许多问题，最容易出现的就是形式主义。象贫民窟这样的课题，也有各种各样的组织前赴后继地去了解，提供解决方案，但是最常出现的问题就是几年过去，慈善经费因为各种原因中断了，于是解决方案就消失了，问题又再次出现。就像我们以前遇到过的问题，当援助把资金和设备撤走之后，当地人又一无所有，这根本的问题是从来没有人告诉当地人应当如何思考解决问题。当地人没有学会技术，那么问题永远是暂时被掩盖了。从我看到的情况来说，非洲援助最需要的还是技术，往小里说，只要掌握了实用的技术，每个人都可以赚取合理的报酬，脱离贫困。
 
 <strong>Y: 那说说妳在做的《两个人的基贝拉》影展，这个动机是什么？</strong>
 
@@ -75,6 +75,6 @@ J: 一定会的！由于这次的项目，我也找到了自己的研究课题�
 
 微博：[@Vislife][2], [@TEDxTheGardenBridge][3]
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/10/talk-1.jpg
+ [1]: /wp-content/uploads/2012/10/talk-1.jpg
  [2]: http://weibo.com/yvettewang
  [3]: http://weibo.com/tedxthegardenbridge

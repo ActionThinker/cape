@@ -28,27 +28,27 @@ tags:
   文/吴孟霖
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2517546.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SoAu0z4+d2zR2BeiYa9tjUsJiopb4OiIU=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2517546.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SoAu0z4+d2zR2BeiYa9tjUsJiopb4OiIU=.jpg" alt="" /></a>
 
 虽然这只是短短几天的邂逅，却彷彿走入了时光隧道，从两千多年前的秦朝，来到高楼大厦林立的二十一世纪，这是西安，一个充满历史及人文风采的地方。它是我第三个认识的大陆城市，也是最想驻足的一个古都。
 
 西安，古称长安，拥有六千多年城市历史，和罗马、雅典、开罗并称世界四大古都。在中国，先后有十三个王朝在此建都，留下的璀璨文化，无人可比，加上近几十年来兵马俑的发现，让世界各地旅客趋之若鶩，纷纷前往西安临潼参观，也使这座古都声名大噪，再现往日风采。
 
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QTtcK9UICV4N0CZ9tD4Ef0WwD/H9qXYtc=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QTtcK9UICV4N0CZ9tD4Ef0WwD/H9qXYtc=.jpg" alt="" />
 
 在还没来到西安之前，对于这里的印象，总觉得充满许多唐代古迹，是个历史课本会提到的地方。又听说京都有小长安之美称(笔者以前去过京都)，所以想说西安应该和京都风情有点像。不过，一到饭店，就觉得自己错了，到处都是媲美台北东区的高楼大厦，每栋楼至少二十层楼以上，原来，那一区是西安高新技术园区，是西安政府特别规划的一区，并非整座城市皆如此。
 
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RDdA8E7guHv0mhTPSP9NOx6/627MW+Iiw=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RDdA8E7guHv0mhTPSP9NOx6/627MW+Iiw=.jpg" alt="" />
 
 不过，我想一定有一些地方，和我的印象雷同，一定有历史的蛛丝马跡，值得我们去挖掘。
 
 首先，我推荐西安古城墙。西安古城墙修筑于明朝，是当今中国保留最完整的城墙建筑。城墙是西安的「一环」，每个街区都呈现四四方方的规划，只要看太阳的位置，就可分辨出东西南北四个方位，所以向当地人问路，绝对不会听到「向左走、向右走」，而是「向东走、向西走」，而城墙围住的区域即为城内，外围一圈围起来称为「一环」，目前还有「二环」。
 
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T4xKNcrM45nYZ31/GHkD40IDUP8F5ERO4=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T4xKNcrM45nYZ31/GHkD40IDUP8F5ERO4=.jpg" alt="" />
 
 根据当地政府规定，城内的建筑物不得高过城墙高度。「按照规划，在钟楼放射城市轴线：东西南北主轴线视域控制道路红线以外30米建筑物内檐高不得超过9米，屋顶突出物不得超过16米且不得大于30米内之建筑1/5；在城墙内侧顺城巷：视域控制邻接城墙150米范围内，建筑物檐高不得超过9米，屋顶突出物不得超过16米」引用自《华尔街电讯》。这些规定，主要都是为了让古迹价值更为突出，也增进整体市容美观。
 
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T2yJSVWSSy2CyPLaxR9M2fLNVcvOzVQnE=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T2yJSVWSSy2CyPLaxR9M2fLNVcvOzVQnE=.jpg" alt="" />
 
 我站在城墙上，一左一右，彷彿两个世界。城墙外，高楼林立，五彩缤纷的霓虹灯将建筑物点缀得闪闪发亮，而城墙内的仿唐建筑，彷彿顿时回到一千多年前的盛唐。夕阳西下，余晖照亮整个古都，城墙上的游客拉长了身影，穿越古今，正走在时空的交界线上。
 
@@ -56,7 +56,7 @@ tags:
 
 走进城门内，我们搭车前往钟楼，仰望已有六百多年历史的古迹。钟楼后方是西安着名的「回民街」，里面可以尝到各式各样小吃，其中较有名气的是「贾三灌汤包」和「老孙家羊肉泡模」。不过当地人偷偷告诉我，真正好吃的还是在某某巷弄内，那才是真正的美味，可惜要有人带路才知道了。
 
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3StpOuXgDhf1AVV3m/v+pDS0WTJtym/owU=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3StpOuXgDhf1AVV3m/v+pDS0WTJtym/owU=.jpg" alt="" />
 
 回民街就像是越夜越美丽的夜市，灯火通明，四处都可听到此起彼落的叫卖声。为了体验在地美味，我们张大眼睛，看看有什么新鲜的玩意儿。回民街顾名思义是回民聚集的地方，所以回食是基本特色，不过还是有很多果干、红枣、核桃等名产。在老板娘亲切的招呼下，我们试吃了不少特产，荷包自然也失血不少。
 

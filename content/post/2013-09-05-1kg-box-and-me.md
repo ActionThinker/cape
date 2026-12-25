@@ -34,7 +34,7 @@ tags:
 
 活动主要分为两个部分，一部分是捐献一些物资给学校，并了解硬件上的困难和改善需求，一部分就是一公斤盒子的教学。我当时所在的组是新盒子——航模盒子的试验教学（我初中的时候玩过）。在玩的过程中，我们通过破冰游戏，分组取名喊口号等先活跃气氛，相互融入，随后分组展开行动，同学们都沉浸其中，特别是男孩子。最后看到作品试飞的时候，非常的有成就感。和孩子们待在一起真的很开心。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D9dsMIRn/YsitR.png" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D9dsMIRn/YsitR.png" />
 
 而前一段时间，我又与一公斤盒子结缘，是去参加一公斤盒子的总作坊。参与这次工作坊有四五十人，有公益界的大拿，“快乐小陶子”的创始人安姐姐 ，也有对公益开始有兴趣的在读大学生，有可口可乐负责企业社会责任（CSR）的美女，也有在社会创新领域的帅哥。大家来自不同背景，不同年龄和不同专业，如何能快速高效的组合在一起，头脑风暴？
 
@@ -56,7 +56,7 @@ tags:
   每个小组都不错，有很系统的方案。其中最让我记忆深刻是，他们把设计一款桌游，类似大富豪，把当地小学的路况和遇到的安全问题设置成游戏里面的障碍和环节。
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D9dsR4tN/UmRIJ.png" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D9dsR4tN/UmRIJ.png" />
 
 我个人是从事创意和营销咨询行业，对这个工作坊最大感触在于怎么设计流程和创意管理。有以下几点：
 

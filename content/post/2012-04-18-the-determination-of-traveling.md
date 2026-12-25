@@ -150,4 +150,4 @@ tags:
       如果你对沙发旅行或者沙发客网站使用有任何问题或需要技术支援，可以在新浪微博发出你的问题并<a href="http://www.weibo.com/capechina">@capechina</a> 皆时有专人为你进行解答。
 </p>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/04/Screen-shot-2012-04-14-at-下午11.04.11.png
+ [1]: /img/opt/o-514410f4b8.webp

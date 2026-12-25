@@ -24,7 +24,7 @@ tags:
   文/陈美伊 芸之君  闪闪
 </p>
 
-<img alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DuBbyvws/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DuBbyvws/medium.jpg" data-pinit="registered" />
 
 这是南宁的第二次CAPE Meetup，和大部分meetup不同，这次没有确定的主题，有的只是方向——知识、经验或技能的分享。活动形式灵感来源于美国的家庭聚餐——每人带一道自家的拿手菜——meetup参与者每人带来一道7mins的“知识佳肴”来参加“聚餐”。本还担心在青年文化氛围尚不浓郁的南宁，一周内可能吸引不到15位分享者，但[召集帖][1]发出的第二天，就陆续有人报名并提交PPT。经过反复沟通确认，我们从报名的26道“知识佳肴”中挑选了16道，从你所不知的高校生活到炒股买房，摄影阅读到梦圆咖啡馆，个人管理团队管理到冷眼观社企，款款精品道道美味，总有一款让你回味。
 
@@ -75,19 +75,19 @@ tags:
 记录：日记，笔记，美食搜寻等。
 
 她给我们展示了一些手帐的范例：
-<img alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DuB9KERU/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DuB9KERU/medium.jpg" data-pinit="registered" />
 
 每天记录三件正能量的事；
 
 记录近期想完成的目标或者想看的书、剧，想听的歌曲；
-<img alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DuBbEAAC/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DuBbEAAC/medium.jpg" data-pinit="registered" />
 
 记录特别的事；
 
 记录喜欢的小段子；
 
 阅读摘抄。
-<img alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DuBbHatP/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DuBbHatP/medium.jpg" data-pinit="registered" />
 
 开始手帐生涯很简单，一本简单的笔记本，确定想记录的内容，每天花些时间坚持与回顾。
 
@@ -107,9 +107,9 @@ tags:
 
 在鱼鱼的介绍下，我们发现南宁的文化氛围原来如此浓郁，[@一起交换书吧][5]的系列活动每月至少两场，一般在光线书店或私想咖啡进行，包括主题换书、主题分享会、读书会，他们还出版了电子刊物《喜阅季刊》。鱼鱼还从认清个人阅读需求、如何实践&坚持等方面分享了她的阅读经验（见图）。
 
-<img alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DuBbHcAM/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DuBbHcAM/medium.jpg" data-pinit="registered" />
 
-<img alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/DuB9RA3F/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片6" src="http://pic.yupoo.com/chenluaihr_v/DuB9RA3F/medium.jpg" data-pinit="registered" />
 
 目前@一起交换书吧在招募策划、线上维护、活动记录&总结等各种志愿者、管理员，感兴趣的筒子或有任何关于阅读的疑惑，欢迎联系鱼鱼~
 
@@ -127,7 +127,7 @@ Email：bookexchange@sina.com
 
 她先请大家回忆印象中祖父母的样子。然后给我们看了摄影师 Siky_H 用相机记录下了她87岁外婆去年初的样子和另外一部分外婆去年8月突发脑溢血后到现在的照片。
 
-<img alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DuBbHDgZ/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DuBbHDgZ/medium.jpg" data-pinit="registered" />
 
 确实我们大家与祖父母见面的频率（尤其是在外地读书的人）一般不高，每次见面很少会与他们一对一的面谈（不是去到了打声招呼，然后等到吃饭时隔着饭桌面对面），甚至就算是与祖父母同住，空闲时也有没有与他们聊）。
 
@@ -174,7 +174,7 @@ Lulu是南京大学金融本硕，研二在读，爱冒险爱旅游，随手查�
 4．  让事情合理安排。
 
 在工作中，每次因为拖沓被骂的时候，33都会重新反思，自己是为什么会拖。大体说来，不外乎出于以下三种心理：害怕，心烦，期待。经过一段以毒攻毒的血泪史，用压力逼自己行动已经成了她惯用方式了——给自己换个无处可逃的环境，或者给自己一个不得不做的任务（而且任务必须广而告之，让自己丢不起这个脸！）她相信只有这样一种会持续一段较长时间的压力，才会逼自己去反复思考自己的心理和行为特点，并不断尝试和实践适合自己的行动方法。
-<img alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/DuBbN4iF/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片8" src="http://pic.yupoo.com/chenluaihr_v/DuBbN4iF/medium.jpg" data-pinit="registered" />
 
 找一个不得不做的任务或环境，逼迫自己；相信改变的可能性；坚持尝试，尝试坚持；实现曲折向上的改善——33对于改善拖延症的信念
 
@@ -191,7 +191,7 @@ Lulu是南京大学金融本硕，研二在读，爱冒险爱旅游，随手查�
 通过分析总体需求，校园消费行为、行业等，在起步初期，她们选择较为容易制作的奶茶饮品产品。这些饮品能够快速制作，招揽顾客，建立口碑。通过分析竞争对手及自己的优劣势，“土司时代”推出自己制作的现烤土司，进一步吸引了顾客。
 
 在日常管理方面，主要是确定各个部门及分工。人事部负责排班，制作培训，效绩考核，奖惩实施；生产部则采购原料，盘点存货，严格执行生产流程，保证食品安全；财务部负责对账、报销及薪酬发放；最后由营销部来进行线上线下推广及社团合作联系。
-<img alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/DuBbOcRr/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片9" src="http://pic.yupoo.com/chenluaihr_v/DuBbOcRr/medium.jpg" data-pinit="registered" />
 
 对于校园咖啡馆，想要招揽更多的顾客，与社团合作是正确的选择。比如与学校社团有密切合作，为社团开会提供场地与饮品。
 
@@ -214,7 +214,7 @@ Lulu是南京大学金融本硕，研二在读，爱冒险爱旅游，随手查�
 <strong>9、如何用光圈快门表达内心所想</strong>
 
 王翔来自南京林业大学，其拍摄的一张南京玄武湖夜景照片在人人网上浏览量一周内破三万次 ，一组《我们的小南林》照片勾起了好几代南林人的回忆。
-<img alt="图片10" src="http://pic.yupoo.com/chenluaihr_v/DuBbTlnh/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片10" src="http://pic.yupoo.com/chenluaihr_v/DuBbTlnh/medium.jpg" data-pinit="registered" />
 
 对王翔来说，一个人出去是摄影，两个人是讨论教学，再多人就是搞活动，摄影需要安静。而按快门的动作多数时候是由感性控制的，不必太理性地去看待它。同一个场景，或许耳机里传来不同的旋律，拍出的照片就是不一样的，没有为什么。
 
@@ -267,7 +267,7 @@ TL即团队学习，是一种新型的学习模式，它通常由5-8个人组成
 TL与我们以往所接触到的学校教育完全不同，传统的教育更注重教师的讲授，成绩的考核，而团队学习更注重自我的修炼，通过集体学习的方式，让成员在其中发现自我，认识自我，并且可以感受到团队成员的强大，集体的智慧远大于个人，是一个重新认识自我，并认知他人和组织的过程。
 
 一次TL的流程如图:
-<img alt="图片11" src="http://pic.yupoo.com/chenluaihr_v/DuBbUCSv/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片11" src="http://pic.yupoo.com/chenluaihr_v/DuBbUCSv/medium.jpg" data-pinit="registered" />
 
 关于一个TL团队的组建流程可以移步[此处][12]进一步了解哦。
 
@@ -304,7 +304,7 @@ TL与我们以往所接触到的学校教育完全不同，传统的教育更注
 [@Amber_农][13]自称是一个身处水深火热经常被虐的死去活来的地产圈小菜鸟，即使在南宁也深感买房压力巨大，和我们一起分享她心水的成都万科18平小户型，让大家看到未来置业希望。
 
 万科18平米极小户型通过可变家具及共享空间，以及无处不在的收纳系统实现功能转换及最大化，共享空间，客厅/卧室/书房一体化，以满足青年生活及学习的基础需求，包括睡眠、收纳、卫浴、就餐、学习等。
-<img alt="图片12" src="http://pic.yupoo.com/chenluaihr_v/DuBbVcOb/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片12" src="http://pic.yupoo.com/chenluaihr_v/DuBbVcOb/medium.jpg" data-pinit="registered" />
 
 <strong>16、小而美的交流活动操作指南</strong>
 
@@ -334,7 +334,7 @@ TL与我们以往所接触到的学校教育完全不同，传统的教育更注
 
 我（[@芸之君][15]）虽然参与了活动的发起并负责整体的VI设计，却因当日有事无法到现场。在后期做资料整理时，浏览大家精心制作的PPT，仿佛也能闻到“美式”知识聚餐的美味香气。分享是一个双向学习的过程，相信到场的每一位分享者都获得了独特而又宝贵的经验和知识。而不同领域的相互交流，可以带来完全不一样的视野和思想的碰撞。期待这次活动能引发更多的思想风暴，活跃新思维；志气相投的小伙伴们能碰撞出更多的火花：D
 
- [1]: https://www.capechina.org/ai1ec_event/nanning-1/?instance_id=146
+ [1]: /ai1ec_event/nanning-1/?instance_id=146
  [2]: http://weibo.com/1758475701/AsUwieF5i
  [3]: http://weibo.com/summercapad
  [4]: http://weibo.com/yuyukafuka

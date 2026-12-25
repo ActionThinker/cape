@@ -65,4 +65,4 @@ tags:
 
 期待CAPE与我继续一起前行。
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/06/h_large_fdX3_716800001c421376.jpg
+ [1]: /img/opt/o-02f938521b.webp

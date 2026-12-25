@@ -93,7 +93,7 @@ tags:
 
 也许而今我看到的也只有冰山一角，但如果有机会，请一定来一趟日本，走一走平凡的街巷，看一眼井然有序的工厂，找一找博物馆里的历史，和大部分友好的日本人握一次手，和在日本奋斗的同胞们道一声“加油”。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2013/04/5-300x200.jpg" alt="5" />][5]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2013/04/5-300x200.jpg" alt="5" />][5]
 
 路还很长，我们一起努力。
 
@@ -101,4 +101,4 @@ tags:
  [2]: http://pic.yupoo.com/chenluaihr_v/COMgaG2C/medium.jpg
  [3]: http://pic.yupoo.com/chenluaihr_v/COMgaPpM/medium.jpg
  [4]: http://pic.yupoo.com/chenluaihr_v/COMgb3ab/medium.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2013/04/5.jpg
+ [5]: /img/opt/o-da4a85e583.webp

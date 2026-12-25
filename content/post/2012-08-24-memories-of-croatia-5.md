@@ -32,15 +32,15 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/dZjmz"><img title="Hosted by imgur.com" src="http://i.imgur.com/dZjmzl.jpg" alt="" /></a>
+<a href="http://imgur.com/dZjmz"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/dZjmzl.jpg" alt="" /></a>
 </p>
 
 <p>
-<a href="http://imgur.com/Imefy"><img title="Hosted by imgur.com" src="http://i.imgur.com/Imefyl.jpg" alt="" /></a>
+<a href="http://imgur.com/Imefy"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/Imefyl.jpg" alt="" /></a>
 </p>
 
 <p>
-<a href="http://imgur.com/z3lzm"><img title="Hosted by imgur.com" src="http://i.imgur.com/z3lzml.jpg" alt="" /></a><br /> 和中国学生相比，欧洲学生显得较为成熟。很多人看上去比我还要老。所以第一次给他们上课时，很多人都误以为我只有16岁（在这里窃喜一下，呵呵）。这里的课堂和中国课堂氛围完全不同，学生有穿拖鞋来的，有带篮球来的，有两手空空来的，有带着各种零食来的。但是上课时候都会很集中，也很喜欢问问题，很喜欢和老师讨论。所以上课氛围很轻松。课下我们会一起打雪仗，做游戏。
+<a href="http://imgur.com/z3lzm"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/z3lzml.jpg" alt="" /></a><br /> 和中国学生相比，欧洲学生显得较为成熟。很多人看上去比我还要老。所以第一次给他们上课时，很多人都误以为我只有16岁（在这里窃喜一下，呵呵）。这里的课堂和中国课堂氛围完全不同，学生有穿拖鞋来的，有带篮球来的，有两手空空来的，有带着各种零食来的。但是上课时候都会很集中，也很喜欢问问题，很喜欢和老师讨论。所以上课氛围很轻松。课下我们会一起打雪仗，做游戏。
 </p>
 
 <p>
@@ -48,11 +48,11 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/HOJqF"><img title="Hosted by imgur.com" src="http://i.imgur.com/HOJqFl.jpg" alt="" /></a>
+<a href="http://imgur.com/HOJqF"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/HOJqFl.jpg" alt="" /></a>
 </p>
 
 <p>
-<a href="http://imgur.com/LPMK0"><img title="Hosted by imgur.com" src="http://i.imgur.com/LPMK0l.jpg" alt="" /></a>
+<a href="http://imgur.com/LPMK0"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/LPMK0l.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -60,7 +60,7 @@ tags:
 </p>
 
 <p>
-<img title="Hosted by imgur.com" src="http://i.imgur.com/67UHgl.jpg" alt="" />
+<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/67UHgl.jpg" alt="" />
 </p>
 
 <p>
@@ -68,5 +68,5 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/xTt2J"><img title="Hosted by imgur.com" src="http://i.imgur.com/xTt2Jl.jpg" alt="" /></a><br /> <a href="http://imgur.com/aXK5a"><img title="Hosted by imgur.com" src="http://i.imgur.com/aXK5al.jpg" alt="" /></a>
+<a href="http://imgur.com/xTt2J"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/xTt2Jl.jpg" alt="" /></a><br /> <a href="http://imgur.com/aXK5a"><img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/aXK5al.jpg" alt="" /></a>
 </p>

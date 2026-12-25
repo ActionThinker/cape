@@ -53,15 +53,15 @@ tags:
 
 多脏啊！我听了毛骨悚然。让我更心寒的是，15、16岁贫民区的小女孩也卖淫，价格估计是我们餐桌上一瓶水的价钱，卖完以后拿钱买毒品，循环着如此度日。
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn051/20110324/1840/b_large_iMAA_21e10004a65c5c40.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="image_operate_79331300964696387" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn051/20110324/1840/b_large_iMAA_21e10004a65c5c40.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="image_operate_79331300964696387" />
 
 在美国读书、阿根廷实习学西语的林小姐，极致风韵的上海女人，也是我的高中同学。她来接我吃午饭的时候，tan look低胸连身短裙，我们在商业区的河边餐厅里吃饭。（林小姐目前单身，有意者可询）
 
-<img title="photo-media" src="http://fmn.xnpic.com/fmn050/20110324/1855/b_large_xuQS_22480001608b5c41.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.xnpic.com/fmn050/20110324/1855/b_large_xuQS_22480001608b5c41.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="" />
 
 我背着从欢欢师姐那里借来的大背包，拖着行李，忘记了阿根廷在南半球是夏天，还穿着毛靴，整个背包客的模样，一脸倦容，与林小姐形成鲜明对比。林小姐，给你面子吧，拿我这么丑加残的照片对比你的美照！（这其实是从南极回来后临走那天拍的，不过着装都一样，除了黄色小包是后来回来时候买的，后几回再说！）
 
-<img title="photo-media" src="http://fmn.xnpic.com/fmn050/20110324/1900/b_large_Pau7_2f97000481d25c42.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="image_operate_10801300964740471" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.xnpic.com/fmn050/20110324/1900/b_large_Pau7_2f97000481d25c42.jpg" alt="我的南极日志连载（一）布宜諾斯艾利斯，拉丁美洲的巴黎？" name="image_operate_10801300964740471" />
 
 餐厅送的前菜，是不是看了口水都流出来了呢？欢迎来到阿根廷！
 
@@ -71,4 +71,4 @@ by isabella
 
 更多请阅读：[Isabella的南极日记][1]
 
- [1]: http://www.capechina.org/2011/09/isabella-s-antarctic-diary/
+ [1]: /2011/09/isabella-s-antarctic-diary/

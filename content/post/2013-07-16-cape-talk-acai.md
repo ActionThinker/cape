@@ -27,7 +27,7 @@ tags:
 <strong>文/小昱 </strong>
 </p>
 
-<strong>[<img alt="1367932249" src="https://www.capechina.org/wp-content/uploads/2013/07/1367932249.png" />][1]</strong>
+<strong>[<img loading="lazy" decoding="async" alt="1367932249" src="/wp-content/uploads/2013/07/1367932249.png" />][1]</strong>
 
 <strong>【编者按】</strong>
 
@@ -61,7 +61,7 @@ MaD的社会企业峰会为阿菜解开了在内心难解的心结，bottle drea
 
 于是，全球社会创新采访的想法应运而生。
 
-[<img alt="5176ddf531879" src="https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879.jpg" />][4]
+[<img loading="lazy" decoding="async" alt="5176ddf531879" src="/wp-content/uploads/2013/07/5176ddf531879.jpg" />][4]
 
 #### <strong>追梦，让梦想照进现实</strong>
 
@@ -136,8 +136,8 @@ MaD的社会企业峰会为阿菜解开了在内心难解的心结，bottle drea
 <embed src="http://player.opengg.me/player.php/sid/XNTMyOTUzMzE2/v.swf" quality="high" allowScriptAccess="sameDomain" allowFullscreen="true" type="application/x-shockwave-flash">
 </embed>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/07/1367932249.png
+ [1]: /wp-content/uploads/2013/07/1367932249.png
  [2]: http://weibo.com/woocai
  [3]: http://www.dreamore.com/projects/10910.html
- [4]: https://www.capechina.org/wp-content/uploads/2013/07/5176ddf531879.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2013/07/5176d3114c1f2.jpg
+ [4]: /wp-content/uploads/2013/07/5176ddf531879.jpg
+ [5]: /img/opt/o-747a50e9c5.webp

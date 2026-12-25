@@ -29,7 +29,7 @@ tags:
 
 <dl id="">
 <dt>
-<span><img src="https://www.capechina.org/wp-content/uploads/2014/07/give-music-a-chance.jpg" alt="" /></span>
+<span><img loading="lazy" decoding="async" src="/wp-content/uploads/2014/07/give-music-a-chance.jpg" alt="" /></span>
 </dt>
 
 <dt>
@@ -54,7 +54,7 @@ tags:
 
 <dl id="">
 <dt>
-<img src="http://pic.yupoo.com/chenluaihr_v/DWyB4MgB/yQToJ.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DWyB4MgB/yQToJ.jpg" alt="" />
 </dt>
 
 <dd>
@@ -73,7 +73,7 @@ tags:
 <span><strong>能力建设和可持续的运作</strong></span>
 
 <div>
-<img src="https://www.capechina.org/wp-content/uploads/2014/07/Gert-Schrijvers-giving-initiation-course-in-repair-techniques-of-string-instruments-in-Ramallah-May-2006.jpg" alt="" /></p>
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/07/Gert-Schrijvers-giving-initiation-course-in-repair-techniques-of-string-instruments-in-Ramallah-May-2006.jpg" alt="" /></p>
 
 <p>
 <span>当地人学习修理乐器</span>
@@ -92,7 +92,7 @@ tags:
 
 <dl id="">
 <dt>
-<img src="https://www.capechina.org/wp-content/uploads/2014/07/在金沙萨（刚果）音乐学校的学生进行表演.jpg" alt="" />
+<img loading="lazy" decoding="async" src="/img/opt/o-cda24d6df8.webp" alt="" />
 </dt>
 
 <dd>
@@ -108,7 +108,7 @@ tags:
 
 <dl id="">
 <dt>
-<img src="https://www.capechina.org/wp-content/uploads/2014/07/海地音乐学校的学生在为音乐会进行排练.jpg" alt="" />
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/07/海地音乐学校的学生在为音乐会进行排练.jpg" alt="" />
 </dt>
 
 <dd>
@@ -124,7 +124,7 @@ tags:
 
 <dl id="">
 <dt>
-<img src="http://pic.yupoo.com/chenluaihr_v/DWyB3Cza/Y1654.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DWyB3Cza/Y1654.jpg" alt="" />
 </dt>
 
 <dd>

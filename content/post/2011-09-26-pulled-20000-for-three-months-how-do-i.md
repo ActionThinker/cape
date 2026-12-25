@@ -64,4 +64,4 @@ by Isabella
 
 更多请阅读：[Isabella的南极日记][1]
 
- [1]: https://www.capechina.org/2011/09/isabella-s-antarctic-diary/
+ [1]: /2011/09/isabella-s-antarctic-diary/

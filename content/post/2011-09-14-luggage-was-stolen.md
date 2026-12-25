@@ -33,7 +33,7 @@ By Rebecca Chen
 
 虽经历这个行李遭窃门加德里警察局调戏门，但并不改变我对印度的热爱。毕竟凡事都有好有坏，切不可因噎废食。只能把它当做经历和教训，不可当做阴影和痛恨的源泉。在印度的经历真的也算是完整了，呵呵，自己连警察局都闯荡了，也算是一段不可思议的经历吧。
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/16-300x187.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/09/16-300x187.jpg" alt="" />][1]
 
 本文链接：[http://www.capechina.org/2011/09/luggage-was-stolen/][2] ‎
 欢迎大家关注Rebecca的微博<strong>[@海绵毛毛胖大星][3]</strong>。[
@@ -41,8 +41,8 @@ By Rebecca Chen
 
 阅读更多Rebecca的经历：[Incredible India — 行者无疆，梦开始的地方][5]
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/16.jpg
- [2]: http://www.capechina.org/2011/09/luggage-was-stolen/ ‎
+ [1]: /img/opt/o-48bba18326.webp
+ [2]: /2011/09/luggage-was-stolen/ ‎
  [3]: http://weibo.com/rebeccawanyi
- [4]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
+ [4]: /wp-content/uploads/2011/09/%EF%BC%91.jpg
  [5]: ../2011/09/rural-paradise/ https://www.capechina.org/2011/08/rebecca-india/

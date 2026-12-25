@@ -24,7 +24,7 @@ tags:
 </p>
 
 <p>
-  从6月13日注册<a href="https://www.capechina.org/" target="_blank"> https://www.capechina.org</a>到今日，一共是2个月零12天，我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享者超过20多名社区成员，邮件讨论组接近600封邮件。
+  从6月13日注册<a href="/" target="_blank"> https://www.capechina.org</a>到今日，一共是2个月零12天，我们的社区团队从两三个人的探讨到今日拥有包括项目协助者和分享者超过20多名社区成员，邮件讨论组接近600封邮件。
 </p>
 
 <p>
@@ -50,43 +50,43 @@ tags:
 <div>
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC8CnNDKHKHAATQjQRTdtcZNtOXSSW2SSIKJJLbMZaHQUOsJdQ-IfR9LwOsRTUkZyXL..pyZdaHLbgpXgYzcZSSPqQpTQdYim" alt="" />2,857 访问数
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC8CnNDKHKHAATQjQRTdtcZNtOXSSW2SSIKJJLbMZaHQUOsJdQ-IfR9LwOsRTUkZyXL..pyZdaHLbgpXgYzcZSSPqQpTQdYim" alt="" />2,857 访问数
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCcJxIJIJAAP5a5PFfyUYL0JXOQTJNcHVHVIjKmYcMOMOIJOqJXPfI9LaL0P5a5UY..owaFVmMOgmVmUYdwSvOqQTUyeklF" alt="" />1,446 唯一身份访问者
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACCCcJxIJIJAAP5a5PFfyUYL0JXOQTJNcHVHVIjKmYcMOMOIJOqJXPfI9LaL0P5a5UY..owaFVmMOgmVmUYdwSvOqQTUyeklF" alt="" />1,446 唯一身份访问者
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC-A5NmE8IEAALxqaU4OpWqLIL7QrSKIQEZDzLoLCYZTvQrH0KVHbTGJjJmYWWOXKgB..f3Z4TcM3jFSmmscZOsP1NtQRd1ar" alt="" />17,342 浏览量
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC-A5NmE8IEAALxqaU4OpWqLIL7QrSKIQEZDzLoLCYZTvQrH0KVHbTGJjJmYWWOXKgB..f3Z4TcM3jFSmmscZOsP1NtQRd1ar" alt="" />17,342 浏览量
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApdN.qwUDgsAAZFxWxgUOgvhUiDlagmSiWIRGpwkfmUxnukh4Y.j4rphVaz5usUk14qpBfSpsejuMsFge..pBg-pdhxirpqfn" alt="" />6.07 每次访问页数
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApdN.qwUDgsAAZFxWxgUOgvhUiDlagmSiWIRGpwkfmUxnukh4Y.j4rphVaz5usUk14qpBfSpsejuMsFge..pBg-pdhxirpqfn" alt="" />6.07 每次访问页数
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..YyyhYXtgAAcOtUsIQ-m0iiuLvriIQGPJLX2SkyrTTrodWqWsiiZ5kmZA5bTpOHplZaT5W-S3XRUcaOkxZ-QebJfETWeSPf" alt="" />00:06:42 平均网站停留时间
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..YyyhYXtgAAcOtUsIQ-m0iiuLvriIQGPJLX2SkyrTTrodWqWsiiZ5kmZA5bTpOHplZaT5W-S3XRUcaOkxZ-QebJfETWeSPf" alt="" />00:06:42 平均网站停留时间
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAS9..KqeRjxAAaBgYgMpQoNmmmxhhlypIo8qqV7WcO7REDyLxGkDSBjEvHlIDJeIoJnD6IqJ2GZE3IiHHFnD7EkDjGsLkC2EB" alt="" />18.34% 跳出率
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAS9..KqeRjxAAaBgYgMpQoNmmmxhhlypIo8qqV7WcO7REDyLxGkDSBjEvHlIDJeIoJnD6IqJ2GZE3IiHHFnD7EkDjGsLkC2EB" alt="" />18.34% 跳出率
 </div>
 </div>
 
 <div>
 <div>
-<img src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxAsHsHtitiAAxWqes8..dan6cElznEXofwcWbusHyucOnNhdy5y5k5YgZfd9Xz0fsu.Aw7tPhFoVwhhFeL3xz.fPphxW608w" alt="" />49.63% 新访问次数百分比
+<img loading="lazy" decoding="async" src="https://chart.googleapis.com/chart?cht=ls&chs=75x18&chco=0077cc&chm=B%2Ce6f2fa%2C0%2C0.0%2C0.0&chd=e%3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxAsHsHtitiAAxWqes8..dan6cElznEXofwcWbusHyucOnNhdy5y5k5YgZfd9Xz0fsu.Aw7tPhFoVwhhFeL3xz.fPphxW608w" alt="" />49.63% 新访问次数百分比
 </div>
 </div>
 </div>
@@ -108,7 +108,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg"><img title="CAPE_cape" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape1.jpg" alt="" /></a><a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_cape.jpg"><br /> </a>
+<a href="/wp-content/uploads/2011/08/CAPE_cape1.jpg"><img loading="lazy" decoding="async" title="CAPE_cape" src="/wp-content/uploads/2011/08/CAPE_cape1.jpg" alt="" /></a><a href="/wp-content/uploads/2011/08/CAPE_cape.jpg"><br /> </a>
 </p>
 
 <p>
@@ -116,7 +116,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg"><img title="CAPE_C" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_C.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/08/CAPE_C.jpg"><img loading="lazy" decoding="async" title="CAPE_C" src="/wp-content/uploads/2011/08/CAPE_C.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -124,7 +124,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg"><img title="CAPE_A" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_A.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/08/CAPE_A.jpg"><img loading="lazy" decoding="async" title="CAPE_A" src="/wp-content/uploads/2011/08/CAPE_A.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -132,7 +132,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg"><img title="CAPE_P" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_P.jpg" alt="" /></a><strong></strong>
+<a href="/wp-content/uploads/2011/08/CAPE_P.jpg"><img loading="lazy" decoding="async" title="CAPE_P" src="/wp-content/uploads/2011/08/CAPE_P.jpg" alt="" /></a><strong></strong>
 </p>
 
 <p>
@@ -140,7 +140,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg"><img title="CAPE_E" src="http://www.capechina.org/wp-content/uploads/2011/08/CAPE_E.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/08/CAPE_E.jpg"><img loading="lazy" decoding="async" title="CAPE_E" src="/wp-content/uploads/2011/08/CAPE_E.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -152,7 +152,7 @@ tags:
 </p>
 
 <p>
-  关于CAPE最新介绍，<span><strong><a href="http://www.capechina.org/about-cape/"><span>点击查看</span></a></strong></span>
+  关于CAPE最新介绍，<span><strong><a href="/about-cape/"><span>点击查看</span></a></strong></span>
 </p>
 
 <p>

@@ -28,7 +28,7 @@ tags:
 </p>
 
 <p>
-<img src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjMVsPQ7eFkGKnfhMKkbyEE3e1W5Tniy0s=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/FoVlYgHbOkjMVsPQ7eFkGKnfhMKkbyEE3e1W5Tniy0s=.jpg" alt="" />
 </p>
 
 前些时候，收到交大学妹Anna的邀请函，希望我回学校分享自己的职场心得给即将踏入社会的新鲜人。尤其是，在忙碌的生活中，如何继续发挥正面影响力，传承AIESEC的精神。

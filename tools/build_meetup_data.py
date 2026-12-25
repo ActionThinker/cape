@@ -121,7 +121,7 @@ def main():
     THUMB_DIR = os.path.join(ROOT, "static", "img", "meetup")
     os.makedirs(THUMB_DIR, exist_ok=True)
     for f in os.listdir(THUMB_DIR):
-        if f.startswith("meetup-") and f.endswith(".jpg"):
+        if f.startswith("meetup-") and (f.endswith(".jpg") or f.endswith(".webp")):
             os.remove(os.path.join(THUMB_DIR, f))
     photos = []
     for r in rows:
@@ -143,10 +143,10 @@ def main():
             continue
         if w < 400 or h > w:
             continue
-        if w > 440:
-            im = im.resize((440, max(1, round(h * 440 / w))), Image.LANCZOS)
-        name = "meetup-%02d.jpg" % (len(photos) + 1)
-        im.save(os.path.join(THUMB_DIR, name), "JPEG", quality=78, optimize=True)
+        if w > 360:
+            im = im.resize((360, max(1, round(h * 360 / w))), Image.LANCZOS)
+        name = "meetup-%02d.webp" % (len(photos) + 1)
+        im.save(os.path.join(THUMB_DIR, name), "WEBP", quality=70, method=4)
         photos.append({"image": img, "thumb": "/img/meetup/" + name, "city": r["city"],
                        "title": r["title"], "url": r["url"]})
 

@@ -27,7 +27,7 @@ tags:
   文/Yuri
 </p>
 
-<img alt="2014-01-26+17.31.15" src="http://pic.yupoo.com/chenluaihr_v/DEYTXovn/D7l17.jpg" />
+<img loading="lazy" decoding="async" alt="2014-01-26+17.31.15" src="http://pic.yupoo.com/chenluaihr_v/DEYTXovn/D7l17.jpg" />
 
 <p dir="ltr">
   “Face the facts of being what you are, for that is what changes what you are.”
@@ -53,7 +53,7 @@ tags:
 
 从大学算起，我已经参与义工活动近10年，活动范畴也相对多元化：义教，护理，宣传爱滋病，身体健康，团队领袖营等等。因长期参与义工活动， 我也积攒了丰富的人脉，也累积了不少筹资、 捐赠的资源。 我想就如创业一样，当你有了一定的工作经验，希望能够自己独当一面，用自己的创业行动去实现自己的目标和价值。 为服务中心当义工其实也像是打工一样，总会看到天外有天，有意一试个人能力，往外闯闯, 让自己的创新想法落地，给希望服务的人带来可见的改变。况且，这样策划活动会更有灵活性，也可以避免行政事务。所以到今年年头，我开始从义工服务中心跳出来，用自己的人力物力，一脚踢策划活动。
 
-<img alt="2014-01-26+16.49.11" src="http://pic.yupoo.com/chenluaihr_v/DEYTShin/rHkw.jpg" />
+<img loading="lazy" decoding="async" alt="2014-01-26+16.49.11" src="http://pic.yupoo.com/chenluaihr_v/DEYTShin/rHkw.jpg" />
 
 <p dir="ltr">
   受前人经验影响，我发起了一个以物易物活动。活动目的主要有两点：
@@ -75,7 +75,7 @@ tags:
   香港地少人多，公共空间不足，要在实地环境进行公共活动并不容易，需要向路政署申请场地。一切就绪， 物资都已准备好。 虽然如此，当天活动地点和反应始终也是未知之数，我因此都抱着不安的心情，害怕不能达到活动的意义和目的。幸好，好兄弟的扶持才令我不太彷徨。我在深水埗一个十字路口摊下长布，放下物品。刚巧我选了星期天下午四时半，这时候通常街市减价，低收入家庭会纷纷出动。活动正好可以推广适当分配资源，亦有机会听到居民的想法、需要和意见。其中读国际学校的海外人士到来，更添了不少气氛。
 </p>
 
-<img alt="IMG-20140126-WA0009" src="http://pic.yupoo.com/chenluaihr_v/DEYTSSGl/BZe3n.jpg" />
+<img loading="lazy" decoding="async" alt="IMG-20140126-WA0009" src="http://pic.yupoo.com/chenluaihr_v/DEYTSSGl/BZe3n.jpg" />
 
 <p dir="ltr">
   由此次经历，我对change maker的理解也加深了。<b><b> </b></b>

@@ -125,4 +125,4 @@ tags:
 
 6月8日写于巴西里约热内卢
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/06/b_large_Sswt_32210000b60e1261.jpg
+ [1]: /img/opt/o-1241355ace.webp

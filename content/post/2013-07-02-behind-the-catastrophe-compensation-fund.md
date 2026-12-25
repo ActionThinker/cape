@@ -34,7 +34,7 @@ tags:
 
 范伯格向台下的听众们介绍了基金放款的具体安排，和赔付标准。基金管理团队预定<span>6</span><span>月</span><span>15</span><span>日截止登记申请抚慰补助款，</span><span>6</span><span>月</span><span>30</span><span>日将审核申请，并分发款项。基金寄</span>已根据死亡受伤名单，给可能会申请抚慰补助款者寄出通知。此次除了<span>3</span><span>名死者之外，还有超过</span><span>260</span><span>多名伤者住院，超过</span><span>14</span><span>人做了不同程度的截肢手术。拨款会根据受伤程度、住院时长、受害者已购买的保险情况等客观因素衡量赔付标准。范伯格的正职是律师，基金管理团队内的成员也多有法律背景。他们丰富的案件调解能力、和在从业中练就的辨识证据、鉴别真伪的火眼金睛，还有出色的与客户沟通的能力，都是让他们能够保证这样大额的基金公平分配的基础。</span>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/CYN1yIm0/nQboH.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/CYN1yIm0/nQboH.jpg" />
 
 波士顿爆炸案一发生，就有许多私营公司高层给波士顿市长打电话，表示捐款意向，希望能够帮助在灾难中的受难者。波士顿市长万宁路<span>(Thomas M. Menino)</span><span>和麻州州长</span>帕特里克(Deval L. Patrick)快速宣布成立波士顿壹基金，并开始接受捐款。随后机构快速组建了管理队伍，并着手准备各类文书，随后向国税局<span>(IRS)</span><span>递交了</span><span>501</span><span>（</span><span>C) (3)</span><span>免税申请。在</span><span>4</span><span>月</span><span>24</span><span>日，基金捐款已经达到了</span><span>2</span><span>千万，</span><span>5</span><span>月</span><span>13</span><span>日，国税局正式通知波士顿壹基金符合</span><span>501</span><span>（</span><span>C) (3)</span><span>机构规定，授予它免税资格。截止</span><span>6</span><span>月</span><span>15</span><span>日，赔付申请截止日期之计，捐款已经超过了</span><span>4700</span><span>万，目前还在不断增长。壹基金此次收到了许多来自私营部门的捐款，包括金融界、医疗界在内的许多大公司都慷慨解囊。</span>律师范伯格接受了州长和市长的任命，担任基金的管理人，这次他仍旧是提供志愿服务（<span>Pro Bono</span><span>）</span>
 

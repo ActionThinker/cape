@@ -1,6 +1,6 @@
 ---
-title: "卢琦）"
+title: "卢琦"
 type: writers
-byline: "卢琦）"
+byline: "卢琦"
 url: "/writers/卢琦/"
 ---

@@ -27,7 +27,7 @@ tags:
   文/潘美怡
 </p>
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2708414.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDCzMAMhVI+Fnhi3TQjs7jj1tyXRUlgPAH8=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2708414.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/aVgSKcrYjDCzMAMhVI+Fnhi3TQjs7jj1tyXRUlgPAH8=.jpg" alt="" /></a>
 （帮小朋友改数学题）
 
 今晚是第二次去 做志工，给新移民家庭的小朋友做课程（通识自然课）上的辅导。
@@ -57,4 +57,4 @@ tags:
 
 BTW，我是一个“状况不断”的志工，我叫“白羊姐姐”。
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/06/22-e1340529736338.jpg
+ [1]: /img/opt/o-c40719edd6.webp

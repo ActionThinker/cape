@@ -45,7 +45,7 @@ tags:
 
 <strong>武志娟</strong>  西安农夫市集发起人、创始人
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DSYN1qLP/KsX4e.png" alt="无标题2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DSYN1qLP/KsX4e.png" alt="无标题2" />
 
 一个曾经的帝都职业人，机缘巧合参加了北京的农夫市集，加上小孩降生后对于食品行业的思考，让她辞掉工作，来到陌生的西安，开始了自己追求纯自然食品的社会创新探寻之路。
 

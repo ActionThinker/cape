@@ -26,7 +26,7 @@ tags:
   文/刘虹桥      图/Lan Hue
 </p>
 
- [<img title="1" src="http://www.capechina.org/wp-content/uploads/2012/03/1.jpg" alt="" />][1]
+ [<img loading="lazy" decoding="async" title="1" src="/img/opt/o-566eb3c47a.webp" alt="" />][1]
 
 <p>
   在越南顺化市Vo Thi Sau街道的拐角处有一家特殊的茶室。这家装修古朴的茶室基本使用竹木家具，供应传统的顺化绿茶和越南茶点，价格公道。在茶室显眼的位置挂着一块小黑板，上面画着简单的手语手势，诸如“你好”，“谢谢”，“再来一杯”——在点单的时候，你也许需要用这些手势和患有听说障碍的服务生交流。
@@ -73,7 +73,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/03/2.jpg"></a>
+<a href="/img/opt/o-2fd2afca53.webp"></a>
 </p>
 
 <p>
@@ -141,7 +141,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/03/3.jpg"><img title="3" src="http://www.capechina.org/wp-content/uploads/2012/03/3-e1331029593417.jpg" alt="" /></a>
+<a href="/img/opt/o-64a394cfa2.webp"><img loading="lazy" decoding="async" title="3" src="/wp-content/uploads/2012/03/3-e1331029593417.jpg" alt="" /></a>
 </p>
 
 <strong>成长中的大家庭</strong>
@@ -166,4 +166,4 @@ Marichia坦承：“并不是因为我们做得有多好，而是他们的选择
 
 本文<a href="http://spirit.geowhy.org/archives/1332" target="_blank">原文</a>发表于＜中国财富＞杂志2012年3月刊
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/1.jpg
+ [1]: /img/opt/o-566eb3c47a.webp

@@ -25,7 +25,7 @@ tags:
   文/叶雪冰 姜新颖
 </p>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGgFsh/fxQn4.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGgFsh/fxQn4.png" data-pinit="registered" />
 
 这是贵港的首场CAPE Meetup，也是贵港的第一次青年文化沙龙活动。在这个安宁的广西小城里，我们的活动从无到有，从开始的忐忑到后来的欣喜，不得不说过程本身已经是一种收获。
 
@@ -41,13 +41,13 @@ tags:
 
 这个游戏成功炒热了现场的气氛，大家都没有了之前的小拘谨。而红包中的“南京包吃包住包玩包导游”也惹得小伙伴们一阵眼红呀~
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGoihx/sKT1a.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGoihx/sKT1a.png" data-pinit="registered" />
 
 <strong>Part 2 视野分享</strong>
 
 第一位分享者是林肯，一个爱思考爱生活的人。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGrFzY/xeE3u.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGrFzY/xeE3u.png" data-pinit="registered" />
 
 他分享的主题是“做一个人独立思考的人”。每天我们会有许多新闻、信息，但大多数人都会选择直接接受而不是经过思考。许多新闻甚至会假以专家的头衔，但越是简单笼统的信息，它的真实度就越是值得怀疑。我们需要的是真相？还是符合需要的真相？我们该如何甄别这些信息的真假？
 
@@ -61,7 +61,7 @@ tags:
 
 第二位分享者是热爱课外活动的杨祎翰。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDeNlk/7r1Bj.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDeNlk/7r1Bj.jpg" data-pinit="registered" />
 
 <span>他分享的内容是“暑期实践可以这么来”。当代大学生的现状是大多数人通过媒体了解实况，导致思考力和行动力都比较弱，而这一切的根源都是因为大多数人：看而不做。他通过大学时在社团做“平遥古城类景区环境保护措施”的暑期实践项目为背景，谈了他对大学生创新实践活动的理解和感想。</span>
 
@@ -71,7 +71,7 @@ tags:
 
 第三位分享者是活动的组织者之一黄姗（[@Amie-闪闪][1]），她分享的主题是“Equip yourself in web 2.0”。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGttr0/rCrps.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGttr0/rCrps.png" data-pinit="registered" />
 
 她从技能/专业知识、软实力、个人基础三个方面，分享了在开放教育的时代，我们怎样获取我们想要的资源来达到我们的目标。
 
@@ -93,7 +93,7 @@ tags:
 
 第四个分享者也是这次活动的组织者，姜新颖。现在是一名语文教师。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGxZrL/3hSau.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGxZrL/3hSau.png" data-pinit="registered" />
 
 她分享的主题是“阅读？悦读~”。
 
@@ -133,7 +133,7 @@ tags:
 
 最后一位分享者是一名16岁的高二女生陈铭。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGDbon/kL30O.png" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGDbon/kL30O.png" data-pinit="registered" />
 
 陈铭是分享者中唯一的高中生，年龄虽小但有着自己独到的思考。她就读于南宁二中，2013年暑假参加了“哈佛大学中美学生领袖峰会”（HSYLC），与全国优秀高中生、哈佛大学本科生等交流学习。其后成立广西第一个HSYLC社团，作为第一支队伍参加China Thinks Big竞赛，制作完成了关于壮族文化的原创纪录片《留住山歌》（链接：[http://v.youku.com/v\_show/id\_XNjYzNTczMDI4.html）][10]，并得到来自哈佛大学、清华大学与复旦大学的评审教授的认可。
 
@@ -165,7 +165,7 @@ tags:
 
 <strong>第一组</strong>讨论的是如何提高时间利用效率
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDxr7g/KdRvE.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDxr7g/KdRvE.jpg" data-pinit="registered" />
 
 他们为我们展示他们的讨论成果
 
@@ -201,7 +201,7 @@ tags:
 
 <strong>第二组</strong>讨论的是如何提高应用英语能力
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDtBFi/N3NSw.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDtBFi/N3NSw.jpg" data-pinit="registered" />
 
 他们为我们展示他们的讨论成果
 
@@ -231,7 +231,7 @@ III. W：writing/week
 
 <strong>第三组</strong>讨论的是如何坚持锻炼
 
-<img alt="DSC_0625_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDveqo/y9sEB.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="DSC_0625_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDveqo/y9sEB.jpg" data-pinit="registered" />
 
 他们为我们展示他们的讨论成果：
 
@@ -259,7 +259,7 @@ III. W：writing/week
 
 <strong>第四组</strong>讨论的是如何早起
 
-<img alt="DSC_0614_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDrZB5/yxgJC.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="DSC_0614_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDrZB5/yxgJC.jpg" data-pinit="registered" />
 
 他们为我们展示讨论成果
 
@@ -289,7 +289,7 @@ Day22~30为过了这一段你就赢了期（A）：以养成习惯为目标，�
 
 <strong>Part 4 总结，反馈收集，合影</strong>
 
-<img alt="DSC_0649_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDzHbW/tRECg.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="DSC_0649_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDzHbW/tRECg.jpg" data-pinit="registered" />
 
 最后旁观了全程活动的摩尔书吧老板很感概，三个刚认识了半个月的姑娘，一起组织了这次活动，创造了贵港青年的新型社会联结，很不易，但它的成功，也再一次说明了年轻人，不要害怕，要敢想与敢做。
 

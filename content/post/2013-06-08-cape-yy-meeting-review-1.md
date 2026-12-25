@@ -21,7 +21,7 @@ tags:
 
 ---
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/06/QQ截图20130608230925.jpg"></a>
+<a href="/img/opt/o-10d1e010a6.webp"></a>
 </p>
 
 <p>

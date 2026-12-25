@@ -27,7 +27,7 @@ tags:
 </p>
 
 <p dir="ltr">
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DFYJOGk7/StLX7.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DFYJOGk7/StLX7.jpg" />
 </p>
 
 <p dir="ltr">

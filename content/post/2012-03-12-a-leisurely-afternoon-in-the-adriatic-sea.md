@@ -46,7 +46,7 @@ tags:
 </p>
 
 <p>
-    发呆。<br /> <a href="http://www.capechina.org/wp-content/uploads/2012/03/22.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2012/03/22-e1331553119963.jpg" alt="" /></a><br /> 刚到Opatija时，和我同行的几位亚洲人都有一股疑问，怎麼没看到人山人海的游客，这裡不是最有名的度假胜地吗？面对如此漂亮的海湾，第二个疑问是：「怎麼没有香蕉船？」
+    发呆。<br /> <a href="/img/opt/o-36f024666e.webp"><img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2012/03/22-e1331553119963.jpg" alt="" /></a><br /> 刚到Opatija时，和我同行的几位亚洲人都有一股疑问，怎麼没看到人山人海的游客，这裡不是最有名的度假胜地吗？面对如此漂亮的海湾，第二个疑问是：「怎麼没有香蕉船？」
 </p>
 
 <p>
@@ -58,7 +58,7 @@ tags:
 </p>
 
 <p>
-    我反问他：「那你们的生活又如何度过？」<br /> <a href="http://www.capechina.org/wp-content/uploads/2012/03/33.jpg"><img title="33" src="http://www.capechina.org/wp-content/uploads/2012/03/33-e1331553192540.jpg" alt="" /></a><br /> 在家裡陪小孩、和朋友在户外喝酒聊天、在公园裡和情人谈情说爱、亦或找间餐厅，享受美好的晚餐，然后六日就到郊外的房子，除草浇水，总之大部分时间都和最亲密的人在一起。不知道是否大多数欧洲人都过著这种生活，还是比较高收入的一群，才有这种每个人梦寐以求的生活，但是每天五点过后，札格雷布街头上处处都是以上场景。
+    我反问他：「那你们的生活又如何度过？」<br /> <a href="/wp-content/uploads/2012/03/33.jpg"><img loading="lazy" decoding="async" title="33" src="/wp-content/uploads/2012/03/33-e1331553192540.jpg" alt="" /></a><br /> 在家裡陪小孩、和朋友在户外喝酒聊天、在公园裡和情人谈情说爱、亦或找间餐厅，享受美好的晚餐，然后六日就到郊外的房子，除草浇水，总之大部分时间都和最亲密的人在一起。不知道是否大多数欧洲人都过著这种生活，还是比较高收入的一群，才有这种每个人梦寐以求的生活，但是每天五点过后，札格雷布街头上处处都是以上场景。
 </p>
 
 <p>
@@ -89,4 +89,4 @@ tags:
     即使狠忙，午后的一杯咖啡，看著人来人往的忠孝东路，是否也有置身欧洲的感觉呢？建筑不一样又何妨，随时随地享受简单生活才是人生哲学。
 </p>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/14.jpg
+ [1]: /wp-content/uploads/2012/03/14.jpg

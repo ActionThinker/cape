@@ -27,7 +27,7 @@ tags:
 </p>
 
 我常用一组数字来概括自己的间隔年：365天，DIY6个国家，8个义工项目，2个专栏，1本13万字的书，独自拍摄5集纪录片。1个月，8个城市，近30场高校分享会，推广间隔年。
-<img alt="p_large_Qf4A_7a5100000e7b5c70" src="http://pic.yupoo.com/chenluaihr_v/DgN7jWft/TXsRH.jpg" />
+<img loading="lazy" decoding="async" alt="p_large_Qf4A_7a5100000e7b5c70" src="http://pic.yupoo.com/chenluaihr_v/DgN7jWft/TXsRH.jpg" />
 
 坦白地说，对于一个女性，独自策划，施行，聚合力量推广，做到这些，已经到达了我23岁时能力的顶峰。
 
@@ -52,7 +52,7 @@ tags:
 
 年轻，需要积累，心理的积累，社会的积累以及经验的积累，间隔年，实际上就是积累的方式之一。仅此而已。
 
-<img alt="64e14877jw1dz49z25q6wj" src="http://pic.yupoo.com/chenluaihr_v/DgN7jlVR/N5USz.jpg" />
+<img loading="lazy" decoding="async" alt="64e14877jw1dz49z25q6wj" src="http://pic.yupoo.com/chenluaihr_v/DgN7jlVR/N5USz.jpg" />
 
 安芯的间隔年介绍：<a href="http://baike.baidu.com/view/3182735.htm" target="_blank">http://baike.baidu.com/view/3182735.htm</a>
 

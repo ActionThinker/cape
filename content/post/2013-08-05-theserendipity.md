@@ -67,14 +67,14 @@ And we help them in return 我们也同样在帮助他们
 
 令我感动的是，在我和新朋友们说起，我和一若的环球卖艺的梦想，说起我们要去哈佛广场弹唱卖艺，大家都很支持。虽然一若弹吉他还要看谱子，作为“忘词天后”的我还是一如既往地要看歌词，我们还是很成功地在哈佛广场上演了一场Live Show。阿菜还拿着他环游世界时的摄像机拍下了我们的演出。我们用最后大家投下的钱去燕京吃饭了。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9NUQp/104o4R.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9NUQp/104o4R.jpg" />
 
 SEED，对我来说，是相信梦想和行动力的代名词。我真的很感谢，老朋友和新朋友们，都没有笑话我们，而是一起加入我们的卖唱行列。越长大，你会越发现，能够陪你一起疯狂、一起努力的朋友，是不断在递减的。你慢慢成长，不安分的心会倦怠，在别人的质疑和白眼中，你的脸皮会越磨越薄。我曾经非常担心，自己会变成一个无聊、没有热情、生活没有乐趣的人。我知道被质疑，感觉不到自己价值的滋味，我也知道想要让自己Standing Out，却看不到自己的独特之处的沮丧和痛苦。不过，幸运的是，每次折腾，我身边鼓励的声音，总是多过那些幸灾乐祸、乱浇冷水的声音。每一次的小小的成功，都像是强化实验。
 
 小帆帆在分享会上说到那对与她同行的父子。父亲身患癌症，带着10岁的孩子，环游世界，希望能够在离开这个世界前，带着孩子看到更广阔的天与地。世界很大，生命太短，要努力成为自己喜欢的人，而不是一路把自己热爱的特质都丢掉，成为一个别人眼中的“常人”。
 
 <p>
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9N40Z/vMaQ9.jpg" /><img alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9EkTr/DepUk.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9N40Z/vMaQ9.jpg" /><img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9EkTr/DepUk.jpg" />
 </p>
 
 7月6日
@@ -103,7 +103,7 @@ R真的非常神奇。出了剧院，她跟我们说，虽然道理非常浅显�
 
 我很小就知道，并不是每个人的命运和成长之路都会是一样的。每个人的起点，对人的眼界、认知、与世界的互动方式都会不同。R是幸运的、聪明的、努力的，也是善良的。在一个制造快乐和梦想的行业里，其实她完全知道背后资本运作、法律事务完全不像是那些电影一般是玫瑰色的，可贵的是，她仍相信快乐，仍愿意与在剧院门口排队时认识的陌生人——两个来自中国的女孩儿分享她的人生、她的梦想，也希望她的一番教诲，可以由我们传递给更多的女孩。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9CXfq/wM2F3.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/D3S9CXfq/wM2F3.jpg" />
 
 <p>
   路遇扮演Cinderella的女演员

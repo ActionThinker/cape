@@ -44,4 +44,4 @@ tags:
 
 黄辉生说：“他希望通过这种轻松有趣的方式，为宁德青年搭建一个资源共享、协力发展、开放共创的平台。
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/02/11.jpg
+ [1]: /img/opt/o-53e9f5a557.webp

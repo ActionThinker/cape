@@ -96,7 +96,7 @@ tags:
 </p>
 
 <p>
-<img src="http://fmn.rrfmn.com/fmn058/20120202/1945/b_large_BYLz_2bea00007e6f121a.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://fmn.rrfmn.com/fmn058/20120202/1945/b_large_BYLz_2bea00007e6f121a.jpg" alt="" />
 </p>
 
 <p>
@@ -184,7 +184,7 @@ tags:
 </p>
 
 <p>
-<img src="http://fmn.rrimg.com/fmn056/20120202/1945/b_large_ZlZW_36110000af9a1260.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn056/20120202/1945/b_large_ZlZW_36110000af9a1260.jpg" alt="" />
 </p>
 
 <p>

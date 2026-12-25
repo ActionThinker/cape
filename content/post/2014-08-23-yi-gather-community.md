@@ -44,7 +44,7 @@ tags:
 
 3.这也许是推动社会创新一个不错的方式。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVmagVt/medium.jpg" alt="图片1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVmagVt/medium.jpg" alt="图片1" />
 
 #### <strong>正式启动，从0到1</strong>
 
@@ -53,7 +53,7 @@ tags:
 刚开始时，我们要不断地跟来访的客人讲我们的价值理念，讲我们的愿景，同样的话每天要说十几遍甚至几十遍。但好奇的人多，真正理解并愿意成为会员的人非常少，大部分人没听过这个概念，一时半会接受不了，“为什么我要跟别人共享一个办公室”这样的疑问不在少数。不过这一切都在我们团队的意料之中，因为这是新东西，需要我们耐心地去推广与教育，这也是我们的使命。于是我们通过策划丰富的创新创业主题的活动，吸引一批又一批的潜在会员来到“一起”，然后告诉他们我们在做的事情。就在这个时候，我们发现自己犯了一个错：我们在有意无意间照搬了国外的模式，忽略了本土文化的特点与受众的差异。一个最典型的例子就是流动办公收费服务。
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVmaQqB/medium.jpg" alt="休闲活动区" /></p>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVmaQqB/medium.jpg" alt="休闲活动区" /></p>
 
 <p>
     休闲活动区
@@ -61,7 +61,7 @@ tags:
 </div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVm8tqX/medium.jpg" alt="四楼天台" /></p>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVm8tqX/medium.jpg" alt="四楼天台" /></p>
 
 <p>
     四楼天台
@@ -75,7 +75,7 @@ tags:
 其实从“一起”创立的第一天起，我们就知道自己要做的不仅仅是一个物理空间，更是一个连结人与人的平台，一个鼓励共享鼓励协作社区。但前期我们在物理空间上倾入过多的关注，忽略了核心价值，而现在，则需要把重心移回到会员社区的建设。经过团队全体成员的努力，我们在一个月内对空间模式与体验重新进行梳理与设计，于三月份推出了“一起开工社区2.0”的升级计划，强调会员间的互动与资源的链接，完全砍掉付费流动办公这项服务，弱化了办公的概念，并封闭开发了会员的线上社区，打破地理上的隔阂。这一次升级给社区带来的变化是明显的，我们的会员数渐渐地从150到200，250，300，直到现在快破400人，而固定办公区也已经人满为患。
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVlYRLq/medium.jpg" alt="晒广州" /></p>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVlYRLq/medium.jpg" alt="晒广州" /></p>
 
 <p>
     晒广州
@@ -119,7 +119,7 @@ tags:
 经过半年的测试、犯错与迭代，我想我们已经摸到了一些东西，让我们有信心继续走这条路，但并不急于扩张到其它城市，至少需要把第一个社区运营得健康一些才考虑。
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVmeRdD/medium.jpg" alt="一起嘉年华" /></p>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVmeRdD/medium.jpg" alt="一起嘉年华" /></p>
 
 <p>
     一起嘉年华
@@ -127,7 +127,7 @@ tags:
 </div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/DZVuiRvv/medium.jpg" alt="一起开瓶课程_副本" /></p>
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DZVuiRvv/medium.jpg" alt="一起开瓶课程_副本" /></p>
 
 <p>
     一起开瓶课程

@@ -33,7 +33,7 @@ tags:
 
 #### <strong>【编者按】</strong>
 
-[<img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/Itah9l.jpg" />][3]
+[<img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/Itah9l.jpg" />][3]
 
 和小免在校园生活区聊了一个下午，感觉他和这下午的阳光一样，让人觉得特别有活力。采访后在新天地吃饭时，偶遇了采访他的日本NHK记者，记者不知道说了什么（我不懂日语），逗得小免“哈哈哈”大笑起来。于是，对他的印象定格在那阳光般的性格和灿烂的笑脸上。
 
@@ -99,7 +99,7 @@ tags:
 
 #### <strong>关于CAPE Talk——Talk with Changemaker</strong>
 
-CAPE Talk鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+CAPE Talk鼓励大家发现和采访身边的<a href="/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 
  [1]: http://i.imgur.com/SVJoX.jpg "Hosted by imgur.com"
  [2]: http://imgur.com/SVJoX

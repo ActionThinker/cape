@@ -33,7 +33,7 @@ tags:
 于是在8月底，我便组建了香港公益圈的微信群，并一鼓作气地在群里发起了这一个全部由公益项目负责人或者代表人参与的CAPE Meetup。
 
 这次的Meetup的模式和以往的略有不同，即我们没有单一性的主题，也没有对外宣传的文案和报名链接，取而代之的是参与者都经过我的简单调查并单独邀请，并全场采取一个与以往流程不一样的的线下互动模式——资源地图构建。
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HnlVV/12AAjJ.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HnlVV/12AAjJ.jpg" data-pinit="registered" />
 【自我介绍：每一位参与者都是speaker】
 
 港漂种子，Y-talk，Change365，DFC，Go inside咖啡厅，CAPE，中国三明治……这些平日里自己都非常熟悉的组织，当它们一个个从参与者的嘴里说出来的时候，能够在一次聚会上齐聚的时候，我还是按耐不住激动地好几次从椅子上站起来。
@@ -54,12 +54,12 @@ tags:
 
 每位分享者阐述完后，便在一张大白纸上画一个圆圈，代表一个资源点。圆圈里面写上了自己的项目名称，并用小条状便签纸来对项目进行简短的阐释。随着最后一位分享者阿诗画下了自己的Design Library圈，便进入了下一个环节，资源连线。
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HqNEk/sjfoL.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HqNEk/sjfoL.jpg" data-pinit="registered" />
 
 为了提高效率，每个人可以进行三到五次最可行的资源连线。每次连线后都需要讲述连线理由以及合作实践可能程度。比如港漂种子团队致力于让内地到香港读书的港漂融入香港本地生活，而Change365会举办各种改变活动，二者间进行连线港漂种子可以作为Change365活动的参与者，而Change365也会将自己的资源比如Change365的微信平台为港漂种子提供宣传。如果有时间再进行第二轮资源连线，每人可再进行两到三次连线并阐述理由，展示合作可能性。比如CAPE Meetup需要大量优质分享者，而Change365可以为CAPE meetup提供演讲嘉宾，CAPE官方微博微信又可以为Change365活动推广做宣传。同时二者也可以一起做主题活动。
 
 当然每条线仅代表每个可能性，它将个人或组织自身所拥有无形资源有形化可视化，有助于理清思路，推进彼此互动，让大家发现networking的神奇，也可以让大家发现，原来之前在不知不觉中都有一些联系。但是因为每一条连线占时的是可能性，所以真正现实优势互补资源互助还需要在座每一个人每一个组织积极努力推进，资源地图的意义才能真正得以延续。
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HtCfP/lL9Ur.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HtCfP/lL9Ur.jpg" data-pinit="registered" />
 【组织者有话说】
 
 我参加过很多次的CAPE Meetup，经常会有一种想要和不同的speaker深入合作或是资源共享的念头。我相信和我一样发起过CAPE Meetup的朋友不在少数。资源连线便是一个非常好的即时分享合作理念的时刻。从CAPE HK开始，港漂种子计划连接了Change365，Y-talk，DFC；Retour计划连接了VIVID Home，中国三明治，内地力量，并从不同项目的理念和合作简单计划入手，阐述了未来的合作意向。
@@ -71,7 +71,7 @@ tags:
 这是我参加过的最特殊的一次CAPE Meetup，而且现场效果也让我格外惊喜。之前香港的公益人士有点像散沙的模式，彼此之间沟通甚少，彼此之间的合作的契合点也很模糊。而通过这次特殊的CAPE Meetup，大家彼此之间快速了解快速连接，达到了比预期更好的效果。
 
 希望这种CAPEmeetup的模式能够在香港长期保留下去。同时也希望我们的经验能够帮助到更多的适合的城市。
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HxbTF/m2HeO.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Dd9HxbTF/m2HeO.jpg" data-pinit="registered" />
 
 <strong>【反思及后期活动】</strong>
 

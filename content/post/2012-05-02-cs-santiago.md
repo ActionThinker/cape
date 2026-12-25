@@ -32,29 +32,29 @@ tags:
 
 蓝 天大海我不是没见过，细软到不黏脚的沙我不是没有踏过，不穿衣服的男女我不是没有见识过，温暖又不炙热的阳光我不是没有感受过，只是当所有的这些元素，浑 然天成地再一次出现在我眼前，我没有办法不激动，那种感觉就像我们一直很喜欢吃烤鸡翅，不管吃过多少遍，吃了多少年，我们再吃的时候，哪怕是一样的味道， 也是满心欢喜的。
 
-[<img title="Screen shot 2012-04-30 at 上午09.46.47" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.47.png" alt="" />][1]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.46.47" src="/img/opt/o-86ae598cff.webp" alt="" />][1]
 
-[<img title="Screen shot 2012-04-30 at 上午09.45.59" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.45.591.png" alt="" />][2]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.45.59" src="/img/opt/o-43616e638e.webp" alt="" />][2]
 
-[<img title="Screen shot 2012-04-30 at 上午09.46.18" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.18.png" alt="" />][3]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.46.18" src="/img/opt/o-9ebd9c6608.webp" alt="" />][3]
 
-[<img title="Screen shot 2012-04-30 at 上午09.46.34" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.34.png" alt="" />][4]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.46.34" src="/img/opt/o-62f159793c.webp" alt="" />][4]
 
-[<img title="Screen shot 2012-04-30 at 上午09.48.46" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.46.png" alt="" />][5]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.48.46" src="/img/opt/o-52e326ccef.webp" alt="" />][5]
 
 <strong><span>Old Town</span></strong>
 
 这 里载满圣地亚哥的历史，圣地亚哥是加州第二大城市，之所以如此发达，是因为从早期开始，它就作为美国一个重要的海港存在，那时大量的对外贸易都是通过船只 来进行，直到今天，它仍然占据主要的位置。——这一段文不是我想出来的，是老城里面的一块碑的大意，我很肤浅，我关注的从来都是眼前的美景和美食。
 
-[<img title="Screen shot 2012-04-30 at 上午09.46.59" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.59.png" alt="" />][6]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.46.59" src="/img/opt/o-d742080afa.webp" alt="" />][6]
 
-[<img title="Screen shot 2012-04-30 at 上午09.48.11" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.11.png" alt="" />][7]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.48.11" src="/img/opt/o-3005000b81.webp" alt="" />][7]
 
-[<img title="Screen shot 2012-04-30 at 上午09.48.27" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.27.png" alt="" />][8]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.48.27" src="/img/opt/o-602f534316.webp" alt="" />][8]
 
-[<img title="Screen shot 2012-04-30 at 上午09.49.00" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.00.png" alt="" />][9]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.49.00" src="/img/opt/o-86337879cd.webp" alt="" />][9]
 
-[<img title="Screen shot 2012-04-30 at 上午09.47.54" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.47.54.png" alt="" />][10]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.47.54" src="/img/opt/o-64b7b8c346.webp" alt="" />][10]
 
 <strong><span>Coronado Island</span></strong>
 
@@ -62,15 +62,15 @@ tags:
 
 让我难以忘怀的是海滩旁边有一延伸出去的木桥，上面有一些无人认领的长椅，我坐在上面良久，听头顶的飞机轰隆而过，快艇和海鸥争相竞逐，我究竟想了什么，又没有想什么，我想都不重要了，每个人都需要一些独处的时间，而那天我把孤独留在了岛上。
 
-[<img title="Screen shot 2012-04-30 at 上午09.49.59" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.59.png" alt="" />][11]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.49.59" src="/img/opt/o-da8cdf7c30.webp" alt="" />][11]
 
 <strong><span>Balboa Park</span></strong>
 
 我对博物馆没有兴趣，也不知道几个艺术家，许多游客进去了，也不管自己是否懂，拼命拿着相机去拍摄，卡擦声此起彼伏，我不解，公园外围的建筑和花园让我看得入迷，本身就是一个艺术，我才不去看那些鬼图鬼文，活的建筑不去看，而去看死了的人，莫名其妙。
 
-[<img title="Screen shot 2012-04-30 at 上午09.50.51" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.50.51.png" alt="" />][12]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.50.51" src="/img/opt/o-ee9f50f363.webp" alt="" />][12]
 
-[<img title="Screen shot 2012-04-30 at 上午09.51.05" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.51.05.png" alt="" />][13]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.51.05" src="/img/opt/o-854284d2c9.webp" alt="" />][13]
 
 <h2>
 <strong>［我眼中的美国人］</strong>
@@ -100,10 +100,10 @@ Kyle不仅把他家的钥匙给了我，而且他给我的方式让我难忘。�
 
 迅速爱上一座城，接着在最喜欢它的时候离开，需要反复练习。留了张纸条，把钥匙放在上面，像是完成了神圣的仪式，便轻轻关上了门，既然不知何时再见，又何须道别，结束，是为了重新出发——洛杉矶。
 
-[<img title="Screen shot 2012-04-30 at 上午09.50.26" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.50.26.png" alt="" />][14]
+[<img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.50.26" src="/img/opt/o-c0ace49ad9.webp" alt="" />][14]
 
 <p dir="ltr">
-<a href="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.36.png"><img title="Screen shot 2012-04-30 at 上午09.49.36" src="http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.36.png" alt="" /></a>
+<a href="/img/opt/o-7a6c624d3e.webp"><img loading="lazy" decoding="async" title="Screen shot 2012-04-30 at 上午09.49.36" src="/img/opt/o-7a6c624d3e.webp" alt="" /></a>
 </p>
 
 <h2 dir="ltr">
@@ -119,19 +119,19 @@ Kyle不仅把他家的钥匙给了我，而且他给我的方式让我难忘。�
 <span>其他问题</span>
 如果你对沙发旅行或者沙发客网站使用有任何问题或需要技术支援，可以在新浪微博发出你的问题并[@capechina][16] 皆时有专人为你进行解答。
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.47.png
- [2]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.45.591.png
- [3]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.18.png
- [4]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.34.png
- [5]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.46.png
- [6]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.46.59.png
- [7]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.11.png
- [8]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.48.27.png
- [9]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.00.png
- [10]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.47.54.png
- [11]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.49.59.png
- [12]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.50.51.png
- [13]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.51.05.png
- [14]: http://www.capechina.org/wp-content/uploads/2012/05/Screen-shot-2012-04-30-at-上午09.50.26.png
+ [1]: /img/opt/o-86ae598cff.webp
+ [2]: /img/opt/o-43616e638e.webp
+ [3]: /img/opt/o-9ebd9c6608.webp
+ [4]: /img/opt/o-62f159793c.webp
+ [5]: /img/opt/o-52e326ccef.webp
+ [6]: /img/opt/o-d742080afa.webp
+ [7]: /img/opt/o-3005000b81.webp
+ [8]: /img/opt/o-602f534316.webp
+ [9]: /img/opt/o-86337879cd.webp
+ [10]: /img/opt/o-64b7b8c346.webp
+ [11]: /img/opt/o-da8cdf7c30.webp
+ [12]: /img/opt/o-ee9f50f363.webp
+ [13]: /img/opt/o-854284d2c9.webp
+ [14]: /img/opt/o-c0ace49ad9.webp
  [15]: http://www.weibo.com/guangjia
  [16]: http://www.weibo.com/capechina

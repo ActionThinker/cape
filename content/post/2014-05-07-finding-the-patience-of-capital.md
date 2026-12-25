@@ -29,7 +29,7 @@ tags:
 
 在2009年的TED演讲中，Acumen Foundation (聪明人基金会) 的创始人Jacqueline Novogratz提到的“耐心资本”——后来成为影响力投资领域的经典概念之一。“耐心资本” 正如字面所言，投资者将资金投入一项事业，但并不期望短期退出获得高额回报，而是在维持适中程度回报的基础上将目光放远，寻求更有实质性改变的多重层次的回报。无论是专注于财务还是其他回报，每一项投资背后注定有其首要目的。如果说传统意义上的私募股权或风险投资将赌注押在创新的商业模式上以获得最大化的财务回报，而传统慈善是通过既定的财务损失获得最大化的社会效益，那么耐心资本是介于二者之间，追求混合价值（参考上一篇文章 “[创造混合价值][1]”）。纽约时报记者Thomas Friedman早在2007年就指出，一级市场投资人对投资组合的IRR（内部收益率）的期待往往在25%~35%甚至以上，期限在1~3年；相比之下耐心资本提供者对IRR的预期或徘徊在5%~10%之间，期限为5~7年。
 
-<img src="https://app.yinxiang.com/shard/s21/sh/c01ebf85-4703-418d-ad26-2496d60007c1/4a6a711692b44bd7526af2f1eabe0a23/res/2b2d3345-0e53-42fa-a219-44b2c406e2fe/PatientCapitalgraphic.jpg?resizeSmall&width=832" alt="" name="2b2d3345-0e53-42fa-a219-44b2c406e2fe" /> <span> </span>
+<img loading="lazy" decoding="async" src="https://app.yinxiang.com/shard/s21/sh/c01ebf85-4703-418d-ad26-2496d60007c1/4a6a711692b44bd7526af2f1eabe0a23/res/2b2d3345-0e53-42fa-a219-44b2c406e2fe/PatientCapitalgraphic.jpg?resizeSmall&width=832" alt="" name="2b2d3345-0e53-42fa-a219-44b2c406e2fe" /> <span> </span>
 
 <div>
 <p>
@@ -53,4 +53,4 @@ tags:
 </p>
 </div>
 
- [1]: https://www.capechina.org/2014/04/create-combined-value/
+ [1]: /2014/04/create-combined-value/

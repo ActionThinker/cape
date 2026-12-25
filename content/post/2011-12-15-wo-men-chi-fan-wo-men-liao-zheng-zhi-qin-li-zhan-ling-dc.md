@@ -41,4 +41,4 @@ by不靠谱仔
 上一篇 [《我们吃饭，我们聊政治&#8211;AEI实习记》by不靠谱仔
 ][1]
 
- [1]: http://www.capechina.org/2011/11/wo-men-chi-fan-wo-men-liao-zheng-zhi-1-aei-shi-xi-ji/ "我们吃饭，我们聊政治1—-AEI实习记"
+ [1]: /2011/11/wo-men-chi-fan-wo-men-liao-zheng-zhi-1-aei-shi-xi-ji/ "我们吃饭，我们聊政治1—-AEI实习记"

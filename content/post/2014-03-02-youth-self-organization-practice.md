@@ -23,7 +23,7 @@ tags:
   - 返乡青年
 
 ---
-<span><a href="https://www.capechina.org/wp-content/uploads/2014/02/返乡2.jpg"><img alt="返乡2" src="https://www.capechina.org/wp-content/uploads/2014/02/返乡2.jpg" /></a></span>
+<span><a href="/img/opt/o-bb54da8346.webp"><img loading="lazy" decoding="async" alt="返乡2" src="/img/opt/o-bb54da8346.webp" /></a></span>
 
 <p>
   文/<a href="http://weibo.com/lajiao613" target="_blank">胡姣</a>（CAPE Meetup项目负责人）

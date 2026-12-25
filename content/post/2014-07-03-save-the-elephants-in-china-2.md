@@ -55,7 +55,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DSvuos6c/sq62L.jpg" alt="10464198_10202098666412710_7813253940298825848_n" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DSvuos6c/sq62L.jpg" alt="10464198_10202098666412710_7813253940298825848_n" />
 </p>
 
 <p>

@@ -28,7 +28,7 @@ tags:
 
 本来只是想暑假出去走走，不想窝在家里度过空虚无为的夏天。然后碰巧了解到了关于wwoof组织的事情：让你以工作换食宿的方式走遍世界。并在豆瓣网上看到了一个网友的尼泊尔wwoof之行的分享。突然意识到这可能会是一个很好的旅行方式：在旅行的同时为当地社会做点贡献，并且省下一大笔食宿费。于是我和另外2个队友ANN和Jolie就决定：今年暑假，走吧！
 
-[<img title="6" src="http://www.capechina.org/wp-content/uploads/2011/11/6.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="6" src="/wp-content/uploads/2011/11/6.jpg" alt="" />][1]
 
 <p>
   二、见闻与感悟
@@ -42,7 +42,7 @@ tags:
 
 于是，我们在加德满都的kapan区，为期20天的支教历程就这样开始了。
 
-[<img title="5" src="http://www.capechina.org/wp-content/uploads/2011/11/5.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="5" src="/wp-content/uploads/2011/11/5.jpg" alt="" />][2]
 
 <strong>2.2</strong> <strong>“我们不需要更多的自由，我们需要的是发展。</strong>”
 
@@ -52,7 +52,7 @@ tags:
 
 除了Dhruba之外，很多的尼泊尔人也有同样的想法，他们感叹中国经济的飞速发展、感谢中国对他们国家提供的许多帮助，并且已然不认为自己国家的言论自由、政治民主是多么了不起的事情。我不得不感叹：任何东西，都只有失去了才知道它的宝贵啊！
 
-[<img title="4" src="http://www.capechina.org/wp-content/uploads/2011/11/4.jpg" alt="" />][3]
+[<img loading="lazy" decoding="async" title="4" src="/wp-content/uploads/2011/11/4.jpg" alt="" />][3]
 
 <strong>2.3</strong> <strong>信佛的国家，人民的心地都不会太差。</strong>
 
@@ -68,7 +68,7 @@ tags:
 
 后来我们得出的结论是：信佛国家的人民，心地都不会太差。
 
-[<img title="3" src="http://www.capechina.org/wp-content/uploads/2011/11/3.jpg" alt="" />][4]
+[<img loading="lazy" decoding="async" title="3" src="/wp-content/uploads/2011/11/3.jpg" alt="" />][4]
 
 <strong>2.4</strong> <strong>原来你们有这么多的机会接触英语。</strong>
 
@@ -78,7 +78,7 @@ tags:
 
 这给我们的启示是：中国课堂上的英语教育只能给我们的小孩精准的语法知识和巨大的单词量，而真正要培养良好的语感和口语，高频的英语环境是不可或缺的。
 
-[<img title="2" src="http://www.capechina.org/wp-content/uploads/2011/11/22.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2011/11/22.jpg" alt="" />][5]
 
 <strong>2.5</strong> <strong>不同的生活目的。</strong>
 
@@ -94,7 +94,7 @@ Dhruba家的作息时间表大概是：男人和祖国的花朵睡到9点起来�
 
 尼泊尔的人民，生活节奏慢，办事效率低，也比中国人缺乏创造力和想象力。大多数人很穷，连水果都吃不起。但是，他们很快乐。他们在贫乏的物质条件中享受着家庭的欢乐和生活的乐趣，每天在对印度神的憧憬之中安静、愉悦、祥和的生活着。这也是一种生活态度，一种不以金钱物质为核心的生活态度。谁能说经济的发展就是一个国家的全部呢？
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/11/1.jpg" alt="" />][6]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/11/1.jpg" alt="" />][6]
 
 <strong>三、感悟</strong>
 
@@ -104,14 +104,14 @@ Dhruba家的作息时间表大概是：男人和祖国的花朵睡到9点起来�
 
 所以，趁年轻，多出去走走，带着一颗勇敢的心上路，在旅途中拥抱生命的美好。
 
-[<img title="0" src="http://www.capechina.org/wp-content/uploads/2011/11/0.jpg" alt="" />][7]
+[<img loading="lazy" decoding="async" title="0" src="/wp-content/uploads/2011/11/0.jpg" alt="" />][7]
 
 此文为江南大学尼泊尔小分队成员在尼泊尔的义工旅行回来之后所写。
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/11/6.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2011/11/5.jpg
- [3]: http://www.capechina.org/wp-content/uploads/2011/11/4.jpg
- [4]: http://www.capechina.org/wp-content/uploads/2011/11/3.jpg
- [5]: http://www.capechina.org/wp-content/uploads/2011/11/22.jpg
- [6]: http://www.capechina.org/wp-content/uploads/2011/11/1.jpg
- [7]: http://www.capechina.org/wp-content/uploads/2011/11/0.jpg
+ [1]: /wp-content/uploads/2011/11/6.jpg
+ [2]: /wp-content/uploads/2011/11/5.jpg
+ [3]: /wp-content/uploads/2011/11/4.jpg
+ [4]: /wp-content/uploads/2011/11/3.jpg
+ [5]: /wp-content/uploads/2011/11/22.jpg
+ [6]: /wp-content/uploads/2011/11/1.jpg
+ [7]: /wp-content/uploads/2011/11/0.jpg

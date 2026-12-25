@@ -24,7 +24,7 @@ tags:
 
 ---
 
-<strong><img src="http://t0.gstatic.com/images?q=tbn:ANd9GcSyIRMEOZKVwp6LVIbdRZ9IvbSBinXtXCZVeEWUCr-C3jM2rBxMEw" alt="" /></strong>
+<strong><img loading="lazy" decoding="async" src="http://t0.gstatic.com/images?q=tbn:ANd9GcSyIRMEOZKVwp6LVIbdRZ9IvbSBinXtXCZVeEWUCr-C3jM2rBxMEw" alt="" /></strong>
 
 期待德国游记的朋友们可能失望了。我日后会带着不一样的心态从新踏上这个国家，有关德国对其他民族尤其华人无比歧视的传说，来之前我略知一二。但是在德国汉堡和柏林经受的歧视，让我无法忍受。就像我在【上】里面说的，德国人的歧视，是无条件的歧视。就算你可能事实上比他优秀，但无所谓。对你的歧视，是无条件为你的。与你究竟怎么样没有关系，你长了黄皮肤黑头发，又不是日本人。那么，你就会被歧视。在汉堡的火车站，我半夜到站急需用网，但是那里的24小时麦当劳的wifi需要德国人的手机号才能激活。为此，我问了几个德国人要手机号（我是先咨询了麦当劳服务员要手机号为上网在这里很正常的，我才这么做）。我问的第一个人，是直接不理我的。后来问道的第二个人，对我直接破口大骂，屋子里面的人听见了窃笑，还有一个人过去和侮辱我的人击掌相庆。
 
@@ -82,51 +82,51 @@ germany:you really out line. i have no number，now go-AWAY. i tell you to get o
 
 我留下一些照片，不过不想过多作评论。德国我会再去，我不会像一个懦夫一样忌惮他们，自豪的再去一次德国，把大城市都走遍。我只想看透：他们的自豪源自哪里，以及东西德人的区别。
 
-<img src="http://fmn.rrimg.com/fmn047/20110909/0735/b_large_ZjmV_7d9d00009d625c3f.jpg" alt="" /> P156
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn047/20110909/0735/b_large_ZjmV_7d9d00009d625c3f.jpg" alt="" /> P156
 
 德国的火车很好，比不上NSB的，但是二等舱里面的座椅也很大很舒适。
 
-<img src="http://fmn.rrimg.com/fmn060/20110909/0740/b_large_YZv1_2165000000021213.jpg" alt="" /> P157
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn060/20110909/0740/b_large_YZv1_2165000000021213.jpg" alt="" /> P157
 
 火车开进船，然后进入德国境内。
 
-<img src="http://fmn.rrimg.com/fmn064/20110909/0745/b_large_9JMW_238f000000041265.jpg" alt="" /> P158
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn064/20110909/0745/b_large_9JMW_238f000000041265.jpg" alt="" /> P158
 
 汉堡火车站外景，当天晚上下了很大的雨。由于最后始终无法联网我无法找到地方住。只能在麦当劳里面睡。 我不怕那里的环境差，只是觉得有些眼睛盯着我，后背凉。
 
-<img src="http://fmn.rrimg.com/fmn064/20110909/0750/b_large_F2yh_20c3000000051213.jpg" alt="" /> P159
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn064/20110909/0750/b_large_F2yh_20c3000000051213.jpg" alt="" /> P159
 
 发车的地方，我就为了等到早上6点赶紧去柏林。
 
-<img src="http://fmn.rrimg.com/fmn059/20110909/0750/b_large_be1x_6926000000061210.jpg" alt="" /> P160
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn059/20110909/0750/b_large_be1x_6926000000061210.jpg" alt="" /> P160
 
 hamburg hbf 德国汉堡中心站
 
-<img src="http://fmn.rrimg.com/fmn054/20110909/0825/b_large_ZDWb_2a9000007d2c5c72.jpg" alt="" /> P161
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn054/20110909/0825/b_large_ZDWb_2a9000007d2c5c72.jpg" alt="" /> P161
 
 彻夜不眠，等最早的车，尽早离开汉堡。在汉堡等到了早上5点，第一班开往柏林的列车就要来了。
 
-<img src="http://fmn.rrimg.com/fmn062/20110909/0750/b_large_ZtcJ_23ec00000004125e.jpg" alt="" /> P162
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn062/20110909/0750/b_large_ZtcJ_23ec00000004125e.jpg" alt="" /> P162
 
 汉堡去往柏林途中。
 
-<img src="http://fmn.xnpic.com/fmn050/20110909/0825/b_large_wuOi_2a9c00007d815c72.jpg" alt="" /> P163
+<img loading="lazy" decoding="async" src="http://fmn.xnpic.com/fmn050/20110909/0825/b_large_wuOi_2a9c00007d815c72.jpg" alt="" /> P163
 
 柏林central出来第一眼。
 
-<img src="http://fmn.rrimg.com/fmn055/20110909/0830/b_large_8kaM_7faf00007cc95c71.jpg" alt="" /> P164
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn055/20110909/0830/b_large_8kaM_7faf00007cc95c71.jpg" alt="" /> P164
 
 柏林中心火车站极富层次感。在不同层都有站台，当然商业也很发达。这里的麦当劳不贵，20国中游水平。是欧洲我去过所有火车站中现代感最强的。和意大利的奢华，芬兰的古板不是一个路线。感觉很务实。
 
-<img src="http://fmn.rrimg.com/fmn054/20110909/0830/b_large_Xp2f_5cab00007d4a5c70.jpg" alt="" /> P165
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn054/20110909/0830/b_large_Xp2f_5cab00007d4a5c70.jpg" alt="" /> P165
 
 柏林现代感雕塑
 
-<img src="http://fmn.rrimg.com/fmn052/20110909/0835/b_large_saFL_067a00007dec5c6f.jpg" alt="" /> P166
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn052/20110909/0835/b_large_saFL_067a00007dec5c6f.jpg" alt="" /> P166
 
 柏林塔。高度和北京广播电视塔差不多，比北京广播电视塔矮了30米左右。
 
-<img src="http://fmn.rrimg.com/fmn049/20110909/0855/b_large_EHZd_2931000082905c41.jpg" alt="" /> P167
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn049/20110909/0855/b_large_EHZd_2931000082905c41.jpg" alt="" /> P167
 
 柏林站。心情太不爽了。天气也不好。我花了24小时才抵达的德国呆了还没有24小时。就已经踏上了去往阿姆斯特丹的行程。在那里，我感到开心多了。德国，像我说的，我会再来。
 
@@ -134,4 +134,4 @@ hamburg hbf 德国汉堡中心站
 
 更多请浏览鲍方的[一个人走过的20个国家，44座城市][1]
 
- [1]: http://www.capechina.org/2011/09/a-person-traveled-20-countries-44-cities/
+ [1]: /2011/09/a-person-traveled-20-countries-44-cities/

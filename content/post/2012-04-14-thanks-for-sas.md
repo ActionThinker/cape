@@ -89,5 +89,5 @@ tags:
 </p>
 
 <p>
-    注：本文为Seamaster at sea 2012春季学员所写，了解<a href="http://www.capechina.org/2011/07/semester-at-sea-chp1-1/" target="_blank">SAS</a>。
+    注：本文为Seamaster at sea 2012春季学员所写，了解<a href="/2011/07/semester-at-sea-chp1-1/" target="_blank">SAS</a>。
 </p>

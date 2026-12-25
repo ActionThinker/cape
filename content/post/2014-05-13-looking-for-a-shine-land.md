@@ -28,7 +28,7 @@ tags:
   文/陆璟皓
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKH04N4x/XJelw.jpg" alt="陆2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKH04N4x/XJelw.jpg" alt="陆2" />
 
 #### <strong>走进非洲</strong>
 
@@ -42,7 +42,7 @@ tags:
 
 在非洲，几乎每个人都问我，在美国读过书，为什么反而跑到非洲来？我回答说，教育的作用并不仅仅是为了找到更高收入的工作，从美国到非洲并不是逻辑上的残废。我相信人才只有在自己能闪耀出光芒的地方才有价值。在有潜力的市场做自己喜欢做的事情，对自己将来的发展或许会更好。每个人都有梦想。有的人喜欢追溯着前人的轨迹，小心翼翼地追溯前辈留下的脚印；有的人会孤独向着他认为是路标的方向走，有时因判断错误而迷路，有时却你能获得与众不同的经历。两种方式并无对错，只是我选择了后一种。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKH07U2G/hJMR.jpg" alt="陆1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKH07U2G/hJMR.jpg" alt="陆1" />
 
 到2013年下半年，我明显觉得自己需要进一步锻炼自己的能力。在南非做分析员的生活有些过于安逸，我感觉并不能真正帮助广大在非洲的中国公司。我有想过在非洲创业设立一种能够帮助中国公司投资非洲中小企业的机制，但觉得自己无论是人脉还是商业知识都严重缺乏。我也想过为当地的大型中国公司工作——事实上，中国银行在南非的分公司已向我抛来橄榄枝。但此时，我意外地获得了一个奖学金的机会，去一个未曾想过的地方念商学硕士——以色列。
 

@@ -37,7 +37,7 @@ tags:
 </p>
 
 <p>
-<b> <img alt="" src="http://pic.yupoo.com/chenluaihr_v/DngMvlyg/3p9RP.jpg" /></b>
+<b> <img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DngMvlyg/3p9RP.jpg" /></b>
 </p>
 
 <h4>

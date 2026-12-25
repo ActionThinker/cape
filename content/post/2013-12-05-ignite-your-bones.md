@@ -90,7 +90,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/12/点燃你的骨头.jpg"></a>
+<a href="/img/opt/o-4d77e92fda.webp"></a>
 </p>
 
 <p>

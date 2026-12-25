@@ -31,7 +31,7 @@ tags:
  <strong>校园环境：郊区</strong>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2012/07/12.jpg"></a>
+<a href="/img/opt/o-f2a3e788fe.webp"></a>
 </p>
 
 <p>

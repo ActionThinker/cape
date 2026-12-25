@@ -116,7 +116,7 @@ tags:
 
 在采访前，小石跟我讨论过一个问题，很多时候，我们都会用真-伪、专业-不专业、干涉-不干涉等这种二元的思维，看我们周围的各种现象。<strong>或许，NGO的一个基本的特点就是“在现场”，现场有什么问题，就要去解决什么问题，而不是被贴标签以后就只能一成不变，或者说，NGO随着现实问题的变化，本身就在不断分化。所以我们以往使用的这一套概念和语言本身可能本身需要检讨。当我们在一对矛盾中走不出去的时候，或许就需要放到更大的概念和时空里来思考这些问题。</strong>
 
-无论如何，我们看到炜乐，正穿梭于一线、二线公益之间，一边思考，一边说出自己的内心的感受，也说出了我们的声音。炜乐的调研和分析仍在继续，我们也会继续和炜乐一起探讨，欢迎继续关注【CAPE专题报道】<a href="http://www.capechina.org/2012/02/wo-men-neng-gou-zuo-shi-me-yi-ge-zhong-guo-da-xue-sheng-di-ni-bo-er-gong-yi-diao-yan/" target="_blank">【NGO反思】我们能够做什么？</a>——一个中国大学生的尼泊尔公益调研。
+无论如何，我们看到炜乐，正穿梭于一线、二线公益之间，一边思考，一边说出自己的内心的感受，也说出了我们的声音。炜乐的调研和分析仍在继续，我们也会继续和炜乐一起探讨，欢迎继续关注【CAPE专题报道】<a href="/2012/02/wo-men-neng-gou-zuo-shi-me-yi-ge-zhong-guo-da-xue-sheng-di-ni-bo-er-gong-yi-diao-yan/" target="_blank">【NGO反思】我们能够做什么？</a>——一个中国大学生的尼泊尔公益调研。
 
  [1]: http://site.douban.com/cmcchina/
  [2]: http://teccbj.org/site/

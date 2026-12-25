@@ -29,7 +29,7 @@ tags:
 
 采访：佑蓝（CAPE 新加坡）
 
-[<img title="CAPE Singapore 3" src="http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore-3-e1329705766459.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="CAPE Singapore 3" src="/wp-content/uploads/2012/02/CAPE-Singapore-3-e1329705766459.jpg" alt="" />][1]
 
 <span><strong>“陈”列金融二三事</strong></span>
 
@@ -57,6 +57,6 @@ tags:
 
 继续阅读
 
-# <a href="http://www.capechina.org/2012/02/zhuan-fang-jie-yuan-tou-zi-ye-cong-qing-hua-dao-si-tan-fu-chen-lan-jie/" target="_blank"><span>专访：结缘投资业–从清华到斯坦福 陈斓杰（一）</span></a>
+# <a href="/2012/02/zhuan-fang-jie-yuan-tou-zi-ye-cong-qing-hua-dao-si-tan-fu-chen-lan-jie/" target="_blank"><span>专访：结缘投资业–从清华到斯坦福 陈斓杰（一）</span></a>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/02/CAPE-Singapore-3-e1329705766459.jpg
+ [1]: /wp-content/uploads/2012/02/CAPE-Singapore-3-e1329705766459.jpg

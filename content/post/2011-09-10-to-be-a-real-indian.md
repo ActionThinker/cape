@@ -30,7 +30,7 @@ by Rebecca Chen
 
 慢慢开始，我的生活从旅行者变成了当地人。我开始学会吃路边的小吃，那些东西都是我刚来的时候嗤之以鼻觉得极不卫生的。我开始学会在商场里用印度语杀价。我开始学会乘最差的火车去旅行，在胳膊腿乱飞的车厢里，由于火车没有门，自己靠外面站一夜差点掉下去。我也曾经食物中毒两次，也曾经因为追赶公车而摔倒，也曾经被当地人不解的问为什么会坐条件如此差的车，对于各种疑问，我一笑置之。因为对我而言与其说是辛苦，不如说是享受，享受做一名印度人的经历。很开心，自己能融入这个环境，自己能转变背包客的身份。毕竟，从当地人的角度去生活会有不同于旅行者的感悟。直到有一天我发现自己不再是外国人，不再是旅行者，不再是背包客，而成为一个当地普普通通虔诚的信徒。
 
-[<img title="１" src="http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91-300x184.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="１" src="/wp-content/uploads/2011/09/%EF%BC%91-300x184.jpg" alt="" />][1]
 
 <strong>* 再一次疯狂：改签机票，推迟回国</strong>
 
@@ -50,6 +50,6 @@ by Rebecca Chen
 
 阅读更多Rebecca的经历：[Incredible India — 行者无疆，梦开始的地方][3]
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/09/%EF%BC%91.jpg
+ [1]: /wp-content/uploads/2011/09/%EF%BC%91.jpg
  [2]: http://weibo.com/rebeccawanyi
  [3]: ../2011/09/rural-paradise/ https://www.capechina.org/2011/08/rebecca-india/

@@ -71,7 +71,7 @@ tags:
 </p>
 
 <p>
-        “这是白食人鱼，这是红食人鱼，这是斑纹食人鱼，咦，这条怀孕了。”向导如数家珍。“你看，它们多美！”<a href="http://www.capechina.org/wp-content/uploads/2012/02/b_large_FORp_36e0000083be1262.jpg"><img title="b_large_FORp_36e0000083be1262" src="http://www.capechina.org/wp-content/uploads/2012/02/b_large_FORp_36e0000083be1262-e1329539617440.jpg" alt="" /></a>
+        “这是白食人鱼，这是红食人鱼，这是斑纹食人鱼，咦，这条怀孕了。”向导如数家珍。“你看，它们多美！”<a href="/wp-content/uploads/2012/02/b_large_FORp_36e0000083be1262.jpg"><img loading="lazy" decoding="async" title="b_large_FORp_36e0000083be1262" src="/wp-content/uploads/2012/02/b_large_FORp_36e0000083be1262-e1329539617440.jpg" alt="" /></a>
 </p>
 
 <p>

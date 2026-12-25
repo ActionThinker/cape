@@ -34,7 +34,7 @@ tags:
   文/庄巧祎
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKGYdivM/Zmnaf.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGYdivM/Zmnaf.png" alt="" />
 
 每个人的高中同学中，一般都有那么几个不走寻常路的小伙伴。高一时，小高坐我前面。刚进校没多久，他就已经在年级里崭露头角。语文老师夸他文笔好，思想深邃，英语老师对他同样赞不绝口。他的理科成绩也是名列前茅。后来他选择了理科。当时他给我的印象就是，课间常常会见他埋头看书，背英文。他身上似乎自然有一股公信力，大家如果有不懂的问题都会拿来问他，总是能听到他用很平和的声音，给同学讲解习题，他也非常谦虚，每次老师上课一夸他，或者是拿他打趣，他总是有些不好意思地笑着，脸也红了起来。还记得，课间闲聊时，他说希望以后能投身生物行业。后来，他以优异的高考成绩考上了北京大学的生命科学学院。
 
@@ -50,7 +50,7 @@ tags:
 
 ### <strong>介入象牙问题</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKGZBTmw/Q7sFt.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGZBTmw/Q7sFt.png" alt="" />
 
 2012年9月，小高离开了高原的神山圣湖，来到新英格兰的常春藤名校耶鲁，开始了他的研究生学习。新生活的快节奏，课业的压力，还有对未来的不确定，不时让他感到焦虑。但他同时也感到了世界之大，和耶鲁这个学校带来的令人兴奋的可能性。让他开始介入象牙问题的起因，是国家地理的一篇关于象牙贸易的长文。文中称中国是国际象牙走私中最大的反派（greatest villain）。文章称随着中国经济发展，民众收入增多，象牙制品成为受欢迎的消费品，巨大的需求也引发了规模巨大的走私。小高之前在WCS参与过抵制野生动物非法贸易的项目，他明显感觉到中外对于该问题的不同认识。包括林业局官员、学者和NGO工作者在内的很多中国人都觉得西方NGO和媒体夸大事实指责中国。他心里不禁产生了一个疑问：到底真相是什么？他决定将象牙问题列为自己两年的环境科学专业学习的研究课题。在第一个秋季学期，他做了一项关于国际象牙贸易的话语分析（discourse analysis）。这个研究主要希望了解中外如何谈论和看待国际象牙贸易。他还收集关于非洲象盗猎和中国象牙市场的许多定量数据，建立统计学模型，研究这两者的相关性。在第二个学期，他分析国际象牙贸易的社会过程（social process，或者说社会背景），了解这个问题都有哪些参与者，他们各自有怎样的观点和诉求，又是如何调动他们所拥有的资源来试图达到他们期望的结果。
 
@@ -63,7 +63,7 @@ tags:
 ### <strong>不同视角和叙述</strong>
 
 <h3>
-<strong><img src="http://pic.yupoo.com/chenluaihr_v/DKGZIKXb/tY9Cu.png" alt="" /></strong>
+<strong><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGZIKXb/tY9Cu.png" alt="" /></strong>
 </h3>
 
 为了应对上世纪70-80年代的大象危机，国际社会在1989年决议将非洲象列入濒危野生动植物种贸易公约（CITES）的附录一，全面禁止象牙的国际商业性贸易。而随后的十多年里，各个成员国都出于各种利益原因，游说不断，争论不休。
@@ -78,7 +78,7 @@ tags:
 
 ### <strong>中国的角色</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKGZNB5O/107bgS.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKGZNB5O/107bgS.png" alt="" />
 
 中国的象牙消费究竟有多大？非法象牙贸易的情况在中国是怎样？到底是什么在促使这种非法贸易？
 
@@ -98,7 +98,7 @@ tags:
 
 ### 中国青年走出去
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DKH9UiH0/WJmJv.png" alt="" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DKH9UiH0/WJmJv.png" alt="" />
 
 <p>
   （图为非洲象保护峰会现场，右二为小高）
@@ -130,4 +130,4 @@ CAPE也将为这次的中国肯尼亚交流之旅提供项目支持，也会推�
 
 欢迎感兴趣的小伙伴发信咨询，求勾搭呀，提供场地，有什么希望了解的问题呀，欢迎发信至capechina2011@gmail.com
 
- [1]: https://www.capechina.org/2012/11/my-nianbaoyuze/
+ [1]: /2012/11/my-nianbaoyuze/

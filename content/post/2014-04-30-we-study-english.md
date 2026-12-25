@@ -77,7 +77,7 @@ Jonathan说过我认为可能是语言学习里最朴素却最正确的一句话
 2014年2月10日：GJ和Jonathan更新了一个首次回复量超过100人次的帖子——《“包”大人来了！》
 
 2014年2月17日：GJ和Jonathan更新了一个首次转发量超过25人次的帖子——《10分钟测出你的英语词汇量》
-<img src="http://pic.yupoo.com/chenluaihr_v/DIMcMLfM/uKTkB.png" alt="2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DIMcMLfM/uKTkB.png" alt="2" />
 
 2014年3月6日：  GJ和Jonathan通过CAPE Meetup第一次发起了自学英语的交流分享活动——《互联网“翻炒”英语学习》
 ![1][1]
@@ -95,9 +95,9 @@ Jonathan说过我认为可能是语言学习里最朴素却最正确的一句话
 2014年3月24日：GJ和Jonathan更新了一个关于英语口语学习的帖子——《一个英语老师眼中的英语口语》
 
 2014年4月2日：  GJ和Jonathan通过CAPE Meetup第三次发起了自学英语的交流分享活动——《英语口语该如何自学》
-![5][4]<img src="http://pic.yupoo.com/chenluaihr_v/DIMdyst1/medium.jpg" alt="6" />
+![5][4]<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DIMdyst1/medium.jpg" alt="6" />
 2014年4月15日：GJ和Jonathan主持了微学英语第一自学小组的第一场线下英语学习交流活动
-<img src="http://pic.yupoo.com/chenluaihr_v/DIMdyF8q/medium.jpg" alt="7" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DIMdyF8q/medium.jpg" alt="7" />
 
 2014年4月16日：GJ和Jonathan通过CAPE Meetup第四次发起了自学英语的交流分享活动——《自学英语从看老友记开始》
 
@@ -105,7 +105,7 @@ Jonathan说过我认为可能是语言学习里最朴素却最正确的一句话
 
 2014年4月22日：GJ和Jonathan主持了微学英语第一自学小组的第二场线下英语学习交流活动
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DIMdzgAv/medium.jpg" alt="9" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DIMdzgAv/medium.jpg" alt="9" />
 
 2014年4月30日：GJ和Jonathan通过CAPE Meetup第五次发起了自学英语的交流分享活动——《自学英语从Pronunciation开始》
 
@@ -183,7 +183,7 @@ GJ和Jonathan建立微学英语的初衷是希望能够把“英语可以自学�
 
 #### <strong>【关于微学英语】</strong>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DBuuriB4/12kGKS.png" alt="beijing-319-meetup-3" data-pinit="registered" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DBuuriB4/12kGKS.png" alt="beijing-319-meetup-3" data-pinit="registered" />
 
 微学英语是一个坚信英语可以自学的公益分享平台。微信公账号（WeStudyEnglish）提供英语大牛的奋斗史、自学英语工具箱、自学英语素材库和自学英语咨询室。
 

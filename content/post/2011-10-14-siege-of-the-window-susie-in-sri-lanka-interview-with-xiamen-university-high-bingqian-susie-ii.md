@@ -103,7 +103,7 @@ Life is all about experiencing. 人生在于经历。我不知道我的前方有
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/115.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/115-201x300.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/115.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/115-201x300.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -111,14 +111,14 @@ Life is all about experiencing. 人生在于经历。我不知道我的前方有
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/116.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/116-220x300.jpg" alt="" /></a>Susie：“工作伙伴Rakitha，这个两米高的大小伙子瞬间让我显得如此娇小（偷笑:p）”
+<a href="/img/opt/o-5bba447bcc.webp"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/116-220x300.jpg" alt="" /></a>Susie：“工作伙伴Rakitha，这个两米高的大小伙子瞬间让我显得如此娇小（偷笑:p）”
 </p>
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/117-300x222.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/117-300x222.jpg" alt="" />][2]
 
 <p>
   教室宣传时饶有兴趣的大学生们（老师特别友善和支持）
 </p>
 
  [1]: http://blog.renren.com/blog/bp/QmaFlFVuBj
- [2]: http://www.capechina.org/wp-content/uploads/2011/10/117.jpg
+ [2]: /wp-content/uploads/2011/10/117.jpg

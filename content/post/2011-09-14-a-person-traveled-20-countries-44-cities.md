@@ -190,12 +190,12 @@ Via  鲍方
 
  [1]: http://rrurl.cn/a5Mxs0
  [2]: http://rrurl.cn/dNsbh1
- [3]: http://www.capechina.org/2011/09/first-stop-copenhagen-denmark-1/
- [4]: http://www.capechina.org/2011/09/odense/
- [5]: http://www.capechina.org/2011/09/rome-in-italy-and-vatican/
- [6]: http://www.capechina.org/2011/09/travel-horizons-44-20-city-fourth-station-kiruna-sweden-4/
- [7]: http://www.capechina.org/2011/09/travel-horizons-44-20-city-fifth-station-milan-italy-2/
- [8]: http://www.capechina.org/2011/09/travel-horizons-44-20-city-sixth-station-paris-france-5/
- [9]: http://www.capechina.org/2011/09/travel-horizons-44-20-city-seventh-station-madrid-spain-6/
- [10]: http://www.capechina.org/2011/09/travel-horizons-44-20-city-eighth-station-lisbon-portugal-7/
- [11]: http://www.capechina.org/2011/09/ninth-station-cape-roca-portugal-7/
+ [3]: /2011/09/first-stop-copenhagen-denmark-1/
+ [4]: /2011/09/odense/
+ [5]: /2011/09/rome-in-italy-and-vatican/
+ [6]: /2011/09/travel-horizons-44-20-city-fourth-station-kiruna-sweden-4/
+ [7]: /2011/09/travel-horizons-44-20-city-fifth-station-milan-italy-2/
+ [8]: /2011/09/travel-horizons-44-20-city-sixth-station-paris-france-5/
+ [9]: /2011/09/travel-horizons-44-20-city-seventh-station-madrid-spain-6/
+ [10]: /2011/09/travel-horizons-44-20-city-eighth-station-lisbon-portugal-7/
+ [11]: /2011/09/ninth-station-cape-roca-portugal-7/

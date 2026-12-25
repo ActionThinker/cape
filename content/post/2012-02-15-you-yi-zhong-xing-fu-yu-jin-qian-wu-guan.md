@@ -27,7 +27,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/23.jpg"></a>
+<a href="/img/opt/o-eb331aa809.webp"></a>
 </p>
 
 <strong>这是一个贫富差距如此之大，幸福指数却如此之高的国家，他就是菲律宾。</strong>

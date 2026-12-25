@@ -15,6 +15,14 @@ OUT_STATIC = os.path.join(ROOT, "static", "gallery.json")
 
 THUMB_W = 420
 
+# /img/opt/<hash>.webp → /wp-content/uploads/... 反查（optimize_images.py 瘦身后的正文图仍能认出原图）
+_OPT_REV = {}
+try:
+    _o = json.load(io.open(os.path.join(ROOT, "data", "img_opt.json"), encoding="utf-8"))
+    _OPT_REV = {v: k for k, v in _o.items()}
+except Exception:
+    pass
+
 
 def find_file(p):
     fp = os.path.join(ROOT, "content", p.lstrip("/"))
@@ -61,6 +69,8 @@ def main():
             m = re.search(r"(/wp-content/uploads/.+)$", src)
             if m:
                 imgs.append(m.group(1))
+            elif src in _OPT_REV:
+                imgs.append(_OPT_REV[src])
 
         for p in imgs:
             if p in seen:
@@ -108,6 +118,10 @@ def main():
 
     json.dump(out, io.open(OUT_DATA, "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(out, io.open(OUT_STATIC, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # 原图 → 缩略图 映射（文章页「本文影像」/ 首页影像用）
+    json.dump({x["o"]: "/img/gallery/" + x["i"] for x in out},
+              io.open(os.path.join(ROOT, "data", "img_thumbs.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=0)
 
     sz = sum(os.path.getsize(os.path.join(THUMB_DIR, f)) for f in os.listdir(THUMB_DIR))
     print("gallery images:", len(out), "| thumbs MB:", round(sz / 1048576, 2))

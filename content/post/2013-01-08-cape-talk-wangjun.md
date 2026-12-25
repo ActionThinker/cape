@@ -25,7 +25,7 @@ tags:
 ---
 <div>
 <p>
-<img alt="" src="http://i.imgur.com/SVJoX.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://i.imgur.com/SVJoX.jpg" />
 </p>
 
 <h4>
@@ -41,7 +41,7 @@ tags:
 </h4>
 
 <p>
-<a href="http://imgur.com/qEESU"><img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/qEESUl.jpg" /></a><br /> 阅读小鬼的博客，你很难想象这个理科男怎么会跟感性占上风的公益打交道。看着他博客里各种理性的辩论，不难读到，他走的每一步都经过深思熟虑，在理想与现实中，他既在思想上进行过斗争，也在生活中开始了斗争。
+<a href="http://imgur.com/qEESU"><img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/qEESUl.jpg" /></a><br /> 阅读小鬼的博客，你很难想象这个理科男怎么会跟感性占上风的公益打交道。看着他博客里各种理性的辩论，不难读到，他走的每一步都经过深思熟虑，在理想与现实中，他既在思想上进行过斗争，也在生活中开始了斗争。
 </p>
 
 <p>
@@ -53,7 +53,7 @@ tags:
 </p>
 
 <p>
-<a href="http://imgur.com/r0aMp"><img title="Hosted by imgur.com" alt="" src="http://i.imgur.com/r0aMpl.jpg" /></a>
+<a href="http://imgur.com/r0aMp"><img loading="lazy" decoding="async" title="Hosted by imgur.com" alt="" src="http://i.imgur.com/r0aMpl.jpg" /></a>
 </p>
 
 <h4>
@@ -265,7 +265,7 @@ tags:
 </h4>
 
 <p>
-    CAPE Talk鼓励大家发现和采访身边的<a href="https://www.capechina.org/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
+    CAPE Talk鼓励大家发现和采访身边的<a href="/changemaker/" target="_blank">Changemaker</a>，通过对他们的故事的记录，让更多人加入他们的行列，进而培育更大的Changemaker群体。CAPE Talk也是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 </p>
 
 </div>

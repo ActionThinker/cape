@@ -28,7 +28,7 @@ tags:
 粗略的估计肯尼亚只有20﹪的人口生活在有电力和自来水供应的地区，主要集中于首都内罗比(Nairobi)和沿海城市蒙巴萨(Mombasa)。普遍生活在远离城市的乡村地区，大部份都欠缺电力供应和自来水供应。我们今次义工探访的这个村庄，正正就是80%欠缺电力和自来水供应的村庄之一，Kamagap, Nandi, Kenya。Kamagap 位于肯尼亚西南面400公里的一个大约有五百名村民的传统村落。由于不近旅游区，那裹的生活没有半点受旅游业和城市化所影响，是一个纯朴的小村庄。
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/4-22/" rel="attachment wp-att-4957"><img alt="4" src="https://www.capechina.org/wp-content/uploads/2013/01/4.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/4-22/" rel="attachment wp-att-4957"><img loading="lazy" decoding="async" alt="4" src="/img/opt/o-4b741ec060.webp" /></a>
 </p>
 
 <p>
@@ -50,7 +50,7 @@ tags:
 我跟身边的美国妈妈说: 「我有点怀疑自己能否在这裹捱得住三个星期。」在城市裹生活，我们每天手机不离手，娱乐离不开计算机、电视、电影、有冷气的商场、mp3音乐、facebook… 而现在身处的这个地方，即使连照明的光源也只能靠油灯。
 
 <p>
-<img alt="5" src="https://www.capechina.org/wp-content/uploads/2013/01/5.jpg" />
+<img loading="lazy" decoding="async" alt="5" src="/img/opt/o-0fbe6c6727.webp" />
 </p>
 
 <p>
@@ -68,7 +68,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/6-10/" rel="attachment wp-att-4959"><img alt="6" src="https://www.capechina.org/wp-content/uploads/2013/01/6.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/6-10/" rel="attachment wp-att-4959"><img loading="lazy" decoding="async" alt="6" src="/wp-content/uploads/2013/01/6.jpg" /></a>
 </p>
 
 <p>
@@ -78,7 +78,7 @@ tags:
 由于我们几个海外义工从内罗比(Nairobi)带来了一大樽矿泉水，第一个星期我们仍没有直接饮用过当地食水。在第二个星期，所有自备的矿泉水都用光了，硬着头皮也要开始饮用从「河」裹打的食水。据说，部份肯尼亚的疾病就是因为饮用不干净的饮水而致。一开始，饮用的时候的确有点不安。但马死落地行，在没有选择的情况下也要入乡随俗。这三个星期我们就是饮用上图这个水源的「河水」，结果肚子什么事也没有，肠胃还比在香港好得多。
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/7-7/" rel="attachment wp-att-4960"><img alt="7" src="https://www.capechina.org/wp-content/uploads/2013/01/7.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/7-7/" rel="attachment wp-att-4960"><img loading="lazy" decoding="async" alt="7" src="/wp-content/uploads/2013/01/7.jpg" /></a>
 </p>
 
 <p>
@@ -96,7 +96,7 @@ tags:
 在这裹我们没有享有什么外国游客的特权。住的地方跟村民一样，是一间空置了的小木屋。我们一行七人的义工队不想为这裹的村民带来额外的工作量，这三个星期的生活除了要前往附近的小学帮手建设的工作和教学的工作外，每天都要分工处理自己的膳食、用柴起火煮食、打水冲凉洗衣服等等日常家务。
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/8-3/" rel="attachment wp-att-4961"><img alt="8" src="https://www.capechina.org/wp-content/uploads/2013/01/8.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/8-3/" rel="attachment wp-att-4961"><img loading="lazy" decoding="async" alt="8" src="/img/opt/o-b317e029ba.webp" /></a>
 </p>
 
 <p>
@@ -110,7 +110,7 @@ tags:
 本以为会不习惯这种如此原始的生活，结果到达不到两天的时间，我已经完全习惯了这种没有水没有电，自己打水冲凉自己洗衣服、每天在简陋的柴火上煮食的日子。之前的恐惧和惊讶很快就一扫而空。有时，我的确很佩服自己惊人的适应力。嘻！
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/9-2/" rel="attachment wp-att-4962"><img alt="9" src="https://www.capechina.org/wp-content/uploads/2013/01/9.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/9-2/" rel="attachment wp-att-4962"><img loading="lazy" decoding="async" alt="9" src="/wp-content/uploads/2013/01/9.jpg" /></a>
 </p>
 
 <p>
@@ -118,7 +118,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/10-3/" rel="attachment wp-att-4963"><img alt="10" src="https://www.capechina.org/wp-content/uploads/2013/01/10.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/10-3/" rel="attachment wp-att-4963"><img loading="lazy" decoding="async" alt="10" src="/img/opt/o-400fbbdc80.webp" /></a>
 </p>
 
 <p>
@@ -126,7 +126,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/11-14/" rel="attachment wp-att-4964"><img alt="11" src="https://www.capechina.org/wp-content/uploads/2013/01/11.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/11-14/" rel="attachment wp-att-4964"><img loading="lazy" decoding="async" alt="11" src="/img/opt/o-aeb0483d3f.webp" /></a>
 </p>
 
 <p>
@@ -134,7 +134,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/12-2/" rel="attachment wp-att-4965"><img alt="12" src="https://www.capechina.org/wp-content/uploads/2013/01/12.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/12-2/" rel="attachment wp-att-4965"><img loading="lazy" decoding="async" alt="12" src="/wp-content/uploads/2013/01/12.jpg" /></a>
 </p>
 
 <p>
@@ -142,7 +142,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/13-2/" rel="attachment wp-att-4966"><img alt="13" src="https://www.capechina.org/wp-content/uploads/2013/01/13.jpg" /></a>
+<a href="/2013/01/volunteers-of-kenya-life/13-2/" rel="attachment wp-att-4966"><img loading="lazy" decoding="async" alt="13" src="/wp-content/uploads/2013/01/13.jpg" /></a>
 </p>
 
 <p>
@@ -150,7 +150,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/2013/01/volunteers-of-kenya-life/attachment/14/" rel="attachment wp-att-4967"></a>
+<a href="/2013/01/volunteers-of-kenya-life/attachment/14/" rel="attachment wp-att-4967"></a>
 </p>
 
 <p>

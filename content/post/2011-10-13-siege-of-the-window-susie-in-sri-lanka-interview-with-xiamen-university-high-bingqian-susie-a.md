@@ -28,7 +28,7 @@ tags:
   嘉宾： 高冰倩 Susie     采访：宁欣
 </p>
 
-[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/19-220x300.jpg" alt="" />][1]
 
 你是否有这样的胆识，在家家团聚的春节，告别家人，告别舒适，独自一个人去到一个陌生的国度，体验另一种风情？你是否想在黄昏时分，在离天空最近的国度里抬头看夕阳西下,繁星升起？在心灵唤醒的那一瞬，拥抱到一束光，看到原来生命一直都存在另外的路途。别一心只为捧在手掌上的几片花瓣沾沾自喜，其实，你的围城外有一整片无比惊艳的玫瑰花园。
 
@@ -57,11 +57,11 @@ Susie:
 受佛教的影响，在首都科伦坡及我去过的几个城市，大街小巷都可以看到装灯结彩好生供奉的佛陀和美轮美奂的寺庙。
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg" alt="" /></a>街边的大佛似与街路的喧闹隔世，宁静而祥和。
+<a href="/wp-content/uploads/2011/10/110.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/110.jpg" alt="" /></a>街边的大佛似与街路的喧闹隔世，宁静而祥和。
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/111.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/111.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/111-300x222.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -69,7 +69,7 @@ Susie:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/112.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/112.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/112-300x225.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -77,7 +77,7 @@ Susie:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/113.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/113.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/113-219x300.jpg" alt="" /></a>
 </p>
 
 三米多高的大佛。进寺庙要脱掉鞋子以示尊敬。女性进佛家的寺庙还必须穿裙子。我穿的这条还是host family的妈妈借给我的呢！
@@ -87,7 +87,7 @@ Susie:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/10/114.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/10/114.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/10/114-300x223.jpg" alt="" /></a>
 </p>
 
 南部的unawatuna是一个小小的海湾。日落黄昏，夕阳将云彩镀金，路边成片的椰子树硕果累累，海面上是年轻人在冲浪戏水，金色的沙滩老夫妻牵手漫步，孩子追逐嬉戏黝黑的肌肤闪着俏皮的光。印度洋湛蓝的开阔胸怀包揽一切浮云，吹散发丝的拂面海风、伴着烛光的咖喱美食和五彩斑斓的海鲜大餐，绝对是你不想错过的奢侈梦境。我忍不住闭上眼睛深深吸了口气，是海水的淡咸和诱人的椰香，还有挚友陪伴身边的幸福的味道。神马？?你说我败金？这里的海滨餐厅开胃红酒+主食+餐后甜点价格也不过500兰卡卢比，折合人民币也不过30元上下！一个“king coconut（椰子王？）”只要20卢比（1.2元人民币），比水还便宜呢！家庭旅馆海景房？带独立卫生间的双人间2000卢比一个晚上，老板还好心地主动让我们五个人挤一间，于是每个人每晚只要400卢比，折合人民币25元！这样的物价，让人想不欢心都不行呀~
@@ -98,4 +98,4 @@ Susie:
   耳边是海浪拍打的此起彼伏，循环往复着相同频率好似永远不会疲倦，奔来的汹涌是正值花季的我们对未知世界探索的热烈渴望，退去的渐远又如每日尽头的小憩带走了整日浮尘和疲惫。正当我陶醉于这千金不换的视觉和听觉盛宴时，身后来自巴西的小帅哥Helio突然拉住我的手臂，说：“look up, there’s a surprise for you.（抬头看，有个惊喜给你）”。我疑惑而不情愿地从万家灯火中抬头，这一瞥却再也舍不得移开目光！如果说咖啡厅小酒吧的昏黄灯光是开采中的金矿，那头顶上那一片耀眼就是钻石的光芒！我从来没有见过那样璀璨的星空——这个离天空最近的国度，洁净的大气层和低调安宁的小镇，无一不将它衬托得愈加雅致动人。在这璀璨如皇冠的星空下，深吸着大自然的灵气，伴着烛光小啜兰卡特制椰子酒，身边还有异国帅哥相伴，谈人生说轶事，岂不享受。
 </p>
 
- [1]: http://www.capechina.org/wp-content/uploads/2011/10/19.jpg
+ [1]: /img/opt/o-9c44ae84b4.webp

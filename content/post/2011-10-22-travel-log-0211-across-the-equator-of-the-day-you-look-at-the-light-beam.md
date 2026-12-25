@@ -70,4 +70,4 @@ Global Ethics几乎具有扭转我思维的重要作用，今天讨论的是Pogg
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

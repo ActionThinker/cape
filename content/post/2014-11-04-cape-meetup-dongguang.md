@@ -43,7 +43,7 @@ tags:
 
 一开始子木介绍了他们班同学的主要背景，在和班里同学互相接触的过程中，摈弃了对这些国家的偏见，像是巴基斯坦、乌克兰、厄瓜多尔等我们可能用有色眼镜看待的国家。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/EbiSck4U/medium.jpg" alt="2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/EbiSck4U/medium.jpg" alt="2" />
 
 (子木研究生项目的同学PS的全班同学集体照)
 
@@ -92,7 +92,7 @@ tags:
 
 听完大家分享各自的双城或多城故事，就是交换礼物环节，Lily带来了自己在日本交换一年保存的各种珍贵票根和明信片，小晴带来创意东莞手绘地图，还有小鱼带来在澳洲求学留下的Southbank沙滩明信片，每样礼物都引起大家的浓厚兴趣。虽然最后回归到生活中，双城这个议题还是需要大家慢慢结合自己情况去探讨！期待下一期有趣的主题。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/EbiSd1tl/medium.jpg" alt="5" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/EbiSd1tl/medium.jpg" alt="5" />
 
  [1]: http://pic.yupoo.com/chenluaihr_v/EbiScG9m/medium.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/EbiSct3h/medium.jpg

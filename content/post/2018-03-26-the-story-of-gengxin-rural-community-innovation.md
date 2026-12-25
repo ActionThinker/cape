@@ -40,7 +40,7 @@ tags:
 
 墙里的少年犯、墙外的家属社区、家属社区外的典型东北大农村，几群人背景迥异，却在生活的交割处，不自然而又自然地融合着。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/1-300x217.png" alt="" />][1]
+[<img loading="lazy" decoding="async" src="/img/opt/o-c5a891839b.webp" alt="" />][1]
 
 在六岁举家搬到吉林通化前，我就生活在这样一个社区，有乡村的自然美好，也不乏城市的时髦和先进。
 
@@ -50,7 +50,7 @@ tags:
 
 于是，自己从东北小城进入吉林最好的高中，然后考入香港大学，再到世界顶尖学府英属哥伦比亚大学和斯坦福大学游学。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/2-300x168.png" alt="" />][2]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2018/03/2-300x168.png" alt="" />][2]
 
 在20岁出头的年纪，便实现了每个同龄人所向往的目标 ——
 
@@ -88,7 +88,7 @@ tags:
 
 然而，当他们回到自己的土地，一定有更多源自他们自己的智慧、才能和特长可以被更好的发掘和释放——这就是乡村里人的价值。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/3-300x200.png" alt="" />][3]
+[<img loading="lazy" decoding="async" src="/img/opt/o-f916357804.webp" alt="" />][3]
 
 从2010年到2012年，在社会创新和商业创新领域的探索，尤其在斯坦福设计学院学习后。
 
@@ -116,7 +116,7 @@ tags:
 
 “民间故宫，客家庄园”，它的九厅十八井建筑是大家到来的目的。而让我决心留下来的瞬间，却是隔着斑驳的老墙听到里面传出的民间乐曲。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/4-300x200.png" alt="" />][4]
+[<img loading="lazy" decoding="async" src="/img/opt/o-43f88ff86e.webp" alt="" />][4]
 
 推门而入，发现演奏者就是白天田间地头的农民，他们热情地邀请我喝茶，教我吹拉弹唱。
 
@@ -134,7 +134,7 @@ tags:
 
 <strong>我被他们的手艺活、养生食疗知识等在城里无处可得的民间智慧所折服。</strong>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/5-300x168.png" alt="" />][5]
+[<img loading="lazy" decoding="async" src="/img/opt/o-2fa1d63373.webp" alt="" />][5]
 
 心想，这应该也是很多城市人要的原汁原味的乡土民宿生活。
 
@@ -176,7 +176,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 还是第二年在采摘园旁恢复古老路亭概念的田边社区空间。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1-300x200.gif" alt="" />][6]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1-300x200.gif" alt="" />][6]
 
 这横跨两年的建筑作品，从概念、选址、设计到施工，全过程都是与村庄密切配合、共同完成的。
 
@@ -204,7 +204,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 通过传统建造技艺博物馆提供传统建造技艺体验工作坊，让这一老手艺为更多爱好者和建筑从业者所传习。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-300x200.gif" alt="" />][7]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-300x200.gif" alt="" />][7]
 
 <p>
   ▼
@@ -250,7 +250,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 春耕节结束了，令人欣喜的是，我们拿着八万块钱的紧张预算，调动了整个村庄的力量、一百多个志愿者、几十个外部团队的共创，组成从策划到布场到安保等等十几个工作组，迎来了上万名参与者。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/6-300x195.png" alt="" />][8]
+[<img loading="lazy" decoding="async" src="/img/opt/o-73c9de239a.webp" alt="" />][8]
 
 而当我看到团队成员一个多月的辛苦和疲累，却分文未得，迫使我思考：
 
@@ -272,7 +272,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 ——你是否愿意将乡村作为你的毕生事业？
 
-[<img src="https://www.capechina.org/wp-content/uploads/2018/03/7-1024x682.png" alt="" />][9]
+[<img loading="lazy" decoding="async" src="/img/opt/o-f2fa2513da.webp" alt="" />][9]
 
 <h4>
 <strong>战胜自我</strong>
@@ -350,12 +350,12 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 <strong>我希望，你能和我们连接在一起，在这一条返乡和建设村庄的路上，彼此鼓励，共享资源，怀着无限的憧憬，铿锵地走下去。</strong>
 
- [1]: https://www.capechina.org/wp-content/uploads/2018/03/1.png
- [2]: https://www.capechina.org/wp-content/uploads/2018/03/2.png
- [3]: https://www.capechina.org/wp-content/uploads/2018/03/3.png
- [4]: https://www.capechina.org/wp-content/uploads/2018/03/4.png
- [5]: https://www.capechina.org/wp-content/uploads/2018/03/5.png
- [6]: https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1.gif
- [7]: https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？.gif
- [8]: https://www.capechina.org/wp-content/uploads/2018/03/6.png
- [9]: https://www.capechina.org/wp-content/uploads/2018/03/7.png
+ [1]: /img/opt/o-62d35fe315.webp
+ [2]: /img/opt/o-2c88ecab88.webp
+ [3]: /img/opt/o-636e77424c.webp
+ [4]: /img/opt/o-8acf281248.webp
+ [5]: /img/opt/o-97b949205b.webp
+ [6]: /wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1.gif
+ [7]: /wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？.gif
+ [8]: /img/opt/o-2a29e8e624.webp
+ [9]: /img/opt/o-4d88496f83.webp

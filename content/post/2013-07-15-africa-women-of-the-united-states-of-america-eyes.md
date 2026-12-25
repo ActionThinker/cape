@@ -29,7 +29,7 @@ tags:
 </p>
 
 <p>
-<img title="63536_624613252925_6958924_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/63536_624613252925_6958924_n-300x225.jpg" />
+<img loading="lazy" decoding="async" title="63536_624613252925_6958924_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/63536_624613252925_6958924_n-300x225.jpg" />
 </p>
 
 <p>
@@ -45,7 +45,7 @@ tags:
 </p>
 
 <p>
-<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/65395_624611755925_6424772_n.jpg"><img title="65395_624611755925_6424772_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/65395_624611755925_6424772_n-300x225.jpg" /></a>
+<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/65395_624611755925_6424772_n.jpg"><img loading="lazy" decoding="async" title="65395_624611755925_6424772_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/65395_624611755925_6424772_n-300x225.jpg" /></a>
 </p>
 
 <p>
@@ -65,7 +65,7 @@ tags:
 </p>
 
 <p>
-<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/155510_624613282865_2774024_n.jpg"><img title="155510_624613282865_2774024_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/155510_624613282865_2774024_n-300x225.jpg" /></a>
+<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/155510_624613282865_2774024_n.jpg"><img loading="lazy" decoding="async" title="155510_624613282865_2774024_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/155510_624613282865_2774024_n-300x225.jpg" /></a>
 </p>
 
 <p>
@@ -105,7 +105,7 @@ tags:
 </p>
 
 <p>
-<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/154977_624611092255_193957_n.jpg"><img title="154977_624611092255_193957_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/154977_624611092255_193957_n-300x225.jpg" /></a>Li: 没错，我的一位司机每天要花4-5小时往返在上班的路上，他小时候上旬单程就需要2小时，由于家庭经济条件不允许经常吃肉，所以他们每天的主食便是米饭和黄豆。但妳要知道，和很多本地人相比，他在外国机构工作的待遇条件已经好很多了。 对于我来说，其实离这种经历还是很远的， 当这么真实地看到他们就在我的面前，我是真的体会到自己的幸运。
+<a href="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/154977_624611092255_193957_n.jpg"><img loading="lazy" decoding="async" title="154977_624611092255_193957_n" alt="" src="http://tedxthegardenbridge.com/wp-content/uploads/2013/04/154977_624611092255_193957_n-300x225.jpg" /></a>Li: 没错，我的一位司机每天要花4-5小时往返在上班的路上，他小时候上旬单程就需要2小时，由于家庭经济条件不允许经常吃肉，所以他们每天的主食便是米饭和黄豆。但妳要知道，和很多本地人相比，他在外国机构工作的待遇条件已经好很多了。 对于我来说，其实离这种经历还是很远的， 当这么真实地看到他们就在我的面前，我是真的体会到自己的幸运。
 </p>
 
 <p>

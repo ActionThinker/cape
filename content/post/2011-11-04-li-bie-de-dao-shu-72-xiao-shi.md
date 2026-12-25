@@ -28,7 +28,7 @@ by 赵轩
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/23.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2011/11/23-300x221.jpg" alt="" /></a>
+<a href="/img/opt/o-2365dbc553.webp"><img loading="lazy" decoding="async" title="2" src="/wp-content/uploads/2011/11/23-300x221.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -305,4 +305,4 @@ by 赵轩
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
 
- [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

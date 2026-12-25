@@ -65,4 +65,4 @@ Cox Hall位于学校由建筑构成的四方形庭院正前方，是詹姆士一
 
 除了这些常规的职业以外，校友们在各行各业都有发展。有做环境和能源方面NGO的，有做环保方面的装饰设计的，在公共服务方面工作的校友也是很多，在华盛顿各个部门和非政府组织都能发现校友的身影。另外现任的校长Mark Gearan原来是克林顿任期内的白宫副幕僚长和公关主任（Deputy Chief of Staff and Director of Communications），所以在全美各地认识的人非常多，这对校友将来的发展可以有很大帮助，尤其是在公共服务（Public Service）这方面，感兴趣的同学要把握好机会啊。
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/07/1.jpg
+ [1]: /img/opt/o-65a2affc46.webp

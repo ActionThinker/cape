@@ -71,4 +71,4 @@ tags:
 
 如果你对此专题有任何的想法或者建议，你可以向本期责任主编庄巧祎发送邮件交流（邮箱：zhuangqiaoyi@gmail.com）。
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/06/guanwangdongtaitu-cykj01.jpg
+ [1]: /img/opt/o-00b83c9b63.webp

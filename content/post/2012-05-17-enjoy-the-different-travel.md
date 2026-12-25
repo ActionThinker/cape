@@ -31,7 +31,7 @@ tags:
 
 <p>
 <p>
-    多年来，旅行到不同城市，总是会不经意地拍些当地的照片。每次回来后，景点的印象大多已经模糊不清，大概只知道去了哪裡，看了什么，但墙上的细节，建筑的结构，甚至连名字都慢慢淡忘。有一种，到此一游的感觉，但要我仔细说明特色，真的很难。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594032.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SOj2yCs12QNU0/KLEuP6/rZWBsy7D3LWs=.jpg" alt="" /></a>
+    多年来，旅行到不同城市，总是会不经意地拍些当地的照片。每次回来后，景点的印象大多已经模糊不清，大概只知道去了哪裡，看了什么，但墙上的细节，建筑的结构，甚至连名字都慢慢淡忘。有一种，到此一游的感觉，但要我仔细说明特色，真的很难。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594032.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SOj2yCs12QNU0/KLEuP6/rZWBsy7D3LWs=.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -39,7 +39,7 @@ tags:
 </p>
 
 <p>
-    人、事、时、地、物，不同时空背景下交织出独有的故事，这也是旅行最有趣的地方。人可能来自世界各地，因為不同的目的地，在有限的时光内，有了短暂的交会，在某个机缘下，给予实际的帮助，甚至一丝微笑，带来鼓舞的力量。有些人，会变成一辈子的朋友，有些人，可能只能留下简单印象，但谁也不知道或许哪一天，某个地方再相见时，又变成一辈子的朋友。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594037.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T5tsz/wLZDrrVtzV4/5CAuoN7iKlEGsFs=.jpg" alt="" /></a>
+    人、事、时、地、物，不同时空背景下交织出独有的故事，这也是旅行最有趣的地方。人可能来自世界各地，因為不同的目的地，在有限的时光内，有了短暂的交会，在某个机缘下，给予实际的帮助，甚至一丝微笑，带来鼓舞的力量。有些人，会变成一辈子的朋友，有些人，可能只能留下简单印象，但谁也不知道或许哪一天，某个地方再相见时，又变成一辈子的朋友。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594037.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T5tsz/wLZDrrVtzV4/5CAuoN7iKlEGsFs=.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -51,7 +51,7 @@ tags:
 </p>
 
 <p>
-    在一艘从Trogir到Split的船上，我遇到一位弹吉他唱歌的高中女生，身旁一群朋友，都是他的粉丝。一群人唱起了当地流行歌曲，不知不觉感染整船的游客，也让短短的旅程精采不少。我拿着相机记录她的歌声，还笑着跟她说，有一天一定要来台湾开演唱会。此时，周遭的高中同学们顿时欢声雷动，不断地说：「红到台湾啦！」<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2597650.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RJNzt5OrALdMKj/hV3M67KRcLsEI8shCI=.jpg" alt="" /></a>
+    在一艘从Trogir到Split的船上，我遇到一位弹吉他唱歌的高中女生，身旁一群朋友，都是他的粉丝。一群人唱起了当地流行歌曲，不知不觉感染整船的游客，也让短短的旅程精采不少。我拿着相机记录她的歌声，还笑着跟她说，有一天一定要来台湾开演唱会。此时，周遭的高中同学们顿时欢声雷动，不断地说：「红到台湾啦！」<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2597650.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RJNzt5OrALdMKj/hV3M67KRcLsEI8shCI=.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -83,11 +83,11 @@ tags:
 </p>
 
 <p>
-    在西安交大后门对面的兴庆宫内，正在举办热闹的「喜洋洋与灰太郎」活动，当我正在拍照的时候，一个小朋友抱住我的双脚，似乎找不到爸妈在哪，脸上露出茫然的表情，直到后来找到人后才放开，好像还不知道发生什么事情。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594044.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SOdplGtrGdAo1OB7xNkVQ0Iv7HkZaglW8=.jpg" alt="" /></a>
+    在西安交大后门对面的兴庆宫内，正在举办热闹的「喜洋洋与灰太郎」活动，当我正在拍照的时候，一个小朋友抱住我的双脚，似乎找不到爸妈在哪，脸上露出茫然的表情，直到后来找到人后才放开，好像还不知道发生什么事情。<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2594044.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SOdplGtrGdAo1OB7xNkVQ0Iv7HkZaglW8=.jpg" alt="" /></a>
 </p>
 
 <p>
-    而在法国的时候，民宿老板Sophie的可爱女儿，最喜欢跟我说一大堆听不懂的法文，然后拿着动物童话书，用简单的几句中文问我：「这是什么？」，开始认真学起中文。她一直活蹦乱跳，充满活力，也很难直接拍到正面的照片，直到晚上累了，准备休息时，Sophie问她说：「哥哥明天要回台湾了，要不要一起拍张照？」<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2597652.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T37yDgMXDr+puq5VrpN8B9ZuT8bm6gOOc=.jpg" alt="" /></a>
+    而在法国的时候，民宿老板Sophie的可爱女儿，最喜欢跟我说一大堆听不懂的法文，然后拿着动物童话书，用简单的几句中文问我：「这是什么？」，开始认真学起中文。她一直活蹦乱跳，充满活力，也很难直接拍到正面的照片，直到晚上累了，准备休息时，Sophie问她说：「哥哥明天要回台湾了，要不要一起拍张照？」<br /> <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2597652.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T37yDgMXDr+puq5VrpN8B9ZuT8bm6gOOc=.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -103,7 +103,7 @@ tags:
 </p>
 
 <p>
-<img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TStWA2k6AIYAAgBvtEMe3FUkloKH39uik=.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TStWA2k6AIYAAgBvtEMe3FUkloKH39uik=.jpg" alt="" />
 </p>
 
 <p>

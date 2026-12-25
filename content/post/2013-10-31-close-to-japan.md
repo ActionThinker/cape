@@ -79,7 +79,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/10/22.png"></a>
+<a href="/img/opt/o-faa7c3f598.webp"></a>
 </p>
 
 <p>
@@ -100,7 +100,7 @@ tags:
 </p>
 
 <p>
-<img alt="33" src="http://pic.yupoo.com/chenluaihr_v/DheXJr2i/medium.jpg" />
+<img loading="lazy" decoding="async" alt="33" src="http://pic.yupoo.com/chenluaihr_v/DheXJr2i/medium.jpg" />
 </p>
 
 <p>
@@ -117,7 +117,7 @@ tags:
 </p>
 
 <p>
-<img alt="44" src="http://pic.yupoo.com/chenluaihr_v/DheXJ13E/medium.jpg" />
+<img loading="lazy" decoding="async" alt="44" src="http://pic.yupoo.com/chenluaihr_v/DheXJ13E/medium.jpg" />
 </p>
 
 <p>
@@ -154,7 +154,7 @@ tags:
 </p>
 
 <p>
-<img alt="55" src="http://pic.yupoo.com/chenluaihr_v/DheXH7nb/medium.jpg" />
+<img loading="lazy" decoding="async" alt="55" src="http://pic.yupoo.com/chenluaihr_v/DheXH7nb/medium.jpg" />
 </p>
 
 <p>

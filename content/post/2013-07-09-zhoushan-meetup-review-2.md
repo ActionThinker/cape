@@ -56,15 +56,15 @@ CAPE目前定位为全球化华人青年社区，拥有广泛知名度和国际�
 
 如果知道这次活动的由来，也许能理解活动的关注确实更倾向于有相关背景的人们，不过，我个人对此还有更多思考。青年活动是青年个体参与社会建设的重要方向，最近一两年来国内青年活动发展很迅猛，社会创新、社会企业等等概念在青年中日益普及，帮助很多青年在商业创业之外找到更丰富的实践方向。这些在大中型城市逐渐火热的现象，我们舟山却少有所闻，这个社会的青年文化发展还比较缓慢，群岛新区成立后有所加速。不过，据我的观察，舟山青年与外地青年在个体素质上并无差异，不同主要在眼界上。因此，引入异质的、相对陌生的观念和事例，对本地青年开阔视野有着重要的价值。这也应该是舟山创意青年聚会继续努力的方向：为舟山社会创造更加多元化的青年文化形态。或许，这才是真正意义上的新青年力量吧。
 
-[<img alt="IMG_0172" src="http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0172.png" />][8]
+[<img loading="lazy" decoding="async" alt="IMG_0172" src="http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0172.png" />][8]
 
-[<img alt="IMG_0212" src="http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0212.png" />][9]
+[<img loading="lazy" decoding="async" alt="IMG_0212" src="http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0212.png" />][9]
 
  [1]: http://weibo.com/capechina
  [2]: http://weibo.com/u/3479487881
  [3]: http://weibo.com/n/ActionThinker
  [4]: http://www.lifegrowing.me/?p=366 "5月23日，CAPE线上分享会"
- [5]: https://www.capechina.org/wp-content/uploads/2013/07/IMG_0294.png
+ [5]: /img/opt/o-aebbbf3f9b.webp
  [6]: http://weibo.com/oliverding
  [7]: http://weibo.com/ilovesallys
  [8]: http://www.lifegrowing.me/wp-content/uploads/2013/07/IMG_0172.png

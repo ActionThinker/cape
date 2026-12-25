@@ -116,8 +116,8 @@ Facebook于我是陌生的。有别于人人网的频繁使用，面对FB，我�
 
 简单地告诉自己：怀揣感恩，用力生活，用心经历。
 
-更多阅读：<a href="http://www.capechina.org/2012/05/walk-in-taiwan-1/" target="_blank">行走台湾-过程是最好的奖励（一）</a>
+更多阅读：<a href="/2012/05/walk-in-taiwan-1/" target="_blank">行走台湾-过程是最好的奖励（一）</a>
 
-<a href="http://www.capechina.org/2012/06/walk-in-taiwai-2/" target="_blank">行走台湾-过程是最好的奖励（二）</a>
+<a href="/2012/06/walk-in-taiwai-2/" target="_blank">行走台湾-过程是最好的奖励（二）</a>
 
  

@@ -11,4 +11,4 @@ views:
   - "14473"
 
 ---
-了解并发起活动，请参见<span><a href="https://www.capechina.org/cape-meetup/" target="_blank"><span>CAPE <span><span>Meetup</span></span></span></a></span>详情。
+了解并发起活动，请参见<span><a href="/cape-meetup/" target="_blank"><span>CAPE <span><span>Meetup</span></span></span></a></span>详情。

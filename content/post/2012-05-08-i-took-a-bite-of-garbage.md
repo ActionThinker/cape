@@ -31,7 +31,7 @@ tags:
 
 是的，真的是垃圾，从欧洲的大的垃圾桶里把黑色的垃圾袋拖出来，和七手八脚的各肤色人等一起把里面的食物翻出来，吃掉。我吃掉的是一块包装完整年底才过期的巧克力榛子威化，味道很棒。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575163.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TVTtt6+Vwgn4tZTycH3FFLXpvQPxASk80=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575163.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3TVTtt6+Vwgn4tZTycH3FFLXpvQPxASk80=.jpg" alt="" /></a>
 
 带我去的朋友是一个波兰女生，是我社会学英语的同班同学。很少在课堂上见过她，西班牙的课堂，尤其是这种类似于讨论课的文科课程，基本上就像一个幼儿园，孩子们说坐在桌子上就坐在桌子上，不舒服了就席地而坐开始讨论加泰独立是不是件靠谱的事情。我和她就是在这种稀里哗啦的氛围中认识的，本来说好一起做关于歧视的presentation，后来由于同学们对中国的好奇心实在是太强烈了，我就和我的中国同学把她和一个极度讨厌其总统的智利男abandon了。在这之前，对其所有的印象就是一个画满了印度风格图案的大大的硬皮本子，和永远上不去的领口。
 
@@ -41,11 +41,11 @@ tags:
 
 我脑袋里面冒出的第一个词就是“地沟油”。我问她你怎么能保证食物的新鲜可食用？回收的食物要送到哪些机构去？他们会怎样处理，然后怎样分发给需要的人？她像看一个小学生的表情看着我，一边笑一边说，组织？没有什么组织，我自己吃的，只是一个life style而已，哪里需要组织啊。不过我可以跟你保证，我的胃并不比你的强壮，你看我活的好好的，你看到的事物不会有什么disgusting的，去了你就知道食物有多么的好，我们平时是多么浪费。When I found some vegetable, I usually feel really happy cause I rescued them.
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575164.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SDUhbBbdhwlw2fqblsqky4e1cmrTaDxNo=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575164.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SDUhbBbdhwlw2fqblsqky4e1cmrTaDxNo=.jpg" alt="" /></a>
 
 我们在plaza catalunya附近一顿暴走，在一个超市的后门停下。门开了出来了一个摩洛哥的老人，跟她聊了很久，指着我问，日本人还是中国人？中国人。朋友啊？啊，朋友，呵呵。我很囧的坐在旁边，用暴搓的西语搭着讪。波兰妞发现我的西语实在是太不给力了，用英语告诉我，他是我的朋友，每次有甜点的话他都会给我留着。因为我总是挤不进去，你想想八个人围在一个垃圾桶旁边没有照明是个什么状况。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575165.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T6CK3RoGJIP3AUpnqbkgzS/BXB07I+5kw=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575165.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3T6CK3RoGJIP3AUpnqbkgzS/BXB07I+5kw=.jpg" alt="" /></a>
 
 后来我知道，就是这个状况……
 
@@ -61,15 +61,15 @@ tags:
 
 写到这里，我对我这篇有点语无伦次的日志表示道歉。我脑袋里面冒出了一些奇怪的词组，乌托邦，太平天国，人类，组织……我不是哲学的高手，更不是政治学的学究，不管他人如何解读这种生活方式，也许看起来太虚无，太无责任感，我只能说我深深地被感染了。感觉自己不甚清晰的价值判断正在逐渐清晰，人也在慢慢的沉淀下来。绚烂的东西太多，灿烂的东西太盛，从巴黎的老佛爷出来感觉自己从一个有一点无所适从宫阙掉进了尘世，现在又觉得自己从尘世掉进了另一个静谧古朴，我想了解更多的世界，感谢我的好奇心又给了我惊喜，又给了我世界更淡然更美的一面。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575166.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Ts7tXHCiqpaOs7huvUoo0Ko79lBW7Yqxk=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575166.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Ts7tXHCiqpaOs7huvUoo0Ko79lBW7Yqxk=.jpg" alt="" /></a>
 
 可爱的垃圾桶
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575167.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Shyyg/K3rHe3caDlqbEG5vlYNLQJPaeaQ=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575167.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Shyyg/K3rHe3caDlqbEG5vlYNLQJPaeaQ=.jpg" alt="" /></a>
 
 新鲜的青菜，比我很多时候买的还要新鲜
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575168.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RryZ01bcjEf+WPmRuttvraFQHx0Yk5+yM=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2575168.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RryZ01bcjEf+WPmRuttvraFQHx0Yk5+yM=.jpg" alt="" /></a>
 
 这锅面里的蘑菇和青菜都是回收的，试吃无毒……
 

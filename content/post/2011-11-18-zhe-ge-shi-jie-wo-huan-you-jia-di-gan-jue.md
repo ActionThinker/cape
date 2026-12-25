@@ -196,4 +196,4 @@ by赵轩
 <div>
 </div>
 
- [1]: https://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [1]: /2011/07/diaries-zhaoxuan/

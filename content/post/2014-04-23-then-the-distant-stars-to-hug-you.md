@@ -33,7 +33,7 @@ tags:
   心理学系毕业后，冯冠佳机一直从事儿童教育。毕业后前两年在培训机构教幼儿英语，后来机缘巧合应聘去孤独症的专门学校做老师。
 </p>
 
-<img src="https://www.capechina.org/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg" alt="zibizheng" /> <!--more-->
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/04/自闭症-冯冠佳-配图1-300x200.jpg" alt="zibizheng" /> <!--more-->
 
 <p>
 <strong>Y ：为什么会想到去教自闭症的孩子？教自闭症孩子跟教普通孩子有什么不同，最大的困难是什么？</strong>
@@ -59,7 +59,7 @@ F: 面对不同个体，会用不同方法，对一个人可能也有N 种方法
 
 教学需要藉助不同手段，很多孩子视觉会优于听觉，所以常用图片等，也会结合触觉和温度等等，尽可能让他们有更多的感官体验，促进理解。像之前的专场演出，我们在舞台上贴了很多的图片提示，彩排的时候也有举牌提示。
 
-<img src="https://www.capechina.org/wp-content/uploads/2014/04/IMG_0048-300x200.jpg" alt="IMG_0048" /> <!--more-->
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/04/IMG_0048-300x200.jpg" alt="IMG_0048" /> <!--more-->
 
 <strong>Y: 教育自闭症孩子除了这些方法，还有什么是最重要的？</strong>
 

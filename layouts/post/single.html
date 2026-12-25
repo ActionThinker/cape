@@ -1,4 +1,6 @@
 {{- $m := index hugo.Data.posts_meta .RelPermalink -}}
+{{- $opt := hugo.Data.img_opt -}}
+{{- $thumbs := hugo.Data.img_thumbs -}}
 {{- $byline := "" -}}{{- $read := 0 -}}{{- $cover := "" -}}
 {{- $images := slice -}}{{- $countries := slice -}}
 {{- if $m -}}
@@ -9,6 +11,7 @@
   {{- $countries = $m.countries -}}
 {{- end -}}
 {{- if not $cover -}}{{- $cover = .Params.featured_image -}}{{- end -}}
+{{- $coverSrc := $cover -}}{{- if $cover -}}{{- $coverSrc = or (index $opt $cover) $cover -}}{{- end -}}
 {{- $authorUrl := "" -}}
 {{- if $byline -}}{{- range hugo.Data.writers -}}{{ if eq .name $byline }}{{ $authorUrl = .url }}{{ end }}{{ end -}}{{- end -}}
 <!doctype html>
@@ -22,10 +25,13 @@
 <meta property="og:type" content="article">
 <meta name="author" content="{{ if $byline }}{{ $byline }}{{ else }}CAPE{{ end }}">
 {{- if $cover }}
-<meta property="og:image" content="https://capechina.org{{ $cover }}">
+<meta property="og:image" content="https://capechina.org{{ $coverSrc }}">
 {{- end }}
 <link rel="canonical" href="https://capechina.org{{ .RelPermalink }}">
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+{{- if $cover }}
+<link rel="preload" as="image" href="{{ $coverSrc }}" fetchpriority="high">
+{{- end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,7 +97,7 @@
 
   {{- if $cover }}
   <figure class="post-cover">
-    <img src="{{ $cover }}" alt="{{ .Title }}">
+    <img src="{{ $coverSrc }}" alt="{{ .Title }}" fetchpriority="high">
   </figure>
   {{- end }}
 
@@ -108,7 +114,7 @@
       <h2 class="pf-h">本文影像 <span>{{ len $gal }} 张</span></h2>
       <div class="pg-grid">
         {{- range $gal }}
-        <a href="{{ . }}" target="_blank" rel="noopener"><img src="{{ . }}" alt="" loading="lazy"></a>
+        <a href="{{ . }}" target="_blank" rel="noopener"><img src="{{ or (index $thumbs .) . }}" alt="" loading="lazy" decoding="async"></a>
         {{- end }}
       </div>
     </section>

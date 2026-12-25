@@ -75,15 +75,15 @@ Joanna姐姐又大概说了一句，“人总是要回到现实生活的。”
 
 我把手机放回桌上，一箭步冲出了房间。
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn052/20110404/1835/b_large_u5m7_3e040001c7ec5c41.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_72041301914641143" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn052/20110404/1835/b_large_u5m7_3e040001c7ec5c41.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_72041301914641143" />
 
 Robert Swan, 历史上徒步走向南北极的第一人，英国受封爵士。他的一生可用毅力和梦想两个词语高度概括。
 
-<span><img title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110404/1850/b_large_jFbi_5ef40004295f5c43.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_74381301914647531" /></span>
+<span><img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110404/1850/b_large_jFbi_5ef40004295f5c43.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_74381301914647531" /></span>
 
 <span>每天的白板上都会写明一天的安排，通常情况是一天排满，剩下休息时间忙于交新朋友聊天，充实但也疲累。我笑说我就是6:45起床的命，上学如此，周末如此，来到南极还是如此！</span>
 
-<img title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110404/1850/b_large_mzpu_6143000567825c3f.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_41501301914628286" />
+<img loading="lazy" decoding="async" title="photo-media" src="http://fmn.rrfmn.com/fmn054/20110404/1850/b_large_mzpu_6143000567825c3f.jpg" alt="我的南极连载（三）第一天的会议，新能源、信息真空和有关此行的意义" name="image_operate_41501301914628286" />
 
 我们的工作人员，大家人都非常的好且热情友善，气氛尤其融洽。最左边是Robert的老婆。
 
@@ -91,4 +91,4 @@ by Isabella
 
 更多请阅读：[Isabella的南极日记][1]
 
- [1]: http://www.capechina.org/2011/09/isabella-s-antarctic-diary/
+ [1]: /2011/09/isabella-s-antarctic-diary/

@@ -84,4 +84,4 @@ tags:
 
 <strong>——“美国大学透视”编辑组</strong>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/2-e1330877532705.jpg
+ [1]: /img/opt/o-0b33abaa2b.webp

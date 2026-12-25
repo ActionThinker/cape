@@ -29,7 +29,7 @@ tags:
 
 最近又快到了出国申请季，有很多高瞻远瞩的小朋友们已经开始询问我一些关于出国的问题。忽然发觉在茫茫的出国大军中竟然如此缺乏对International Development这么一个高端、牛逼又欢乐的专业的认识，遂决定在这里跟大家好好介绍一下，以免有志青年错失良机。
 
-[<img alt="large_CBWq_1e4c00003200125f-1" src="https://www.capechina.org/wp-content/uploads/2013/11/large_CBWq_1e4c00003200125f-1.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="large_CBWq_1e4c00003200125f-1" src="/wp-content/uploads/2013/11/large_CBWq_1e4c00003200125f-1.jpg" />][1]
 
 <strong>什么是国际发展？简洁直白的说，就是研究发展中国家。</strong>
 
@@ -81,4 +81,4 @@ tags:
 
 注：本文来自内容合作伙伴<<a href="http://www.chinagoingout.org/" target="_blank">中南对话</a>>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/11/large_CBWq_1e4c00003200125f-1.jpg
+ [1]: /wp-content/uploads/2013/11/large_CBWq_1e4c00003200125f-1.jpg

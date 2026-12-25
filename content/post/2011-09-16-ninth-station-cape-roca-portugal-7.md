@@ -24,35 +24,35 @@ tags:
 ---
 葡萄牙在欧洲最西端。当然，他也占据了欧洲一个“天涯海角”——罗卡角，有关罗卡角最美的描述毫无疑问是“陆止于此，海始于斯”                 &#8212;&#8212;-where the land ends and the sea starts.
 
-<img src="http://fmn.rrimg.com/fmn047/20110905/0500/b_large_Jqrm_3e2f00017a5d5c3f.jpg" alt="" /> P159
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn047/20110905/0500/b_large_Jqrm_3e2f00017a5d5c3f.jpg" alt="" /> P159
 
 我身后的，就是欧洲最西端地巨石。也是大西洋最晚开始的地方。俯瞰的是140米地悬崖。罗卡角的场景，形态上描述，有点像挪威的峡湾。壮阔惊悚。
 
-<img src="http://fmn.rrimg.com/fmn047/20110905/0500/b_large_ZDNy_39b4000130925c70.jpg" alt="" /> P160
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn047/20110905/0500/b_large_ZDNy_39b4000130925c70.jpg" alt="" /> P160
 
 站在这里摄影的人我都佩服。是个纯爷们的角度，往前走一步必死无疑。
 
-<img src="http://fmn.rrfmn.com/fmn048/20110905/0505/b_large_Br0b_04cf000131b45c73.jpg" alt="" /> P161
+<img loading="lazy" decoding="async" src="http://fmn.rrfmn.com/fmn048/20110905/0505/b_large_Br0b_04cf000131b45c73.jpg" alt="" /> P161
 
 在罗卡角，有一个“爷们角”纯爷们过去照相吧！  只可惜了当天的阴天！
 
-<img src="http://fmn.rrimg.com/fmn052/20110905/0505/b_large_MQzb_5d92000133005c6f.jpg" alt="" /> P162
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn052/20110905/0505/b_large_MQzb_5d92000133005c6f.jpg" alt="" /> P162
 
 真有一个冲动，飞下去，体验一下大西洋的开端。
 
-<img src="http://fmn.rrimg.com/fmn052/20110905/0530/b_large_NPO5_3e16000162405c3f.jpg" alt="" /> P163
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn052/20110905/0530/b_large_NPO5_3e16000162405c3f.jpg" alt="" /> P163
 
 欧洲最西端的灯塔
 
-<img src="http://fmn.rrimg.com/fmn046/20110905/0530/b_large_02rA_04e90001318b5c73.jpg" alt="" /> P164
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn046/20110905/0530/b_large_02rA_04e90001318b5c73.jpg" alt="" /> P164
 
 欧洲最西端地巨石。就叫他罗卡角好了
 
-<img src="http://fmn.rrimg.com/fmn049/20110905/1820/b_large_pyIO_362400018dca5c43.jpg" alt="" /> P165
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn049/20110905/1820/b_large_pyIO_362400018dca5c43.jpg" alt="" /> P165
 
 罗卡碑文，最上面那句话就是葡萄牙语“陆止于此，海始于斯”
 
-<img src="http://fmn.rrimg.com/fmn055/20110905/1840/b_large_6jLT_3e1100016e2e5c3f.jpg" alt="" /> P166
+<img loading="lazy" decoding="async" src="http://fmn.rrimg.com/fmn055/20110905/1840/b_large_6jLT_3e1100016e2e5c3f.jpg" alt="" /> P166
 
 这里是地理上最准确的“大西洋开端”
 
@@ -67,4 +67,4 @@ tags:
 更多请浏览鲍方的[一个人走过的20个国家，44座城市][2]
 
  [1]: http://www.renren.com/baofang777
- [2]: http://www.capechina.org/2011/09/a-person-traveled-20-countries-44-cities/
+ [2]: /2011/09/a-person-traveled-20-countries-44-cities/

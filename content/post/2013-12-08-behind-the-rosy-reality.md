@@ -86,7 +86,7 @@ tags:
 <strong>合作与竞争</strong><b></b>
 </h4>
 
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/Dnh3VKaZ/Q8ujN.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/Dnh3VKaZ/Q8ujN.jpg" />
 
 _与土著领袖Casey Camp Horinek的合影_
 

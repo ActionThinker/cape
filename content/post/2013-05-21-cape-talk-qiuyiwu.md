@@ -22,7 +22,7 @@ tags:
 
 ---
 <p>
-<img alt="talk-2" src="http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg" />
+<img loading="lazy" decoding="async" alt="talk-2" src="http://pic.yupoo.com/chenluaihr_v/CPvKGAZf/12AyFD.jpg" />
 </p>
 
 <h4>
@@ -35,7 +35,7 @@ tags:
 
 #### <strong>【编者按】</strong>
 
-<img alt="touxiang" src="https://www.capechina.org/wp-content/uploads/2013/05/touxiang-236x300.png" />
+<img loading="lazy" decoding="async" alt="touxiang" src="/img/opt/o-9d655b8a60.webp" />
 
 第一次见<a href="http://www.qiuyiwu.com/" target="_blank">邱懿武</a>是在浙大的一个咖啡馆里。应邀参加VTalk的分享，他正好也是嘉宾之一，坐在我左边。起初并没有怎么注意他，直到一位听众很激动地说：“因为邱懿武学长今天有分享，所以我一定要来，我必须给他捧场。”我不禁好奇起来，身边的这个高高瘦瘦的大男孩是谁？左看右看，看不出什么特别，除了他手中iPad里的PPT很漂亮，我着实看不出其他有什么“异样”。
 

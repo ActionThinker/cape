@@ -42,5 +42,5 @@ tags:
 
 更多美国大学请关注：[美国本科申请成功谈][2]
 
- [1]: https://www.capechina.org/wp-content/uploads/2012/03/印第安纳大学.jpg
+ [1]: /img/opt/o-5a93af0394.webp
  [2]: http://page.renren.com/601247323

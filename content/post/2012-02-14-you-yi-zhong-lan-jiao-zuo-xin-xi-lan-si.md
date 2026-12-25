@@ -71,15 +71,15 @@ Otago Museum, Cadbury world, St Clair beach, Baldwin Street, Botanic Garden, Lar
 
 2012/2/2
 
-PS 最后附上Dunedin一家餐厅的图，献给Caper们~[<img title="1" src="http://www.capechina.org/wp-content/uploads/2012/02/14-1024x682.jpg" alt="" />][1]
+PS 最后附上Dunedin一家餐厅的图，献给Caper们~[<img loading="lazy" decoding="async" title="1" src="/img/opt/o-dde4759a36.webp" alt="" />][1]
 
 点击阅读：
 
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
 
 [有一种蓝，叫做新西兰（二）][2]
 
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-san/" target="_blank">有一种蓝，叫做新西兰（三）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-san/" target="_blank">有一种蓝，叫做新西兰（三）</a>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/02/14.jpg
- [2]: http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/
+ [1]: /img/opt/o-597c6731a2.webp
+ [2]: /2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/

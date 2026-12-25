@@ -36,7 +36,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr4h8o/13vCnD.jpg" alt="北京社区运营1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr4h8o/13vCnD.jpg" alt="北京社区运营1" />
 </p>
 </div>
 </div>
@@ -69,7 +69,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr63pO/luj0i.jpg" alt="北京社区运营2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr63pO/luj0i.jpg" alt="北京社区运营2" />
 </p>
 
 <div>
@@ -110,7 +110,7 @@ tags:
 <div>
 <div>
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr5H6e/L42BG.jpg" alt="北京社区运营3" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr5H6e/L42BG.jpg" alt="北京社区运营3" />
 </div>
 
 <div>
@@ -189,7 +189,7 @@ tags:
 <div>
 <div>
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr6NcV/mfTbD.jpg" alt="北京社区运营4" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr6NcV/mfTbD.jpg" alt="北京社区运营4" />
 </div>
 
 <div>
@@ -229,7 +229,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nqDxW0/YaszV.jpg" alt="北京社区运营5" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nqDxW0/YaszV.jpg" alt="北京社区运营5" />
 </p>
 </div>
 </div>
@@ -312,7 +312,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr8IAn/CrxAB.jpg" alt="北京社区运营6" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr8IAn/CrxAB.jpg" alt="北京社区运营6" />
 </p>
 
 <div>
@@ -339,7 +339,7 @@ tags:
 </div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nr8HtW/71zX8.jpg" alt="北京社区运营7" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nr8HtW/71zX8.jpg" alt="北京社区运营7" />
 </div>
 
 <div>
@@ -408,7 +408,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="https://app.yinxiang.com/shard/s6/sh/b054c2fa-50c6-4658-a42f-9573f7747d3a/f1b809dac53bd9b3/res/a84298d7-26c4-4664-9b1b-426111c24399.png?resizeSmall&width=832" alt="" name="a84298d7-26c4-4664-9b1b-426111c24399" />
+<img loading="lazy" decoding="async" src="https://app.yinxiang.com/shard/s6/sh/b054c2fa-50c6-4658-a42f-9573f7747d3a/f1b809dac53bd9b3/res/a84298d7-26c4-4664-9b1b-426111c24399.png?resizeSmall&width=832" alt="" name="a84298d7-26c4-4664-9b1b-426111c24399" />
 </p>
 
 <div>
@@ -432,7 +432,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nqGuAl/lrjEF.jpg" alt="北京社区运营8" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nqGuAl/lrjEF.jpg" alt="北京社区运营8" />
 </p>
 </div>
 </div>
@@ -479,7 +479,7 @@ tags:
 <div>
 
 <div>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nrbt4I/olr0u.png" alt="北京社区运营8" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nrbt4I/olr0u.png" alt="北京社区运营8" />
 </div>
 </div>
 </div>
@@ -493,7 +493,7 @@ tags:
 </div>
 
 <p>
-    闪闪举了她自己的例子——<a href="https://www.capechina.org/cape-meetup/" shape="rect">CAPE Meetup项目</a>的愿景是支持各地有想法的积极青年在当地快速召集一群志同道合的小伙伴，去讨论碰撞，引发行动创造。这个愿景并不是闪闪最在意的，但闪闪却对这个项目有极强的归属感，并愿意花自己大部分的业余时间在自己负责的工作上。因为闪闪能够从中设计各种活动规则来探索人和人之间高效连接协作的方式，极大地满足她的兴趣。
+    闪闪举了她自己的例子——<a href="/cape-meetup/" shape="rect">CAPE Meetup项目</a>的愿景是支持各地有想法的积极青年在当地快速召集一群志同道合的小伙伴，去讨论碰撞，引发行动创造。这个愿景并不是闪闪最在意的，但闪闪却对这个项目有极强的归属感，并愿意花自己大部分的业余时间在自己负责的工作上。因为闪闪能够从中设计各种活动规则来探索人和人之间高效连接协作的方式，极大地满足她的兴趣。
 </p>
 </div>
 
@@ -543,7 +543,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nqIca5/m1Frb.jpg" alt="北京社区运营9" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nqIca5/m1Frb.jpg" alt="北京社区运营9" />
 </p>
 
 </div>
@@ -583,7 +583,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nrdITV/q9tTf.jpg" alt="北京社区运营10" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nrdITV/q9tTf.jpg" alt="北京社区运营10" />
 </p>
 </div>
 </div>
@@ -642,7 +642,7 @@ tags:
 <div>
 <div>
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/E4nrgXpS/aVIut.png" alt="北京社区运营11" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/E4nrgXpS/aVIut.png" alt="北京社区运营11" />
 </p>
 
 <div>

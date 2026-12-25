@@ -39,12 +39,12 @@ categories:
 
 第一次到新疆，新疆的瓜果羊肉特色啤酒卡瓦斯也都是这次旅行颇大的收获。很喜欢乌鲁木齐这座城市，吃货一定要去，而且乌市人的生活方式给人特别舒心的感觉，上了高中之后在西安在帝都，很少再见这样广泛的群众集体休闲活动了。这次尝试让人信心倍增，继续坚定了上路的决心。
 
-[<img title="搜狗浏览器截图" src="http://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg" alt="" />][1]
+[<img loading="lazy" decoding="async" title="搜狗浏览器截图" src="/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg" alt="" />][1]
 
 【在甘肃】
 路边的山由葱郁转向瘠凉
 
-[<img title="DSC_0109" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0109.jpg" alt="" />][2]
+[<img loading="lazy" decoding="async" title="DSC_0109" src="/img/opt/o-1854507652.webp" alt="" />][2]
 
 一路朝西 追赶着夕阳
 
@@ -52,71 +52,71 @@ categories:
 
 祁连雪山出现在公路侧方
 
-[<img title="DSC_0213" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0213.jpg" alt="" />][4]
+[<img loading="lazy" decoding="async" title="DSC_0213" src="/img/opt/o-a4672467b7.webp" alt="" />][4]
 
 等不到车，摆拍照张相
 
-[<img title="DSC_0187" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0187.jpg" alt="" />][5]
+[<img loading="lazy" decoding="async" title="DSC_0187" src="/img/opt/o-19a4cf62ef.webp" alt="" />][5]
 
 在城市路口歇息半晌
 
-[<img title="DSC_0268" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0268.jpg" alt="" />][6]
+[<img loading="lazy" decoding="async" title="DSC_0268" src="/img/opt/o-b0d7a305b5.webp" alt="" />][6]
 
 路在茫茫戈壁中伸向远方
 
-[<img title="DSC_0471" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0471.jpg" alt="" />][7]
+[<img loading="lazy" decoding="async" title="DSC_0471" src="/img/opt/o-d4fa34a9eb.webp" alt="" />][7]
 
 沙丘深处，植被光光
 
-[<img title="DSC_0597" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0597.jpg" alt="" />][8]
+[<img loading="lazy" decoding="async" title="DSC_0597" src="/img/opt/o-df39881aa3.webp" alt="" />][8]
 
 夕阳沙脊，姑娘眺望
 
-[<img title="DSC_0666" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0666.jpg" alt="" />][9]
+[<img loading="lazy" decoding="async" title="DSC_0666" src="/img/opt/o-b30b830cc8.webp" alt="" />][9]
 
 反弹琵琶头顶，是运营商
 
-[<img title="DSC_0700" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0700.jpg" alt="" />][10]
+[<img loading="lazy" decoding="async" title="DSC_0700" src="/img/opt/o-164ac9b8cc.webp" alt="" />][10]
 
 满面尘土，穿过河西走廊
 
-[<img title="DSC_0768" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0768.jpg" alt="" />][11]
+[<img loading="lazy" decoding="async" title="DSC_0768" src="/img/opt/o-e176b3ce90.webp" alt="" />][11]
 
 【在新疆】
 大巴扎的维族风光
 
-[<img title="DSC_0111" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0111.jpg" alt="" />][12]
+[<img loading="lazy" decoding="async" title="DSC_0111" src="/img/opt/o-4efdae14ab.webp" alt="" />][12]
 
 亚克西的公交
 
-[<img title="DSC_0151" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0151.jpg" alt="" />][13]
+[<img loading="lazy" decoding="async" title="DSC_0151" src="/img/opt/o-7041d03fe9.webp" alt="" />][13]
 
 吃货们的天堂
 南湖夜市的卡瓦斯，羊肉串
 
-[<img title="DSC_0012" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0012.jpg" alt="" />][14]
+[<img loading="lazy" decoding="async" title="DSC_0012" src="/img/opt/o-ce011a6693.webp" alt="" />][14]
 
-[<img title="DSC_0015" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0015.jpg" alt="" />][15]
+[<img loading="lazy" decoding="async" title="DSC_0015" src="/img/opt/o-12e928b420.webp" alt="" />][15]
 
 二道桥的羊羔肉
 
-[<img title="DSC_0093" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0093.jpg" alt="" />][16]
+[<img loading="lazy" decoding="async" title="DSC_0093" src="/img/opt/o-9b5c62f1ba.webp" alt="" />][16]
 
 司机大哥分着哈密的瓜
 
-[<img title="DSC_0800" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0800.jpg" alt="" />][17]
+[<img loading="lazy" decoding="async" title="DSC_0800" src="/img/opt/o-f513b751fe.webp" alt="" />][17]
 
 吐鲁番的葡萄还没熟
 
-[<img title="DSC_0922" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0922.jpg" alt="" />][18]
+[<img loading="lazy" decoding="async" title="DSC_0922" src="/img/opt/o-e2596d4a63.webp" alt="" />][18]
 
 乌市人民晚饭后有文化生活，帝都伤啊
 
-[<img title="DSC_0003" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0003.jpg" alt="" />][19]
+[<img loading="lazy" decoding="async" title="DSC_0003" src="/img/opt/o-d0b0b6bcee.webp" alt="" />][19]
 
 西北汉子的童年，纯真难忘
 
-[<img title="DSC_0211" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0211.jpg" alt="" />][20]
+[<img loading="lazy" decoding="async" title="DSC_0211" src="/img/opt/o-642baa4506.webp" alt="" />][20]
 
 7月下
 
@@ -129,70 +129,70 @@ categories:
 【在尼泊尔】
 看着大眼睛的信仰
 
-[<img title="DSC_0037" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0037.jpg" alt="" />][21]
+[<img loading="lazy" decoding="async" title="DSC_0037" src="/img/opt/o-5c7673ae66.webp" alt="" />][21]
 
 坐在驾驶室时，遭遇车祸的现场
 这辆没有挡风玻璃的车继续为我们开了4个小时到终点
 
-[<img title="DSC_0155" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0155.jpg" alt="" />][22]
+[<img loading="lazy" decoding="async" title="DSC_0155" src="/img/opt/o-6624a5cc3c.webp" alt="" />][22]
 
 雨中的费瓦湖，雨季不是去尼泊尔的好时节
 
-[<img title="DSC_0718" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0718.jpg" alt="" />][23]
+[<img loading="lazy" decoding="async" title="DSC_0718" src="/img/opt/o-a44d354e53.webp" alt="" />][23]
 
 依然是那些闪着光的美丽童年
 
-[<img title="DSC_0146" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0146.jpg" alt="" />][24]
+[<img loading="lazy" decoding="async" title="DSC_0146" src="/img/opt/o-6bce6f661c.webp" alt="" />][24]
 
-[<img title="DSC_0509" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0509.jpg" alt="" />][25]
+[<img loading="lazy" decoding="async" title="DSC_0509" src="/img/opt/o-cd2d1181f4.webp" alt="" />][25]
 
-[<img title="DSC_0693" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0693.jpg" alt="" />][26]
+[<img loading="lazy" decoding="async" title="DSC_0693" src="/img/opt/o-41406d070d.webp" alt="" />][26]
 
 【在西藏】
 没进布宫没进大昭寺，只为和好友们相聚，也为下次来留个念想。毕业一年多未见的好友们，再次见面竟不是在帝都，而是在拉萨。
 
-[<img title="DSC_0439" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0439.jpg" alt="" />][27]
+[<img loading="lazy" decoding="async" title="DSC_0439" src="/img/opt/o-8765ff1485.webp" alt="" />][27]
 
 大庆前的拉萨
 
-[<img title="DSC_0704" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0704.jpg" alt="" />][28]
+[<img loading="lazy" decoding="async" title="DSC_0704" src="/img/opt/o-990ce97e63.webp" alt="" />][28]
 
-[<img title="DSC_0745" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0745.jpg" alt="" />][29]
+[<img loading="lazy" decoding="async" title="DSC_0745" src="/img/opt/o-981389d85c.webp" alt="" />][29]
 
 在纳木错等天开，在临走前等到
 
-[<img title="DSC_0138" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0138.jpg" alt="" />][30]
+[<img loading="lazy" decoding="async" title="DSC_0138" src="/img/opt/o-29786af734.webp" alt="" />][30]
 
-[<img title="DSC_0413" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0413.jpg" alt="" />][31]
+[<img loading="lazy" decoding="async" title="DSC_0413" src="/img/opt/o-aecb292f87.webp" alt="" />][31]
 
 回到拉萨的那天，出现了日晕
 
-[<img title="DSC_1142" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_1142.jpg" alt="" />][32]
+[<img loading="lazy" decoding="async" title="DSC_1142" src="/img/opt/o-f259528cb8.webp" alt="" />][32]
 
 <strong>8月</strong>
 临开学前造访杭州，和在拉萨遇到的朋友骑单车到西湖旁。上次到杭州是5年前，西湖畔依然是交织的游人，杭州仿佛没有什么改变，而自己已然经历完了大学生活带来的巨大变化，这种强烈反差的感觉，似乎只能在不是自己每天生活的那个地方感受得到。
 
-[<img title="DSC_0668" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0668.jpg" alt="" />][33]
+[<img loading="lazy" decoding="async" title="DSC_0668" src="/img/opt/o-d261e69dff.webp" alt="" />][33]
 
 <strong>9月</strong>
 开学之后，没有再频繁的继续出行，可是心似乎有点收不回来了。周末一个免费去布拉格的机会，已经野了的我当然要抓住。半年第二次来到布拉格，城市没有什么变化，却发现即便仅仅半年，自己的变化也很大，许多之前固有想法已被颠覆。与在杭州的感觉一样，是啊，一座城市，即便是在改革开放中迅速发展的城市，随时间变化会有多大呢。而反观自己，有些感觉，真的很难表达，也许这些都是成长所必须经历的吧。
 
 黄金巷，卡夫卡故居旁，晒太阳
 
-[<img title="DSC_0102" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0102.jpg" alt="" />][34]
+[<img loading="lazy" decoding="async" title="DSC_0102" src="/img/opt/o-cc90438aee.webp" alt="" />][34]
 
 <strong>10月</strong>
 大学挚友到访，相约去奥斯陆见面，他乡遇故知，亲切感油然而生。
 在诺奖和平奖展馆参观,一堆带敏感词的明信片，你找到了吗？
 
-[<img title="DSC_0152" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0152.jpg" alt="" />][35]
+[<img loading="lazy" decoding="async" title="DSC_0152" src="/img/opt/o-016aef1217.webp" alt="" />][35]
 
 <strong>12月</strong>
 挨到寒假，想到这应该是唯一一个在北欧过的冬天，极光一直就是耳边不停传说，毫不犹豫的选择再出发。碰碰机会看能不能看的到，因为太阳活动和天气都有要求，据说比较不容易看到。北极圈内的城市特罗姆瑟，每天两三个小时的白天，太阳不露出地平线。恰巧第二天就天晴了，看到网站北极光活动指数的预告。出门等了不久，很幸运真的就看到了，肉眼看到的虽然没有相机长时间曝光的绚丽，也足够奇幻震撼了。
 
-[<img title="SONY DSC" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC01044.jpg" alt="" />][36]
+[<img loading="lazy" decoding="async" title="SONY DSC" src="/img/opt/o-604469d35c.webp" alt="" />][36]
 
-[<img title="DSC_0106" src="http://www.capechina.org/wp-content/uploads/2012/03/DSC_0106.jpg" alt="" />][37]
+[<img loading="lazy" decoding="async" title="DSC_0106" src="/img/opt/o-13d69f2723.webp" alt="" />][37]
 
 有幸在2011年末看到北极光，为2011年画了一个圆满的句号。在极光下，为各路好友祈福，愿大家的2012更美好。大学几年的在图书馆看旅游杂志时的蠢蠢欲动，终于在2011年变成了真的出发上路。
 
@@ -212,40 +212,40 @@ categories:
 
 可以说早就喜欢上了旅行，只是第一次真的迈出脚步。而一次便一发不可收拾。也许还没有经历前辈们行走多年心态上的变化，也许也要考虑许多到鱼和熊掌不可得兼的问题，至少旅行会成为我以后一直会伴随的一件事，一颗种子早就种下让人魂牵梦绕，走在路上的时候就觉得心情舒畅，没有太多理由。希望更多蠢蠢欲动的人也能迈出第一步，也希望能够在旅途上找到组织结识更多同行的朋友。
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/03/搜狗浏览器截图.jpeg
- [2]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0109.jpg
- [3]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0175.jpg
- [4]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0213.jpg
- [5]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0187.jpg
- [6]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0268.jpg
- [7]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0471.jpg
- [8]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0597.jpg
- [9]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0666.jpg
- [10]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0700.jpg
- [11]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0768.jpg
- [12]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0111.jpg
- [13]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0151.jpg
- [14]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0012.jpg
- [15]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0015.jpg
- [16]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0093.jpg
- [17]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0800.jpg
- [18]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0922.jpg
- [19]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0003.jpg
- [20]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0211.jpg
- [21]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0037.jpg
- [22]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0155.jpg
- [23]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0718.jpg
- [24]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0146.jpg
- [25]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0509.jpg
- [26]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0693.jpg
- [27]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0439.jpg
- [28]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0704.jpg
- [29]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0745.jpg
- [30]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0138.jpg
- [31]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0413.jpg
- [32]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_1142.jpg
- [33]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0668.jpg
- [34]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0102.jpg
- [35]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0152.jpg
- [36]: http://www.capechina.org/wp-content/uploads/2012/03/DSC01044.jpg
- [37]: http://www.capechina.org/wp-content/uploads/2012/03/DSC_0106.jpg
+ [1]: /wp-content/uploads/2012/03/搜狗浏览器截图.jpeg
+ [2]: /img/opt/o-1854507652.webp
+ [3]: /img/opt/o-5ccc0b7bc2.webp
+ [4]: /img/opt/o-a4672467b7.webp
+ [5]: /img/opt/o-19a4cf62ef.webp
+ [6]: /img/opt/o-b0d7a305b5.webp
+ [7]: /img/opt/o-d4fa34a9eb.webp
+ [8]: /img/opt/o-df39881aa3.webp
+ [9]: /img/opt/o-b30b830cc8.webp
+ [10]: /img/opt/o-164ac9b8cc.webp
+ [11]: /img/opt/o-e176b3ce90.webp
+ [12]: /img/opt/o-4efdae14ab.webp
+ [13]: /img/opt/o-7041d03fe9.webp
+ [14]: /img/opt/o-ce011a6693.webp
+ [15]: /img/opt/o-12e928b420.webp
+ [16]: /img/opt/o-9b5c62f1ba.webp
+ [17]: /img/opt/o-f513b751fe.webp
+ [18]: /img/opt/o-e2596d4a63.webp
+ [19]: /img/opt/o-d0b0b6bcee.webp
+ [20]: /img/opt/o-642baa4506.webp
+ [21]: /img/opt/o-5c7673ae66.webp
+ [22]: /img/opt/o-6624a5cc3c.webp
+ [23]: /img/opt/o-a44d354e53.webp
+ [24]: /img/opt/o-6bce6f661c.webp
+ [25]: /img/opt/o-cd2d1181f4.webp
+ [26]: /img/opt/o-41406d070d.webp
+ [27]: /img/opt/o-8765ff1485.webp
+ [28]: /img/opt/o-990ce97e63.webp
+ [29]: /img/opt/o-981389d85c.webp
+ [30]: /img/opt/o-29786af734.webp
+ [31]: /img/opt/o-aecb292f87.webp
+ [32]: /img/opt/o-f259528cb8.webp
+ [33]: /img/opt/o-d261e69dff.webp
+ [34]: /img/opt/o-cc90438aee.webp
+ [35]: /img/opt/o-016aef1217.webp
+ [36]: /img/opt/o-604469d35c.webp
+ [37]: /img/opt/o-13d69f2723.webp

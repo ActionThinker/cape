@@ -37,7 +37,7 @@ tags:
 可能因为是周末夜晚，部分原计划参加的小伙伴陆续告知我们无法如期参加。当时间来到7点30分的时候，只有两个小伙伴到达。我们意识到——这将会成为CAPE深圳组织活动以来最少人数的聚会！
 
 惊！
-<img alt="9.7深圳Meetup回顾-1" src="http://pic.yupoo.com/chenluaihr_v/DfZUVVA5/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="9.7深圳Meetup回顾-1" src="http://pic.yupoo.com/chenluaihr_v/DfZUVVA5/medium.jpg" data-pinit="registered" />
 
 于是我们迅速制定了Plan B：按照原定流程开始活动，如果人数在个位数，到小组讨论部分，直接转化成小范围的“深夜行动”。
 
@@ -143,7 +143,7 @@ PS:期间小伙伴们感叹到，韩国艺人行业的产业链成熟度让人�
 
 经过案例分享之后，打铁趁热，我们转入了“深圳深夜行动好去处”的地图绘制。因为技术有限，成果按照片区以文字形式呈现。
 
-<img alt="9.7深圳Meetup回顾-2" src="http://pic.yupoo.com/chenluaihr_v/DfZUVIGi/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="9.7深圳Meetup回顾-2" src="http://pic.yupoo.com/chenluaihr_v/DfZUVIGi/medium.jpg" data-pinit="registered" />
 
 <strong>罗湖区及周边：</strong>
 
@@ -246,7 +246,7 @@ PS:期间小伙伴们感叹到，韩国艺人行业的产业链成熟度让人�
 因为PART2的惊喜和PART3吃货们各种狂轰滥炸，考虑地铁最后一班的发车时间，后面部分环节没有如期进行，留在二次MEETUP与大家深入探讨。
 
 <strong>Ending的大合照，美女是不是特别多呢。</strong>
-<img alt="9.7深圳Meetup回顾-3" src="http://pic.yupoo.com/chenluaihr_v/DfZUW2vK/medium.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="9.7深圳Meetup回顾-3" src="http://pic.yupoo.com/chenluaihr_v/DfZUW2vK/medium.jpg" data-pinit="registered" />
 
 <strong>后记：</strong>
 

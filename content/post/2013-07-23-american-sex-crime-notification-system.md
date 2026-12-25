@@ -23,7 +23,7 @@ tags:
   文/周舒
 </p>
 
-<img alt="_990640_smashedphoto300" src="https://www.capechina.org/wp-content/uploads/2013/07/990640_smashedphoto300.jpg" />
+<img loading="lazy" decoding="async" alt="_990640_smashedphoto300" src="/wp-content/uploads/2013/07/990640_smashedphoto300.jpg" />
 
 最近，屡屡曝光的未成年人遭受性侵事件不断挑战着全社会的底线，舆论谴责之声此起彼伏。未成年人遭受性侵事件在世界各地都时有发生。不管是政府还是社工，无论采取什么措施，恐怕都很难完全避免此类惨剧的发生。就算性侵犯者被捉拿归案、关进监狱，数年之后仍有刑满释放的一天。面对这种到期出狱的性罪犯，未成年人应得到怎样的保护？对此，美国政府给出了自己的答案。
 
@@ -75,4 +75,4 @@ tags:
   刑事司法部门 criminal justice agencies
 </div>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/07/logo.jpg
+ [1]: /img/opt/o-c22a0c5cb0.webp

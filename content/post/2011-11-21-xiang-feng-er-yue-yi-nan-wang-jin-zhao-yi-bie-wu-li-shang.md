@@ -65,7 +65,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/15.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/11/15.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/15.jpg"><img loading="lazy" decoding="async" title="1" src="/wp-content/uploads/2011/11/15.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -73,7 +73,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/27.jpg"><img title="2" src="http://www.capechina.org/wp-content/uploads/2011/11/27.jpg" alt="" /></a>
+<a href="/img/opt/o-b386be7fe3.webp"><img loading="lazy" decoding="async" title="2" src="/img/opt/o-b386be7fe3.webp" alt="" /></a>
 </p>
 
 <p>
@@ -81,7 +81,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/31.jpg"><img title="3" src="http://www.capechina.org/wp-content/uploads/2011/11/31.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/31.jpg"><img loading="lazy" decoding="async" title="3" src="/wp-content/uploads/2011/11/31.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -97,7 +97,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/41.jpg"><img title="4" src="http://www.capechina.org/wp-content/uploads/2011/11/41.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/41.jpg"><img loading="lazy" decoding="async" title="4" src="/wp-content/uploads/2011/11/41.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -117,7 +117,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/51.jpg"><img title="5" src="http://www.capechina.org/wp-content/uploads/2011/11/51.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/51.jpg"><img loading="lazy" decoding="async" title="5" src="/wp-content/uploads/2011/11/51.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -169,7 +169,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/62.jpg"><img title="6" src="http://www.capechina.org/wp-content/uploads/2011/11/62.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/62.jpg"><img loading="lazy" decoding="async" title="6" src="/wp-content/uploads/2011/11/62.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -185,7 +185,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/7.jpg"><img title="7" src="http://www.capechina.org/wp-content/uploads/2011/11/7.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/7.jpg"><img loading="lazy" decoding="async" title="7" src="/wp-content/uploads/2011/11/7.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -217,7 +217,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2011/11/8.jpg"><img title="8" src="http://www.capechina.org/wp-content/uploads/2011/11/8.jpg" alt="" /></a>
+<a href="/wp-content/uploads/2011/11/8.jpg"><img loading="lazy" decoding="async" title="8" src="/wp-content/uploads/2011/11/8.jpg" alt="" /></a>
 </p>
 
 <p>

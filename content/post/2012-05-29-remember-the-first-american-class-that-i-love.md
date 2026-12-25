@@ -26,7 +26,7 @@ tags:
   文/李东
 </p>
 
-<img alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/15-300x300.jpg" />
+<img loading="lazy" decoding="async" alt="" src="/wp-content/uploads/2012/05/15-300x300.jpg" />
 
 结束第一个学期教学实习的前一天晚上，我凌晨四点才睡，我用最好的手工做了一个五色正十二面体模型准备送给我的Mentor Teacher Ms. Liebov。我有无数的话想对这位于我人生有重大影响的人说，下笔时却泪落千行。一封短信，道不尽我所有的感激和感动。
 
@@ -58,12 +58,12 @@ tags:
 
 每一次翻看，眼眶都湿润。
 
-[<img title="2" alt="" src="http://www.capechina.org/wp-content/uploads/2012/05/28-e1338281362331.jpg" />][2]
+[<img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/05/28-e1338281362331.jpg" />][2]
 
 &#8220;Your impact on me is bigger than repertoire or curriculum implication. It is your working heart and soul for the children and immersing yourself every moment in teaching that touch my chord.&#8221;
 
 <div>
 </div>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/05/15.jpg
- [2]: http://www.capechina.org/wp-content/uploads/2012/05/28.jpg
+ [1]: /wp-content/uploads/2012/05/15.jpg
+ [2]: /wp-content/uploads/2012/05/28.jpg

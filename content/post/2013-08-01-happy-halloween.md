@@ -42,4 +42,4 @@ tags:
 
 对了，今晚，我还要给Dot发一封邮件，把今天和孩子们过万圣节的喜悦和她一起分享。
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/08/1372235628013_240.jpg
+ [1]: /img/opt/o-f18622c8f1.webp

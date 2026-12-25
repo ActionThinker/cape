@@ -55,7 +55,7 @@ tags:
 </p>
 
 <p>
-<img title="Hosted by imgur.com" src="http://i.imgur.com/Fcmfcl.jpg" alt="" />
+<img loading="lazy" decoding="async" title="Hosted by imgur.com" src="http://i.imgur.com/Fcmfcl.jpg" alt="" />
 </p>
 
 <p>

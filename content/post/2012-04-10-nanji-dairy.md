@@ -115,7 +115,7 @@ tags:
 <p>
 <p>
 <p>
-<img src="http://img1.douban.com/view/photo/photo/public/p1502422663.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://img1.douban.com/view/photo/photo/public/p1502422663.jpg" alt="" />
 </p>
 
 <p>
@@ -123,7 +123,7 @@ tags:
 </p>
 
 <p>
-<img src="http://img1.douban.com/view/photo/photo/public/p1502422672.jpg" alt="" />
+<img loading="lazy" decoding="async" src="http://img1.douban.com/view/photo/photo/public/p1502422672.jpg" alt="" />
 </p>
 
 <div>
@@ -131,7 +131,7 @@ tags:
 </div>
 
 <p>
-<img src="http://img3.douban.com/view/photo/photo/public/p1502422648.jpg" alt="" /><br /> 写了无数张的明信片，无数张没被收到。也许能不能送到目的地本身，就带着很多蹊跷和缘分吧。<br />
+<img loading="lazy" decoding="async" src="http://img3.douban.com/view/photo/photo/public/p1502422648.jpg" alt="" /><br /> 写了无数张的明信片，无数张没被收到。也许能不能送到目的地本身，就带着很多蹊跷和缘分吧。<br />
 </p>
 
 <div>

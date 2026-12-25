@@ -73,7 +73,7 @@ W：王李卿
 </p>
 
 <div>
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DdUD9SOq/Z5EM2.jpg" /></p>
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DdUD9SOq/Z5EM2.jpg" /></p>
 
 <p>
     办公室一角
@@ -177,7 +177,7 @@ W：王李卿
 </p>
 
 <p dir="ltr">
-<img alt="" src="http://pic.yupoo.com/chenluaihr_v/DdUCmhJ4/AnFH.jpg" />
+<img loading="lazy" decoding="async" alt="" src="http://pic.yupoo.com/chenluaihr_v/DdUCmhJ4/AnFH.jpg" />
 </p>
 
 <h4 dir="ltr">

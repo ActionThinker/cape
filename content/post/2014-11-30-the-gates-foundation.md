@@ -22,13 +22,13 @@ tags:
 ---
 当地时间11月4日,腾讯益行家一行拜访了美国的盖茨基金会,盖茨中国的Dina专门从北京飞去西雅图全程带领益行家！
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/题图合照-300x210.jpg" alt="题图合照" />][1]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/题图合照-300x210.jpg" alt="题图合照" />][1]
 
 4个普通的年轻人——厦门大学的蔡懿翔、喻婧、武炜呈、刘馨欣因为参与“腾讯益行家”项目，组织超过50场公益活动而获得年度总冠军，获得了腾讯基金会提供的“环球社会创新”名额，代表中国青年走访包括大自然保护协会（TNC）、盖茨基金会、哈佛大学、世界自然基金会（WWF）。这是中国公益领域首次大型环球考察计划，而盖茨基金会的拜访也是腾讯益行家美国之行的最后一站。
 
 <strong>三句话·了解盖茨基金会</strong>
 
- <strong><img src="https://www.capechina.org/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" /></strong>
+ <strong><img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" /></strong>
 
 1.15年捐款超过300亿美元
 
@@ -63,7 +63,7 @@ tags:
 
 <strong>印象·盖茨基金会</strong>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/理念语句-225x300.jpg" alt="理念语句" />][2]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/理念语句-225x300.jpg" alt="理念语句" />][2]
 
 <strong>1.故事：年过八旬的老盖茨</strong>
 
@@ -79,7 +79,7 @@ tags:
 
 参观区内不仅有直面公益研发的实物，更有很多设计巧妙的互动装置，例如把自己实时拍摄的照片投射在荧幕墙上。
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕-300x300.jpg" alt="实时荧幕" />][3]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/实时荧幕-300x300.jpg" alt="实时荧幕" />][3]
 
 <strong>3.“探索大挑战”项目：两页纸=10万美金？</strong>
 
@@ -95,13 +95,13 @@ tags:
 
 2015年的大挑战年会将于10月在北京举行，试试看吧，也许下一个10万美金获得者就是你！
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来-300x225.jpg" alt="独创改变未来" />][4]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/独创改变未来-300x225.jpg" alt="独创改变未来" />][4]
 
 拨款上亿美元的“探索大挑战&#8221;（Grand Challenges Explorations）催生和孵化了一个个上至科学家、下至普通大学生都能参与的奇思妙想。即使商业成功率极低，但只要其中一两个项目能为消灭发展中国家严峻而少为人关注的疾病和健康问题带来深远社会影响，这样执着的尝试就值得。
 
 <strong>4.创变的来源：企业家精神+新技术创造者</strong>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/盖茨-224x300.jpg" alt="盖茨" />][5]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/盖茨-224x300.jpg" alt="盖茨" />][5]
 
 “只有当我们帮助穷人摆脱病困时，全世界才能彻底实现可持续发展。为穷人投资需要社会各界的参与。” 盖茨的这句话指明了基金会的方向，即关注全球健康和全球发展，资助倾向于科研项目以及被忽略的领域，如脊髓灰质炎的根除。
 
@@ -111,13 +111,13 @@ tags:
 
 <strong>5.访客中心：启发人思考“自己可以做什么”</strong>
 
-<img src="https://www.capechina.org/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg" alt="展馆-小小的改变" />
+<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/展馆-小小的改变-225x300.jpg" alt="展馆-小小的改变" />
 
 在基金会专门对外开放的展馆里，不仅让游客了解基金会的历史与工作，还有许多互动装置让大家思考自己可以做些什么。
 
 <strong>Arrive Curious. Leave Inspired.</strong>
 
-[<img src="https://www.capechina.org/wp-content/uploads/2014/11/入夜-西雅图-300x224.jpg" alt="入夜-西雅图" />][6]
+[<img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/入夜-西雅图-300x224.jpg" alt="入夜-西雅图" />][6]
 
 站在Space Needle上俯瞰西雅图夜景
 
@@ -154,9 +154,9 @@ A: 这首先关乎个人的价值观，是以社会利益和影响力为导向�
 
 <strong>支持机构：</strong><strong>无二之旅，</strong><strong>BottleDream，</strong><strong>Airbnb</strong>
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/11/题图合照.jpg
- [2]: https://www.capechina.org/wp-content/uploads/2014/11/理念语句.jpg
- [3]: https://www.capechina.org/wp-content/uploads/2014/11/实时荧幕.jpg
- [4]: https://www.capechina.org/wp-content/uploads/2014/11/独创改变未来.jpg
- [5]: https://www.capechina.org/wp-content/uploads/2014/11/盖茨.jpg
- [6]: https://www.capechina.org/wp-content/uploads/2014/11/入夜-西雅图.jpg
+ [1]: /wp-content/uploads/2014/11/题图合照.jpg
+ [2]: /img/opt/o-bde025be85.webp
+ [3]: /img/opt/o-3cafb492b1.webp
+ [4]: /img/opt/o-1abd5522b8.webp
+ [5]: /img/opt/o-191ea515f1.webp
+ [6]: /img/opt/o-4cd27bb849.webp

@@ -25,7 +25,7 @@
   {
    "name": "南美洲",
    "countries": 10,
-   "posts": 96
+   "posts": 95
   },
   {
    "name": "大洋洲",
@@ -220,11 +220,6 @@
    "posts": 16
   },
   {
-   "name": "哥伦比亚",
-   "continent": "南美洲",
-   "posts": 15
-  },
-  {
    "name": "柬埔寨",
    "continent": "亚洲",
    "posts": 15
@@ -241,6 +236,11 @@
   },
   {
    "name": "厄瓜多尔",
+   "continent": "南美洲",
+   "posts": 14
+  },
+  {
+   "name": "哥伦比亚",
    "continent": "南美洲",
    "posts": 14
   },

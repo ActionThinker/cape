@@ -42,7 +42,7 @@ tags:
 </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2013/08/qipa.jpg"></a>
+<a href="/img/opt/o-82f46ad836.webp"></a>
 </p>
 
 <p>

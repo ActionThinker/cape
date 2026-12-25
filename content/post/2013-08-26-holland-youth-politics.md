@@ -31,7 +31,7 @@ tags:
 
 22岁的巴斯（Sebastiaan Rood）最近刚当选荷兰“青少年代表”，分管欧洲事务。他和其他几名活跃在不同领域的代表一起深入荷兰社会各阶层的年轻人群体，把同龄人的声音传递给各种（政治）机构和决策人。巴斯在接受荷兰在线采访时说：“我很高兴能为他人做些有意义的事。当你为了一个群体站出来、代表他们的利益时，你就会得到支持，说出的话也更有分量。”
 
-<img title="巴斯接受荷兰在线采访" alt="巴斯接受荷兰在线采访" src="http://helanonline.cn/sites/helanonline.nl/files/sebastiaan_rood2.jpg" />
+<img loading="lazy" decoding="async" title="巴斯接受荷兰在线采访" alt="巴斯接受荷兰在线采访" src="http://helanonline.cn/sites/helanonline.nl/files/sebastiaan_rood2.jpg" />
 
 #### <strong>从政是希望为同龄人争取权利</strong>
 

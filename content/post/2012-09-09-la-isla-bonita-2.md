@@ -52,7 +52,7 @@ tags:
  [2]: http://imgur.com/WI5Az
  [3]: http://i.imgur.com/F0KjTl.jpg "Hosted by imgur.com"
  [4]: http://imgur.com/F0KjT
- [5]: http://www.capechina.org/wp-content/uploads/2012/09/557325_3410149572856_902289177_n.jpg
+ [5]: /wp-content/uploads/2012/09/557325_3410149572856_902289177_n.jpg
  [6]: http://i.imgur.com/iaZHxl.jpg "Hosted by imgur.com"
  [7]: http://imgur.com/iaZHx
  [8]: http://i.imgur.com/DwzmTl.jpg "Hosted by imgur.com"

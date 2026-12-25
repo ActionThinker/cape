@@ -19,6 +19,14 @@ WRITERS = os.path.join(ROOT, "content", "writers")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import build_world_map as wm  # COMPILED 国家正则
 
+# /img/opt/<hash>.webp → /wp-content/uploads/... 反查（optimize_images.py 瘦身后的正文图仍能认出原图）
+_OPT_REV = {}
+try:
+    _o = json.load(io.open(os.path.join(DATA, "img_opt.json"), encoding="utf-8"))
+    _OPT_REV = {v: k for k, v in _o.items()}
+except Exception:
+    pass
+
 
 def read(fn):
     with io.open(fn, encoding="utf-8", errors="ignore") as f:
@@ -56,7 +64,7 @@ def clean_byline(raw):
         s = re.sub(r"^(文|图)\s*[:：]\s*", "", s).strip()
     s = re.split(r"[，,。;；:：|\n]", s)[0]
     s = re.split(r"\s+(?:编辑|图|文字|摄影|来自|现为|现就读|就读|是)\b", s)[0]
-    s = re.split(r"[（(]", s)[0]
+    s = re.split(r"[（(）)]", s)[0]
     s = s.strip().strip("*").strip().strip("[]").strip("*").strip()
     s = re.sub(r"\s*\]\[\d+\]\s*$", "", s)
     return re.sub(r"\s+", " ", s)
@@ -114,9 +122,12 @@ def main():
         imgs = []
         for src in re.findall(r'src=["\']([^"\']+?\.(?:jpe?g|png|gif|webp))["\']', body, re.I):
             m = re.search(r"(/wp-content/uploads/.+)$", src)
-            if not m:
-                continue
-            p = m.group(1)
+            if m:
+                p = m.group(1)
+            else:
+                p = _OPT_REV.get(src, "")
+                if not p:
+                    continue
             if p in imgs:
                 continue
             if os.path.exists(os.path.join(ROOT, "content", p.lstrip("/"))) or \
@@ -205,7 +216,7 @@ def main():
     if os.path.isdir(WRITERS):
         shutil.rmtree(WRITERS)
     os.makedirs(WRITERS)
-    io.open(os.path.join(WRITERS, "_index.md"), "w", encoding="utf-8").write(
+    io.open(os.path.join(WRITERS, "_index.md"), "w", encoding="utf-8", newline="").write(
         '---\ntitle: "写这些字的人"\ntype: writers\n---\n')
     for w in writers:
         d = os.path.join(WRITERS, w["slug"])
@@ -213,7 +224,7 @@ def main():
         fm_text = ('---\ntitle: %s\ntype: writers\nbyline: %s\nurl: "%s"\n---\n'
                    % (json.dumps(w["name"], ensure_ascii=False),
                       json.dumps(w["name"], ensure_ascii=False), w["url"]))
-        io.open(os.path.join(d, "index.md"), "w", encoding="utf-8").write(fm_text)
+        io.open(os.path.join(d, "index.md"), "w", encoding="utf-8", newline="").write(fm_text)
 
     os.makedirs(DATA, exist_ok=True)
     json.dump(meta, io.open(os.path.join(DATA, "posts_meta.json"), "w", encoding="utf-8"),

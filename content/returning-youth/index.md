@@ -33,5 +33,5 @@ Danny7年前随老婆来到了她的家乡浙江舟山定居下来。从大城�
 
 如果您对返乡青年议题感兴趣，欢迎继续向我们投稿，<strong>[点击专题征稿][1]</strong><strong>，了解详情。</strong>
 
- [1]: http://capechina.org/2014/01/returning-youth/
+ [1]: /2014/01/returning-youth/
 

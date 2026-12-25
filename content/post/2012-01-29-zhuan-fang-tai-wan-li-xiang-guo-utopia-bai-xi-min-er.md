@@ -61,7 +61,7 @@ Grace苘： 您认为自己当时实践理想国的计划“动之非时”。�
 <table>
 <tr>
 <td>
-<a href="https://www.capechina.org/wp-content/uploads/2012/01/22.jpg"><img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/01/22.jpg" /></a>
+<a href="/wp-content/uploads/2012/01/22.jpg"><img loading="lazy" decoding="async" title="2" alt="" src="/wp-content/uploads/2012/01/22.jpg" /></a>
 </td>
 </tr>
 
@@ -92,7 +92,7 @@ Grace苘： 那您能多给年轻人提一些什么建议呢？
 <table>
 <tr>
 <td>
-<a href="http://www.https://www.capechina.org/wp-content/uploads/2012/01/1.png"><img title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/01/1.png" /></a>
+<a href="http://www.https://www.capechina.org/wp-content/uploads/2012/01/1.png"><img loading="lazy" decoding="async" title="1" alt="" src="/img/opt/o-c29dfba96b.webp" /></a>
 </td>
 </tr>
 
@@ -112,6 +112,6 @@ Grace苘： 那您能多给年轻人提一些什么建议呢？
 </p>
 
 <p>
-    参见：<a href="https://www.capechina.org/2012/01/zhuan-fang-tai-wan-li-xiang-guo-bai/" target="_blank">专访：台湾“理想国Utopia”白锡旼（一）</a>
+    参见：<a href="/2012/01/zhuan-fang-tai-wan-li-xiang-guo-bai/" target="_blank">专访：台湾“理想国Utopia”白锡旼（一）</a>
 </p>
 

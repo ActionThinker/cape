@@ -38,9 +38,9 @@ tags:
 <http://feed.feedsky.com/gypn>
 欢迎发表评论，参与“全球青年实践网络”的讨论，或者在[新浪微博][5]上面关注我们！
 
- [1]: http://capechina.org/2011/08/sandy-muth/
+ [1]: /2011/08/sandy-muth/
  [2]: http://weibo.com/rebeccawanyi
- [3]: https://www.capechina.org/2011/08/rebecca-india/
+ [3]: /2011/08/rebecca-india/
  [4]: http://feed.feedsky.com/gypn
  [5]: http://weibo.com/gypn
 

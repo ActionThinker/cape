@@ -48,7 +48,7 @@ tags:
 </div>
 
 <div>
-<a href="https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26.jpg"><img alt="IMGSRC_20130210205456_26" src="https://www.capechina.org/wp-content/uploads/2013/02/IMGSRC_20130210205456_26-1024x682.jpg" /></a>
+<a href="/img/opt/o-b6734ebf89.webp"><img loading="lazy" decoding="async" alt="IMGSRC_20130210205456_26" src="/img/opt/o-95e227a64a.webp" /></a>
 </div>
 
 <div>

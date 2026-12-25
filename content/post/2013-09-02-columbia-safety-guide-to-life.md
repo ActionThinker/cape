@@ -48,7 +48,7 @@ tags:
 
 哥国的另一个特色，是每周日的全民健身(Ciclovía)。这是上世纪七十年代起源自首都波哥大的优良传统，现在也已成为麦德林城（Medellín）和卡里（Cali）等城市的传统。每个周日，这些城市就会把全城的主干道封住一半，留出一条车道让市民们进行晨跑，溜冰以及骑车等健身运动。 由于骑车的人最多，这项活动便取名为Ciclovía,直译过来就是“自行车道”。波哥大每周日的Ciclovía约有两百万人（占城市总人口的30%）参加，他们行走在首都里近120千米的无车区。由于周日是哥国人和家里团聚的日子，经常可以看到年轻的父母带着自己的孩子和爱犬，谈笑风生的走在特定的“自行车道”上。虽然不存在绝对的安全或危险，但是哥伦比亚人却在确保绝对的健康上，为自己和后代保留了一个良好的传统。
 
-[<img alt="640px-Ciclovia_de_domingo_s640x480" src="http://www.chinagoingout.org/wp-content/uploads/2013/08/640px-Ciclovia_de_domingo_s640x480-300x225.jpg" />][1]
+[<img loading="lazy" decoding="async" alt="640px-Ciclovia_de_domingo_s640x480" src="http://www.chinagoingout.org/wp-content/uploads/2013/08/640px-Ciclovia_de_domingo_s640x480-300x225.jpg" />][1]
 
 机动车道与自行车道并存的Ciclovía
 

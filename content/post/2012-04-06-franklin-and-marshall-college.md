@@ -51,5 +51,5 @@ F&M的社交生活非常地丰富，校园里的兄弟会姐妹会有很多，�
 <strong><br /> </strong>
 </p>
 
- [1]: http://www.capechina.org/wp-content/uploads/2012/04/FM.jpg
+ [1]: /img/opt/o-29040496a9.webp
  [2]: http://page.renren.com/601247323

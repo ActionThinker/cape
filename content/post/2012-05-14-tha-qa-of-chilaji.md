@@ -27,7 +27,7 @@ tags:
   文/宋春晓
 </p>
 
-前两天分享的自己关于食物回收的经历<<span><a href="http://www.capechina.org/2012/05/i-took-a-bite-of-garbage/" target="_blank"><span>当我吃了一口垃圾</span></a></span>>，有祝福，有支持也有质疑，问题好多，我总结了一下，大概是两个方面的，一方面很多看文章的亲关注在了<strong>生活方式</strong>上，即这是不是一种可取的生活方式，有什么作用之类的；另一方面主要关注的是<strong>食品安全</strong>，就是这种事情在中国有没有可能发生，中国的食物离垃圾有多远。
+前两天分享的自己关于食物回收的经历<<span><a href="/2012/05/i-took-a-bite-of-garbage/" target="_blank"><span>当我吃了一口垃圾</span></a></span>>，有祝福，有支持也有质疑，问题好多，我总结了一下，大概是两个方面的，一方面很多看文章的亲关注在了<strong>生活方式</strong>上，即这是不是一种可取的生活方式，有什么作用之类的；另一方面主要关注的是<strong>食品安全</strong>，就是这种事情在中国有没有可能发生，中国的食物离垃圾有多远。
 
 第二个方面的问题我暂时还没法回答，因为专业和经历所限（我很少出去餐馆吃饭，中国的超市的垃圾我也不是很清楚状况，不过我想等回国了看看），食品安全问题大家也可以关注<a href="http://www.zccw.info/" target="_blank">掷出窗外网</a>。第一个方面的问题我收集了一些资料，供大家参考。我只说一些自己的观点吧，用我男朋友的话说一个几乎没有逻辑思维能力的人的想法只能够参考……
 
@@ -40,7 +40,7 @@ tags:
 很多事情并不需要很宏伟的来头，很炫的开场白，他们都是深深根植于意识之中的，比如善待，比如宁静，比如对陶质的阳光和木质的绿的向往。当然需要特别说明的是，这种生活方式的运动并不是激进的，而是如其名称一样自由，来去随你，选择自由。freegan并不是要大家回到远古缺衣少食的境地，只是希望能够保持一个善待环境的心态。
 
 相关阅读：[http://freegan.info/][1] 这是一个基本的介绍，希望能够唤起一些对浪费的重视。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588557.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RaeXD+BmvJnCzHtjZeGiVtkYFUhFk/ctw=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588557.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3RaeXD+BmvJnCzHtjZeGiVtkYFUhFk/ctw=.jpg" alt="" /></a>
 
 ## 2 .为什么食物好好的会被扔掉/那么新鲜扔掉干嘛
 
@@ -51,7 +51,7 @@ tags:
 关于我刚才提到的过度消费主义，每个人可以有自己的判断，就我自己而言，我从国内带了十公斤左右的衣服到西班牙，基本上涵盖了四季的衣服（除了冬天的最厚的外套），我的计划是不在欧洲买衣服也能顺利生活，结果是<strong>到现在我还没有全部穿过一遍</strong>，我发现我就穿那几件衣服，比如两件衬衣洗一件穿一件，从冬天的内衣一直变成现在的外套。大家不妨做个实验，看看自己至少需要多少衣服度过半年，计算一下一件衣服从买来到处理掉平均穿过多少次。
 
 相关阅读：[http://www.ers.usda.gov/publications/foodreview/jan1997/jan97a.pdf][2]   这是一篇很老的调查报告，讲的是1990年代的食物浪费问题，作者除去了不可避免的浪费，主要讨论的都是“不能被理解的”food loss。
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588558.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Tj0nSbonzDXUkDxzqVSb4itA7JaW6AVTw=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588558.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3Tj0nSbonzDXUkDxzqVSb4itA7JaW6AVTw=.jpg" alt="" /></a>
 
 ## 3.能吃么？/恶心……/细菌肯定超标了/受不了……
 
@@ -66,13 +66,13 @@ tags:
 ## 5 .大概有多少人在做freegan的事情？/有组织的么？/怎么回收啊？
 
 关于具体人数我没有找到数据，也许太难统计了吧？因为这是没有组织的行为，还有很多像我这种伪装的，吃肉，想回收就回收，来不及就算了，呵呵。freegan提倡的是一种状态，一种心态吧。我见到朋友会把能吃的蔬菜挑出来之后，把不喜欢吃的放回垃圾桶等别人来回收，或者送人（比如free market之类的）。有时候理想主义的人并没有很苦修吧，恶搞是常有的……
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588559.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SL1V1BBaaZUS6/XxbSv3AB+LQeYLoI4lE=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588559.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3SL1V1BBaaZUS6/XxbSv3AB+LQeYLoI4lE=.jpg" alt="" /></a>
 
 ## 6 .有没有其他的方式处理浪费的食物呢？
 
 我不知道诶（是不是发现我什么都不知道……）！但是我觉得我在这个问题上想的不是很深入。有朋友说能不能找个慈善机构把这些回收的食物收集起来，做个粥蓬给生存有困难的人。这是我上篇文章提到的波兰女生的理想之一，一个国际性的运动<a href="http://www.foodnotbombs.net/" target="_blank">food inot bomb</a>就是在做这样的事情，主要力量是青年的freegan，运动强调的是食物的权利问题，而非简单的节约食物为了回收而回收，毕竟弱势群体为什么要为所谓强势群体的生活方式埋单？另外一些环保人士提出的一种类似沼气池的模型我觉得很有意思，简单讲就是在城市的小区里建一个类似沼气池的东西，回收大家的剩饭，弄出的有机肥料用来照顾小区里面的树。
 
-<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588560.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QVJIqvofpZOz0dpXJgylfabtbJ4afJiec=.jpg" alt="" /></a>
+<a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2588560.360633283" target="_blank"><img loading="lazy" decoding="async" src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QVJIqvofpZOz0dpXJgylfabtbJ4afJiec=.jpg" alt="" /></a>
 
 先写到这里吧！大家有啥问题继续问吧，我会陆续进行回答，或者有兴趣的朋友可以自己搜索一下关键词：freegan， dumpster diving，food not bomb
 

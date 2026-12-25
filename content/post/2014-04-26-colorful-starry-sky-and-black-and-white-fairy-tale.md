@@ -26,7 +26,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DEZ1I7dn/145jb4.jpg" alt="1945690091" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DEZ1I7dn/145jb4.jpg" alt="1945690091" />
 </p>
 
 <p>

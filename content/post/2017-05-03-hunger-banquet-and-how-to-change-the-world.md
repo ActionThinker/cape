@@ -44,5 +44,5 @@ tags:
 2013.3.4
 
  [1]: https://www.oxfam.org/en/countries/oxfam-america-hunger-banquetr
- [2]: https://www.capechina.org/category/column/zhengqingzhi/
+ [2]: /category/column/zhengqingzhi/
 

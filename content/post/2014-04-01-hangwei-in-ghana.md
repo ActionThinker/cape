@@ -63,4 +63,4 @@ tags:
 
 注：本文原文来自于内容合作伙伴《<a href="http://www.chinagoingout.org/archives/773" target="_blank">中南对话</a>》
 
- [1]: https://www.capechina.org/wp-content/uploads/2014/03/Hangwei-in-Ghana.jpeg
+ [1]: /img/opt/o-5fccf25363.webp

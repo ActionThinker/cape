@@ -32,7 +32,7 @@ tags:
 
 “最近做了一个Bean Sofa（绿豆沙发），获奖啦！”在她位于鹿特丹设计联盟的工作室，王达略带腼腆地和荷兰在线记者坐定交谈。手中的效果图是她刚刚获得格罗宁根可持续发展平台StoereVrouwen沙发设计竞赛“最受欢迎奖”的作品：这是一个中式情调的沙发组合，契合人体有机原理的结构内部填充的是一粒粒带壳的清凉绿豆。
 
-<img title="王达接受荷兰在线采访" alt="王达接受荷兰在线采访" src="https://helanonline.cn/sites/helanonline.nl/files/dada_wang_by_ian.jpg" />
+<img loading="lazy" decoding="async" title="王达接受荷兰在线采访" alt="王达接受荷兰在线采访" src="https://helanonline.cn/sites/helanonline.nl/files/dada_wang_by_ian.jpg" />
 
 <strong>初出茅庐的“中国专家”</strong>
 王达的公司<a href="http://www.damotion.nl/" target="_blank" rel="nofollow">DAMOTION</a>成立于2010年，在建筑空间设计的“主业”之外，兼顾室内（展览）、艺术和食物设计，十分注重互动体验和数字化的媒介运用。在创业之前，她先后在两家公司担当鹿特丹欧华城住宅项目“中国专家”的角色。

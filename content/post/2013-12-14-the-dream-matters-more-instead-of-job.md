@@ -81,5 +81,5 @@ tags:
 </p>
 
 <p>
-  查看他的文章可以点击：<a href="https://www.capechina.org/category/column/huanghongxiang/page/2/">https://www.capechina.org/category/column/huanghongxiang/page/2/</a>
+  查看他的文章可以点击：<a href="/category/column/huanghongxiang/page/2/">https://www.capechina.org/category/column/huanghongxiang/page/2/</a>
 </p>

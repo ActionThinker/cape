@@ -73,7 +73,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DM8c2j9u/qo425.jpg" alt="1" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DM8c2j9u/qo425.jpg" alt="1" />
 </p>
 
 <p>
@@ -81,7 +81,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DM8c2FqQ/nzqHA.jpg" alt="2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DM8c2FqQ/nzqHA.jpg" alt="2" />
 </p>
 
 <p>
@@ -89,7 +89,7 @@ tags:
 </p>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DM8c3x7l/I3KRS.jpg" alt="3" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DM8c3x7l/I3KRS.jpg" alt="3" />
 </p>
 
 <p>

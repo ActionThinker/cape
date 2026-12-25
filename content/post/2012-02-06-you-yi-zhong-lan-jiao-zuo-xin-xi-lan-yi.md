@@ -53,7 +53,7 @@ tags:
 </p>
 
 <p>
-<img title="pic1" src="http://www.capechina.org/wp-content/uploads/2012/02/pic1.jpg" alt="" />
+<img loading="lazy" decoding="async" title="pic1" src="/img/opt/o-b406ade972.webp" alt="" />
 </p>
 
 <p>
@@ -65,7 +65,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic2.jpg"><img title="pic2" src="http://www.capechina.org/wp-content/uploads/2012/02/pic2-e1328505130629.jpg" alt="" /></a>
+<a href="/img/opt/o-bbbf897fcd.webp"><img loading="lazy" decoding="async" title="pic2" src="/wp-content/uploads/2012/02/pic2-e1328505130629.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -89,7 +89,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic3.jpg"></a>
+<a href="/img/opt/o-01a769e4de.webp"></a>
 </p>
 
 <p>
@@ -105,7 +105,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic4.jpg"><img title="pic4" src="http://www.capechina.org/wp-content/uploads/2012/02/pic4-e1328505285681.jpg" alt="" /></a>
+<a href="/img/opt/o-d1df41d0ff.webp"><img loading="lazy" decoding="async" title="pic4" src="/wp-content/uploads/2012/02/pic4-e1328505285681.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -117,7 +117,7 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/wp-content/uploads/2012/02/pic5.jpg"><img title="pic5" src="http://www.capechina.org/wp-content/uploads/2012/02/pic5-e1328505331488.jpg" alt="" /></a>
+<a href="/img/opt/o-e84def1f99.webp"><img loading="lazy" decoding="async" title="pic5" src="/wp-content/uploads/2012/02/pic5-e1328505331488.jpg" alt="" /></a>
 </p>
 
 <p>
@@ -141,18 +141,18 @@ tags:
 </p>
 
 <p>
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-yi/" target="_blank">有一种蓝，叫做新西兰（一）</a>
 </p>
 
 <p>
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/">有一种蓝，叫做新西兰（二）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-er/">有一种蓝，叫做新西兰（二）</a>
 </p>
 
 <p>
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-san/" target="_blank">有一种蓝，叫做新西兰（三）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-san/" target="_blank">有一种蓝，叫做新西兰（三）</a>
 </p>
 
 <p>
-<a href="http://www.capechina.org/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-si/" target="_blank">有一种蓝，叫做新西兰（四）</a>
+<a href="/2012/02/you-yi-zhong-lan-jiao-zuo-xin-xi-lan-si/" target="_blank">有一种蓝，叫做新西兰（四）</a>
 </p>
 

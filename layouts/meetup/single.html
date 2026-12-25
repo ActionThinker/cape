@@ -80,14 +80,14 @@
     {{ $half := div (len $m.photos) 2 }}
     <div class="mp-marquee">
       <div class="mm-track">
-        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
-        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt="" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
       </div>
     </div>
     <div class="mp-marquee">
       <div class="mm-track mm-rev">
-        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
-        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if ge $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt="" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
       </div>
     </div>
   </section>

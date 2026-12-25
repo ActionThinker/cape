@@ -50,7 +50,7 @@ tags:
 </h4>
 
 <p>
-<img src="http://pic.yupoo.com/chenluaihr_v/DS3kVhqs/ZKhXy.png" alt="2" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DS3kVhqs/ZKhXy.png" alt="2" />
 </p>
 
 <p>
@@ -66,7 +66,7 @@ tags:
 </p>
 
 <p>
-<span><img src="http://pic.yupoo.com/chenluaihr_v/DS3kWSbS/n5sr3.png" alt="3" /></span>
+<span><img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DS3kWSbS/n5sr3.png" alt="3" /></span>
 </p>
 
 <p>
@@ -98,14 +98,14 @@ tags:
 > </p>
 
 <p>
-<a href="https://www.capechina.org/wp-content/uploads/2014/06/xinjiapo.png"></a>
+<a href="/img/opt/o-a949e46117.webp"></a>
 </p>
 
 <p>
   （图为蔡韵在新加坡发起的媒体与创意旅游的主题CAPE Meetup参会者合影）
 </p>
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DS3kXuEi/sx1w4.png" alt="4" />
+<img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/DS3kXuEi/sx1w4.png" alt="4" />
 
 <p>
 <span>（图为孙一帆在游历南美后回到新加坡举办的分享会“世界是我念过最好的大学”）</span>

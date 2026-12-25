@@ -212,4 +212,4 @@ tags:
     发于利马，秘鲁
 </p>
 
- [1]: https://www.capechina.org/wp-content/uploads/2013/05/original_tcgy_447900010af1125d.jpg
+ [1]: /img/opt/o-c8879446be.webp

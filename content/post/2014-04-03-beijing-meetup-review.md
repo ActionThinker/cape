@@ -26,7 +26,7 @@ tags:
   文/微学英语
 </p>
 
-<img alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DEcvZGj9/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片1" src="http://pic.yupoo.com/chenluaihr_v/DEcvZGj9/custom.jpg" data-pinit="registered" />
 
 昨晚的“自学英语从背单词开始&#8221;CAPE Meetup后，Jonathan 和GJ都兴奋地睡不着觉。
 
@@ -38,7 +38,7 @@ tags:
 
 #### <span><strong>破冰</strong></span>
 
-<img alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DEcw0sIw/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片2" src="http://pic.yupoo.com/chenluaihr_v/DEcw0sIw/custom.jpg" data-pinit="registered" />
 
 <span>继Jonathan一如既往温暖亲切的开场白后，现场童鞋们被分为5人一组，我们被要求选出2名组长，5分钟后，要代表小组成员向大家介绍本组成员的五个共同点，和每人的一个特别之处。</span>
 
@@ -50,7 +50,7 @@ tags:
 
 分享者：Alex Sun
 
-<img alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DEcw0IaO/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片3" src="http://pic.yupoo.com/chenluaihr_v/DEcw0IaO/custom.jpg" data-pinit="registered" />
 
 英文综合能力（攻击力）= 英文水平（内力）+ 公众表达能力（魔法值）
 ToastmastersInternational 对公众表达能力的帮助
@@ -94,7 +94,7 @@ A: 词汇可分为 “积极词汇”（看得懂，也会用）和“消极词�
 
 分享者：GJ Xu
 
-<img alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DEcw0QcS/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片4" src="http://pic.yupoo.com/chenluaihr_v/DEcw0QcS/custom.jpg" data-pinit="registered" />
 
 记单词，像拍拖
 
@@ -128,7 +128,7 @@ GJ提醒其实英语母语的人们每天日常用语的词汇基本5-6千就足
 
 分享者：Jonathan Mao
 
-<img alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DEcw0PDm/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片5" src="http://pic.yupoo.com/chenluaihr_v/DEcw0PDm/custom.jpg" data-pinit="registered" />
 
 多晚都不算晚
 
@@ -174,7 +174,7 @@ What’s more thanks for devoting your time & energy for helping others to grow 
 
 提供英语大牛的奋斗史，自学英语工具箱，自学英语素材库和自学英语咨询室
 
-<img alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DEcw1cky/custom.jpg" data-pinit="registered" />
+<img loading="lazy" decoding="async" alt="图片7" src="http://pic.yupoo.com/chenluaihr_v/DEcw1cky/custom.jpg" data-pinit="registered" />
 
  [1]: http://www.toastmasters.org/
  [2]: http://www.baicizhan.com/

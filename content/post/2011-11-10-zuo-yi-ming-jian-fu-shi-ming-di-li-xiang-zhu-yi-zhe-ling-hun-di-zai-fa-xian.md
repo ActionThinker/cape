@@ -255,4 +255,4 @@ ZFS: 我也不懂，但很想说话。
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][2]》
 
  [1]: http://blog.renren.com/blog/237370372/489400082?frommyblog
- [2]: http://www.capechina.org/2011/07/diaries-zhaoxuan/
+ [2]: /2011/07/diaries-zhaoxuan/

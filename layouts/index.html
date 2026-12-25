@@ -1,6 +1,8 @@
 {{- $d := hugo.Data.archive_home -}}
 {{- $w := hugo.Data.world_footprint -}}
 {{- $m := hugo.Data.meetup -}}
+{{- $opt := hugo.Data.img_opt -}}
+{{- $thumbs := hugo.Data.img_thumbs -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -14,6 +16,9 @@
 <meta property="og:type" content="website">
 <meta name="author" content="CAPE">
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+{{- with $d.gallery }}{{- $h := index . 0 }}{{- $hu := or (index $opt $h.image) $h.image }}
+<link rel="preload" as="image" href="{{ $hu }}" fetchpriority="high">
+{{- end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,8 +80,9 @@
     </div>
     <div class="collage" aria-hidden="true">
       {{ range $i, $p := first 3 $d.gallery }}
+      {{ $img := or (index $opt $p.image) $p.image }}
       <figure class="polaroid p{{ add $i 1 }}">
-        <img src="{{ $p.image }}" alt="">
+        <img src="{{ $img }}" alt=""{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
         <figcaption>{{ $p.title }}</figcaption>
       </figure>
       {{ end }}
@@ -221,8 +227,8 @@
     {{ $half := div (len $m.photos) 2 }}
     <div class="mp-marquee mb-marquee">
       <div class="mm-track">
-        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
-        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt=""><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" title="{{ $p.city }} · {{ $p.title }}"><img src="{{ $p.thumb }}" alt="{{ $p.city }} Meetup 现场" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
+        {{ range $i, $p := $m.photos }}{{ if lt $i $half }}<a class="mm-item" href="{{ $p.url }}" aria-hidden="true" tabindex="-1"><img src="{{ $p.thumb }}" alt="" loading="lazy" decoding="async"><span class="mm-cap">{{ $p.city }}</span></a>{{ end }}{{ end }}
       </div>
     </div>
     <div class="wrap">
@@ -244,7 +250,7 @@
       <div class="feature-grid">
         <article class="f-main">
           <a href="{{ $main.url }}">
-            <figure><img src="{{ $main.image }}" alt="{{ $main.title }}" loading="lazy"></figure>
+            <figure><img src="{{ or (index $opt $main.image) $main.image }}" alt="{{ $main.title }}" loading="lazy"></figure>
             <p class="meta"><span>{{ $main.date }}</span>{{ if $main.byline }}<span>{{ $main.byline }}</span>{{ end }}</p>
             <h3>{{ $main.title }}</h3>
             <p class="excerpt">{{ $main.excerpt }}</p>
@@ -259,7 +265,7 @@
               <h3>{{ $p.title }}</h3>
               <p class="excerpt">{{ $p.excerpt }}</p>
             </div>
-            {{ if $p.image }}<img src="{{ $p.image }}" alt="" loading="lazy">{{ end }}
+            {{ if $p.image }}<img src="{{ or (index $opt $p.image) $p.image }}" alt="" loading="lazy">{{ end }}
           </a>
           {{ end }}{{ end }}
         </div>
@@ -300,8 +306,9 @@
       </header>
       <div class="gallery-grid">
         {{ range $d.gallery }}
+        {{ $th := or (index $thumbs .image) (index $opt .image) .image }}
         <a class="shot" href="{{ .url }}">
-          <img src="{{ .image }}" alt="{{ .title }}" loading="lazy">
+          <img src="{{ $th }}" alt="{{ .title }}" loading="lazy">
           <span class="shot-cap"><i>{{ substr .date 0 4 }}</i>{{ .title }}</span>
         </a>
         {{ end }}
