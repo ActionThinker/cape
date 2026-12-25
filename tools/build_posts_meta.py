@@ -56,8 +56,29 @@ def list_field(head, name):
 
 
 # ---- 正文署名提取（与 build_archive_data 同逻辑）----
+# 署名清洗后的别名归一（合并同名变体 / 去掉 @、][1、身份后缀等脏数据）
+BYLINE_ALIASES = {
+    "Zhaoxuan 赵轩": "赵轩",
+    "李莹莹lynee": "李莹莹",
+    "习婉钰Betty": "习婉钰",
+    "Antonio": "Antonio Zhu",
+    "Antonio在路上": "Antonio Zhu",
+    "钠家Antonio": "Antonio Zhu",
+    "港漂种子发起人 韩雨筱": "韩雨筱",
+    "张曼玲 中国文化大学交换生": "张曼玲",
+    "郑逸曦 新加坡管理大学": "郑逸曦",
+    "茄而Carrie": "茄而",
+    "山卉": "赵山卉",
+    "Danny": "舟山Danny",
+    "舟山danny": "舟山Danny",
+    "Dear——33": "Dear-33",
+    "dear&#8211": "Dear-33",
+    "Dear–33": "Dear-33",
+}
+
+
 def clean_byline(raw):
-    s = raw.replace("&nbsp;", " ").replace(" ", " ")
+    s = raw.replace("&nbsp;", " ").replace(chr(160), " ")
     s = re.sub(r"<[^>]*>", " ", s).strip()
     for _ in range(2):
         s = re.sub(r"^(文|图|文字|摄影|图片)\s*[/／|]\s*", "", s).strip()
@@ -65,9 +86,15 @@ def clean_byline(raw):
     s = re.split(r"[，,。;；:：|\n]", s)[0]
     s = re.split(r"\s+(?:编辑|图|文字|摄影|来自|现为|现就读|就读|是)\b", s)[0]
     s = re.split(r"[（(）)]", s)[0]
-    s = s.strip().strip("*").strip().strip("[]").strip("*").strip()
-    s = re.sub(r"\s*\]\[\d+\]\s*$", "", s)
-    return re.sub(r"\s+", " ", s)
+    s = re.sub(r"\]\[\d+\]?", "", s)          # markdown 引用残留 [Name][1] → Name
+    s = s.strip().strip("*").strip()
+    s = s.strip("[]* ").strip()                # 先剥掉 markdown 方括号 / 星号
+    s = s.lstrip("@＠ ").strip()               # 微博 @ 前缀
+    s = s.strip("[]* ").strip()
+    s = re.sub(r"\s+", " ", s)
+    if s in BYLINE_ALIASES:
+        s = BYLINE_ALIASES[s]
+    return s
 
 
 def extract_byline(body):

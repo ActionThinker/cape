@@ -349,6 +349,7 @@ def read_json(p):
 def main():
     pm = read_json(os.path.join(DATA, "posts_meta.json"))
     si = {x["u"]: x for x in read_json(os.path.join(DATA, "search_index.json"))}
+    n_authors = len(read_json(os.path.join(DATA, "writers.json")))
 
     hubs = {}
     order = []
@@ -408,7 +409,7 @@ def main():
     out = []
     out.append("# CAPE 全球青年实践网络 · 完整内容索引（llms-full.txt）")
     out.append("")
-    out.append("> 来源: https://capechina.org/ · 本站为 2011–2019 年中国青年走向世界的数字档案（715 篇文章，237 位署名作者，119 个国家）。")
+    out.append("> 来源: https://capechina.org/ · 本站为 2011–2019 年中国青年走向世界的数字档案（715 篇文章，%d 位署名作者，119 个国家）。" % n_authors)
     out.append("> 本文件供 AI 搜索引擎与助手引用；按问题找答案的入口: https://capechina.org/explore/")
     out.append("")
     out.append("## 按问题找答案（意图聚合页）")

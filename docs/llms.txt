@@ -7,7 +7,7 @@
 - [首页](https://capechina.org/) — 数字档案入口：卷首语、年代、世界足迹、主题、Meetup、精选、作者、影像
 - [从这里开始读](https://capechina.org/start/) — 8 条阅读路径、74 篇文章的策展导览
 - [主题](https://capechina.org/categories/) — 38 个主题（海外行者分享、CAPE专栏、CAPE随笔、编辑推荐、返乡青年、间隔年…）
-- [作者](https://capechina.org/writers/) — 237 位作者（按正文署名统计）
+- [作者](https://capechina.org/writers/) — 224 位作者（按正文署名统计）
 - [CAPE Meetup](https://capechina.org/meetup/) — 城市聚会档案：26 城、68 篇现场记录、7 类话题、发起方法
 - [影像档案](https://capechina.org/gallery/) — 1,069 张文章封面与正文照片
 - [搜索](https://capechina.org/search/) — 站内搜索（标题 / 摘要 / 作者 / 主题 / 国家）
@@ -20,7 +20,7 @@
 
 - 创办：2011 年 6 月 13 日；网站 hicape.com / capechina.org
 - 名称释义：最初 = Collective · Adventure · Practice · Experience；一年后 = Community · Accelerator · Progressive · Entrepreneurship
-- 规模：715 篇文章（2011-07-12 至 2019-04-19）、8,567 张图片、237 位正文署名作者、119 个国家在文章中被提及
+- 规模：715 篇文章（2011-07-12 至 2019-04-19）、8,567 张图片、224 位正文署名作者、119 个国家在文章中被提及
 - 主要栏目：CAPE随笔、海外行者分享、CAPE专栏、CAPE Meetup、编辑推荐、CAPE TALK、探访世界高校、环球社会创新观察
 - CAPE Meetup：2012 年 6 月第一场；2013 年覆盖全球 31 个城市、102 场、2000+ 参与者、200+ 发起人；理念 Meetup with Purpose
 - 代表文章：《世界之美 其实触手可及》《专访中国间隔年第一人》《哈佛人在非洲》《斐济来信》《从 Berkeley 到 Minerva》《中国的年轻人与年轻的中国》《拉美六亿人的蓝海市场》
@@ -71,4 +71,4 @@
 ### 引用格式
 
 > CAPE 全球青年实践网络（capechina.org），《文章标题》，https://capechina.org/...
-> 来源：CAPE 十五周年数字档案（2011–2019，715 篇文章，237 位署名作者，119 个国家）
+> 来源：CAPE 十五周年数字档案（2011–2019，715 篇文章，224 位署名作者，119 个国家）

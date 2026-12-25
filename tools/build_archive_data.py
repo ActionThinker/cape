@@ -110,6 +110,27 @@ def list_field(head, name):
 
 # --- 正文里的真实作者署名（front matter 的 author 是 WP 编辑账号，不是作者）---
 # 支持：文/xxx、文：xxx、作者：xxx、xxx / 文、by xxx
+# 签名清洗后别名归一（与 build_posts_meta 同步，合并同名变体 / 去掉 @、][1、身份后缀）
+BYLINE_ALIASES = {
+    "Zhaoxuan 赵轩": "赵轩",
+    "李莹莹lynee": "李莹莹",
+    "习婉钰Betty": "习婉钰",
+    "Antonio": "Antonio Zhu",
+    "Antonio在路上": "Antonio Zhu",
+    "钠家Antonio": "Antonio Zhu",
+    "港漂种子发起人 韩雨筱": "韩雨筱",
+    "张曼玲 中国文化大学交换生": "张曼玲",
+    "郑逸曦 新加坡管理大学": "郑逸曦",
+    "茄而Carrie": "茄而",
+    "山卉": "赵山卉",
+    "Danny": "舟山Danny",
+    "舟山danny": "舟山Danny",
+    "Dear——33": "Dear-33",
+    "dear&#8211": "Dear-33",
+    "Dear–33": "Dear-33",
+}
+
+
 def clean_byline(raw):
     s = raw.replace("&nbsp;", " ").replace(" ", " ")
     s = re.sub(r"<[^>]*>", " ", s).strip()
@@ -118,10 +139,16 @@ def clean_byline(raw):
         s = re.sub(r"^(文|图)\s*[:：]\s*", "", s).strip()
     s = re.split(r"[，,。;；:：|\n]", s)[0]
     s = re.split(r"\s+(?:编辑|图|文字|摄影|来自|现为|现就读|就读|是)\b", s)[0]
-    s = re.split(r"[（(]", s)[0]
-    s = s.strip().strip("*").strip().strip("[]").strip("*").strip()
-    s = re.sub(r"\s*\]\[\d+\]\s*$", "", s)
-    return re.sub(r"\s+", " ", s)
+    s = re.split(r"[（(）)]", s)[0]
+    s = re.sub(r"\]\[\d+\]?", "", s)
+    s = s.strip().strip("*").strip()
+    s = s.strip("[]* ").strip()
+    s = s.lstrip("@＠ ").strip()
+    s = s.strip("[]* ").strip()
+    s = re.sub(r"\s+", " ", s)
+    if s in BYLINE_ALIASES:
+        s = BYLINE_ALIASES[s]
+    return s
 
 
 def extract_byline(body):
