@@ -50,7 +50,6 @@ PS：教育能够改变人。在八十年代的中国，知识改变命运。但
 
 阅读更多Sandy在肯尼亚的经历：[双足丈量大地&#8211;Sandy在肯尼亚][2]
 
-
  [1]: http://weibo.com/huiwei93113
  [2]: http://weibo.com/semesteratsea
 

@@ -34,11 +34,9 @@ by 李莹莹
 
 这一路，我学到了不少土耳其语，从开始的Merhaba（你好）、nasılsın？（你好吗？）Hos geldiniz（欢迎）、Görüşürüz（再见）到Aciktim（我饿了）Afiyet olsun（祝您胃口好-很常用）以及带着搞笑的表情说的Of ya！（好无聊啊~）&#8230;还有太多太多，承载了我那么美好的回忆。我在家里也最大程度地使用这学会的这一点点土语，既可以不断练习不忘，又可以让家人开心（然后接着逗我）何乐不为？
 
-by  [@李莹莹lynee][1] 
+by  [@李莹莹lynee][1]
 
 专题[《土耳其——无法形容的美好》][2]
-
-&nbsp;
 
  [1]: http://weibo.com/lynee272727
  [2]: http://www.capechina.org/2011/07/yingying-in-turkey/

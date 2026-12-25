@@ -23,7 +23,7 @@ tags:
   - 饥饿宴席
 
 ---
-<p style="text-align: center;">
+<p>
   文/郑清之
 </p>
 

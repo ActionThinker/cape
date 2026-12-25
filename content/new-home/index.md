@@ -21,14 +21,11 @@ views:
   - "25"
 
 ---
-&nbsp;
 
-[  
-<img class="icon" alt="ico" src="https://www.capechina.org/wp-content/themes/maestro/assets/img/share/rss.png" />  
-Subscribe  
-To RSS Feed  
-][1]{.rss} 
-
-&nbsp;
+[
+<img alt="ico" src="https://www.capechina.org/wp-content/themes/maestro/assets/img/share/rss.png" />
+Subscribe
+To RSS Feed
+][1]{.rss}
 
  [1]: rsss

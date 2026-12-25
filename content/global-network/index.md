@@ -15,12 +15,8 @@ duoshuo_thread_id:
 
 http://www.chineseinmichigan.com/
 
-&nbsp;
-
 中南对话（肯尼亚，内罗毕）
 
 http://www.chinagoingout.org/
 
-&nbsp;
-
-&nbsp;
+ 

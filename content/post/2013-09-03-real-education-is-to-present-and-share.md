@@ -23,15 +23,15 @@ tags:
   - 杜婧
 
 ---
-<h4 style="text-align: center;">
-  <strong>真正的教育是呈现和分享</strong>
+<h4>
+<strong>真正的教育是呈现和分享</strong>
 </h4>
 
-<h4 style="text-align: center;">
-  <strong>————记我在台湾遇到的奇葩老师</strong>
+<h4>
+<strong>————记我在台湾遇到的奇葩老师</strong>
 </h4>
 
-<p style="text-align: center;">
+<p>
   文/<a href="http://weibo.com/u/2037275311" target="_blank">杜婧</a>
 </p>
 
@@ -49,4 +49,4 @@ Serina是我认识的一直身体力行反对这种教育的老师，她同时�
 
 像这样的课堂我是永远不想下课的。
 
-&nbsp;
+ 

@@ -37,7 +37,6 @@ tags:
 
 [尼泊尔日志之六——队员们与孩子们的笑脸][7]
 
-
  [1]: http://blog.sina.com.cn/s/blog_806a15230100vlz9.html
  [2]: http://blog.sina.com.cn/s/blog_806a15230100vlzx.html
  [3]: http://blog.sina.com.cn/s/blog_806a15230100vmd1.html
@@ -46,5 +45,4 @@ tags:
  [6]: http://blog.sina.com.cn/s/blog_806a15230100vpjw.html
  [7]: http://blog.sina.com.cn/s/blog_806a15230100vqht.html
  [8]: http://feed.feedsky.com/gypn
-
 

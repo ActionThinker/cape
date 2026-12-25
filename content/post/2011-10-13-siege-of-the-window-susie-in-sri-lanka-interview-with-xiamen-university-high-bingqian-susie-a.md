@@ -20,19 +20,15 @@ tags:
   - 跨文化交流
 
 ---
-<p style="text-align: right;">
-   * 欢迎通过邮件与高冰倩交流：susie.rebecca301@gmail.com
+<p>
+   * 欢迎通过邮件与高冰倩交流：susie.rebecca301@gmail.com
 </p>
 
-<p style="text-align: right;">
-  嘉宾： 高冰倩 Susie     采访：宁欣
+<p>
+  嘉宾： 高冰倩 Susie     采访：宁欣
 </p>
 
-&nbsp;
-
-[<img class="aligncenter size-medium wp-image-1813" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg" alt="" width="220" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg 220w, https://www.capechina.org/wp-content/uploads/2011/10/19.jpg 313w" sizes="(max-width: 220px) 100vw, 220px" />][1]
-
-&nbsp;
+[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/19-220x300.jpg" alt="" />][1]
 
 你是否有这样的胆识，在家家团聚的春节，告别家人，告别舒适，独自一个人去到一个陌生的国度，体验另一种风情？你是否想在黄昏时分，在离天空最近的国度里抬头看夕阳西下,繁星升起？在心灵唤醒的那一瞬，拥抱到一束光，看到原来生命一直都存在另外的路途。别一心只为捧在手掌上的几片花瓣沾沾自喜，其实，你的围城外有一整片无比惊艳的玫瑰花园。
 
@@ -42,8 +38,8 @@ tags:
 
 下面，就让我们跟随着Susie高冰倩的脚步，去认识一下她眼中美丽的斯里兰卡吧。
 
-<p align="center">
-  <strong>心向往之，梦中的斯里兰卡</strong>
+<p>
+<strong>心向往之，梦中的斯里兰卡</strong>
 </p>
 
 A: 能说说你眼中的斯里兰卡吗？
@@ -60,50 +56,46 @@ Susie:
 
 受佛教的影响，在首都科伦坡及我去过的几个城市，大街小巷都可以看到装灯结彩好生供奉的佛陀和美轮美奂的寺庙。
 
-<p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg"><img class="aligncenter size-full wp-image-1814" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg" alt="" width="212" height="287" /></a>街边的大佛似与街路的喧闹隔世，宁静而祥和。
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/110.jpg" alt="" /></a>街边的大佛似与街路的喧闹隔世，宁静而祥和。
 </p>
 
-<p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/111.jpg"><img class="aligncenter size-medium wp-image-1815" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg" alt="" width="300" height="222" srcset="https://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/111.jpg 352w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/111.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/111-300x222.jpg" alt="" /></a>
 </p>
 
-<p style="text-align: center;">
+<p>
   随处可见美轮美奂的寺庙
 </p>
 
-<p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/112.jpg"><img class="aligncenter size-medium wp-image-1816" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg" alt="" width="300" height="225" srcset="https://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/112.jpg 351w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/112.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/112-300x225.jpg" alt="" /></a>
 </p>
 
-<p style="text-align: center;">
+<p>
   这座寺庙是露天的，雕像都笼罩在一片柔和而又明亮的橙黄之中。很温暖的感觉。
 </p>
 
-<p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/113.jpg"><img class="aligncenter size-medium wp-image-1817" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg" alt="" width="219" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg 219w, https://www.capechina.org/wp-content/uploads/2011/10/113.jpg 274w" sizes="(max-width: 219px) 100vw, 219px" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/113.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/113-219x300.jpg" alt="" /></a>
 </p>
 
 三米多高的大佛。进寺庙要脱掉鞋子以示尊敬。女性进佛家的寺庙还必须穿裙子。我穿的这条还是host family的妈妈借给我的呢！
 
-<p style="text-align: left;">
+<p>
   除了宗教之外，作为旅游胜地的锡兰烙印于我记忆中的还有其大自然所赐的绝美画卷。蜿蜒绵长的海岸线穿过黄昏的细碎光线，将她迷人的美展示得尽致淋漓。
 </p>
 
-<p style="text-align: left;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/114.jpg"><img class="aligncenter size-medium wp-image-1818" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg" alt="" width="300" height="223" srcset="https://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/114.jpg 418w" sizes="(max-width: 300px) 100vw, 300px" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/114.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/114-300x223.jpg" alt="" /></a>
 </p>
 
 南部的unawatuna是一个小小的海湾。日落黄昏，夕阳将云彩镀金，路边成片的椰子树硕果累累，海面上是年轻人在冲浪戏水，金色的沙滩老夫妻牵手漫步，孩子追逐嬉戏黝黑的肌肤闪着俏皮的光。印度洋湛蓝的开阔胸怀包揽一切浮云，吹散发丝的拂面海风、伴着烛光的咖喱美食和五彩斑斓的海鲜大餐，绝对是你不想错过的奢侈梦境。我忍不住闭上眼睛深深吸了口气，是海水的淡咸和诱人的椰香，还有挚友陪伴身边的幸福的味道。神马？?你说我败金？这里的海滨餐厅开胃红酒+主食+餐后甜点价格也不过500兰卡卢比，折合人民币也不过30元上下！一个“king coconut（椰子王？）”只要20卢比（1.2元人民币），比水还便宜呢！家庭旅馆海景房？带独立卫生间的双人间2000卢比一个晚上，老板还好心地主动让我们五个人挤一间，于是每个人每晚只要400卢比，折合人民币25元！这样的物价，让人想不欢心都不行呀~
 
 也许是受英国殖民的影响，斯里兰卡人的晚饭时间在晚上八点到十点左右，Keren Ann的歌声陪伴下的烛光晚餐后，漫步在夏夜的海滩上，细致的沙质传递着绵绵的触感，海浪像淘气的孩子不时地拍打脚趾。傍晚迷人的天空勾勒出椰树高大的轮廓，沿着长长的海岸线无数家小餐馆咖啡厅已燃起了橘黄色的星点霓虹，海滩上还有熊熊的火把，似要把这异域的情调推至极致，柔和的温暖的色调诱惑地诉说着今夜不醉不归的誓言。
 
-<p style="text-align: left;">
+<p>
   耳边是海浪拍打的此起彼伏，循环往复着相同频率好似永远不会疲倦，奔来的汹涌是正值花季的我们对未知世界探索的热烈渴望，退去的渐远又如每日尽头的小憩带走了整日浮尘和疲惫。正当我陶醉于这千金不换的视觉和听觉盛宴时，身后来自巴西的小帅哥Helio突然拉住我的手臂，说：“look up, there’s a surprise for you.（抬头看，有个惊喜给你）”。我疑惑而不情愿地从万家灯火中抬头，这一瞥却再也舍不得移开目光！如果说咖啡厅小酒吧的昏黄灯光是开采中的金矿，那头顶上那一片耀眼就是钻石的光芒！我从来没有见过那样璀璨的星空——这个离天空最近的国度，洁净的大气层和低调安宁的小镇，无一不将它衬托得愈加雅致动人。在这璀璨如皇冠的星空下，深吸着大自然的灵气，伴着烛光小啜兰卡特制椰子酒，身边还有异国帅哥相伴，谈人生说轶事，岂不享受。
 </p>
-
-&nbsp;
-
-&nbsp;
 
  [1]: http://www.capechina.org/wp-content/uploads/2011/10/19.jpg

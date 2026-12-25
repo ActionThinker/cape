@@ -21,9 +21,9 @@ tags:
   - 返乡青年
 
 ---
-[<img class="size-full wp-image-8488 aligncenter" alt="SDC10093_副本" src="https://www.capechina.org/wp-content/uploads/2014/03/SDC10093_副本.jpg" width="500" height="333" srcset="https://www.capechina.org/wp-content/uploads/2014/03/SDC10093_副本.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/03/SDC10093_副本-300x199.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
+[][1]
 
-<p style="text-align: center;">
+<p>
   文 / Danny（舟山创意青年聚会发起人）
 </p>
 

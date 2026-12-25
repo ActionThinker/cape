@@ -24,7 +24,7 @@ tags:
   - 庄巧祎
 
 ---
-<p style="text-align: center;">
+<p>
   文/庄巧祎
 </p>
 
@@ -38,7 +38,7 @@ DUMBO区是Down Under the Manhattan Bridge Overpass的缩写，就是在曼哈�
 
 而看到现在的DUMBO，可能很多人很难想象它在19世纪末的样子。如果你在各栋建筑间的小路上走的时候，留心一下周边的建筑，就会发现许多建筑物都有着红色砖墙，这些建筑不少是19世纪末遗留下来的货栈、工厂区。这些历史建筑能让您隐约感受到当年工厂区的繁荣景象。
 
-<img class="alignnone" src="http://pic.yupoo.com/chenluaihr_v/DZZdc85u/medium.jpg" alt="jeanacosta_bbp" width="500" height="375" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DZZdc85u/medium.jpg" alt="jeanacosta_bbp" />
 
 #### **工厂货栈区的转型**
 
@@ -56,7 +56,7 @@ DUMBO区是Down Under the Manhattan Bridge Overpass的缩写，就是在曼哈�
 
 可以说，正是DUMBO 让纽约人，甚至是来自全球各地的人重新见到了这片土地的价值。DUMBO的第一次转型也逐渐开始。今年第18届DUMBO艺术节将在9月26号开始，持续三天。去年夏天，我第一次到DUMBO, 和朋友们一起参加DUMBO艺术节。大型的装置艺术、允许顾客互动参与的行为艺术作品就在街头，还有现场表演，在桥洞下的短片和声光电展示。我们每个人可以拿一张地图，上面标志着各个在艺术展期间免费开放的艺术工作室，我们可以与艺术家交流，了解他们的创作，当然也可以购买他们的作品。这里还有很多画廊，艺廊，平时也都会免费开放参观。一个充满艺术气息的地方，正是我对DUMBO的第一印象。
 
-#### **<img class="alignnone" src="http://pic.yupoo.com/chenluaihr_v/DZZdkTeN/medium.jpg" alt="places_to_go_in_DUMBO-650x353" width="500" height="271" />**
+#### **<img src="http://pic.yupoo.com/chenluaihr_v/DZZdkTeN/medium.jpg" alt="places_to_go_in_DUMBO-650x353" />**
 
 #### **平衡商业利益**
 
@@ -72,7 +72,7 @@ DUMBO的开发计划随即遭到当地住户的强烈反对。DUMBO的开发项�
 
 2007年，DUMBO街区被纽约市历史遗迹管理委员会（New York City Landmarks Preservation Commission）评为了历史遗迹区，但这并不能阻挡开发商的脚步。开发商提出的设计方案需要保护旧建筑的风貌，越来越有创意。除了此前只在内部结构中进行改造的设计，不少建筑商为了建造高楼，还想出了只留下了外面货栈建筑的墙面，但在里面建高档商场的设计。不少开发商也在”带着镣铐跳舞“的情况下寻找新的创新突破点。
 
-<img class="alignnone" src="http://pic.yupoo.com/chenluaihr_v/DZZdkWhI/medium.jpg" alt="flickr_lowerManhattan_eight_double" width="500" height="375" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DZZdkWhI/medium.jpg" alt="flickr_lowerManhattan_eight_double" />
 
 #### **科技创业新枢纽**
 
@@ -88,4 +88,4 @@ DUMBO的开发计划随即遭到当地住户的强烈反对。DUMBO的开发项�
 
 DUMBO从一块衰落的工厂区转型成为艺术枢纽再变成新媒体科技枢纽，它发展的每一步都跟发展商的眼光、各界对文化保护的尊重、政府采用公私合作（Public Private Partnership）方式，还有社区居民的参与发声都分不开，也极具有借鉴意义。
 
-&nbsp;
+ 

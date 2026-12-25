@@ -23,7 +23,7 @@ tags:
   - 美国
 
 ---
-<p style="text-align: center;">
+<p>
   文/周舒
 </p>
 

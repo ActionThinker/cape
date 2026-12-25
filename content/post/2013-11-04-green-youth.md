@@ -23,7 +23,7 @@ tags:
 
 ---
 <p dir="ltr">
-  <a href="https://www.capechina.org/wp-content/uploads/2013/11/11.jpg"><img class="alignnone size-full wp-image-7907" alt="11" src="https://www.capechina.org/wp-content/uploads/2013/11/11.jpg" width="705" height="370" srcset="https://www.capechina.org/wp-content/uploads/2013/11/11.jpg 705w, https://www.capechina.org/wp-content/uploads/2013/11/11-300x157.jpg 300w, https://www.capechina.org/wp-content/uploads/2013/11/11-500x261.jpg 500w, https://www.capechina.org/wp-content/uploads/2013/11/11-642x336.jpg 642w" sizes="(max-width: 705px) 100vw, 705px" /></a>
+<a href="https://www.capechina.org/wp-content/uploads/2013/11/11.jpg"></a>
 </p>
 
 气候变化、垃圾回收、绿色清洁能源、改变生活方式、物种保育&#8230;&#8230;你身边是否有朋友总是把这样的环保词汇挂在嘴边？或者你就是这么一个人？
@@ -34,8 +34,6 @@ tags:
 
 CAPE编辑部11月专题将聚焦”环保青年“。我们希望吸引更多在环保相关的行业里工作的年轻人分享他们的故事。我们期待看到环保青年的个人职业选择故事，也期待投稿者们可以分享一些有意义的环保实践、环保项目，让更多年轻人看到参与与行动的可能性。
 
-&nbsp;
-
 **1. 当环保成为职业**
 
 <p dir="ltr">
@@ -43,7 +41,7 @@ CAPE编辑部11月专题将聚焦”环保青年“。我们希望吸引更多�
 </p>
 
 <h4 dir="ltr">
-  <strong>2. 成为环保志愿者</strong>
+<strong>2. 成为环保志愿者</strong>
 </h4>
 
 <p dir="ltr">
@@ -51,7 +49,7 @@ CAPE编辑部11月专题将聚焦”环保青年“。我们希望吸引更多�
 </p>
 
 <h4 dir="ltr">
-  <strong>3. 融入国际环保运动潮流</strong>
+<strong>3. 融入国际环保运动潮流</strong>
 </h4>
 
 <p dir="ltr">

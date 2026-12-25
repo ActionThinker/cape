@@ -23,17 +23,17 @@ tags:
   - 曾咏妍
 
 ---
-<p style="text-align: center;">
+<p>
   文/曾咏妍
 </p>
 
-<p style="text-align: center;">
+<p>
   编辑/全量
 </p>
 
-“又到周末了，大人小孩安静地在乐岛享受他们的悦读时光，只有Libera纯净无比的《Ave Maria》轻轻地回响。在一旁静静看着这一切的我，又忍不住轻轻地感动了。守岛近一年了，这样的时光实在不少，只是今天好像有更多的感慨。乐岛，感谢你收留我那漂泊无依的灵魂”     ——守岛人说
+“又到周末了，大人小孩安静地在乐岛享受他们的悦读时光，只有Libera纯净无比的《Ave Maria》轻轻地回响。在一旁静静看着这一切的我，又忍不住轻轻地感动了。守岛近一年了，这样的时光实在不少，只是今天好像有更多的感慨。乐岛，感谢你收留我那漂泊无依的灵魂”     ——守岛人说
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjm6sYv/medish.jpg" alt="001" width="640" height="360" border="0" />][1]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjm6sYv/medish.jpg" alt="001" />][1]
 
 很多人问乐岛君，荒岛图书馆与乐岛图书馆有什么区别？官方的答案是，乐岛图书馆是荒岛图书馆的社区版。而乐岛君更喜欢的答案是，乐岛图书馆是在一个社区里面温暖而欢乐的小岛。也因此，乐岛图书馆有一个呆萌呆萌的英文名：Hi-library，是不是傻得可爱？
 
@@ -41,7 +41,7 @@ tags:
 
 而很多社区居民爱上乐岛的理由，就是爱上乐岛这份简单而纯粹的宁静。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjm7MTe/medish.jpg" alt="002" width="640" height="427" border="0" />][2]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjm7MTe/medish.jpg" alt="002" />][2]
 
 乐岛君常常想，这一份迷人的宁静，从何而来？一个图书馆，它就天然的是这样吗？后来某一天，我们志愿者小伙伴一句话，让乐岛君豁然开朗。那天，乐岛君与一帮乐岛的志愿者小伙伴就乐岛和社区的各种，天南海北的聊着天，其中一个小伙伴突然说：“很少能像在这里的样子，毫无压力的放下各种念想，敞开心扉和大家说说话。”
 
@@ -55,11 +55,11 @@ tags:
 
 还记得那次，武汉的小伙伴，用14天时间，把一个空空如也的图书馆，变成缤纷有爱的小乐岛。大家做粉刷匠，做家具装配工，做墙绘艺术家……不亦乐乎，而最后，大家成为了形影不离的好朋友，即使后来毕业了，散落在五湖四海，依然感情深厚，联系不断。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjm97BU/medish.jpg" alt="004" width="640" height="480" border="0" />][3]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjm97BU/medish.jpg" alt="004" />][3]
 
 还记得去年6月，广州的乐岛图书馆需要搬家，上万册的书啊，肿么办？全体乐岛小伙伴出动自不在话下了，但为什么搬馆大军里面，还有踩着风火轮的小帅哥，还有推着童车的小妹妹，还有力气无穷的非洲小朋友，还有白发苍苍的老奶奶，还有载着书来回奔驰的电动车？一位爸爸对小朋友的话说出了大家的心声“之前姐姐给你这么好的图书馆看书，现在姐姐需要帮忙了，你是不是要承担小主人的责任？”呵呵，大家把乐岛看成了自己的乐岛了。这是对乐岛君最大的安慰。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmaywM/medish.jpg" alt="005" width="640" height="480" border="0" />][4]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmaywM/medish.jpg" alt="005" />][4]
 
 还记得有位乐岛小伙伴写给馆长的话：
 
@@ -71,7 +71,7 @@ tags:
 
 乐岛这个氛围，是不是可能更让人接近自己的内心，更容易看见那个真正的自己？如果乐岛能让你找到想要的自己，给你前进的动力，那真是对乐岛君最大的意外褒赏，小伙伴，加油，乐岛君会与你一起，努力寻找最好的自己。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmd0Zm/medish.jpg" alt="007" width="360" height="640" border="0" />][5]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmd0Zm/medish.jpg" alt="007" />][5]
 
 还有无数无数读者给乐岛的留言:
 
@@ -85,23 +85,23 @@ tags:
 
 铁打的营盘流水的兵，乐岛可能还不是铁打的营盘，但兵确实是流过一批又一批，掐指一算，曾经为乐岛服务的小伙伴，都不下500人了，乐岛君迎来送走一批又一批的志愿者，一任又一任的馆长，大家带着各种期望而来，也带着各种收获而去。很庆幸，大家都记得乐岛君，记得在乐岛那或长或短的时光。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmfgXe/medish.jpg" alt="010" width="640" height="424" border="0" />][6]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmfgXe/medish.jpg" alt="010" />][6]
 
 乐岛君依然记得前任馆长留下的话：“来到乐岛，是我探索自己的人生意义的一部分，也是自己想要奉献一点力量给社会的一个尝试。乐岛给了我这个平台去了解之前一直幻想了多年的社会维度，更让我可以有幸的去尝试着把自己的生活融入到这种生活方式里。所以无论什么时候我都可以毫不犹豫的确定的是：我在乐岛的每一个瞬间都是值得我自己怀念的”。
 
 乐岛君，又何尝不是在做着一个全新维度的实验呢。很庆幸，有你们，有那么多简单可爱的小伙伴，与乐岛君一起做着这个奇怪的实验。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmgNor/medish.jpg" alt="011" width="640" height="480" border="0" />][7]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmgNor/medish.jpg" alt="011" />][7]
 
 关于社区，关于乐岛，其实乐岛君心里有无数的想法。未来，乐岛君可能会有各种动作，为社区带了更多不一样的服务，可能展现在大家面前的，会是另一个面貌的乐岛。但初心不变，社区爱乐岛，乐岛爱社区。为社区的街坊们提供满满温度的社区文化服务，是乐岛不变的方向。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmk7LR/medish.jpg" alt="013" width="640" height="360" border="0" />][8]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmk7LR/medish.jpg" alt="013" />][8]
 
 乐岛君希望，这真的能成为一个“乐岛”，一个在各种生活烦恼茫茫海洋中，让你暂时逃脱，安放自己的，温暖而欢乐的小岛。
 
 乐岛，有你。谢谢你们，所有爱过乐岛的小伙伴们。
 
-[<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr/DZjmlVNH/medish.jpg" alt="014" width="640" height="425" border="0" />][9]
+[<img src="http://pic.yupoo.com/chenluaihr/DZjmlVNH/medish.jpg" alt="014" />][9]
 
  [1]: http://www.yupoo.com/photos/chenluaihr/92995720/ "001"
  [2]: http://www.yupoo.com/photos/chenluaihr/92995721/ "002"

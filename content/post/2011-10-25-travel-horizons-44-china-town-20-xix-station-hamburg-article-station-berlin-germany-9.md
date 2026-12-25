@@ -23,17 +23,12 @@ tags:
   - 鲍方
 
 ---
-&nbsp;
 
-**<img src="http://t0.gstatic.com/images?q=tbn:ANd9GcSyIRMEOZKVwp6LVIbdRZ9IvbSBinXtXCZVeEWUCr-C3jM2rBxMEw" alt="" width="288" height="172" border="0" />**
+**<img src="http://t0.gstatic.com/images?q=tbn:ANd9GcSyIRMEOZKVwp6LVIbdRZ9IvbSBinXtXCZVeEWUCr-C3jM2rBxMEw" alt="" />**
 
 期待德国游记的朋友们可能失望了。我日后会带着不一样的心态从新踏上这个国家，有关德国对其他民族尤其华人无比歧视的传说，来之前我略知一二。但是在德国汉堡和柏林经受的歧视，让我无法忍受。就像我在【上】里面说的，德国人的歧视，是无条件的歧视。就算你可能事实上比他优秀，但无所谓。对你的歧视，是无条件为你的。与你究竟怎么样没有关系，你长了黄皮肤黑头发，又不是日本人。那么，你就会被歧视。在汉堡的火车站，我半夜到站急需用网，但是那里的24小时麦当劳的wifi需要德国人的手机号才能激活。为此，我问了几个德国人要手机号（我是先咨询了麦当劳服务员要手机号为上网在这里很正常的，我才这么做）。我问的第一个人，是直接不理我的。后来问道的第二个人，对我直接破口大骂，屋子里面的人听见了窃笑，还有一个人过去和侮辱我的人击掌相庆。
 
-&nbsp;
-
 对于当时的心情，我自己在电脑上写了一篇文章，复制粘贴一下，一字未动：
-
-&nbsp;
 
 2011年8月17日23:47:56
 
@@ -45,7 +40,7 @@ tags:
 
 当然了，外国人来了往死里逼。
 
-然后我叫来的麦当劳服务员，她说：  
+然后我叫来的麦当劳服务员，她说：
 hoooooh i have no idea. i dont know what&#8217;s going on! 没有说im sorry
 
 &#8212; so what should i do? i need more time for seachering some info.
@@ -64,8 +59,8 @@ germany: can you understand english?
 
 me:sure。(我以为他要给我号码了)
 
-germany:are you blind? im just about to eat, can you please go fuck away, you yellow money!  
-我一个词也没有记错。因为这些话美剧里面常有。一个德国人，英语说得如此纯熟。还是一些alternative的内容。 “你他妈瞎了么？我正要吃饭，你他妈能不能给我滚远点，黄猴子？”
+germany:are you blind? im just about to eat, can you please go fuck away, you yellow money!
+我一个词也没有记错。因为这些话美剧里面常有。一个德国人，英语说得如此纯熟。还是一些alternative的内容。 “你他妈瞎了么？我正要吃饭，你他妈能不能给我滚远点，黄猴子？”
 
 me:sorry to disturb, but do you have to say that? im i offend you???
 
@@ -83,98 +78,60 @@ germany:you really out line. i have no number，now go-AWAY. i tell you to get o
 
 我把德国4天的计划该改到了0天，连夜从汉堡坐车柏林转车去荷兰了。 就算我是因为懦弱所以离开吧，我不认为我能对这种状况做出什么来改变他，除非我变成日本人（仅有的德国人尊敬的asian）。本来就是出来放松的，继续留在那里享受不愉快，或者反抗不争的事实，何必。”
 
-&nbsp;
-
-&nbsp;
-
 现在看看自己写下的文字，虽然因为当时的过度愤怒有些过激，但是我仍然能感受到那天晚上的愤愤不平，对于中国人在外受歧视的事情，我一直没有太多说过。一个人旅行的时候，我受到的歧视很多。我倾向于忘记，我不能改变我的肤色，我爱中国。那么我就让自己内心自豪，这就足够。 有些论坛上讲到加装打电话说几句日语可以好的多，我觉得那还不如在额头纹上“日本”两个字，人不能先没有自尊。
 
 我留下一些照片，不过不想过多作评论。德国我会再去，我不会像一个懦夫一样忌惮他们，自豪的再去一次德国，把大城市都走遍。我只想看透：他们的自豪源自哪里，以及东西德人的区别。
 
-&nbsp;
-
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn047/20110909/0735/b_large_ZjmV_7d9d00009d625c3f.jpg" alt="" border="0" /> P156
+<img src="http://fmn.rrimg.com/fmn047/20110909/0735/b_large_ZjmV_7d9d00009d625c3f.jpg" alt="" /> P156
 
 德国的火车很好，比不上NSB的，但是二等舱里面的座椅也很大很舒适。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn060/20110909/0740/b_large_YZv1_2165000000021213.jpg" alt="" border="0" /> P157
+<img src="http://fmn.rrimg.com/fmn060/20110909/0740/b_large_YZv1_2165000000021213.jpg" alt="" /> P157
 
 火车开进船，然后进入德国境内。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn064/20110909/0745/b_large_9JMW_238f000000041265.jpg" alt="" border="0" /> P158
+<img src="http://fmn.rrimg.com/fmn064/20110909/0745/b_large_9JMW_238f000000041265.jpg" alt="" /> P158
 
 汉堡火车站外景，当天晚上下了很大的雨。由于最后始终无法联网我无法找到地方住。只能在麦当劳里面睡。 我不怕那里的环境差，只是觉得有些眼睛盯着我，后背凉。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn064/20110909/0750/b_large_F2yh_20c3000000051213.jpg" alt="" border="0" /> P159
+<img src="http://fmn.rrimg.com/fmn064/20110909/0750/b_large_F2yh_20c3000000051213.jpg" alt="" /> P159
 
 发车的地方，我就为了等到早上6点赶紧去柏林。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn059/20110909/0750/b_large_be1x_6926000000061210.jpg" alt="" border="0" /> P160
+<img src="http://fmn.rrimg.com/fmn059/20110909/0750/b_large_be1x_6926000000061210.jpg" alt="" /> P160
 
 hamburg hbf 德国汉堡中心站
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn054/20110909/0825/b_large_ZDWb_2a9000007d2c5c72.jpg" alt="" border="0" /> P161
+<img src="http://fmn.rrimg.com/fmn054/20110909/0825/b_large_ZDWb_2a9000007d2c5c72.jpg" alt="" /> P161
 
 彻夜不眠，等最早的车，尽早离开汉堡。在汉堡等到了早上5点，第一班开往柏林的列车就要来了。
 
-&nbsp;
-
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn062/20110909/0750/b_large_ZtcJ_23ec00000004125e.jpg" alt="" border="0" /> P162
+<img src="http://fmn.rrimg.com/fmn062/20110909/0750/b_large_ZtcJ_23ec00000004125e.jpg" alt="" /> P162
 
 汉堡去往柏林途中。
 
-&nbsp;
-
-<img src="http://fmn.xnpic.com/fmn050/20110909/0825/b_large_wuOi_2a9c00007d815c72.jpg" alt="" border="0" /> P163
+<img src="http://fmn.xnpic.com/fmn050/20110909/0825/b_large_wuOi_2a9c00007d815c72.jpg" alt="" /> P163
 
 柏林central出来第一眼。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn055/20110909/0830/b_large_8kaM_7faf00007cc95c71.jpg" alt="" border="0" /> P164
+<img src="http://fmn.rrimg.com/fmn055/20110909/0830/b_large_8kaM_7faf00007cc95c71.jpg" alt="" /> P164
 
 柏林中心火车站极富层次感。在不同层都有站台，当然商业也很发达。这里的麦当劳不贵，20国中游水平。是欧洲我去过所有火车站中现代感最强的。和意大利的奢华，芬兰的古板不是一个路线。感觉很务实。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn054/20110909/0830/b_large_Xp2f_5cab00007d4a5c70.jpg" alt="" border="0" /> P165
+<img src="http://fmn.rrimg.com/fmn054/20110909/0830/b_large_Xp2f_5cab00007d4a5c70.jpg" alt="" /> P165
 
 柏林现代感雕塑
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn052/20110909/0835/b_large_saFL_067a00007dec5c6f.jpg" alt="" border="0" /> P166
+<img src="http://fmn.rrimg.com/fmn052/20110909/0835/b_large_saFL_067a00007dec5c6f.jpg" alt="" /> P166
 
 柏林塔。高度和北京广播电视塔差不多，比北京广播电视塔矮了30米左右。
 
-&nbsp;
-
-<img src="http://fmn.rrimg.com/fmn049/20110909/0855/b_large_EHZd_2931000082905c41.jpg" alt="" border="0" /> P167
+<img src="http://fmn.rrimg.com/fmn049/20110909/0855/b_large_EHZd_2931000082905c41.jpg" alt="" /> P167
 
 柏林站。心情太不爽了。天气也不好。我花了24小时才抵达的德国呆了还没有24小时。就已经踏上了去往阿姆斯特丹的行程。在那里，我感到开心多了。德国，像我说的，我会再来。
-
-&nbsp;
-
-&nbsp;
 
 关注鲍方的<a href="http://www.renren.com/baofang777" target="_blank">人人主页</a>，和他交流独行的故事
 
 更多请浏览鲍方的[一个人走过的20个国家，44座城市][1]
-
-&nbsp;
 
  [1]: http://www.capechina.org/2011/09/a-person-traveled-20-countries-44-cities/

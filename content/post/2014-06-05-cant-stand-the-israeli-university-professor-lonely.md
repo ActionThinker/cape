@@ -21,7 +21,7 @@ tags:
   - 以色列
 
 ---
-<h4 style="text-align: center;">
+<h4>
   文/<strong>习婉钰</strong>
 </h4>
 
@@ -33,7 +33,7 @@ tags:
 
 这种差异，不但体现在paper上，更体现在教授们的教学内容与风格上。商科这种学科的特点是，容易懂，但是不容易讲好。心理学上讲，人们总是“事后聪明”，对于这种非常经验性的学科，一讲大家都会立马明白，并想“切，早就知道了”。如果仅仅是摆书上的理论，学生们怕是早就自娱自乐了。商科学生逃课率高，大概也是都觉得那些内容自己心里都清楚吧。而商科学习，靠的是大量信手捏来的案例与实际中的问题，一步步引导，才能吸引住观众。
 
-[<img class="aligncenter wp-image-9161 size-full" src="https://www.capechina.org/wp-content/uploads/2014/06/1_副本.png" alt="1_副本" width="691" height="424" srcset="https://www.capechina.org/wp-content/uploads/2014/06/1_副本.png 691w, https://www.capechina.org/wp-content/uploads/2014/06/1_副本-300x184.png 300w" sizes="(max-width: 691px) 100vw, 691px" />][1]
+[][1]
 
 而造成差距的另一个原因，很显然，就是以色列的很多教授们都耐不住寂寞。换句话说，爱折腾。以色列被称作“创业的国度”，起初看《The Startup Nation》一书时，对书中内容还略有怀疑，而来了之后，发现有一个创业公司的教授只能是小牛，同时做两个startup又搞教学捎带研究的教授大有人在。在中国，“创业”仍然是属于一帮愣头青和激情男的标志，而以色列，众多男女老少都在积极将自己的想法从孕育到结果，哪怕最后流产，也要试上一试。
 
@@ -49,11 +49,7 @@ Cross-cultural Negotiation的老师在中国住了7年，以色列威兹曼研�
 
 借用班里一位中年同学Yee微信里总结的一句话，非常到位：**学而优则商，商而优则教。**也许这是一个非常值得思考的商科学习发展路径。无论是个人，或者对社会，都是一个很好的选择。
 
-&nbsp;
-
-作者简介：习婉钰，“歪打正着”进了一所传统犹太大学Bar-Ilan University 的International MBA班，正体验着现代以色列的科技与创业文化，她将持续为CAPE读者分享更多关于以色列的观察及故事。  
+作者简介：习婉钰，“歪打正着”进了一所传统犹太大学Bar-Ilan University 的International MBA班，正体验着现代以色列的科技与创业文化，她将持续为CAPE读者分享更多关于以色列的观察及故事。
 编辑：杨帆
-
-&nbsp;
 
  [1]: https://www.capechina.org/wp-content/uploads/2014/06/1_副本.png

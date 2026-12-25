@@ -37,17 +37,15 @@ By Rebecca Chen
 
 人们都说孟买不安全，Pune很安全。但事实上，在孟买我度过了愉快充实的一天，而在自己相对较为熟悉的Pune，却半夜被骗，差点小命难保，想想也算可笑。有时候人们认为危险的地方其实并非那么危险，反而自己熟悉的地方会伤害最深。人生中，最危险最艰难的事情也许就发生在最熟悉最爱的地方，最讨厌的东西或许会变成自己幸运的来源，也算是一种讽刺吧。
 
-[<img class="aligncenter size-medium wp-image-1445" title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/11-300x185.jpg" alt="" width="300" height="185" srcset="https://www.capechina.org/wp-content/uploads/2011/09/11-300x185.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/09/11.jpg 528w" sizes="(max-width: 300px) 100vw, 300px" />][1]
+[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/11-300x185.jpg" alt="" />][1]
 
-&nbsp;
-
-本文链接： <http://www.capechina.org/2011/09/24-hours-in-mumbai-adventures/>  
-欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][2] **。
+本文链接： <http://www.capechina.org/2011/09/24-hours-in-mumbai-adventures/>
+欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][2] **。
 
 阅读更多Rebecca的经历：[Incredible India &#8212; 行者无疆，梦开始的地方][3]
 
-您可以通过RSS阅读器[订阅][4]“CAPEchina”的文章：  
-<http://feed.feedsky.com/capechina>  
+您可以通过RSS阅读器[订阅][4]“CAPEchina”的文章：
+<http://feed.feedsky.com/capechina>
 欢迎发表评论，参与“[CAPEchina][5]”的讨论，或者在[新浪微博][6]|[人人][7]|[豆瓣][8]上面关注我们。
 
  [1]: http://www.capechina.org/wp-content/uploads/2011/09/11.jpg

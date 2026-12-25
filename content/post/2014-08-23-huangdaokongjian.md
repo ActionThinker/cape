@@ -23,16 +23,16 @@ tags:
   - 谢拉姆
 
 ---
-<p style="text-align: center;">
+<p>
   文/谢拉姆
 </p>
 
-<p style="text-align: center;">
+<p>
   编辑/全量
 </p>
 
-<p style="text-align: center;">
-  <a title="72小时书店合影" href="http://www.yupoo.com/photos/chenluaihr/92985388/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SFNaf/medish.jpg" alt="72小时书店合影" width="592" height="373" border="0" /></a><br /> 在荒岛，遇见有趣好玩的人和事。在这里，阅读是最高的信仰。
+<p>
+<a title="72小时书店合影" href="http://www.yupoo.com/photos/chenluaihr/92985388/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SFNaf/medish.jpg" alt="72小时书店合影" /></a><br /> 在荒岛，遇见有趣好玩的人和事。在这里，阅读是最高的信仰。
 </p>
 
 #### **缘起**
@@ -49,11 +49,9 @@ tags:
 
 后来，我们逐步将话题扩大，包括阅读、真人图书、英语角等活动。虽然图书馆是公益性的，参与者全部是志愿者，没有任何报酬。但每一个人，都在活动中收获颇多，包括遇见好玩的人，有趣的事情，以及好的图书。
 
-<p style="text-align: center;">
-  <a title="真人图书" href="http://www.yupoo.com/photos/chenluaihr/92985398/"><img src="http://pic.yupoo.com/chenluaihr/DZ0Te7Ey/medish.jpg" alt="真人图书" width="588" height="385" border="0" /></a><br /> 真人图书
+<p>
+<a title="真人图书" href="http://www.yupoo.com/photos/chenluaihr/92985398/"><img src="http://pic.yupoo.com/chenluaihr/DZ0Te7Ey/medish.jpg" alt="真人图书" /></a><br /> 真人图书
 </p>
-
-&nbsp;
 
 **创新和发展**
 
@@ -68,8 +66,6 @@ tags:
 4月份的中旬，以达达熊荒岛图书馆为主，发起的“72小时书店活动”，吸引了几千名市民参与。当时，达达熊荒岛的一个活动场地，中山万有引力书店因房租问题面临结业，我们以“再遇见”的方式，发起了一场持续3天的活动，活动期间，我们在书店内的露台，举办了露天音乐会，在书店内办了心理课堂、真人图书、二手图书交换、公益团体展示、阅读沙龙，通宵电影等活动，还在书店内举办了一场露营活动。
 
 6月份，通过CAPE，我们认识到了刚刚从耶鲁毕业的自然科学家高煜芳，他受我们邀请，与我们分享了象牙保护和象牙贸易背后的故事。之后，我们又请来深圳的鸟叔，分享他在非洲和南极的拍摄和旅行经历。
-
-&nbsp;
 
 **团队的打造**
 
@@ -87,8 +83,6 @@ tags:
 
 谢谢荒岛，让我们能在一起，做有趣的事情，读有趣的书。
 
-&nbsp;
-
 #### **中山达达熊荒岛图书馆项目的介绍**
 
 荒岛图书馆，是《城市画报》[乐岛共建]旗下社区公益图书馆品牌，倡导共享共建理念。共享即书籍由爱心人士捐献，共建即社区志愿者共同管理图书馆。中山达达熊荒岛图书馆项目，为中山“博爱100”公益创投市级优胜项目，致力于为中山爱书人，打造一个阅读分享的公共空间。
@@ -97,26 +91,24 @@ tags:
 
 荒岛课堂，是达达熊荒岛图书馆的创新课堂。邀请一些能让读者长知识的学者、特殊行业从业者、医生、科学家等，让广大的读者了解常规之外的知识和有趣的东西。每场活动参与人数约50人, 年龄层次、职业分布较广, 小型交流分享会，面对面交流，分享效果好。
 
-&nbsp;
-
 **活动如文中提到的**
 
 【飞行安全知识】中山机场（雄鹰公司）具有6000多小时飞行经验的飞行员，前战斗机维修师，给小伙伴们讲讲飞行安全知识，活动吸引了100多名市民参与。
 
-<p style="text-align: center;">
-  <a title="飞行那些事活动现场" href="http://www.yupoo.com/photos/chenluaihr/92985391/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SWIMT/medish.jpg" alt="飞行那些事活动现场" width="599" height="320" border="0" /></a><br /> 飞行那些事活动现场
+<p>
+<a title="飞行那些事活动现场" href="http://www.yupoo.com/photos/chenluaihr/92985391/"><img src="http://pic.yupoo.com/chenluaihr/DZ0SWIMT/medish.jpg" alt="飞行那些事活动现场" /></a><br /> 飞行那些事活动现场
 </p>
 
 【拯救非洲象】毕业于耶鲁大学的自然保护学者高煜芳，分享非洲象保护和象牙贸易背后的故事。
 
-<p style="text-align: center;">
-  <a title="荒岛课堂：携手拯救非洲象" href="http://www.yupoo.com/photos/chenluaihr/92985392/"><img src="http://pic.yupoo.com/chenluaihr/DZ0T3HUb/medish.jpg" alt="荒岛课堂：携手拯救非洲象" width="599" height="398" border="0" /></a><br /> 荒岛课堂：携手拯救非洲象
+<p>
+<a title="荒岛课堂：携手拯救非洲象" href="http://www.yupoo.com/photos/chenluaihr/92985392/"><img src="http://pic.yupoo.com/chenluaihr/DZ0T3HUb/medish.jpg" alt="荒岛课堂：携手拯救非洲象" /></a><br /> 荒岛课堂：携手拯救非洲象
 </p>
 
 72小时书店，是一场大型公益读书活动。目前举办过一期，包括公益课堂、组织展示、心理课堂、沙龙、阅读分享会、二手图书交换等内容。
 
-<p style="text-align: center;">
-  <a title="通宵电影" href="http://www.yupoo.com/photos/chenluaihr/92985396/"><img src="http://pic.yupoo.com/chenluaihr/DZ0TbKj3/medish.jpg" alt="通宵电影" width="597" height="401" border="0" /></a><br /> 通宵电影
+<p>
+<a title="通宵电影" href="http://www.yupoo.com/photos/chenluaihr/92985396/"><img src="http://pic.yupoo.com/chenluaihr/DZ0TbKj3/medish.jpg" alt="通宵电影" /></a><br /> 通宵电影
 </p>
 
 联系方式：微信/微博：中山达达熊荒岛图书馆（微博/微信二维码）

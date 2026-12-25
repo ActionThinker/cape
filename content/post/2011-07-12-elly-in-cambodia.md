@@ -27,7 +27,6 @@ tags:
   - 贫穷
 
 ---
-&nbsp;
 
 <a title="微小的声音，微笑的身影---柬埔寨 准备1" href="http://blog.sina.com.cn/s/blog_681833150100t7yy.html" target="_blank">微小的声音，微笑的身影&#8212;柬埔寨 …</a> 2011-06-19 19:35
 
@@ -48,71 +47,62 @@ tags:
 <a href="http://blog.sina.com.cn/s/blog_681833150100tpzo.html" target="_blank">柬埔寨&#8211;旅途中4</a> 2011-07-09 23:36
 
 <p title="柬埔寨--旅途中6">
-  <a title="柬埔寨--旅途中6" href="http://blog.sina.com.cn/s/blog_681833150100tqyj.html" target="_blank">柬埔寨&#8211;旅途中5</a> 2011-07-11 12:02
+<a title="柬埔寨--旅途中6" href="http://blog.sina.com.cn/s/blog_681833150100tqyj.html" target="_blank">柬埔寨&#8211;旅途中5</a> 2011-07-11 12:02
 </p>
 
 <div>
-  <p>
-    <a title="柬埔寨--旅途中7" href="http://blog.sina.com.cn/s/blog_681833150100tsvk.html" target="_blank">柬埔寨&#8211;旅途中7</a>  2011-07-13 21:40
-  </p>
+<p>
+<a title="柬埔寨--旅途中7" href="http://blog.sina.com.cn/s/blog_681833150100tsvk.html" target="_blank">柬埔寨&#8211;旅途中7</a>  2011-07-13 21:40
+</p>
 </div>
 
 <div>
-  <p>
-    <a title="柬埔寨--旅途中8" href="http://blog.sina.com.cn/s/blog_681833150100ts5v.html" target="_blank">柬埔寨&#8211;旅途中8</a>  2011-07-12 22:30
-  </p>
-  
-  <p>
-    <a href="http://blog.sina.com.cn/s/blog_681833150100tuh0.html">柬埔寨&#8211;路途中9</a>  2011-07-16 00:15
-  </p>
+<p>
+<a title="柬埔寨--旅途中8" href="http://blog.sina.com.cn/s/blog_681833150100ts5v.html" target="_blank">柬埔寨&#8211;旅途中8</a>  2011-07-12 22:30
+</p>
+
+<p>
+<a href="http://blog.sina.com.cn/s/blog_681833150100tuh0.html">柬埔寨&#8211;路途中9</a>  2011-07-16 00:15
+</p>
 </div>
 
 <a title="柬埔寨--旅途中10" href="http://blog.sina.com.cn/s/blog_681833150100u058.html" target="_blank">柬埔寨&#8211;旅途中10</a> 2011-07-23 22:13
 
 <a title="柬埔寨--旅途中11-幸福就是这么简单" href="http://blog.sina.com.cn/s/blog_681833150100u0g2.html" target="_blank">柬埔寨&#8211;旅途中11-幸福就是这么简单</a> 2011-07-24 12:21
 
-<a title="柬埔寨--旅途中12" href="http://blog.sina.com.cn/s/blog_681833150100u0gr.html" target="_blank">柬埔寨&#8211;旅途中12  </a>2011-07-24 14:28
+<a title="柬埔寨--旅途中12" href="http://blog.sina.com.cn/s/blog_681833150100u0gr.html" target="_blank">柬埔寨&#8211;旅途中12  </a>2011-07-24 14:28
 
 <a title="柬埔寨--旅途中13" href="http://blog.sina.com.cn/s/blog_681833150100u18c.html" target="_blank">柬埔寨&#8211;旅途中13 </a>2011-07-27 15:22
 
 <div>
-  <p>
-    <a title="柬埔寨--旅途中14之乌栋一日游" href="http://blog.sina.com.cn/s/blog_681833150100u3ak.html" target="_blank">柬埔寨&#8211;旅途中14之乌栋一日游</a>  2011-07-27 16:07
-  </p>
+<p>
+<a title="柬埔寨--旅途中14之乌栋一日游" href="http://blog.sina.com.cn/s/blog_681833150100u3ak.html" target="_blank">柬埔寨&#8211;旅途中14之乌栋一日游</a>  2011-07-27 16:07
+</p>
 </div>
 
-<a title="柬埔寨--旅途中15" href="http://blog.sina.com.cn/s/blog_681833150100u5yo.html" target="_blank">柬埔寨&#8211;旅途中15</a> 2011-07-31 10:43
+<a title="柬埔寨--旅途中15" href="http://blog.sina.com.cn/s/blog_681833150100u5yo.html" target="_blank">柬埔寨&#8211;旅途中15</a> 2011-07-31 10:43
 
 <div>
-  <p>
-    <a title="柬埔寨--旅途中16" href="http://blog.sina.com.cn/s/blog_681833150100u5z6.html" target="_blank">柬埔寨&#8211;旅途中16</a> 2011-07-31 11:07
-  </p>
-  
-  <p>
-    <a href="http://blog.sina.com.cn/s/blog_681833150100ufe6.html">柬埔寨&#8211;旅途中17&#8211;帮助世界其实很简单</a> 2011-08-10 18:10
-  </p>
+<p>
+<a title="柬埔寨--旅途中16" href="http://blog.sina.com.cn/s/blog_681833150100u5z6.html" target="_blank">柬埔寨&#8211;旅途中16</a> 2011-07-31 11:07
+</p>
+
+<p>
+<a href="http://blog.sina.com.cn/s/blog_681833150100ufe6.html">柬埔寨&#8211;旅途中17&#8211;帮助世界其实很简单</a> 2011-08-10 18:10
+</p>
 </div>
 
 <div>
-  <p>
-    &nbsp;
-  </p>
-  
-  <p>
-    &nbsp;
-  </p>
+
 </div>
 
 更多Elly在柬埔寨的经历，请点击[Elly的博客][2] [微博][3]
 
 联系Elly：elly.aiesec@gmail.com
 
-
 其他资源推荐
 
-### <a href="http://www.haokanbu.com/tag/search/?q=%E6%9F%AC%E5%9F%94%E5%AF%A8" target="_blank">柬埔寨</a>: <a href="http://www.haokanbu.com/tag/search/?q=%E6%9A%B9%E7%B2%92" target="_blank">暹粒</a>, <a href="http://www.haokanbu.com/tag/search?q=%E9%87%91%E8%BE%B9" target="_blank">金边</a>, <a href="http://www.haokanbu.com/tag/search/?q=%E9%92%9F%E5%B1%8B%E6%9D%80%E4%BA%BA%E5%9C%BA" target="_blank">钟屋杀人场</a>, <a href="http://www.haokanbu.com/tag/search/?q=%E5%90%B4%E5%93%A5%E7%AA%9F" target="_blank">吴哥窟</a>
-
-&nbsp;
+### <a href="http://www.haokanbu.com/tag/search/?q=%E6%9F%AC%E5%9F%94%E5%AF%A8" target="_blank">柬埔寨</a>: <a href="http://www.haokanbu.com/tag/search/?q=%E6%9A%B9%E7%B2%92" target="_blank">暹粒</a>, <a href="http://www.haokanbu.com/tag/search?q=%E9%87%91%E8%BE%B9" target="_blank">金边</a>, <a href="http://www.haokanbu.com/tag/search/?q=%E9%92%9F%E5%B1%8B%E6%9D%80%E4%BA%BA%E5%9C%BA" target="_blank">钟屋杀人场</a>, <a href="http://www.haokanbu.com/tag/search/?q=%E5%90%B4%E5%93%A5%E7%AA%9F" target="_blank">吴哥窟</a>
 
 你如果还有其他与柬埔寨有关的资源，可以留言告诉我们，我们一起来整理。
 

@@ -20,7 +20,7 @@ tags:
   - 车明阳
 
 ---
-<p style="text-align: center;">
+<p>
   文/车明阳（耕心创始人）
 </p>
 
@@ -32,15 +32,15 @@ tags:
 
 为了尽量真实的还原过去和表达情感，文章略长。见谅。
 
-<h4 style="text-align: center;">
-  <strong>踌躇</strong>
+<h4>
+<strong>踌躇</strong>
 </h4>
 
 我的出生地很奇特 —— 少年犯管教所的家属大院，儿时面对非常有趣的生态。
 
 墙里的少年犯、墙外的家属社区、家属社区外的典型东北大农村，几群人背景迥异，却在生活的交割处，不自然而又自然地融合着。
 
-[<img class="alignnone wp-image-10306" src="https://www.capechina.org/wp-content/uploads/2018/03/1-300x217.png" alt="" width="469" height="339" srcset="https://www.capechina.org/wp-content/uploads/2018/03/1-300x217.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/1-768x555.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/1-1024x739.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/1.png 1274w" sizes="(max-width: 469px) 100vw, 469px" />][1]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/1-300x217.png" alt="" />][1]
 
 在六岁举家搬到吉林通化前，我就生活在这样一个社区，有乡村的自然美好，也不乏城市的时髦和先进。
 
@@ -50,7 +50,7 @@ tags:
 
 于是，自己从东北小城进入吉林最好的高中，然后考入香港大学，再到世界顶尖学府英属哥伦比亚大学和斯坦福大学游学。
 
-[<img class="alignnone wp-image-10307" src="https://www.capechina.org/wp-content/uploads/2018/03/2-300x168.png" alt="" width="475" height="266" srcset="https://www.capechina.org/wp-content/uploads/2018/03/2-300x168.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/2-768x429.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/2-1024x572.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/2.png 1146w" sizes="(max-width: 475px) 100vw, 475px" />][2]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/2-300x168.png" alt="" />][2]
 
 在20岁出头的年纪，便实现了每个同龄人所向往的目标 ——
 
@@ -60,8 +60,8 @@ tags:
 
 我开始怀疑，我是否在用自己短暂的人生，做真正属于自己的那件事。
 
-<h4 style="text-align: center;">
-  <strong>启发</strong>
+<h4>
+<strong>启发</strong>
 </h4>
 
 乔布斯说过，“When you look back, all dots connected（当你回首的时候，所有点都连接起来了）”。
@@ -88,7 +88,7 @@ tags:
 
 然而，当他们回到自己的土地，一定有更多源自他们自己的智慧、才能和特长可以被更好的发掘和释放——这就是乡村里人的价值。
 
-[<img class="alignnone wp-image-10308" src="https://www.capechina.org/wp-content/uploads/2018/03/3-300x200.png" alt="" width="486" height="324" srcset="https://www.capechina.org/wp-content/uploads/2018/03/3-300x200.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/3-768x512.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/3-1024x683.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/3.png 1146w" sizes="(max-width: 486px) 100vw, 486px" />][3]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/3-300x200.png" alt="" />][3]
 
 从2010年到2012年，在社会创新和商业创新领域的探索，尤其在斯坦福设计学院学习后。
 
@@ -104,8 +104,8 @@ tags:
 
 我想，未来中国乡村价值的新发掘和再创造，应该也来源于这种基于本土智慧，融合先进理念和技术，解决真实需求的“以人为本”的创新思维。
 
-<h4 style="text-align: center;">
-  <strong>起航</strong>
+<h4>
+<strong>起航</strong>
 </h4>
 
 2015年，一股力量驱使我，让我决定给自己一个机会，全身心投入乡村事业的建设中去。
@@ -116,13 +116,11 @@ tags:
 
 “民间故宫，客家庄园”，它的九厅十八井建筑是大家到来的目的。而让我决心留下来的瞬间，却是隔着斑驳的老墙听到里面传出的民间乐曲。
 
-[<img class="alignnone wp-image-10309" src="https://www.capechina.org/wp-content/uploads/2018/03/4-300x200.png" alt="" width="486" height="324" srcset="https://www.capechina.org/wp-content/uploads/2018/03/4-300x200.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/4-768x512.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/4-1024x683.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/4.png 1148w" sizes="(max-width: 486px) 100vw, 486px" />][4]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/4-300x200.png" alt="" />][4]
 
 推门而入，发现演奏者就是白天田间地头的农民，他们热情地邀请我喝茶，教我吹拉弹唱。
 
 **那时，我遇到了用生活书写的文化，用好客编织的吾乡。**
-
-&nbsp;
 
 初来乍到培田，就认识了曹阿姨一家。
 
@@ -136,7 +134,7 @@ tags:
 
 **我被他们的手艺活、养生食疗知识等在城里无处可得的民间智慧所折服。**
 
-[<img class="alignnone wp-image-10310" src="https://www.capechina.org/wp-content/uploads/2018/03/5-300x168.png" alt="" width="470" height="263" srcset="https://www.capechina.org/wp-content/uploads/2018/03/5-300x168.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/5-768x429.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/5-1024x573.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/5.png 1148w" sizes="(max-width: 470px) 100vw, 470px" />][5]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/5-300x168.png" alt="" />][5]
 
 心想，这应该也是很多城市人要的原汁原味的乡土民宿生活。
 
@@ -152,18 +150,14 @@ tags:
 
 一周的时间，一个民宅变成了一个独特的乡土民宿，我们命名——剪艺山舍。
 
-&nbsp;
-
 建成的剪艺山舍以其独特的乡土气质，吸引了很多非标游客：
 
 他们不但怀着对古村生活的好奇心，而且愿意以平等的姿态交流、互动、学习在地生活智慧。
 
 更有许多人，因着对村庄的喜爱，希望参与或发起共建的活动和项目。不知不觉，剪艺山舍形成了一个城乡众创共享的小场域。
 
-&nbsp;
-
-<p style="text-align: center;">
-  <strong>实践</strong>
+<p>
+<strong>实践</strong>
 </p>
 
 就这样，这种城乡众创的场域，开始吸引越来越多想要参与乡建的人。
@@ -182,11 +176,11 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 还是第二年在采摘园旁恢复古老路亭概念的田边社区空间。
 
-[<img class="alignnone wp-image-10305" src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1-300x200.gif" alt="" width="495" height="330" />][6]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-1-300x200.gif" alt="" />][6]
 
 这横跨两年的建筑作品，从概念、选址、设计到施工，全过程都是与村庄密切配合、共同完成的。
 
-<p style="text-align: center;">
+<p>
   ▼
 </p>
 
@@ -200,7 +194,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 这些成绩，激励了年轻匠人以新的方式继续传习和延续传统建造技法。
 
-<p style="text-align: center;">
+<p>
   ▼
 </p>
 
@@ -210,9 +204,9 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 通过传统建造技艺博物馆提供传统建造技艺体验工作坊，让这一老手艺为更多爱好者和建筑从业者所传习。
 
-[<img class="alignnone wp-image-10304" src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-300x200.gif" alt="" width="489" height="326" />][7]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/为什么她一举成“精英”后，却铿锵回草根？-300x200.gif" alt="" />][7]
 
-<p style="text-align: center;">
+<p>
   ▼
 </p>
 
@@ -224,7 +218,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 我们开始越来越相信，乡村可以成为一个以探索理想生活方式为目标，激发根植中国的本土传统文化为使命的跨界创新。
 
-<p style="text-align: center;">
+<p>
   ▼
 </p>
 
@@ -232,15 +226,13 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 作为城市众创者下乡的第一落脚点、新乡村生活方式的孵化器和连接城乡进行社区营造的发生地。
 
-&nbsp;
-
-<h4 style="text-align: center;">
-  <strong>彷徨</strong>
+<h4>
+<strong>彷徨</strong>
 </h4>
 
 虽然一切的欣喜和希望摆在眼前，而这条路从不简单。
 
-<p style="text-align: center;">
+<p>
   2015年
 </p>
 
@@ -248,7 +240,7 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 在家的时候，家里人没怎么说话，离开后，估计是爆发了暴风骤雨般的讨论，大年初三接到唯一支持我的妈妈的电话，感觉妈妈面对家人的舆论整个人都崩溃了，我顿时感觉整个世界都要崩塌。
 
-<p style="text-align: center;">
+<p>
   2016年
 </p>
 
@@ -258,13 +250,13 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 春耕节结束了，令人欣喜的是，我们拿着八万块钱的紧张预算，调动了整个村庄的力量、一百多个志愿者、几十个外部团队的共创，组成从策划到布场到安保等等十几个工作组，迎来了上万名参与者。
 
-[<img class="alignnone wp-image-10311" src="https://www.capechina.org/wp-content/uploads/2018/03/6-300x195.png" alt="" width="483" height="314" srcset="https://www.capechina.org/wp-content/uploads/2018/03/6-300x195.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/6-768x498.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/6-1024x664.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/6.png 1156w" sizes="(max-width: 483px) 100vw, 483px" />][8]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/6-300x195.png" alt="" />][8]
 
 而当我看到团队成员一个多月的辛苦和疲累，却分文未得，迫使我思考：
 
 乡村事业到底有没有给有志青年留下一条路？
 
-<p style="text-align: center;">
+<p>
   2017年
 </p>
 
@@ -280,10 +272,10 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 ——你是否愿意将乡村作为你的毕生事业？
 
-[<img class="alignnone wp-image-10312" src="https://www.capechina.org/wp-content/uploads/2018/03/7-1024x682.png" alt="" width="506" height="337" srcset="https://www.capechina.org/wp-content/uploads/2018/03/7-1024x682.png 1024w, https://www.capechina.org/wp-content/uploads/2018/03/7-300x200.png 300w, https://www.capechina.org/wp-content/uploads/2018/03/7-768x512.png 768w, https://www.capechina.org/wp-content/uploads/2018/03/7.png 1144w" sizes="(max-width: 506px) 100vw, 506px" />][9]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/03/7-1024x682.png" alt="" />][9]
 
-<h4 style="text-align: center;">
-  <strong>战胜自我</strong>
+<h4>
+<strong>战胜自我</strong>
 </h4>
 
 我的答案：是。
@@ -292,58 +284,52 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 我发现，乡村是一块宝，而是我们很多被固化的价值观和认知，为我们制造了没有根据的恐惧和不安感，这些负面情绪进一步动摇了我们的信心，消磨着我们的耐心、创意力和决心。
 
-&nbsp;
-
 世界给了我们许多伪命题，比如说：
 
 伪命题1—
 
 > 你住在小山村，所以与世隔绝了。
-> 
+>
 > 真相：连接的效率在于速度和质量。
-> 
+>
 > 我们在培田的工作有着鲜明的价值观，真正感兴趣的人，会不远万里来拜访。
-> 
+>
 > 在培田，脱离城市的喧嚣可以有清晰的思考和主动的选择，让我不去盲目拓展和社交。
-> 
+>
 > 培田全村网络覆盖，随时随地可以视频电话。培田的交通便达，积累好要对接的清单，飞机、动车到了北上深，可以密集进行针对性强的有效社交。
 
 伪命题2—
 
 > 因为乡村贫穷落后，所以赚不到钱。
-> 
+>
 > 真相：我相信一句话，问题就是机遇。
-> 
+>
 > 一切伟大的商业，都是切切实实解决了真正的问题，满足了别人说都说不明白的需求，实现了可持续的价值创造。
-> 
+>
 > 乡村贫穷落后是个假象，乡村的现状只能说明，这里的文化、生态、社区资源，需要放在更好的位置以更创新的方式被挖掘、开发和呈现。
-> 
+>
 > 做乡村现在可能赚不到钱，但这是一条长线的工作，因为我们已经发现物质文明社会已死，未来我们唯一想要的就是能够满足我们精神需求的美好生活，而乡村，就是这个美好生活的样板间。
 
 伪命题3—
 
 > 在基层做事，拉低了你的层次和智商。
-> 
+>
 > 真相：在城乡融合的大趋势下，
-> 
+>
 > 乡村基层再不是我们所理解的基层。
-> 
+>
 > 这个基层工作需要一种能上天接地的本领，同时练就与政府、村庄（村两委、老乡绅、大爷大妈、小青年……都是迥然不同的人）、城市众创者、消费者等各类人群沟通的能力。
-> 
+>
 > 省领导、大学教授、专家学者、企业家……随时会出现在你的面前。
-> 
+>
 > 并且，如果你觉得自己经过精英教育，高过村民，其实是知识的傲慢阻碍了我们进一步成长。
-> 
+>
 > **民间智慧没有写入教科书，但却是千百年的积淀，源自生活，指导生活，其精辟程度也给了我们触类旁通的能力。**
-
-&nbsp;
 
 这正是经过西方思想为主导的教育的人，所需要的。
 
-&nbsp;
-
-<h4 style="text-align: center;">
-  <strong>一起来</strong>
+<h4>
+<strong>一起来</strong>
 </h4>
 
 当我真正突破自己思维的局限，才发自内心的感恩。
@@ -354,15 +340,11 @@ Donn是一个爱尔兰人，不懂中文，却访遍培田建筑，尽全力与�
 
 它就像一位慈父，包容了我的不完美，一点点等待我成长。
 
-&nbsp;
-
 ▷如果你生活在城市，在思考另外一种生活的可能，在探索自己人生的意义。
 
 我鼓励你，来到乡村，不用辞职，不用投资，用自己的才智做一个众创者。
 
 把自己与乡土更紧密地相连，在这里遇到乡情、发现自己、体验生活、探索新可能。
-
-&nbsp;
 
 ▷如果你生活在乡村，正挣扎于社会的压力和旁人的眼光，在思考自己和村庄的未来。
 

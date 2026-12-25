@@ -22,7 +22,7 @@ tags:
   - 支教
 
 ---
-<p style="text-align: center;" align="right">
+<p>
   张淑芳
 </p>
 

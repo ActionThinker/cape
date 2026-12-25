@@ -21,19 +21,17 @@ tags:
   - 北京
 
 ---
-<p style="text-align: center;">
-   整理by 雅文/陆茗/凯雯
+<p>
+   整理by 雅文/陆茗/凯雯
 </p>
 
-  <img src="http://pic.yupoo.com/chenluaihr_v/DY7gJmJr/urByJ.jpg" alt="图片1" width="588" height="441" />
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7gJmJr/urByJ.jpg" alt="图片1" />
 
 中国的留学的留学热潮缘起于上个世纪的七八十年代，如今越来越多的中国学生出国深造，同时也有越来越多的海外学子留学归来。在接受了东西方两种不同的教育体制后，我们更想探寻的是，两种教育体制孰优孰劣，中国的教育道路又该何去何从？本次Meetup共有两位分享者，其中Dannie是一位留学澳洲并继续在澳洲工作的中学化学老师。伟鹏则是参加了法国为期一年的交叉学科研究方法的研究生项目。在两位分享者精彩的分享后，我们更加了解了国外的教育理念和教学方式，也多了不少的思考。
 
-&nbsp;
-
 **Part1：开场与破冰**
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7gQlBA/144gIh.jpg" alt="图片2" width="588" height="331" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7gQlBA/144gIh.jpg" alt="图片2" />
 
 “The best thing I have ever done in my life&#8230;”
 
@@ -43,13 +41,13 @@ tags:
 
 游戏结束后，参与者根据分享的内容对每个人有大致的了解后，按照“海龟”“对教育感兴趣”“在校学生”这三个标签组合成为三到四个人的小组。每个小组的成员需要在一分钟的时间内找到十个共同点。在疯狂的“找茬”过程中，各种奇葩的共同点，让大家爆笑不断，也更加深入的了解了彼此。
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7gTiea/w8Ank.jpg" alt="图片3" width="582" height="327" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7gTiea/w8Ank.jpg" alt="图片3" />
 
 **Part2：分享与问答**
 
 **Dannie的分享**
 
-<img class="alignnone" src="http://pic.yupoo.com/chenluaihr_v/DY7h1rVs/YHlvF.jpg" alt="图片4" width="578" height="433" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7h1rVs/YHlvF.jpg" alt="图片4" />
 
 中学里的学霸却成了高中的抑郁症患者，因为一次广播一个电话，让她改变了自己的求学道路，18岁独自去澳洲留学，孤独害羞，半年后却勇敢地开始了全球沙发之旅。本科毕业后，自告奋勇去敲教授的门，因为聊得很High，而获得了全球最好的海洋大学提供奖学金研究Marine Chemistry，却选择了在澳洲做高中化学老师。随后的2年半里，去了10多个学校拜访和工作，这些学校各具特色，也让她有了更多的体验。
 
@@ -65,11 +63,9 @@ tags:
 
 在提问环节中Dannie告诉大家，在澳洲做一名教师与在国内一样需要教师资格证书，虽然社会地位不很高但是很受人们的尊重和关注。华人在澳洲是否有被歧视现象是不少小伙伴关心的问题，据Dannie的观察，或许澳洲的小城镇会有一些歧视但是大城市比较开放，歧视华人是很少有的。
 
-&nbsp;
-
 **伟鹏的分享**
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7h0Fa6/eFK53.jpg" alt="图片5" width="578" height="434" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7h0Fa6/eFK53.jpg" alt="图片5" />
 
 因为机缘巧合，伟鹏在中山大学毕业后去法国念了一年的交叉学科研究方法。和来自全球的小伙伴学习不同学科，参加交叉创新研究中心的项目。在这一年中，伟鹏最大的体会是国外的教学重视启发和思考怀疑的态度。他讲了很多当时学习的经历，比如导师会鼓励学生从读书找出学科框架，从中挖掘project，鼓励学生组织各种分享型的club，鼓励学生做有趣的事，拓宽自己的思路。在刚开始一个项目时，导师会要求找跨学科研究的论文，从中找出bad points 和 good points。为了避免抄袭，还得把想法放到公开的论坛上，通过这个过程去训练思维方式。在提到跨学科交流难度时，他说最难的部分是学会适应其他学科的语言，要尝试用基础的容易理解的方式把其他人带入你的语言体系。
 
@@ -77,27 +73,21 @@ tags:
 
 （附：巴黎交叉科学研究院<http://cri-paris.org/master-aiv/>）
 
-&nbsp;
-
 **Part3: Minecraft中国教育**
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7h42vI/6ezdg.jpg" alt="图片8" width="589" height="331" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7h42vI/6ezdg.jpg" alt="图片8" />
 
 在Minecraft这款游戏里 ，玩家不仅可以自主建造房屋，甚至还可以创造属于自己的都市和世界，玩家借此来体验一番上帝般的感觉。这次Meetup，我们也玩了一回minecraft中国教育的游戏，创造出理想中的学生、教室、校园，更重要的，Brainstorm出理想和现实之间搭接的桥梁。
 
-&nbsp;
-
 **第一组：西方学前教育的中国实践者**
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7h2mFj/mdxW3.jpg" alt="图片6" width="588" height="331" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7h2mFj/mdxW3.jpg" alt="图片6" />
 
 @颖卿一上来便说“我理想中的教育就是我现在在努力推动的方向。”
 
 @颖卿在北京创办了多所幼儿园。她们目前只做学前，幼儿园和社区相结合。最大的优势是给孩子拥有自由，可以自由选择，当出现问题可以去找专业人士。比如一个孩子的对音乐特别感兴趣，就会给他找音乐老师。让孩子在体验中明白自己喜欢什么，培养孩子自己解决问题的能力。当然成本都来源于家长，但也没有很高，是一个中产阶级家庭能够承受的。
 
 小伙伴们对于这样一个高大上的幼儿园兴趣颇浓，也对于是否有充足的教育资源产生了疑问，不过第一组的展示着给出了很具体的数据，师生比大概是6比1.在这种情况下，孩子将会得到较高的关注度和较好的照顾。
-
-&nbsp;
 
 **第二组：长成自己的样子**
 
@@ -107,15 +97,11 @@ tags:
 
 通过所做的项目来评价能力，并进一步与企业的实际需求对接。同时，通过和权威机构合作产生引导的示范效应，扩大影响面。
 
-&nbsp;
-
 **第三组：在自然中间融合**
 
-<img src="http://pic.yupoo.com/chenluaihr_v/DY7h2Lin/UVy0z.jpg" alt="图片7" width="593" height="334" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DY7h2Lin/UVy0z.jpg" alt="图片7" />
 
 启发于《窗边的小豆豆》，营造一种在自然中学习的环境，在学校里可以建一些设施，例如可以种植物的花园，学生可以观察植物的生长，体验整个自然的过程。即使是一个小小的沙滩也可以做项目。谈到像Homeschool面临的孩子的人际交往能力可能会有所欠缺的问题。其他组的小伙伴认为：关键还是看地区，homeschool流行的地区，有家长联合会的组织各种各样的活动，孩子各方面都发展得比较好，但是对于不太流行homeschool的地区就很难做的好。但是可操作性还是可以实现的。
-
-&nbsp;
 
 **第四组：未来的未来**
 
@@ -123,10 +109,8 @@ tags:
 
 在Q&A环节中有小伙伴对于第四组“无需学习，人脑潜在拥有知识” 这一观点提出了质疑，并且双方针对“说话和走路是否是习得的”以及国外一则轶闻奇迹展开了激烈的讨论。从生物学的角度来分析，人脑的神经突触自然存在，当神经突触经过刺激产生连接后，真的可能出现轶闻中的情况（一个克罗地亚女孩车祸后开始讲17世纪葡萄牙方言）。所以第四组小伙伴大胆的设想不是没有依据的。
 
-&nbsp;
-
 **Part4:尾声**
 
 这一次的CAPE Meetup活动参与者年龄层次悬殊，背景迥异，但都对教育都怀着一腔热情。在进行了东西方教育差异的比较后，我们都热切期盼也坚信接下来我们将会走进一个教育多元化的世界，在这温暖舒适的土壤上不再有鹿死谁手的“零和竞争”存在的仅是在先进教育体制下的百家争鸣和对每一个个体思想独特性的尊重。
 
-&nbsp;
+ 

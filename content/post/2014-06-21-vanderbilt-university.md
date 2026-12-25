@@ -23,11 +23,11 @@ tags:
   - 范德堡大学
 
 ---
-<p style="text-align: center;">
-  <strong style="font-size: 13px;">文/</strong><strong style="font-size: 13px;">杨曼</strong>
+<p>
+<strong>文/</strong><strong>杨曼</strong>
 </p>
 
-[<img class="alignnone  wp-image-9272" src="https://www.capechina.org/wp-content/uploads/2014/06/daxue.jpg" alt="daxue" width="677" height="448" srcset="https://www.capechina.org/wp-content/uploads/2014/06/daxue.jpg 901w, https://www.capechina.org/wp-content/uploads/2014/06/daxue-300x198.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/06/daxue-900x594.jpg 900w" sizes="(max-width: 677px) 100vw, 677px" />][1]
+[][1]
 
 时值六月，盛夏的气息在几个星期的酝酿之下慢慢变浓。漫步在Vanderbilt安静而又充满活力的校园里，蔓延的碧绿和沁鼻的芬芳荡漾在脑海里久久不能离去。
 

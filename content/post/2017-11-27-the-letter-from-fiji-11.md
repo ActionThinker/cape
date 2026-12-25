@@ -19,9 +19,9 @@ tags:
   - 董笑芸
 
 ---
-<article class="blog-post" role="main"> 
+<article role="main">
 
-<h3 id="第十一封来自斐济的信" style="text-align: center;">
+<h3 id="第十一封来自斐济的信">
   第十一封来自斐济的信
 </h3>
 
@@ -47,7 +47,7 @@ That’s all today,love you!
 
 * * *
 
-<h3 id="我给笑芸的第十一封回信" style="text-align: center;">
+<h3 id="我给笑芸的第十一封回信">
   我给笑芸的第十一封回信
 </h3>
 

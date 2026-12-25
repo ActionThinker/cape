@@ -13,7 +13,7 @@ categories:
   - CAPE专栏
 
 ---
-<p style="text-align: center;">
+<p>
   文/吴孟霖
 </p>
 

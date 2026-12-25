@@ -23,14 +23,13 @@ tags:
   - 蔡延青
 
 ---
-<p style="text-align: center;">
+<p>
   文/蔡延青
 </p>
 
-<embed width="480" height="400" type="application/x-shockwave-flash" src="http://static.video.qq.com/TPout.swf?vid=f0129gkj2s5&auto=0" allowfullscreen="allowfullscreen" quality="high" align="middle" allowscriptaccess="always">
+<embed type="application/x-shockwave-flash" src="http://static.video.qq.com/TPout.swf?vid=f0129gkj2s5&auto=0" allowfullscreen="allowfullscreen" quality="high" allowscriptaccess="always">
 </embed>
 
-  
 凌晨一点半，关窗关灯锁门，下楼，准备回家<ins datetime="2014-08-20T10:52:06+00:00"></ins>。深夜的中山七路，总有那么几个人：银行门口那个无家可归的老奶奶；躺在一间五金店门口睡觉的流浪汉；正在收摊的烧烤档小伙子；还有我和搭档fido。这时候一般会有几只老鼠在我们前面跑来跑去，有时会不小心踢到。马路上的车辆零星得甚至可以在路中间跳舞（事实上我们干过）。自开始做“一起”的这半年多来，已经不知道有多少个这样的夜晚，走在这条闭着眼睛都能找到家的街道上，身体虽累，但心不累。
 
 #### **为什么会开始？**
@@ -45,7 +44,7 @@ tags:
 
 3.这也许是推动社会创新一个不错的方式。
 
-<img class="aligncenter" src="http://pic.yupoo.com/chenluaihr_v/DZVmagVt/medium.jpg" alt="图片1" width="500" height="278" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVmagVt/medium.jpg" alt="图片1" />
 
 #### **正式启动，从0到1**
 
@@ -53,20 +52,20 @@ tags:
 
 刚开始时，我们要不断地跟来访的客人讲我们的价值理念，讲我们的愿景，同样的话每天要说十几遍甚至几十遍。但好奇的人多，真正理解并愿意成为会员的人非常少，大部分人没听过这个概念，一时半会接受不了，“为什么我要跟别人共享一个办公室”这样的疑问不在少数。不过这一切都在我们团队的意料之中，因为这是新东西，需要我们耐心地去推广与教育，这也是我们的使命。于是我们通过策划丰富的创新创业主题的活动，吸引一批又一批的潜在会员来到“一起”，然后告诉他们我们在做的事情。就在这个时候，我们发现自己犯了一个错：我们在有意无意间照搬了国外的模式，忽略了本土文化的特点与受众的差异。一个最典型的例子就是流动办公收费服务。
 
-<div style="width: 510px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZVmaQqB/medium.jpg" alt="休闲活动区" width="500" height="331" /></p> 
-  
-  <p class="wp-caption-text">
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVmaQqB/medium.jpg" alt="休闲活动区" /></p>
+
+<p>
     休闲活动区
-  </p>
+</p>
 </div>
 
-<div style="width: 510px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZVm8tqX/medium.jpg" alt="四楼天台" width="500" height="331" /></p> 
-  
-  <p class="wp-caption-text">
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVm8tqX/medium.jpg" alt="四楼天台" /></p>
+
+<p>
     四楼天台
-  </p>
+</p>
 </div>
 
 #### **开始犯错并不断调整**
@@ -75,12 +74,12 @@ tags:
 
 其实从“一起”创立的第一天起，我们就知道自己要做的不仅仅是一个物理空间，更是一个连结人与人的平台，一个鼓励共享鼓励协作社区。但前期我们在物理空间上倾入过多的关注，忽略了核心价值，而现在，则需要把重心移回到会员社区的建设。经过团队全体成员的努力，我们在一个月内对空间模式与体验重新进行梳理与设计，于三月份推出了“一起开工社区2.0”的升级计划，强调会员间的互动与资源的链接，完全砍掉付费流动办公这项服务，弱化了办公的概念，并封闭开发了会员的线上社区，打破地理上的隔阂。这一次升级给社区带来的变化是明显的，我们的会员数渐渐地从150到200，250，300，直到现在快破400人，而固定办公区也已经人满为患。
 
-<div style="width: 510px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZVlYRLq/medium.jpg" alt="晒广州" width="500" height="333" /></p> 
-  
-  <p class="wp-caption-text">
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVlYRLq/medium.jpg" alt="晒广州" /></p>
+
+<p>
     晒广州
-  </p>
+</p>
 </div>
 
 #### **一直被质疑与挑战的问题**
@@ -119,20 +118,20 @@ tags:
 
 经过半年的测试、犯错与迭代，我想我们已经摸到了一些东西，让我们有信心继续走这条路，但并不急于扩张到其它城市，至少需要把第一个社区运营得健康一些才考虑。
 
-<div style="width: 510px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZVmeRdD/medium.jpg" alt="一起嘉年华" width="500" height="333" /></p> 
-  
-  <p class="wp-caption-text">
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVmeRdD/medium.jpg" alt="一起嘉年华" /></p>
+
+<p>
     一起嘉年华
-  </p>
+</p>
 </div>
 
-<div style="width: 510px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZVuiRvv/medium.jpg" alt="一起开瓶课程_副本" width="500" height="333" /></p> 
-  
-  <p class="wp-caption-text">
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZVuiRvv/medium.jpg" alt="一起开瓶课程_副本" /></p>
+
+<p>
     一起开瓶课程
-  </p>
+</p>
 </div>
 
 #### **我的朋友可以怎么参与进来？**
@@ -144,8 +143,6 @@ tags:
 我们在意的不是最终筹集的金额有多少，我们在意的是有多少人愿意相信这件事情，我的朋友中，究竟有多少人愿意成为这1500分之一。
 
 我希望在社区的墙壁上，看到我所有朋友的名字。
-
-&nbsp;
 
 #### **文章来源：@一起开工社区 。地址：广州市荔湾区中山七路68号301室**
 

@@ -24,22 +24,21 @@ tags:
   - 郑辰雨
 
 ---
-<p style="text-align: center;">
+<p>
   文/<a href="http://weibo.com/apple5812" target="_blank">郑辰雨</a>
 </p>
 
-<p style="text-align: left;">
-  <em><strong>编者注：</strong>苹果姐姐此前在纽约CAPE Meetup向大家分享了她的正能能量故事，会后编者了解到了她更多的故事，尤其是她在环保领域所做的实践经历，我们把她几个月前写的一篇关于她在环保组织聚思的经历故事推荐分享给大家。</em>
+<p>
+<em><strong>编者注：</strong>苹果姐姐此前在纽约CAPE Meetup向大家分享了她的正能能量故事，会后编者了解到了她更多的故事，尤其是她在环保领域所做的实践经历，我们把她几个月前写的一篇关于她在环保组织聚思的经历故事推荐分享给大家。</em>
 </p>
 
-3年半前，我有幸加入了聚思中美清洁能源合作组织 (**Joint US China Collaboration on Clean Energy **[**JUCCCE**][1] )，开始了把热情转变为终身使命的历程 &#8211; 我认识到了加速中国绿色化进程是我可以为地球做出的最大贡献。
+3年半前，我有幸加入了聚思中美清洁能源合作组织 (**Joint US China Collaboration on Clean Energy **[**JUCCCE**][1] )，开始了把热情转变为终身使命的历程 &#8211; 我认识到了加速中国绿色化进程是我可以为地球做出的最大贡献。
 
-这篇博文总结了我这3年在聚思的新的体验，希望对大家的暑期实习有所帮助。  
-
+这篇博文总结了我这3年在聚思的新的体验，希望对大家的暑期实习有所帮助。
 
 “你好，我是辰雨，来自聚思（中美清洁能源合作组织），一个加速中国绿色化进程的非盈利公益机构……”。自从2010年夏天开始，当我遇到能源专家、中国驻联合国大使、大型企业CEO以及世界各地（美国、瑞士、中国、英国、瑞典等）杰出的学者们时，就是这样自我介绍的。
 
-<img title="photo-media" alt="" border="0" /><img style="font-size: 13px; line-height: 19px;" src="http://pic.yupoo.com/chenluaihr_v/Dijz258B/14XG4D.jpg" alt="large_DK0H_533000005864125d" />  
+<img title="photo-media" alt="" /><img src="http://pic.yupoo.com/chenluaihr_v/Dijz258B/14XG4D.jpg" alt="large_DK0H_533000005864125d" />
 （每个看似幸运的人背后都付出不一般的汗水）
 
 #### **1. 将暑期实习转变为终身的使命**
@@ -62,17 +61,15 @@ tags:
 
 聚思教会了我把项目和志愿者的特长以及热情点结合。聚思整合不同国家、不同产业的利益相关者，为加速绿色中国而有效合作。我发现自己变成了为召集**聚思人力的号召** ******人**。
 
-**当志愿者和聚思的动力一致了，当我们把集体的资源一起整合，**** ****我们通过创新、合作和高效率而达成规模**。激励30个志愿者做项目比有工资的项目难很多，很多志愿者来聚思做项目是因为他们的努力可以看到直观的效果，他们的研究会被用在我们的培训教材上, 聚思让大家的一技之长有发挥之处。因此，我学习到了很多人类心理学的知识，学会找到志愿者不由自主也会去做的项目。
+**当志愿者和聚思的动力一致了，当我们把集体的资源一起整合，**** ****我们通过创新、合作和高效率而达成规模**。激励30个志愿者做项目比有工资的项目难很多，很多志愿者来聚思做项目是因为他们的努力可以看到直观的效果，他们的研究会被用在我们的培训教材上, 聚思让大家的一技之长有发挥之处。因此，我学习到了很多人类心理学的知识，学会找到志愿者不由自主也会去做的项目。
 
-<img style="font-size: 13px; line-height: 19px;" src="http://pic.yupoo.com/chenluaihr_v/Dijz2m0A/X1AjS.jpg" alt="large_46Fe_6336000109471190" width="504" height="378" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/Dijz2m0A/X1AjS.jpg" alt="large_46Fe_6336000109471190" />
 
-<img title="photo-media" alt="" border="0" /> 聚思造就了我，为我打开了许多我无法想象的大门，<wbr />唯有努力工作才能配得上她。
-
-&nbsp;
+<img title="photo-media" alt="" /> 聚思造就了我，为我打开了许多我无法想象的大门，唯有努力工作才能配得上她。
 
 #### **2.****我和聚思的邂逅**
 
-<img style="font-size: 13px; line-height: 19px;" src="http://pic.yupoo.com/chenluaihr_v/Dijz1nd8/btpVO.jpg" alt="original_tyi5_4a850001099f1191" /> **<img title="photo-media" alt="" border="0" />**  
+<img src="http://pic.yupoo.com/chenluaihr_v/Dijz1nd8/btpVO.jpg" alt="original_tyi5_4a850001099f1191" /> **<img title="photo-media" alt="" />**
 （图为： 2010年北京 聚思中美清洁能源论坛）
 
 自从我在Hochkiss中学选修了AP环境科学后，我的老师莫里尔先生经常带我们去森林、岩洞和水处理厂实地考察，我对大自然产生了兴趣。当我注意到我的接待家庭将菜皮食物残渣堆肥以及在家里安装双层门窗以便节约能源后，我才意识到在日常生活中我们也可以做一些对环境有益的事情。
@@ -85,20 +82,20 @@ tags:
 
 当时聚思只招研究生和大三以上的本科生。我大胆的咨询如何才能在大二到聚思做实习，伊丽莎白鼓励我要积极主动去体现自己的价值。我找到了将聚思和普大语言项目(PULP)联系起来的方法，那就是聚思可以给学习英语、韩语和其他语言的学生提供很好的实践机会。因为在那个时候，翻译特别的重要。在经过了主动献力做项目和几个月的等待之后，我得到了聚思的实习机会，走上一条永不回头的征程。
 
-[<img class="alignnone  wp-image-7913" src="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" width="504" height="378" srcset="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg 720w, https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f-300x225.jpg 300w" sizes="(max-width: 504px) 100vw, 504px" />][2]
+[<img src="https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg" alt="large_i9Jz_3f6e00006427118f" />][2]
 
-（聚思x群硕和悦社区<a href="http://www.heyuecity.com/" target="_blank">www.heyuecity.com</a>团队）**<img title="photo-media" alt="" border="0" />**
+（聚思x群硕和悦社区<a href="http://www.heyuecity.com/" target="_blank">www.heyuecity.com</a>团队）**<img title="photo-media" alt="" />**
 
 #### **3.我在聚思所学到的**
 
-**3.1** **思想开放而坦率的领导**
+**3.1** **思想开放而坦率的领导**
 
 作为一名长期，聚思让我承担了很大的责任。我还没有遇到过向刘佩琪这样坦率而思想开放的领导。她给予我信任和自由，让我扮演一名“小创业人” (mini entrepreneur)，为有效协作尝试各种新技术（例如Pinterest和花瓣作为从源照片到视觉协作的平台；Facebook和微博作为主平台让聚思和我们的支持者之间互动）。我们还将重要的电子邮件或者Skype谈话记录在Yammer上保存。
 
-Peggy工作特别特别忙，但是她几乎从不漏掉一封需要指导行动的邮件。她总是在世界各地宣传、演讲、拉赞助，当她演讲时，整个房间的人都会关掉智能手机，聚精会神地听她说，这就是所谓的**灵感和魅力**。  
+Peggy工作特别特别忙，但是她几乎从不漏掉一封需要指导行动的邮件。她总是在世界各地宣传、演讲、拉赞助，当她演讲时，整个房间的人都会关掉智能手机，聚精会神地听她说，这就是所谓的**灵感和魅力**。
 Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
-**3.2  ****多方协作的技能**
+**3.2  ****多方协作的技能**
 
 在为聚思工作和招募志愿者工作一段时间之后，我掌握了一种秘密武器，就是为特定的项目物色匹配的人选，也就是量体裁衣，并且去激发他们的热情。我练就了一套什么能激发人们的积极性，什么样的人有什么特长的本领。例如，我的一位好朋友RR对电视连续剧懂得很多，这点很多人也许并不在意。然而我发现了她的决策技能，让她主要负责我们的电视广告剧的制作。另外一位朋友CM在写一篇关于中国的论文，就鼓动他针对聚思的中国梦来撰写论文……
 
@@ -116,7 +113,7 @@ Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
 及时反馈志愿者（实习生）的问题永远在我的优先级列表上。时间长了，也就养成了一种习惯，实际上就是勤奋和负责任。我再也不相信“我太忙了，不能回复你的问题”这一借口了。
 
-** 3.4****以身作则****,****树立榜样带动志愿者（实习生）**
+** 3.4****以身作则****,****树立榜样带动志愿者（实习生）**
 
 激励志愿者最好的办法就是**以身作则**。我听到过许多志愿者朋友们的反馈，他们之所以有热情参与就是因为我们是一起在做这项事业。
 
@@ -138,7 +135,7 @@ Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
 这件事给我上了重要的一课，一位好的项目经理应该给志愿者相对灵活的时间和前期的沟通。
 
-**四****  ****是什么让我一直充满热情？**** **
+**四****  ****是什么让我一直充满热情？**** **
 
 当你致力于一件你用心关怀的事情时，工作也就不成为工作了。
 
@@ -146,22 +143,20 @@ Peggy为那些在未来将领导一个组织的人们树立了榜样。
 
 —当朋友们问我如何才能参与聚思，并且付诸行动时；
 
-— 但我在Facebook上看到出乎我预料的鼓舞人心的评语时；  
+— 但我在Facebook上看到出乎我预料的鼓舞人心的评语时；
 这些就像是感情上的双重espresso咖啡，让我每天都保持着兴奋的状态。
 
 谢谢你聚思！让我在大学期间就找到了人生的目标。年轻的朋友们，不论你的激情是什么，在时间成熟时你总会感觉到的。保持探索的心！也希望你们加入我们的大家庭，为加速中国的绿色进程，营造美好家园而献计献策。
 
-对到聚思实习有兴趣的同学，可以访问以下网址：[juccce.org/volunteer][3]  <a href="http://juccce.org/zh/%E5%BF%97%E6%84%BF%E8%80%85 " target="_blank">http://juccce.org/zh/志愿者</a>(中文）
+对到聚思实习有兴趣的同学，可以访问以下网址：[juccce.org/volunteer][3]  <a href="http://juccce.org/zh/%E5%BF%97%E6%84%BF%E8%80%85 " target="_blank">http://juccce.org/zh/志愿者</a>(中文）
 
 邮件 volunteer@juccce.org
 
 最后以Peggy的一句话作为结束语：**“****如果我能做的我必须做，如果您能做的，请一起来做****”****。**
 
-** “If I can I must, if you can, please do. “**
+** “If I can I must, if you can, please do. “**
 
 <a href="https://www.capechina.org/2013/11/green-youth/" target="_blank"><img src="http://pic.yupoo.com/chenluaihr_v/DijDDYL5/PazsX.jpg" alt="345" /></a>
-
-&nbsp;
 
  [1]: http://rrurl.cn/339f74
  [2]: https://www.capechina.org/wp-content/uploads/2013/11/large_i9Jz_3f6e00006427118f.jpg

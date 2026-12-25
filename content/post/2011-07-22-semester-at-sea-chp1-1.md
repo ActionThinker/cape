@@ -26,7 +26,7 @@ tags:
 ---
 《追寻生命之光——环球游学，那些并不遥远的故事》
 
-**第一章  惊鸿一瞥**
+**第一章  惊鸿一瞥**
 
 **Semester At Sea（海上学府）简介**
 
@@ -40,472 +40,465 @@ tags:
 
 在该项目的四十多年历史、五万余名校友中，来自中国大陆的学生不过寥寥十余人，且罕有中国大学生能够通过个人申请，从主办方获取足够奖学金并最终成行。2011年春季，来自浙江大学的赵轩成为了第一个获得高额奖学金的中国大陆学生。
 
-
 **官方网站**：
 
 http://www.semesteratsea.org
 
-<p style="text-align: center;">
-  <strong>年度航行（以</strong><strong>2011</strong><strong>年为例）：</strong>
+<p>
+<strong>年度航行（以</strong><strong>2011</strong><strong>年为例）：</strong>
 </p>
 
-
-
-<div align="center">
-  <table width="406" border="1" cellspacing="0" cellpadding="0">
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+<div>
+<table>
+<tr>
+<td>
+<p>
           Jan 5 &#8211; 9, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           校友聚会航行
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           Jan 12 &#8211; Apr 24, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           2011春学期
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           Apr 27 &#8211; May 18, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           短期航行：中美洲与巴拿马运河
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p style="text-align: left;" align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           May 20 &#8211; June 15, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           短期航行
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           June 17 &#8211; Aug 20, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           2011夏学期
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           Aug 25 &#8211; Dec 13, 2011
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           2011秋学期
-        </p>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="205">
-        <p align="left">
+</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<p>
           Dec 21, 2011 &#8211; Jan 11, 2012
-        </p>
-      </td>
-      
-      <td valign="top" width="237">
-        <p align="left">
+</p>
+</td>
+
+<td>
+<p>
           短期航行：亚马逊流域
-        </p>
-      </td>
-    </tr>
-  </table>
+</p>
+</td>
+</tr>
+</table>
 </div>
 
-<p style="text-align: center;">
-  <strong>2011</strong><strong>年春学期行程表</strong>
+<p>
+<strong>2011</strong><strong>年春学期行程表</strong>
 </p>
 
-<div align="center">
-  <table width="338" border="1" cellspacing="0" cellpadding="0">
-    <tr>
-      <td valign="top" width="134">
-        <strong> </strong><strong>城市及国家</strong><strong> </strong><strong></strong>
-      </td>
-      
-      <td valign="top" width="106">
-        <strong>到达</strong><strong>/</strong><strong>离开</strong><strong></strong>
-      </td>
-      
-      <td valign="top" width="98">
-        <strong>日期</strong><strong></strong>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+<div>
+<table>
+<tr>
+<td>
+<strong> </strong><strong>城市及国家</strong><strong> </strong><strong></strong>
+</td>
+
+<td>
+<strong>到达</strong><strong>/</strong><strong>离开</strong><strong></strong>
+</td>
+
+<td>
+<strong>日期</strong><strong></strong>
+</td>
+</tr>
+
+<tr>
+<td>
         拿骚, 巴哈马
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         DEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         12 JAN
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         罗索, 多米尼加
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         16 JAN17 JAN
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         亚马逊运河入口
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         20 JAN20 JAN
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         马瑙斯,巴西
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         23 JAN27 JAN
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         亚马逊运河出口
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         29 JAN29 JAN
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         塔科腊迪，加纳
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         06 FEB10 FEB
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         开普敦，南非
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         17 FEB22 FEB
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         路易港，毛里求斯
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         27 FEB27 FEB
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         陈奈，印度
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         06 MAR11 MAR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         新加坡
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         16 MAR16 MAR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         胡志明市，越南
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         19 MAR24 MAR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         香港，中国
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         26 MAR27 MAR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         上海，中国
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         30 MAR01 APR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         基隆，台湾/中国
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         04 APR06 APR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         希罗，夏威夷
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVEDEPART
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         17 APR18 APR
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="134">
+</td>
+</tr>
+
+<tr>
+<td>
         圣地亚哥，美国
-      </td>
-      
-      <td valign="top" width="106">
+</td>
+
+<td>
         ARRIVE
-      </td>
-      
-      <td valign="top" width="98">
+</td>
+
+<td>
         24 APR
-      </td>
-    </tr>
-  </table>
+</td>
+</tr>
+</table>
 </div>
 
-&nbsp;
-
-<p align="center">
-  <strong>2011</strong><strong>年春学期行程图</strong>
+<p>
+<strong>2011</strong><strong>年春学期行程图</strong>
 </p>
 
-<p align="center">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/07/13.jpg"><img class="alignnone size-medium wp-image-895" alt="" src="https://www.capechina.org/wp-content/uploads/2011/07/13-300x188.jpg" width="511" height="318" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/07/13.jpg"><img alt="" src="https://www.capechina.org/wp-content/uploads/2011/07/13-300x188.jpg" /></a>
 </p>
 
-<p align="center">
+<p>
   2011年1月12日~2011年4月24日。104天。四大洲。12个国家和地区。
 </p>
 
-<p align="center">
-  <strong>2011</strong><strong>春学期乘客构成表</strong>
+<p>
+<strong>2011</strong><strong>春学期乘客构成表</strong>
 </p>
 
-<div align="center">
-  <table width="381" border="1" cellspacing="0" cellpadding="0">
-    <tr>
-      <td valign="top" width="253">
-        <strong>乘客种类</strong><strong></strong>
-      </td>
-      
-      <td valign="top" width="179">
-        <strong>数量</strong><strong>Participants</strong>
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        学生Student
-      </td>
-      
-      <td valign="top" width="179">
-        591
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        游客Lifelong Learner
-      </td>
-      
-      <td valign="top" width="179">
-        53
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        教授Faculty Staff
-      </td>
-      
-      <td valign="top" width="179">
-        37
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        工作人员Staff
-      </td>
-      
-      <td valign="top" width="179">
-        37
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        教职员工家属Family Member
-      </td>
-      
-      <td valign="top" width="179">
-        39
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        特邀嘉宾、学生等Partial Voyager
-      </td>
-      
-      <td valign="top" width="179">
-        56
-      </td>
-    </tr>
-    
-    <tr>
-      <td valign="top" width="253">
-        <strong>总计</strong><strong>Total Participants</strong>
-      </td>
-      
-      <td valign="top" width="179">
-        <strong>813</strong>
-      </td>
-    </tr>
-  </table>
-</div>
+<div>
+<table>
+<tr>
+<td>
+<strong>乘客种类</strong><strong></strong>
+</td>
 
+<td>
+<strong>数量</strong><strong>Participants</strong>
+</td>
+</tr>
+
+<tr>
+<td>
+        学生Student
+</td>
+
+<td>
+        591
+</td>
+</tr>
+
+<tr>
+<td>
+        游客Lifelong Learner
+</td>
+
+<td>
+        53
+</td>
+</tr>
+
+<tr>
+<td>
+        教授Faculty Staff
+</td>
+
+<td>
+        37
+</td>
+</tr>
+
+<tr>
+<td>
+        工作人员Staff
+</td>
+
+<td>
+        37
+</td>
+</tr>
+
+<tr>
+<td>
+        教职员工家属Family Member
+</td>
+
+<td>
+        39
+</td>
+</tr>
+
+<tr>
+<td>
+        特邀嘉宾、学生等Partial Voyager
+</td>
+
+<td>
+        56
+</td>
+</tr>
+
+<tr>
+<td>
+<strong>总计</strong><strong>Total Participants</strong>
+</td>
+
+<td>
+<strong>813</strong>
+</td>
+</tr>
+</table>
+</div>
 
 本文链接：[https://www.capechina.org/2011/07/semester-at-sea-chp1-1/][1] 欢迎大家关注我的微博@[轩的小航海时代][2]，近期将会开始和大家进行交流。
 
 阅读更多赵轩[《追寻生命之光——环球游学，那些并不遥远的故事》][3]
-
 
  [1]: http://capechina.org/2011/07/semester-at-sea-chp1-1/
  [2]: http://weibo.com/semesteratsea

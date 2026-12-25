@@ -21,31 +21,29 @@ tags:
   - 乐山
 
 ---
-<p style="text-align: center;">
+<p>
   文/冷夏&谢东升
 </p>
 
 新四年是一个概念，提倡把大三、大四、毕业一年、毕业二年这四年作为一个时间段，与传统的大学四年时期相对应。新四年时期是学生生涯和职业生涯中间的过渡阶段。为什么学校就没有教我们人生中真正重要的那些东西？比如怎么做出自己吃得下的饭菜，怎么理性地看待金钱的作用，怎么倾听别人说话，怎么处理人际关系，怎么谈恋爱，怎么自主学习，怎么独立思考和反省，怎么激励自我，完善自我，怎么对一件事情坚持以及如何让自己从失败中振作起来。我们所有人都一样，都是懒惰的、容易放弃的、坚持不下去的，没有毅力的，容易被挫折和失败打击的，但是不同的是有的人懂得自我激励，懂得一点点改变自己，懂得让自己不断坚持下去。我们现在更倾向小目标，对身边达人更感兴趣。为生活打点鸡血，以此推动自身塑造，一步一步成为更好的自己。大家平时回乐山的机会不多，能够聚在一起分享故事和心得，也以这次活动作为引子，为乐山本地带去灵感，为家乡的青年人打打鸡血。
 
-<img alt="leshan-meetup-1" src="http://pic.yupoo.com/chenluaihr_v/DAcedXHD/MqlUd.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-1" src="http://pic.yupoo.com/chenluaihr_v/DAcedXHD/MqlUd.png" data-pinit="registered" />
 
 **环节设计**
 
 这次Meetup的活动主题是“为生活打点鸡血&#8211;新四年青年的自我探索”。活动环节也相应分成三个部分：
 
-<span style="text-decoration: underline;">第一部分</span>“石头剪刀布”开场破冰。每一个人都是分享者，在开场破冰环节让大家都了解、认识。每位活动参与者将拥有1分钟的时间来自我介绍以及自己一直想做但是未做的一件事情。
+<span>第一部分</span>“石头剪刀布”开场破冰。每一个人都是分享者，在开场破冰环节让大家都了解、认识。每位活动参与者将拥有1分钟的时间来自我介绍以及自己一直想做但是未做的一件事情。
 
-<img alt="leshan-meetup-2" src="http://pic.yupoo.com/chenluaihr_v/DAceeJfS/YUsws.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-2" src="http://pic.yupoo.com/chenluaihr_v/DAceeJfS/YUsws.png" data-pinit="registered" />
 
-<span style="text-decoration: underline;">第二部分</span>，新四年青年的分享环节。分为了教育的大道上、艺术多角对谈、有趣的工作、另眼看世界四大板块。生于乐山，现在在家乡或者北京、上海、美国不同地方奋斗的分享者，和大家一起探讨在新四年里，做了哪些事情、遇到哪些人、去过哪些地方、学到哪些东西，对于他们的职业生涯和整个人生都有关键性的影响。
+<span>第二部分</span>，新四年青年的分享环节。分为了教育的大道上、艺术多角对谈、有趣的工作、另眼看世界四大板块。生于乐山，现在在家乡或者北京、上海、美国不同地方奋斗的分享者，和大家一起探讨在新四年里，做了哪些事情、遇到哪些人、去过哪些地方、学到哪些东西，对于他们的职业生涯和整个人生都有关键性的影响。
 
-<span style="text-decoration: underline;">第三部分</span>，“想法当实现”工作坊。被随机分组的大家会随机抽到鸡血的经历以及一个困惑的问题，然后尝试通过鸡血的经历和灵感，去解决新四年青年所遇到的这个问题与困惑。通过团队的力量，把一个想法孵化为一个切实可行的解决方案，并进行展示分享。
-
-&nbsp;
+<span>第三部分</span>，“想法当实现”工作坊。被随机分组的大家会随机抽到鸡血的经历以及一个困惑的问题，然后尝试通过鸡血的经历和灵感，去解决新四年青年所遇到的这个问题与困惑。通过团队的力量，把一个想法孵化为一个切实可行的解决方案，并进行展示分享。
 
 **活动概况**
 
-<span style="text-decoration: underline;">1.签到及破冰</span>
+<span>1.签到及破冰</span>
 
 （1）字母座位牌
 
@@ -59,21 +57,19 @@ tags:
 
 一个问题（你的困惑与迷茫），如：为什么课堂总那么无聊？一份工作，可否同时提升个人生活素质，也改善社会问题？为什么大家都在向往出国和移民？留在家乡我们能做什么？如何更好地了解世界？如何做出选择？……
 
-<img alt="leshan-meetup-3" src="http://pic.yupoo.com/chenluaihr_v/DAcefH1W/u4OHd.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-3" src="http://pic.yupoo.com/chenluaihr_v/DAcefH1W/u4OHd.png" data-pinit="registered" />
 
-<span style="text-decoration: underline;">破冰环节</span>&#8211;关于“想做但是还未做的事情”
+<span>破冰环节</span>&#8211;关于“想做但是还未做的事情”
 
-<img alt="leshan-meetup-4" src="http://pic.yupoo.com/chenluaihr_v/DAceayNb/TB400.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-4" src="http://pic.yupoo.com/chenluaihr_v/DAceayNb/TB400.png" data-pinit="registered" />
 
 在破冰环节，我们听到了很多新四年青年的梦想：想去和另一半去全世界裸奔，2014年拒绝晚睡，毕业的时候骑行西藏，好好练吉他，自学法语，学习一门新的软件，成为一名漫画家，要漂亮女孩的电话号码，写出演出自己想写的剧本，结婚然后和老公去英国法国生三个小孩，做一个电脑游戏软件，排一出舞台剧在北京演出，2014年读完资治通鉴，辞掉工作在家玩游戏，组建民谣乐队，成为钢琴教育者，找个传媒和经济结合的工作，胜拖延症，去美国滑板圣地，意大利看尤文图斯球赛美丽的邂逅，休学去新西兰 挣很多钱，去越南做志愿者，学钢管舞，去伊朗，考CPA，变成学霸提高绩点去台湾，根据自身经历拍纪录片，每个省设计一座属于自己的公园，考上伦敦艺术学院成为艺术家，尽快帮姥姥出一本书，成为体育经纪人，去朝鲜和印度旅行，去戛纳领金狮奖…有的梦想很大，有的梦想很小。梦想无所谓大小，为梦想坚持的都是可爱的人。更奇妙的是很多人在这个环节找到了与自己兴趣相同的朋友，相同的口音的一群人，在不同的地方生活学习，有着相同的梦想。
 
-&nbsp;
-
-<span style="text-decoration: underline;">2.“为生活打一点鸡血—新四年青年的探索”分享</span>
+<span>2.“为生活打一点鸡血—新四年青年的探索”分享</span>
 
 （1）蒋航：《勇敢》——既然想做，那就勇敢去做
 
-<img alt="leshan-meetup-5" src="http://pic.yupoo.com/chenluaihr_v/DAcehAh8/Edps0.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-5" src="http://pic.yupoo.com/chenluaihr_v/DAcehAh8/Edps0.png" data-pinit="registered" />
 
 93年出生的蒋航，现在大三，就读于对外经济贸易大学。蒋航说自己在高一高二不努力学习，但是到了高三一下想通了，开始拼命学习，成绩排名就从600名一下跃到了年级第十。成绩和名次的提升让他从这中间发现了真实的自己。他当时的希望自己能够继续持续创造奇迹，并保持自己的优秀。但是，现实并不是这样。
 
@@ -83,37 +79,29 @@ tags:
 
 而当初那个在宿舍里收垃圾的同学，开始做了空气净化机的创业工作，现在已经资产过千万了。有时候奇迹并不是奇迹，而是一步一步走出来。这段他说的轻描淡写，中间花了多少时间和精力呢？没说。只说人生是该分阶段的，什么时候该积累实力，什么时候该展现实力，都自有安排。“奇迹来自于最初心里的小想法，一场比赛输了不丢人，怕了才丢人。今天的失败也是为未来的成功做准备。
 
-&nbsp;
-
 （2）冷夏《自我教育路上的探索》—— 鸡血应是持续的
 
-<img alt="leshan-meetup-6" src="http://pic.yupoo.com/chenluaihr_v/DAcebUTJ/12opPK.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-6" src="http://pic.yupoo.com/chenluaihr_v/DAcebUTJ/12opPK.png" data-pinit="registered" />
 
 冷夏是学广告学出身的，也当众戏谑广告学是个奇葩的专业。比如如东升（男）曾试用了所有牌子的卫生巾，然后为其做产品定位。打发时间的方式是到各社区参加各种活动、头脑风暴，而不是电影和shopping，由此吸收了很多的新资源。也做专门转发各种好玩视频的APP，也在TED视频里知道了洗完手之后甩12下就可以只用一张手纸把手完全擦干以此对环保做更多贡献。之后小冷妹总是洗完手之后得瑟的甩12下，然后在别人不解的时候得瑟的说这样可以只用一张手纸哦。而神奇的是“12甩手”正是这么推广出去的。
 
 “鸡血不应该是短暂的，应有持续性”，所以她大冬天去俄罗斯，大热天去长城，各种户外活动自然是各有收获，于是鸡血总一轮又一轮，周而复始。冷夏展示了她申请MaD时提交的第五方向志计划书，两张图展示了她的研习方向：“教育如何培养个人”，其中侧重于自我教育：早起15分钟安排一天时间，随手记账，以此培养自我管理习惯。14年她也会进行更多自我教育探索，寻找更多支点及可能性。
 
-&nbsp;
-
 （3）李里，罗仁泽《文青乱侃》—— 要耐得住寂寞
 
-<img alt="leshan-meetup-7" src="http://pic.yupoo.com/chenluaihr_v/DAcej084/ib1hl.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-7" src="http://pic.yupoo.com/chenluaihr_v/DAcej084/ib1hl.png" data-pinit="registered" />
 
 李里，罗仁泽两人均是中戏考研党，自称平时生活懒散。第一年罗仁泽以本校第一名的成绩——落榜，对，没错，落榜。导师相劝戏剧文学（即编剧）是一个中转行业，难以作为终身事业，但罗仁泽还是坚持考第二年。李里考研则很大程度上是受了剧本《将爱情进行到底》的影响，她的“鸡血故事”是曾经甩掉了有北京户口的前男友。观众们应该不能想到电影是经历了怎样的困难才被搬上荧屏的，李里、罗仁泽两人为《跑出我人生》找场地时，只找到了一个比较“呵呵”的宾馆，创作之路上的各种甘苦不必多说。李里说，编剧让她更懂得怎样用更好的方式，来将心里的想法准确传达出来。经历了“戏剧之梦——现实乌糟——心里筑梦”的过程，终于明白在低落时要想想自己现在的努力是否配得上心里期望的那个位置。她的老师何冀平也给予莫大的鼓励：“要耐得住寂寞”。
 
-&nbsp;
-
 （4）冯乙《当兴趣变成工作》—— 喜欢的事就不要问为什么
 
-<img alt="leshan-meetup-8" src="http://pic.yupoo.com/chenluaihr_v/DAcejzKg/CXPH.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-8" src="http://pic.yupoo.com/chenluaihr_v/DAcejzKg/CXPH.png" data-pinit="registered" />
 
 冯乙说他不属于牛逼的一类人，这次参加CAPE Meetup是因为他是关系户——冷夏的弟弟，谢东升的小舅子。给我们大致区别了hip-hop和funky文化后开始讲述他的故事。高二那一年迈克尔杰克逊去世，全世界都在放他的视频，冯乙于是受到触动开始学习跳舞。那时只爱舞蹈不爱学习，所以复读也只上了专科，进入大学之后跳舞终于被认为是“正事”。学生会办迎新晚会时脑门一热给自己报了4个舞蹈节目，那阵子昏天黑地的排舞也是不亦乐乎。他的鸡血故事是意外拿到5000元的励志奖学金。当兴趣变成工作，也就不在乎报酬怎样结果怎样，参加了成都范围内的各种促销活动和各种表演，不管谁邀请，到手的活一律来者不拒。当他说到获得自由点卫生巾全国舞蹈大赛成都赛区最高人气奖的时候，自己都忍不住笑了。13年他和朋友合作创办了“第一航班”文化补习班，14年寒假扩展了街舞培训班。他说目前乐山的街舞气氛也是活泼向上的，之后还会有更好的发展，就在乐山跳舞感觉挺好。他的鸡血方式和其他speaker不太一样，当兴趣变成工作，鸡血自然不会少。最后是街舞Show time，全场尖叫掌声自然是不在话下啦。
 
-&nbsp;
-
 （5）刘芳旻《相信梦想的力量》—— 世界少了Captain KU，多了一个MR LIU
 
-<img alt="leshan-meetup-9" src="http://pic.yupoo.com/chenluaihr_v/DAcekrIk/12DDxt.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-9" src="http://pic.yupoo.com/chenluaihr_v/DAcekrIk/12DDxt.png" data-pinit="registered" />
 
 刘芳旻讲了他在三个阶段的目标。
 
@@ -123,11 +111,9 @@ tags:
 
 第三个阶段是关于未来，当然是继续学霸和工作狂的作风。“常有人问：我不是富二代，我手里资源不多怎么办？这个世界从来不是公平的，我们只需要认清自己的目标然后往前走。”刘芳旻的最后一张PPT展示了他每天的日程，计划不难，难的是坚持。
 
-&nbsp;
-
 （6）谢东升《新四年亦探索季》 —— 改造顺从，如果你是对的，那就向别人证明你是对的
 
-<img alt="leshan-meetup-10" src="http://pic.yupoo.com/chenluaihr_v/DAcekGIp/Hqh4O.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-10" src="http://pic.yupoo.com/chenluaihr_v/DAcekGIp/Hqh4O.png" data-pinit="registered" />
 
 谢东升以中场休息播放的《以小见大》的视频为引子，为大家展示了两个由朋友发起的间隔年活动。第一个故事是从北京出发，穿越越南，泰国等地去旅行，去餐厅吃当地的美食，更主要的是跟老板聊聊当地的文化。他们也会利用闲暇时间与坐在公园沙发上的人聊天，老人，小孩，妇女，环卫工人。这样的间隔年活动都是以小见大，从发现人群中微不足道的喜怒哀乐，到进而去了解社会的状态。这样小清新的鸡血生活给了东升非常大的启发：我们可不可以利用碎片时间来完成我们的梦想呢？这也是14年他会去实践的一点。
 
@@ -135,11 +121,9 @@ tags:
 
 最后一个故事是在北京策划的马拉松推广活动。“大家都喜欢和标志性建筑合影，我们的推广能不能成为一个标志性的东西来让大家来争相合影呢？”当然可以。把需要推广的内容做成一个相框，再以天安门城楼做背景，这样高效又省钱的推广，一路上获得了很多人的怒赞。
 
-&nbsp;
-
 （7）余双岑《探索自己，探索世界》——一个人 ，一次旅行，一本书
 
-<img alt="leshan-meetup-11" src="http://pic.yupoo.com/chenluaihr_v/DAcelJFG/fVTrh.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-11" src="http://pic.yupoo.com/chenluaihr_v/DAcelJFG/fVTrh.png" data-pinit="registered" />
 
 双岑是在新四年开始探索世界的。
 
@@ -161,65 +145,57 @@ tags:
 
 说到对以后的设想，双岑说想要拥有一家自己的小银行，把互联网以及各种新技术来应用到其中。还想跟另一半去英国和法国，然后生三个宝宝。
 
-&nbsp;
-
 （8）罗勉《转型社会与青年心态》——鸡血过后，也需要拥有平和感
 
-<img alt="leshan-meetup-12" src="http://pic.yupoo.com/chenluaihr_v/DAcema5H/b5dRB.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-12" src="http://pic.yupoo.com/chenluaihr_v/DAcema5H/b5dRB.png" data-pinit="registered" />
 
 罗勉的实习经历既有数量又有质量，中国社会科学院，美国安可顾问公司，波士顿咨询公司，太多了根本数不过来，连刘芳旻都不得不承认罗勉是他的男神。可他在分享中却对这些只字不提。作为最后一个分享者，他的演讲似乎为前面的鸡血打了一针冷却剂。“我其实很讨厌‘成功学’这个词，我认为生活应当有鸡血，鸡血也应有持续性，但我并不认为生活应该永远在鸡血状态。”在这个转型的社会，首先要找到你所爱的东西。爱有两个层面，一是个人欲望，二是个人之于社会的贡献。在转型的社会，个人欲望往往因为现实的束缚而变得狭窄，对社会的贡献更无从谈起，但总有人能突破自己的束缚，对社会潮流发展有清晰的认识，对自己在转型社会中所处的位置了然于心。我们的工作不只为满足个人，也不可能毫不利己专门利人，而是要在自己的幸福感和社会贡献中找到平衡的支点，在这个支点上内心才能拥有平和感。无论生活处在哪个阶段，都不自卑也不自负，重要的是内心要保持平和感。
 
-&nbsp;
-
 **“想法当实现”工作坊环节**
 
-<img alt="leshan-meetup-13" src="http://pic.yupoo.com/chenluaihr_v/DAcehaOV/8RmhY.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-13" src="http://pic.yupoo.com/chenluaihr_v/DAcehaOV/8RmhY.png" data-pinit="registered" />
 
 工作坊分组完成，依据参与者坐垫上的字母来进行分组：ABC，DEF，GHI，JKL，MNO，PQR，STU，VWX，YZ分别为一组，每组随机抽取两个从入场的时候就贴在墙上的鸡血故事和一个困惑，组员需要在有限时间内进行讨论，以两个鸡血故事的启发，为解决困惑提供可行的方案，并推选一人进行展示。此处有两个原则：一是不否定任意一个组员的idea，而是在其基础上进行补充；二是方案展示要尽量采用图画，尽量简洁。
 
-&nbsp;
-
 **分享环节**
 
-<span style="text-decoration: underline;">困惑</span>：选了自己不喜欢的专业，怎么办？
+<span>困惑</span>：选了自己不喜欢的专业，怎么办？
 
-<img alt="leshan-meetup-14" src="http://pic.yupoo.com/chenluaihr_v/DAcenR00/7K6Qe.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-14" src="http://pic.yupoo.com/chenluaihr_v/DAcenR00/7K6Qe.png" data-pinit="registered" />
 
 想法当实现：不甘于现实怎么样去改变，也可以将专业分类为跳板型专业。 比如可以一晚上看完明天要考试的书，在空余时间做自己喜欢的事情。或者可以在你喜欢和不喜欢的专业上寻找交叉，拥有平和的心态，增长自己的信息和知识量。
 
-<span style="text-decoration: underline;">困惑</span>：工作和兴趣如何有效结合？
+<span>困惑</span>：工作和兴趣如何有效结合？
 
-<img alt="leshan-meetup-15" src="http://pic.yupoo.com/chenluaihr_v/DAceiDbO/12sfgU.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-15" src="http://pic.yupoo.com/chenluaihr_v/DAceiDbO/12sfgU.png" data-pinit="registered" />
 
 想法当实现：如果兴趣足够明确，那就去追求；如果兴趣不够明确，对现实有不满，对蓝图不明确，那就尽量在职业上找到你自己的兴趣，尽快明白内心真正想要的东西。
 
-<span style="text-decoration: underline;">困惑</span>：如何解决生活不够有激情？
+<span>困惑</span>：如何解决生活不够有激情？
 
-<img alt="leshan-meetup-16" src="http://pic.yupoo.com/chenluaihr_v/DAcejmc4/s223A.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-16" src="http://pic.yupoo.com/chenluaihr_v/DAcejmc4/s223A.png" data-pinit="registered" />
 
 想法当实现：方法一：找到喜欢的东西，比如为了上班和谈恋爱每天坐公交车七个小时。方法二：与朋友和志同道合的人分享。方法三：得到亲人的支持和鼓励。方法四：制定计划，并积极随时调整。方法四：参加社团或分享会。
 
-<span style="text-decoration: underline;">困惑</span>：怎样成为有趣的人？
+<span>困惑</span>：怎样成为有趣的人？
 
-<img alt="leshan-meetup-17" src="http://pic.yupoo.com/chenluaihr_v/DAceqtEv/NyV6n.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-17" src="http://pic.yupoo.com/chenluaihr_v/DAceqtEv/NyV6n.png" data-pinit="registered" />
 
 想法当实现：定期进行一些新鲜的尝试，或者计划一次经历，或者看看别人对什么感兴趣，多多参加分享活动。
 
-<span style="text-decoration: underline;">困惑</span>：拖延症太严重怎么办？
+<span>困惑</span>：拖延症太严重怎么办？
 
-<img alt="leshan-meetup-18" src="http://pic.yupoo.com/chenluaihr_v/DAcekUc6/hAXdt.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-18" src="http://pic.yupoo.com/chenluaihr_v/DAcekUc6/hAXdt.png" data-pinit="registered" />
 
 想法当实现：购买声音甜美的人工客服提醒服务，把早睡晚睡妹子对比图放在床前作为激励，进入深山老寺修行，找个考研的同学当室友等等。
 
-<span style="text-decoration: underline;">困惑</span>：早点工作还是继续走学术道路？
+<span>困惑</span>：早点工作还是继续走学术道路？
 
-<img alt="leshan-meetup-19" src="http://pic.yupoo.com/chenluaihr_v/DAcelEsq/6EpXW.png" data-pinit="registered" /> 
+<img alt="leshan-meetup-19" src="http://pic.yupoo.com/chenluaihr_v/DAcelEsq/6EpXW.png" data-pinit="registered" />
 
 想法当实现：尝试找准自己的道路。如果决定走学术道路，那一定要保证肚子里要有货。当然也要有不满从的心态，不根据他人的判断来作推断，对自己了解的基础上作一些尝试，要敢于试错。
 
 展示环节是现场最嗨的时候，大家展示着各自的特长和有趣的经历，吼叫着使用日语，释放极强的表演欲，更是有天马行空的想象力把选择兴趣跟选男朋友扯到一起的。
-
-&nbsp;
 
 **几个简洁又简单的经验**
 
@@ -233,8 +209,6 @@ tags:
 
 提前Review分享者内容，保证活动质量。
 
-&nbsp;
-
 **后记**
 
 这次偶然能在家乡发起Meetup返乡活动，少不了分享者的悉心准备，也少不了各路好友的相助，让活动能够顺利的进行下来（从场地到布置到物料到进场引导到文字摄像记录……强大给力的好友们么么哒~）
@@ -247,18 +221,12 @@ tags:
 
 再看合影，果然每个人都是鸡血满满。
 
-<img alt="leshan-meetup-20" src="http://pic.yupoo.com/chenluaihr_v/DAcemJZG/co86j.png" data-pinit="registered" /> 
-
-&nbsp;
+<img alt="leshan-meetup-20" src="http://pic.yupoo.com/chenluaihr_v/DAcemJZG/co86j.png" data-pinit="registered" />
 
 【概念补充】“新四年”是Oliver Ding提出的一个概念，这个概念提倡大家把“大三，大四，毕业一年，毕业二年”这四年称为”新四年”大学时期，鼓励人们自己重新规划这四年该如何过。
 
 网站链接：[http://www.xinsinian.com/][1]
 
 微博链接：<http://weibo.com/xinsinian>
-
-&nbsp;
-
-&nbsp;
 
  [1]: http://www.xinsinian.com

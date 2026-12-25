@@ -24,7 +24,7 @@ tags:
 ---
 文/黄辉生
 
-[<img class="alignnone  wp-image-8478" alt="1" src="https://www.capechina.org/wp-content/uploads/2014/02/11.jpg" width="547" height="278" srcset="https://www.capechina.org/wp-content/uploads/2014/02/11.jpg 911w, https://www.capechina.org/wp-content/uploads/2014/02/11-300x152.jpg 300w" sizes="(max-width: 547px) 100vw, 547px" />][1]
+[][1]
 
 春节假期回家乡，除了吃饭唱歌郊游，还有没有新颖的聚会方式？2月4日下午2点，一群宁德的返乡青年就聚集在火吉咖啡馆里，参加一个名为“CAPE Meetup|宁德 青春作伴好还乡”的活动。
 

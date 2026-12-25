@@ -11,16 +11,11 @@ views:
   - "1256"
 
 ---
-> “Every Caper is A Changemaker !”   —— CAPE
-> 
-> &nbsp;
+> “Every Caper is A Changemaker !”   —— CAPE
+>
+>
 
-&nbsp;
-
-我们采访过的Changemaker  
-
-
-&nbsp;
+我们采访过的Changemaker
 
 **阅读他们的故事：**
 
@@ -36,26 +31,11 @@ views:
 
 <a href="https://www.capechina.org/2013/01/cape-talk-wangjun/" target="_blank">CAPE Talk:小鬼王俊</a>
 
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
 更多Changemaker，欢迎大家在微博艾特给@CAPEChina，并告知Changemaker推荐。
-
-
-
-&nbsp;
 
 我们鼓励大家都来参与推荐并采访身边的Changemaker，让Changemaker的故事传遍全世界，让Changemaker遍布全中国。
 
-&nbsp;
-
-参与<a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>：Talk with Changemaker.  
-
-
-&nbsp;
+参与<a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>：Talk with Changemaker.
 
  [1]: https://www.capechina.org/2012/12/cape-talk-xiaojingyao/
  [2]: https://www.capechina.org/2012/12/cape-talk-wangxiaotu/

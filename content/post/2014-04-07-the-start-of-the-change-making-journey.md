@@ -23,11 +23,11 @@ tags:
   - 社会创新
 
 ---
-<p style="text-align: center;">
+<p>
   文/Yuri
 </p>
 
-<img class="aligncenter" alt="2014-01-26+17.31.15" src="http://pic.yupoo.com/chenluaihr_v/DEYTXovn/D7l17.jpg" width="480" height="374" /> 
+<img alt="2014-01-26+17.31.15" src="http://pic.yupoo.com/chenluaihr_v/DEYTXovn/D7l17.jpg" />
 
 <p dir="ltr">
   “Face the facts of being what you are, for that is what changes what you are.”
@@ -37,14 +37,14 @@ tags:
   直面自己, 因为那是改变自己的原因。
 </p>
 
-<p dir="ltr" style="text-align: right;">
+<p dir="ltr">
   ——丹麦哲学家Søren Aabye Kierkegaard 索伦·奥贝·祁克果
 </p>
 
-**** ****
+**** ****
 
 <p dir="ltr">
-  我对change making概念的建立，大概要数回很多年前。偶尔之间朋友在播放Clay Shirky 2005年在TEDGlobal 2005对<a href="http://www.ted.com/talks/clay_shirky_on_institutions_versus_collaboration" target="_blank">Institutions vs Collaboration</a>的分享。Claly Shirky是研究互联网技术的社会经济影响的学者、作家。 他在演讲中提到了网络中的80-20法则的现象和各种利用科技进行协同合作的应用和现象。仔细看过影片后，我才发现世界有不同人做不同有趣事，尝试着改变世界。<b><b> </b></b>
+  我对change making概念的建立，大概要数回很多年前。偶尔之间朋友在播放Clay Shirky 2005年在TEDGlobal 2005对<a href="http://www.ted.com/talks/clay_shirky_on_institutions_versus_collaboration" target="_blank">Institutions vs Collaboration</a>的分享。Claly Shirky是研究互联网技术的社会经济影响的学者、作家。 他在演讲中提到了网络中的80-20法则的现象和各种利用科技进行协同合作的应用和现象。仔细看过影片后，我才发现世界有不同人做不同有趣事，尝试着改变世界。<b><b> </b></b>
 </p>
 
 <p dir="ltr">
@@ -53,7 +53,7 @@ tags:
 
 从大学算起，我已经参与义工活动近10年，活动范畴也相对多元化：义教，护理，宣传爱滋病，身体健康，团队领袖营等等。因长期参与义工活动， 我也积攒了丰富的人脉，也累积了不少筹资、 捐赠的资源。 我想就如创业一样，当你有了一定的工作经验，希望能够自己独当一面，用自己的创业行动去实现自己的目标和价值。 为服务中心当义工其实也像是打工一样，总会看到天外有天，有意一试个人能力，往外闯闯, 让自己的创新想法落地，给希望服务的人带来可见的改变。况且，这样策划活动会更有灵活性，也可以避免行政事务。所以到今年年头，我开始从义工服务中心跳出来，用自己的人力物力，一脚踢策划活动。
 
-<img class="alignnone" alt="2014-01-26+16.49.11" src="http://pic.yupoo.com/chenluaihr_v/DEYTShin/rHkw.jpg" width="480" height="640" /> 
+<img alt="2014-01-26+16.49.11" src="http://pic.yupoo.com/chenluaihr_v/DEYTShin/rHkw.jpg" />
 
 <p dir="ltr">
   受前人经验影响，我发起了一个以物易物活动。活动目的主要有两点：
@@ -75,10 +75,10 @@ tags:
   香港地少人多，公共空间不足，要在实地环境进行公共活动并不容易，需要向路政署申请场地。一切就绪， 物资都已准备好。 虽然如此，当天活动地点和反应始终也是未知之数，我因此都抱着不安的心情，害怕不能达到活动的意义和目的。幸好，好兄弟的扶持才令我不太彷徨。我在深水埗一个十字路口摊下长布，放下物品。刚巧我选了星期天下午四时半，这时候通常街市减价，低收入家庭会纷纷出动。活动正好可以推广适当分配资源，亦有机会听到居民的想法、需要和意见。其中读国际学校的海外人士到来，更添了不少气氛。
 </p>
 
-<img class="alignnone" alt="IMG-20140126-WA0009" src="http://pic.yupoo.com/chenluaihr_v/DEYTSSGl/BZe3n.jpg" width="480" height="358" /> 
+<img alt="IMG-20140126-WA0009" src="http://pic.yupoo.com/chenluaihr_v/DEYTSSGl/BZe3n.jpg" />
 
 <p dir="ltr">
-  由此次经历，我对change maker的理解也加深了。<b><b> </b></b>
+  由此次经历，我对change maker的理解也加深了。<b><b> </b></b>
 </p>
 
 <p dir="ltr">
@@ -97,16 +97,14 @@ tags:
   3. 不害怕，踏出第一步虽为最难，但change maker的路不一定往往好走，实行途中的未知之数，他们也准备好面对。
 </p>
 
-**** ****
+**** ****
 
 ********Change maker的路不易走，但就是这份理想之火，让他们继续前行。
 
 在此也借个机会，谢谢好兄弟，所有捐赠者，探访者，和参与者。 希望之后，不论是自己还是身边支持, 想加入以物易物等项目的朋友，一同持之以恒。
 
-&nbsp;
-
 <p dir="ltr">
-  <strong>作者介绍：</strong>
+<strong>作者介绍：</strong>
 </p>
 
 <p dir="ltr">
@@ -122,5 +120,5 @@ tags:
 </p>
 
 <p dir="ltr">
-  项目主页:  www.thankport.com
+  项目主页:  www.thankport.com
 </p>

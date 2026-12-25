@@ -22,7 +22,7 @@ tags:
   - 荷兰在线
 
 ---
-<p style="text-align: center;">
+<p>
   文/荷兰在线
 </p>
 
@@ -37,15 +37,15 @@ tags:
 在出版手续了解清楚后，雯静和伊尔莎就开始着手绘本的编写：雯静负责画插图和中文部分，伊尔莎负责荷兰文部分。她们将第一本书的主题定为“动物”，她俩根据自己和周围朋友学习中文和荷兰语的经验，将单词和语法的学习融入到看图说画中去。书中图文并茂地介绍了20种常见动物的中荷文叫法，每种动物还配有三句由短至长的造句，每个句子不仅包含动物的名称，而且还演示了各种语法在句子中的运用，如形容词、副词、比较级等等。雯静说，写这本书足足用了她们半年的时间，每一幅画要不停地修改再修改，每一个句子要不停的推敲再推敲。“关于插画的风格，我会征求伊尔莎的意见，因为中国和荷兰人喜欢的画风会有一些不同，我会尽量使它符合两国读者的口味。另外，伊尔莎也会把书给她两岁的女儿试读，如果小朋友能看懂、很喜欢，那表示我们做对了。”
 
 <div>
-  <img title="中文百宝箱" alt="中文百宝箱" src="https://helanonline.cn/sites/helanonline.nl/files/styles/article_content/adaptive-image/public/wp_20131009_002.jpg?itok=N1UPGvtX" /></p> 
-  
-  <div>
-    <div>
-      <div>
-        <a href="http://www.helanonline.cn/" target="_blank">荷兰在线</a>
-      </div>
-    </div>
-  </div>
+<img title="中文百宝箱" alt="中文百宝箱" src="https://helanonline.cn/sites/helanonline.nl/files/styles/article_content/adaptive-image/public/wp_20131009_002.jpg?itok=N1UPGvtX" /></p>
+
+<div>
+<div>
+<div>
+<a href="http://www.helanonline.cn/" target="_blank">荷兰在线</a>
+</div>
+</div>
+</div>
 </div>
 
 经过大半年的努力，雯静和伊尔莎的这本《中文百宝箱之动物园》终于在<a href="http://helanonline.cn/article/www.lulu.com/shop/wenjing-li-and-ilse-oppedijk/mijn-chinese-schatkist-in-de-dierentuin/paperback/product-21187891.html" rel="nofollow">网上</a>出版开售。雯静也在这期间顺利地完成了硕士学业，并且在华为的荷兰分部找到了一份理想的工作。说起这大半年既要写书又要兼顾学习的辛苦经历，雯静说坚持下来的决心是支撑她完成这一梦想的源泉，“永远都要保持信心和对你所做的事情的热情。”
@@ -56,8 +56,6 @@ tags:
 
 不过，雯静目前最大的心愿还是有更多的人来关注她的处女作-<a href="http://www.lulu.com/shop/wenjing-li-and-ilse-oppedijk/mijn-chinese-schatkist-in-de-dierentuin/paperback/product-21187891.html" target="_blank" rel="nofollow">《中文百宝箱之动物园（Mijn Chinese Schatkist in de dierentuin）》</a>，她希望通过这本书能认识更多志同道合的人，一起促进中荷文化和语言的交流；也非常欢迎将来能有更多相同兴趣特长的朋友加入，一起出版更多更有趣的双语少儿读物。
 
-&nbsp;
-
 注：本文来自内容合作伙伴<<a href="http://helanonline.cn/article/6256" target="_blank">荷兰在线</a>>
 
-&nbsp;
+ 

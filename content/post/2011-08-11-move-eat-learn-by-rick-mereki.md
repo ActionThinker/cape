@@ -21,34 +21,34 @@ categories:
 
 = a trip of a lifetime.
 
-**move, eat, learn**  
-**Move**  
-**Eat**  
-**Learn**  
+**move, eat, learn**
+**Move**
+**Eat**
+**Learn**
 
-Rick Mereki : Director, producer, additional camera and editing  
-Tim White : DOP, producer, primary editing, sound  
+Rick Mereki : Director, producer, additional camera and editing
+Tim White : DOP, producer, primary editing, sound
 Andrew Lees : Actor, mover, groover
 
 These films were commissioned by STA Travel Australia: <youtube.com/​watch?v=-BrDlrytgm8>
 
 Thanks heaps to Adam Fyfe, Brendan, Simon and Crissy at STA.
 
-All Music composed and performed by Kelsey James (kelseyanne.james@gmail.com)  
+All Music composed and performed by Kelsey James (kelseyanne.james@gmail.com)
 Music Recorded and mixed by Jake Phillips
 
-Colour Grade : Edel Rafferty and Roslyn Di Sisto  
+Colour Grade : Edel Rafferty and Roslyn Di Sisto
 Online Edit : Peter Mirecki
 
 Assistance in titles and production design : Lee Gingold, Jason Milden, Rohan Newman
 
 Big Ups to Michelle, Kiri, Renee, Hana, Andre, Ross, Bernie & Julie for your patience and support and awesomeness&#8230;..
 
-Huge Thanks to :  
-Marco, Juliana and Julio at GAP Argentina and Peru  
-Ariana Cardenas, Toni Figuera and cooltra scooters in Barcelona,  
-Abete Zanetti Glass blowing school, Murano, Venice (abatezanetti.it)  
-Annabel, Rosario and Carolina (Pitu) in France  
+Huge Thanks to :
+Marco, Juliana and Julio at GAP Argentina and Peru
+Ariana Cardenas, Toni Figuera and cooltra scooters in Barcelona,
+Abete Zanetti Glass blowing school, Murano, Venice (abatezanetti.it)
+Annabel, Rosario and Carolina (Pitu) in France
 Juane and Andrea from the Princeca Insolenta hostel in Chile
 
 Thank you all for your kind words and encouragement. The response has been phenomenal and overwhelming. We never thought this little project would reach out to so many people.

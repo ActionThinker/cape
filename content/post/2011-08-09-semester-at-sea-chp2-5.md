@@ -27,52 +27,51 @@ tags:
 
 三月廿八，“海上学府”行船至中国领海，此二日离香港转赴上海，课程停开，故同船者多弃船登岸旅行，散去九十。吾囊中羞涩，独自居于船上，闲来无事，读书品茗，乐得逍遥。然举头西望，念及故国所去不远，杭城春意渐浓，而吾依然归期未至，顿感百味杂陈，恍惚不能自已。兴致偶至，东施效颦，作拙诗聊寄我心。又书中偶得佳句，念“当时只道是寻常”，虽语义不甚相关，然大为惊艳，便执意取该句作此篇副名。
 
-
-<p align="center">
+<p>
   行舟两万里，去国百余日。
 </p>
 
-<p align="center">
+<p>
   浮生梦如何，一朝还故乡。
 </p>
 
-<p align="center">
+<p>
   凭栏临海望，依稀识山河。
 </p>
 
-<p align="center">
+<p>
   不知关山月，今夕照何方。
 </p>
 
-<p align="center">
+<p>
   左手沈三白，右手苏东坡。
 </p>
 
-<p align="center">
+<p>
   独品旧茶味，聊寄故人情。
 </p>
 
-<p align="center">
+<p>
   遥想江南春，应是好时节。
 </p>
 
-<p align="center">
+<p>
   苏堤杨柳意，西溪鸟相闻。
 </p>
 
-<p align="center">
+<p>
   南屏沉晚钟，山色日渐浓。
 </p>
 
-<p align="center">
+<p>
   空蒙奇雨落，清风皓月明。
 </p>
 
-<p align="center">
+<p>
   西湖一勺春水，阅尽千年离情。
 </p>
 
-<p style="text-align: center;">
+<p>
   春光好，陌上花开，君可缓缓归矣！
 </p>
 
@@ -80,10 +79,9 @@ tags:
 
  [2]: http://weibo.com/semesteratsea
 
-<p style="text-align: left;">
+<p>
   *本文主页配图来自互联网：http://jishi.xooob.com/wh/20095/378846_1069650.html
 </p>
 
  [1]: http://weibo.com/semesteratsea
-
 

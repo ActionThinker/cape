@@ -41,12 +41,10 @@ tags:
 
 仔细想来，他说的确实很有道理。他用隐喻的方式问了一个问题：猫和象的区别是什么？简单来说，在中国文化里，笼统地说，人们并不像西方人一样对动物有依恋情结。理解了这一点，我们就能更好地应对大象盗猎危机。他还提议，在宣传中应加入大象数量减少带来的经济影响。要让民众停止购买象牙，他们必须理解其中的原因，这原因必须能让他们产生联系感。中国是一个注重经济发展的国家，任何对国家经济有毁灭性影响的问题，都会让中国人觉得很重要。非洲经济严重依赖旅游业，用影响非洲经济的这个原因，将会对中国民众来说，更能产生共鸣。这也能让政府更愿意投入保护大象。你同意吗？
 
-&nbsp;
-
 英文原文：【Elephant Conservation Tour in China &#8211; June 11 &#8211; Xiamen】From Chris Kiarie
 
-<p style="text-align: center;">
-  <span style="color: #000000;"><strong>NETWORK POWER</strong></span>
+<p>
+<span><strong>NETWORK POWER</strong></span>
 </p>
 
 As I watch a morning program in Xiamen China about how we should take care of our heart, I can’t help but wonder how much success elephant conservation success would have if all the stakeholders were to approach this issue positively ready to reason with each other. The blame game that has been going on lately has only led to more elephants been killed. The heart of solving the crisis elephants are facing is by willful participation and respect for each other’s cultures. Last evening, after presentations by my colleagues and I, one listener approached us after all the people had asked all their questions. He said that he wanted to talk to us briefly. When he started talking, we could only look at each other in awe. The kind of network he has within this part of the country is so big that if we were to engage and other people from this region positively, a lot of good results would be achieved. He shared his thoughts after following the presentations.
@@ -54,7 +52,5 @@ As I watch a morning program in Xiamen China about how we should take care of ou
 He gave his advice on the approach that was been followed. Thinking about it, he made a lot of sense. He asked a rhetorical question: What is the difference between a cat and an elephant? He plainly said that in the Chinese culture, people generally do not have an attachment to animals as westerners have. Understanding this, we would be in a position to tackle the elephant poaching crisis in a better way. He advised that the economic effect of loss of elephants should be brought out in the advertisements that are made.
 
 For people to stop buying ivory, they have to understand the reason why. The reason has to be something the people connect with. China is a country focused on economic growth. Anything that would ruin a country’s economy would obviously matter to the Chinese people. Therefore, the economic effect on African economies which heavily rely on tourism to build their economy would appeal to the Chinese. This could easily make the government more committed. Do you agree?
-
-&nbsp;
 
 **注：Christopher Kiarie** 是环保机构WildlifeDirect的项目翻译，是该机构Hands Off Our Elephants倡导项目的中文翻译。他同时也一直在追踪肯尼亚的野生动物盗猎的犯罪案件。他在肯尼亚莫伊大学（Moi University）学习旅游业和野生动物管理专业，主修法律与政策、基于社区的保护、野生动物管理利用方向。他也曾在重庆师范大学学习中文，拥有高级中文证书（Advanced Certificate in Mandarin）。

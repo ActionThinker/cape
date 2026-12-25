@@ -21,17 +21,15 @@ tags:
   - 赵轩
 
 ---
-<p style="text-align: left;" align="center">
+<p>
   by 赵轩
 </p>
 
-<p style="text-align: left;" align="center">
+<p>
   （<a href="http://blog.renren.com/blog/237370372/707569656?frommyblog">2011.01.16</a>）
 </p>
 
 据说我一直懒得更新自己的近况，那么我决定今天写一篇流水账，写写一个不典型的船上的教学日里我都在做些什么。
-
-&nbsp;
 
 1月15日，B1 day（第一个B教学日）。经纬度不详。船速不详。明日到达Dominica。
 
@@ -92,7 +90,5 @@ tags:
 23:46 Library。我终于完成了今天的流水账，困得已经死去活来。赶紧上网，也算是在SAS开始后更新一次。
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][1]》
-
-&nbsp;
 
  [1]: http://www.capechina.org/2011/07/diaries-zhaoxuan/

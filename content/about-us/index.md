@@ -11,7 +11,7 @@ duoshuo_thread_id:
   - "1167873763232973724"
 
 ---
-<div style="margin-bottom:5px">
-  <strong> <a href="//www.slideshare.net/actionthinker/cape-hi-capecomintroducaition" title="CAPE (hi cape.com)introducaition" target="_blank">CAPE (hi cape.com)introducaition</a> </strong> from <strong><a href="//www.slideshare.net/actionthinker" target="_blank">actionthinker</a></strong>
+<div>
+<strong> <a href="//www.slideshare.net/actionthinker/cape-hi-capecomintroducaition" title="CAPE (hi cape.com)introducaition" target="_blank">CAPE (hi cape.com)introducaition</a> </strong> from <strong><a href="//www.slideshare.net/actionthinker" target="_blank">actionthinker</a></strong>
 </div>
 

@@ -20,16 +20,16 @@ tags:
   - 高冰倩
 
 ---
-<p style="text-align: right;">
+<p>
   * 欢迎通过邮件与高冰倩交流：susie.rebecca301@gmail.com
 </p>
 
-<p style="text-align: right;">
-  嘉宾：高冰倩Susie   采访：宁欣
+<p>
+  嘉宾：高冰倩Susie   采访：宁欣
 </p>
 
-<p style="text-align: center;">
-  <strong>勇往直前，斯里兰卡之路</strong>
+<p>
+<strong>勇往直前，斯里兰卡之路</strong>
 </p>
 
 A: Susie, 你是通过什么渠道前往Sri Lanka呢？
@@ -40,8 +40,6 @@ Susie:
 
 我参加的是一个叫做AIESEC的国际非盈利学生组织在斯里兰卡分会举办的青年领导力发展项目，当时筛选流程总共持续了一个多月，最终当斯里兰卡总会的人力资源总监Hatim给我发来祝贺邮件的时候，真有种媳妇熬成婆的感觉=P有若看到一扇神秘的大门在向我缓缓打开，通过缝隙透射出的耀眼的光芒以及隐藏其后的未知的风险和挑战对我来说都有着极大的诱惑力。于是就这样开始了我的“穿越时空”（从冬天到夏天）、改变生命轨迹的斯里兰卡之行。
 
-&nbsp;
-
 A:当时为什么选择了斯里兰卡？
 
 Susie:
@@ -50,12 +48,12 @@ Susie:
 
 在决定要申请斯里兰卡项目的前一个月，我还在准备着新西兰的签证材料，当时我已经通过面试获得了新西兰的一个实习机会，我将在北半球的冬天前往南半球的夏天度过我一个月的寒假，不仅刚好避开了寒冷的冬天，且是新西兰最佳的旅游季节，奥克兰舟楫横阵的港湾，散落着如同珍珠般的零星岛屿和沉睡的朗伊托托火山都令我无比兴奋和向往。然而，仅仅新西兰繁冗的签证政策就当头给泼了一盆冷水，时间已成为奢侈品的我根本没有条件去打这场持久战。
 
-<p style="text-align: left;">
+<p>
   就在我为不得不放弃这个天堂般的国度而跌落低谷的时候，另一片人间净土却悄然靠近了。当我看到官方发布的青年领导力发展计划招募顾问时，我似乎在瞬间接收到了宇宙的神秘能量发出的信息——<strong>上一次的错过也许是为了这一次更完美的相遇</strong>——我的AIESEC工作经验、对NGO（非政府组织）和非盈利组织的热情以及想要实践的决心已经足够支持我去为斯里兰卡的青年人领导力发展出了一份力，于是我便毫不犹豫地申请了。
 </p>
 
-<p style="text-align: center;">
-  <strong>突破困难，力量来源于内心</strong>
+<p>
+<strong>突破困难，力量来源于内心</strong>
 </p>
 
 A: Susie，在Sri Lanka, 你的主要工作内容是什么？
@@ -68,18 +66,14 @@ Susie:
 
 于是便有了后面的故事。
 
-&nbsp;
-
 A: 在工作中，你觉得印象最深刻的事情是？你有遇到什么困难吗？
 
 Susie:
 
 说到工作，那可真是一把辛酸一把泪呀。在这样一个美丽的岛国，秀丽的水土养出斯里兰卡人慵懒闲散的生活态度。刚与科伦坡Kaleniya大学的AIESEC管理层团队接触的时候，他们的工作态度让我甚是震惊。在过去一年培养的工作思维严谨、习惯快速生活节奏和工作追求专业的我看来，他们每日是能做就做、不想做就不做、总把娱乐、生活闲杂放置优先的工作习惯让我甚是不满。我决心改变这种状况。然而，无论我怎么努力跟他们强调“professional（专业）”、“regulations（制度）”和“team spirit（团队精神）”的重要性，无论每次会议时他们是怎么微笑接受点头称是，会议时间一过，这五个人呈现给我的就是懒懒散散的样子，好似一盘散沙，怎么都找不到能将他们凝聚起来的恰到好处的**那捧水**。
 
-&nbsp;
-
-<p style="text-align: center;">
-  <strong>涅槃与收获，且行且珍惜</strong>
+<p>
+<strong>涅槃与收获，且行且珍惜</strong>
 </p>
 
 A：你是怎样解决在工作中遇见的困难的呢？
@@ -104,29 +98,27 @@ Susie:
 
 Life is all about experiencing. 人生在于经历。我不知道我的前方有什么，但我愿意带着感恩的心去体验所有。
 
-<p style="text-align: left;">
+<p>
   且行且珍惜。
 </p>
 
-<p style="text-align: left;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/115.jpg"><img class="aligncenter size-medium wp-image-1822" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/115-201x300.jpg" alt="" width="201" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/115-201x300.jpg 201w, https://www.capechina.org/wp-content/uploads/2011/10/115.jpg 351w" sizes="(max-width: 201px) 100vw, 201px" /></a>
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/115.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/115-201x300.jpg" alt="" /></a>
 </p>
 
-<p style="text-align: center;">
+<p>
   宣讲会现场认真的听众。身着AIESEC T-shirt的Susie正在 逐步讲解青年领导力发展计划以及能够提供的海外实习机会。
 </p>
 
-<p style="text-align: center;">
-  <a href="http://www.capechina.org/wp-content/uploads/2011/10/116.jpg"><img class="aligncenter size-medium wp-image-1823" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/116-220x300.jpg" alt="" width="220" height="300" srcset="https://www.capechina.org/wp-content/uploads/2011/10/116-220x300.jpg 220w, https://www.capechina.org/wp-content/uploads/2011/10/116.jpg 311w" sizes="(max-width: 220px) 100vw, 220px" /></a>Susie：“工作伙伴Rakitha，这个两米高的大小伙子瞬间让我显得如此娇小（偷笑:p）”
+<p>
+<a href="http://www.capechina.org/wp-content/uploads/2011/10/116.jpg"><img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/116-220x300.jpg" alt="" /></a>Susie：“工作伙伴Rakitha，这个两米高的大小伙子瞬间让我显得如此娇小（偷笑:p）”
 </p>
 
-[<img class="aligncenter size-medium wp-image-1824" title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/117-300x222.jpg" alt="" width="300" height="222" srcset="https://www.capechina.org/wp-content/uploads/2011/10/117-300x222.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/10/117.jpg 401w" sizes="(max-width: 300px) 100vw, 300px" />][2]
+[<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/10/117-300x222.jpg" alt="" />][2]
 
-<p style="text-align: center;">
+<p>
   教室宣传时饶有兴趣的大学生们（老师特别友善和支持）
 </p>
-
-&nbsp;
 
  [1]: http://blog.renren.com/blog/bp/QmaFlFVuBj
  [2]: http://www.capechina.org/wp-content/uploads/2011/10/117.jpg

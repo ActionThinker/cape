@@ -21,7 +21,7 @@ tags:
   - 董笑芸
 
 ---
-<h2 id="第五封来自斐济的信" style="text-align: center;">
+<h2 id="第五封来自斐济的信">
   第五封来自斐济的信
 </h2>
 
@@ -47,11 +47,9 @@ tags:
 
 2016.3.24
 
-&nbsp;
-
 * * *
 
-<h2 id="我给笑芸的第四封回信" style="text-align: center;">
+<h2 id="我给笑芸的第四封回信">
   我给笑芸的第四封回信
 </h2>
 
@@ -66,7 +64,7 @@ tags:
 对于旅行的体验和感受，曾经看见过一只广告，我把它分享给你，开启你下一段营地体验和旅程。
 
 > What is a journey? 何为旅行?
-> 
+>
 > A journey is not a trip. 旅行不是一次出行。
 
 > It’s not a vacation. 也不只是一个假期。
@@ -88,7 +86,6 @@ tags:
 > The journey is life itself. 生命本身就是一场旅行。
 
 > Where will life take you? 生命将引领你去向何方？
-
 
 露
 

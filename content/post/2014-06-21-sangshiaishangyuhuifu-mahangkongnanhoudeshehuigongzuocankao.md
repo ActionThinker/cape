@@ -22,7 +22,7 @@ tags:
   - 马航MH370
 
 ---
-<p style="text-align: center;">
+<p>
   文/周舒
 </p>
 
@@ -84,7 +84,7 @@ _**如何判断自己或他人是否正在经历丧失哀伤呢？可以尝试�
 
 **丧失哀伤的恢复**
 
-**       ** 研究人员曾对丧失哀伤者进行调查，要他们说出在他们经历丧失之后，怎样的语言才产生帮助作用，研究发现在总共141种表达里，只有19种表达对丧失哀伤的愈合有帮助。以下罗列出其中的一部分。
+**       ** 研究人员曾对丧失哀伤者进行调查，要他们说出在他们经历丧失之后，怎样的语言才产生帮助作用，研究发现在总共141种表达里，只有19种表达对丧失哀伤的愈合有帮助。以下罗列出其中的一部分。
 
 第一，“我无法想象你的感受”或者“我难以想象这带给你的心碎（或痛苦、绝望、沮丧等）”。每段关系都是独一无二的，所以每一个丧失哀伤者都是独特的，旁人永远不能知道他们到底是怎样的感觉。这种表达方式既真实，又不会触怒或冒犯丧失哀伤者。
 
@@ -102,12 +102,10 @@ _**如何判断自己或他人是否正在经历丧失哀伤呢？可以尝试�
 
 值得一提的是，丧失在每个人的生活中几乎都是无法完全避免的。致力于丧失哀伤恢复的研究，其价值和意义在于令我们掌握相关技巧，从而更好地应对人生中的丧失。这些技巧在人们的孩提时代就应当被教授，就像教他们如何面对和应对生活中其他的变化和困难一样。丧失哀伤恢复不是一件容易的事，它是通过丧失哀伤者一系列微小而正确的选择而逐步实现的。要帮助丧失哀伤者走上恢复之路，要求当事人和有心帮助他们的人具有高度专注而开明的思想，同时帮扶者还需具有强烈的意愿和很大的勇气。而这些，正是社工的责任和优势所在。
 
-&nbsp;
-
 _**参考资料**_
 
-&#8211; James, John W. <span id="877bdc6a-d00b-4110-bc98-ccd5d4502e09" class="GINGER_SOFTWARE_mark"><span id="db781bca-025b-4655-be37-4240acbf5692" class="GINGER_SOFTWARE_mark">and</span></span> Friedman, Russell P. The Grief Recovery Handbook, 20<sup><span id="f1973148-2246-4a6a-bc44-4d40f2ea6269" class="GINGER_SOFTWARE_mark"><span id="022a06db-d20f-4ca6-a23c-d22cbcafb67b" class="GINGER_SOFTWARE_mark">th</span></span></sup> Anniversary Expanded Edition. New York: Harper-Collins, 2009.
+&#8211; James, John W. <span id="877bdc6a-d00b-4110-bc98-ccd5d4502e09"><span id="db781bca-025b-4655-be37-4240acbf5692">and</span></span> Friedman, Russell P. The Grief Recovery Handbook, 20<sup><span id="f1973148-2246-4a6a-bc44-4d40f2ea6269"><span id="022a06db-d20f-4ca6-a23c-d22cbcafb67b">th</span></span></sup> Anniversary Expanded Edition. New York: Harper-Collins, 2009.
 
-&#8211; Kaprio, Jaako, MD; Koskenvuo, Markku, MD; and Rita, Helo, MPolSc. “Mortality after Bereavement: A Prospective Study of 95,647 Widowed Persons.” American Journal of Public Health 77.3 (1987): 283-287.
+&#8211; Kaprio, Jaako, MD; Koskenvuo, Markku, MD; and Rita, Helo, MPolSc. “Mortality after Bereavement: A Prospective Study of 95,647 Widowed Persons.” American Journal of Public Health 77.3 (1987): 283-287.
 
-&#8211; Wakefield, Jerome C., PhD, DSW; Schmitz, Mark F., PhD; First, Michael B. MD; Horwitz, Allan V., PhD.“Extending the Bereavement Exclusion for Major Depression to Other Losses: Evidence from the National Comorbidity Survey.” Arch Gen Psychiatry64.4 (2007):433-440.
+&#8211; Wakefield, Jerome C., PhD, DSW; Schmitz, Mark F., PhD; First, Michael B. MD; Horwitz, Allan V., PhD.“Extending the Bereavement Exclusion for Major Depression to Other Losses: Evidence from the National Comorbidity Survey.” Arch Gen Psychiatry64.4 (2007):433-440.

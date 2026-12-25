@@ -19,7 +19,7 @@ categories:
   - 编辑推荐
 
 ---
-<p align="center">
+<p>
   文/黄泓翔
 </p>
 
@@ -29,7 +29,7 @@ categories:
 
 “中国人一般都是买象牙，黑木和一些其他动物制品，像玳瑁制品，牛羊角制品等。”一个非洲小贩告诉我他的观察。
 
-[<img class="alignnone size-full wp-image-8007" alt="1A95168A-8454-470C-9B15-290E6667786A" src="https://www.capechina.org/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg" width="601" height="450" />][1]
+[<img alt="1A95168A-8454-470C-9B15-290E6667786A" src="https://www.capechina.org/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg" />][1]
 
 “大家都买这些，其他的我们不懂。”老王，马普托一个中资建筑公司的员工这么告诉我。当我向店主询问一个用果壳制作的精巧工艺品价格时，老王表示他不了解这些东西的行情。相反，对于象牙制品，如何判别真伪，不同的成色价格应该是多少，他非常熟悉。他告诉笔者，其他的那些东西，他不懂，也不太发现有中国人懂或想懂的。
 
@@ -63,12 +63,8 @@ categories:
 
 “如果你们喜欢象牙，为什么不直接来非洲看活着的大象呢？”一个当地友人不解地问过我。
 
-&nbsp;
-
-English Version at <span style="color: #ff0000;"><a href="http://chinaopenmic.com/for-the-chinese-africa-only-has-ivory/"><span style="color: #ff0000;">ChinaOpenMic</span></a></span>: FOR US CHINESE, DOES AFRICA ONLY HAVE IVORY?
+English Version at <span><a href="http://chinaopenmic.com/for-the-chinese-africa-only-has-ivory/"><span>ChinaOpenMic</span></a></span>: FOR US CHINESE, DOES AFRICA ONLY HAVE IVORY?
 
 _This investigation by the Oxpeckers Centre for Investigative Environmental Journalists was supported by the Forum for African Investigative Reporters and the Wits China-Africa Reporting Project_
-
-&nbsp;
 
  [1]: https://www.capechina.org/wp-content/uploads/2013/12/1A95168A-8454-470C-9B15-290E6667786A.jpg

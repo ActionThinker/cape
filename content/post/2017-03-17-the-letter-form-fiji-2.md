@@ -26,7 +26,7 @@ tags:
 ---
 > 只有当你真正打开自己的时候，你才会感受到不同国家文化的独特性。
 
-<h3 id="第二封来自斐济的信" style="text-align: center;">
+<h3 id="第二封来自斐济的信">
   第二封来自斐济的信
 </h3>
 
@@ -69,7 +69,5 @@ Good night,I love you.
 露
 
 2016.3.21
-
-&nbsp;
 
 文/ActionThinker

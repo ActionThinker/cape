@@ -22,9 +22,9 @@ tags:
   - 返乡青年
 
 ---
-[<img class="size-full wp-image-8494 aligncenter" alt="b8c994326_副本" src="https://www.capechina.org/wp-content/uploads/2014/03/b8c994326_副本.jpg" width="500" height="347" srcset="https://www.capechina.org/wp-content/uploads/2014/03/b8c994326_副本.jpg 500w, https://www.capechina.org/wp-content/uploads/2014/03/b8c994326_副本-300x208.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" />][1]
+[][1]
 
-<p style="text-align: center;">
+<p>
   文/裴大条
 </p>
 

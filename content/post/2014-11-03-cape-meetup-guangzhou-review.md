@@ -20,27 +20,27 @@ tags:
   - 广州
 
 ---
-<p style="text-align: center;">
+<p>
   文/周亦呆
 </p>
 
-<p style="text-align: left;">
+<p>
   2014年10月25日，我们在广州淘金的乐岛共建培训室举行了一次CAPE Meetup。关于这次meetup的主题我们想了很久，在一个大学生的角度来讨论如何make a change确实是不容易的。后来灵机一动，想到在大学两年中经过各种经历的洗练，每个人的心路历程都不一样，每个人尝试去改变世界的梦想都各有不同。而大学最后的两年里，就是破蛹而成的过程。于是我们决定以此为题，从探寻过往经历到明确前路这个方面来进行这次meetup。
 </p>
 
-<p style="text-align: left;">
-  <strong>Part1：自我介绍+破冰环节</strong>
+<p>
+<strong>Part1：自我介绍+破冰环节</strong>
 </p>
 
-<p style="text-align: left;">
+<p>
   当天到达场地后我们被高科技绑架了一下，这次meet up的开始时间稍微推后了一点。下午2:50，活动正式开始。由于这次的参与者多为在校的学生群体，我们在自我介绍时采取了“席地围圈而坐”的形式，既让大家更加“接地气”之余，也让现场的气氛更加轻松，创造让人能够畅所欲言的环境。
 </p>
 
-<img class="" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RbPq/medium.jpg" alt="1" width="612" height="344" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RbPq/medium.jpg" alt="1" />
 
 而破冰游戏我们针对大三大四学生需要寻找实习，工作的这个情况，设计了一个类似“你画我猜”的小游戏，模拟了在寻找岗位时投递简历这个环节。活动结束前资深猎头Banny对游戏进行了解释之余，也给出了例如简历中需要确切的数字信息等等在撰写简历时需要注意的事项，相信能对参加的小伙伴有一定帮助。
 
-<img class="" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RKLD/medium.jpg" alt="2" width="610" height="813" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RKLD/medium.jpg" alt="2" />
 
 **Part2：小组讨论分享环节**
 
@@ -56,7 +56,7 @@ tags:
 
 第五位小伙伴李文聪，参与挑战杯创业比赛，一步步走来，现在已经准备国赛冲金。从最初的各学院跑教授找专利产品，到组成一个现在包括有暨大、广外、华农和广工等等几大高校成员的团队，文聪同学一直为这个项目鞠躬尽瘁。“组成一个从战略、运营、营销、人力、财务、管理、设计和技术角度来说都完美的队伍其实很难，当初各处跑找项目更难。模拟真创业，也就是一句话就可以进行。“他说，流过血的都不会觉得痛。现在到了能冲国奖这个地步确实不易，可是回头看这次一句话就拼命的比赛，好像也没有看上去那么痛苦。”他现在在团队里主要是负责品牌理念设计，包装推广营销和企业VI设计。他说他最想做的就是包装推广营销，这次比赛说实话也是给了他一次实践的机会。
 
-<img class="" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RBh2/medium.jpg" alt="3" width="608" height="344" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RBh2/medium.jpg" alt="3" />
 
  **Part3：小圆桌讨论**
 
@@ -64,7 +64,7 @@ tags:
 
 经过一场小小的讨论，我们发现有不少的小伙伴已经找到了自己要走的那条路：骑行到西藏的王浩同学爱上了跑步，正在组建做跑步APP的小团队；经过公益间隔年洗礼的二师兄将目标的投向了科技媒体，让大众理解科技大概是一个锅炉男最大的愿望；从大一开始就做新媒体公益营销的余镛仪觉得这是公益的一个新方向所以决定要一直走下去；放弃了做法学狗的周亦君加入了斗比网正尝试着成为一个soft change maker……也有对自己未来感到迷惘的小伙伴，斗比网的导师Banny在现场已经给予了这些迷路的小伙伴们一些指引，大家也面对面加了微信群约好了以后要在一起好好为梦想打拼。
 
-<img class="" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RvxQ/medium.jpg" alt="4" width="609" height="342" /> 
+<img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RvxQ/medium.jpg" alt="4" />
 
  **Part4：总结，反馈收集**
 
@@ -72,4 +72,4 @@ tags:
 
 最后的最后——召集人还没有说完的话：说实话这次的meet up有很多不足的地方，也未尽能达到我一开始想要达到的“心灵的碰撞”，所以对各位参与者说一声谢谢，谢谢你们对我的包容。最后是通过这次meet up能够认识这么一群能说会道跟我一样呆萌爱笑的小伙伴真的非常开心，欢迎大家随时骚扰我XD！
 
-&nbsp;
+ 

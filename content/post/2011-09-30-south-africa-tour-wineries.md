@@ -40,19 +40,15 @@ by 赵轩
 
 然后，还趁着大家不注意，跑进了葡萄种植园和果农聊天，围观矮矮的葡萄树~
 
-&nbsp;
-
 好困，就不废话了。说两点今天的番外篇：
 
-1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img class="aligncenter size-medium wp-image-1706" title="2" src="http://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg" alt="" width="342" height="118" srcset="https://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg 300w, https://www.capechina.org/wp-content/uploads/2011/09/22.jpg 561w" sizes="(max-width: 342px) 100vw, 342px" />][1]
+1. 虽然美国人多数很胖，但skinny blonde就是skinny blonde。[<img title="2" src="http://www.capechina.org/wp-content/uploads/2011/09/22-300x104.jpg" alt="" />][1]
 
 左图右数第三个是我们的extended family mum，气场惊人。大概比我高一点。第一天参加pizza party的时候我穿着拖鞋就过去了，完全被其气场镇住——披肩连衣裙高跟鞋，保守估计也要比我高一头，我心里暗暗尖叫，“so goreous!”
 
 顺便放一张今天的男生们的照片（右图），两个爱尔兰后裔和一个犹太血统，最左边Hans是我们的extended family father，大概做什么生物科技的企业，据说非常之富有，今天的晚餐和trip都是他买单~
 
 结论是，不要以为美国人胖，你就可以肆意地长胖了，skinny blonde永远是skinny blonde，她们才是抢镜头的人。
-
-&nbsp;
 
 2. 顺便说一点我们的extended family的事情~
 
@@ -82,13 +78,9 @@ Paul今年都快50了，虽然外国人和中国人比起来普遍有点显老�
 
 唔，如果要画人物群像的话，今天显然没时间了——改日，改日再续！
 
-&nbsp;
-
 这篇写得太欢乐了，显得我们在船上跟度假似的……唔，这可不行，我们在船上的生活是很严肃滴！所以，我决定最近要写一篇严肃的东西，讨论我最近一直在思考的国人的美国迷信，和高尚表象下掩饰的美国虚伪性……这个题目太大了……改日，改日再续，我先睡去~
 
 祝大家开学愉快~
-
-&nbsp;
 
 赵轩 SAS环球游学 《[追寻生命之光&#8211;环球游学，那些并不遥远的故事][2]》
 

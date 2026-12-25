@@ -23,7 +23,7 @@ tags:
   - 跨文化沟通
 
 ---
-<h3 style="text-align: center;">
+<h3>
   第七封来自斐济的信
 </h3>
 
@@ -61,7 +61,7 @@ Ani是我这一周的Coordinator，带我完成教学任务，幼儿园都是4-5
 
 * * *
 
-<h3 id="我给笑芸的第六封回信" style="text-align: center;">
+<h3 id="我给笑芸的第六封回信">
   我给笑芸的第六封回信
 </h3>
 

@@ -35,15 +35,13 @@ tags:
 
 By Rebecca 《Incredible India-行者无疆，梦开始的地方》
 
-&nbsp;
-
-本文链接： <http://www.capechina.org/2011/09/incredible-india-2/>  
-欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][1] **。
+本文链接： <http://www.capechina.org/2011/09/incredible-india-2/>
+欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][1] **。
 
 阅读更多Rebecca的经历：[Incredible India &#8212; 行者无疆，梦开始的地方][2]
 
-您可以通过RSS阅读器[订阅][3]“CAPEchina”的文章：  
-<http://feed.feedsky.com/capechina>  
+您可以通过RSS阅读器[订阅][3]“CAPEchina”的文章：
+<http://feed.feedsky.com/capechina>
 欢迎发表评论，参与“[CAPEchina][4]”的讨论，或者在[新浪微博][5]|[人人][6]|[豆瓣][7]上面关注我们。
 
  [1]: http://weibo.com/rebeccawanyi

@@ -23,31 +23,28 @@ tags:
   - 秦潇越
 
 ---
-<p style="text-align: center;">
+<p>
   文/秦潇越
 </p>
 
-<p style="text-align: center;">
+<p>
   编辑/杨帆
 </p>
 
-<embed width="480" height="400" type="application/x-shockwave-flash" src="http://player.youku.com/player.php/sid/XNTY0NDc1NzY0/v.swf" allowfullscreen="allowfullscreen" quality="high" align="middle" allowscriptaccess="always">
+<embed type="application/x-shockwave-flash" src="http://player.youku.com/player.php/sid/XNTY0NDc1NzY0/v.swf" allowfullscreen="allowfullscreen" quality="high" allowscriptaccess="always">
 </embed>
 
-  
 青年空间是一个可订制的活动空间，一个实体的社交平台，是家庭和工作之外的第三空间。在这里，可以举办各种兴趣，各种形式的活动。让志同道合的人更容易的找到彼此，再一起做一些有意思，有意义，且更贴近内心的事。青年空间不仅针对青年人。我们对青年的定义是：爱家、爱生活、爱世界。
 
 这是一个如何让自己内心饱满起来的过程。SS青年空间会精心挑选有启发性，并且真诚的活动。让每个storyteller都能够在这里绽放自我，让每个参加活动的人都从心受益，让人敢于心怀梦想。生活中有越来越多的抱怨，其实归根结底抱怨的是自己当初没能实现那个结合了你对这个世界美好愿景的理想。生活是自己的事，理想是自己的事。但每个人做好自己的事，每个人内心饱满，这个世界会慢慢回到你曾经相信的模样。
 
-<div style="width: 610px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZFWrbY7/Qjvpm.jpg" alt="ss首次摄影分享体验活动" width="600" height="600" /></p> 
-  
-  <p class="wp-caption-text">
-    ss首次摄影分享体验活动
-  </p>
-</div>
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZFWrbY7/Qjvpm.jpg" alt="ss首次摄影分享体验活动" /></p>
 
-&nbsp;
+<p>
+    ss首次摄影分享体验活动
+</p>
+</div>
 
 SS青年空间7月18日发出第一条推送，7月20日做了第一次活动“为你伴奏”，昨天8月6日，“SS的朋友们”微信群建立。青年空间到底是个什么东西，很难三言两语讲清楚。而随意贴几个标签，也容易被歪曲和误读。但在这里，我有一个信念：你可以离想要的生活更进一步。
 
@@ -59,43 +56,37 @@ SS青年空间7月18日发出第一条推送，7月20日做了第一次活动“
 
 所以，现在是要创造一个心中的世界，是要让理想在现实中绽放，要让人习惯性的看到憧憬感而不是恐惧感。而要这么做，你必须看到更多正面的画面，必须相信，生活是简单的。而这一切，并不难。因为，你其实不是为了证明什么，你只需要跟随着自己的心就行了。你的心就投射着整个世界。心简单，世界就简单。
 
-<div style="width: 610px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZFXLmLR/I45dl.jpg" alt="ss青年空间第一次与半城网合作举办的美食DIY，一起来捏饭团" width="600" height="400" /></p> 
-  
-  <p class="wp-caption-text">
-    ss青年空间第一次与半城网合作举办的美食DIY，一起来捏饭团
-  </p>
-</div>
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZFXLmLR/I45dl.jpg" alt="ss青年空间第一次与半城网合作举办的美食DIY，一起来捏饭团" /></p>
 
-#### 
+<p>
+    ss青年空间第一次与半城网合作举办的美食DIY，一起来捏饭团
+</p>
+</div>
 
 #### **空间活动 拥抱更多可能性的自己**
 
 半个多月时间，SS青年空间做了4场活动。有唱歌的，摄影的，做植物的。以后还会有画画的，采访的，旅行的，设计的，心理的，还有公开课程等。这些活动的价值，就是想让大家可以离自己感兴趣的活动领域更近一些。我们没有过多的宣传和推广。每到周末，我就会担心会不会没有人过来。但每一场活动，都给我更多憧憬感，给我信念。都是第一次来参加活动的朋友，站在灯光下，说自己好像回到了学生时代自由的感觉；讲述自己的经历，从帝都辗转到魔都的故事；对着手机，看着歌词，认真的唱着喜欢的歌；拿着话筒，好像第一次那么正视自己的故事，唱属于自己的歌。
 
-<div style="width: 610px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZFSdLir/XTQj8.jpg" alt="ss七夕活动" width="600" height="450" /></p> 
-  
-  <p class="wp-caption-text">
-    ss七夕活动——捧在手心的植物
-  </p>
-</div>
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZFSdLir/XTQj8.jpg" alt="ss七夕活动" /></p>
 
-&nbsp;
+<p>
+    ss七夕活动——捧在手心的植物
+</p>
+</div>
 
 SS青年空间不是小资聚集地，不是理想国，不是乌托邦，不是个人主义，不是任何一个标签，因为每一个标签其实多多少少都带着一些偏见，而偏见带来距离感。SS青年空间是就在身边的活动场所，是一个离自己想要的生活状态更近的一个地方。每个人心中都有一个孩子。在孩子的眼里，一切都是简单的，是没有距离感的。他会去做自己感兴趣的事，问自己感兴趣的问题。当一个人说对音乐、艺术、教育、科学、心理……感兴趣时，其实就是像孩子一样，就是单纯的喜欢哼哼、涂涂写写、探索自然、对世界拥有好奇心以及拥有一种天生的表达欲而已。我所创造的SS青年空间，是一个你可以有更多的尝试的地方，在这里看到更多生活的可能，并且在一次次的活动后，可以离自己想要的生活更近，并且有信心过自己想要的生活。每个人这样小小的改变，世界或许会回到你曾经相信的模样。我觉得这也是改变世界。
 
 七夕之夜的第二场“为你伴奏”活动，门口依旧吸引了来来往往带孩子散步的大妈大叔。对面的KTV店里依旧播放着激情的《小苹果》。台上小伙子拿着话筒，讲着自己的故事。这是一个非常混搭的世界。在这个世界里，生活着你和我。一位带着孩子的女士，从门口的地方坐进来，后来让家人接走了孩子，上台去唱了一首歌，还讲述了自己的故事。看，单纯的东西，传递起来并不困难。我们都是生活在这个城市的小人物，耳边是市井之音，心中可以如镜湖水般纯净。表达和感受共鸣，是一种恩赐。感谢那些驻足停留的人。感谢那些真诚分享自己故事的人。只愿生活中再多些这样贴近心灵的时刻。
 
-<div style="width: 610px" class="wp-caption aligncenter">
-  <img src="http://pic.yupoo.com/chenluaihr_v/DZG2OMvq/ODIzC.png" alt="Rusty说想要看更大的世界，从帝都到魔都，生活不能停留。唱了两首歌曲《你怎么舍得我难过》、《新不了情》" width="600" height="450" /></p> 
-  
-  <p class="wp-caption-text">
-    Rusty说想要看更大的世界，从帝都到魔都，生活不能停留。唱了两首歌曲《你怎么舍得我难过》、《新不了情》
-  </p>
-</div>
+<div>
+<img src="http://pic.yupoo.com/chenluaihr_v/DZG2OMvq/ODIzC.png" alt="Rusty说想要看更大的世界，从帝都到魔都，生活不能停留。唱了两首歌曲《你怎么舍得我难过》、《新不了情》" /></p>
 
-#### 
+<p>
+    Rusty说想要看更大的世界，从帝都到魔都，生活不能停留。唱了两首歌曲《你怎么舍得我难过》、《新不了情》
+</p>
+</div>
 
 #### **理想是什么**
 
@@ -109,10 +100,8 @@ SS青年空间不是小资聚集地，不是理想国，不是乌托邦，不是
 
 其实，在我说“我们”的时候，只有我一个人。SS青年空间目前没有一位员工，希望真正对SS青年空间感兴趣并且有执行力的朋友能够加入进来，成为一名SS的Storyteller.
 
-&nbsp;
-
-#### <span style="color: #000000;"><strong> 什么是SS青年空间？</strong></span>
+#### <span><strong> 什么是SS青年空间？</strong></span>
 
 SS-Story Space/Story Studio. 我们相信每个人都是有故事的。每个追求梦想的故事都很美。每一次活动的参与、启发、结交的新朋友都会是那个故事的一部分。我们希望在这里能够埋下梦想的种子，让真实地自我在SS萌芽。同时，SS青年空间也是一个影像工作室。我们寻找无处绽放的梦想。记录它。实现它。用视频短片的方式，传递那些闪烁着星星般光芒的故事。空间地址：上海浦东新区芳草路258号（近7号线芳华路站）
 
-#### **<span style="color: #ff0000;">备注</span>：**本文为SS青年空间创始人为该空间公共号所撰写文章。目前SS青年空间需要活动策划及执行、新媒体运营、活动记录、摄影摄像、剪辑师等方面工作的员工和潜在合作、赞助方。有意者可联系：storyspace@yeah.net
+#### **<span>备注</span>：**本文为SS青年空间创始人为该空间公共号所撰写文章。目前SS青年空间需要活动策划及执行、新媒体运营、活动记录、摄影摄像、剪辑师等方面工作的员工和潜在合作、赞助方。有意者可联系：storyspace@yeah.net

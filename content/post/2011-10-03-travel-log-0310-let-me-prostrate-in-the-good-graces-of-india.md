@@ -21,11 +21,11 @@ tags:
   - 赵轩
 
 ---
-<p style="text-align: left;" align="center">
+<p>
   by 赵轩
 </p>
 
-<p style="text-align: left;" align="center">
+<p>
   （<a href="http://blog.renren.com/blog/0/715857026/">2011.03.11</a>）
 </p>
 

@@ -46,8 +46,6 @@ tags:
 
 在政客忙着吵架，忙着掩饰错误，忙着党派争斗的时候，民众们可以走得更远，做得更好，社会可以更富于弹性。这是我在美国看到的公民社会的建设性力量。
 
-&nbsp;
-
 我的微博：<a href="http://weibo.com/u/2174601124" target="_blank">@不靠谱仔</a>
 
 我的博客：<a href="http://blog.sina.com.cn/u/2174601124" target="_blank">Joy的美国生活</a>

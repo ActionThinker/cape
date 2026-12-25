@@ -22,15 +22,15 @@ tags:
   - 垂死之家
 
 ---
-<h4 style="text-align: center;">
+<h4>
   文/吴小凡
 </h4>
 
-<h4 style="text-align: center;">
+<h4>
   封面图/计雪妮
 </h4>
 
-[<img class="aligncenter size-medium wp-image-9124" src="https://www.capechina.org/wp-content/uploads/2014/05/照片-300x282.jpg" alt="照片" width="300" height="282" srcset="https://www.capechina.org/wp-content/uploads/2014/05/照片-300x282.jpg 300w, https://www.capechina.org/wp-content/uploads/2014/05/照片-1024x965.jpg 1024w, https://www.capechina.org/wp-content/uploads/2014/05/照片-900x848.jpg 900w, https://www.capechina.org/wp-content/uploads/2014/05/照片.jpg 1145w" sizes="(max-width: 300px) 100vw, 300px" />][1]
+[<img src="https://www.capechina.org/wp-content/uploads/2014/05/照片-300x282.jpg" alt="照片" />][1]
 
 简单来说，垂死之家是由病人，修女，义工还有印度女工这四种人组成的，其中当地的女工是特蕾莎修女之家花钱请来的。在这里一般的规律是义工“怕”病人，病人“怕”当地女工，女工“怕”修女。
 
@@ -70,14 +70,8 @@ tags:
 
 多一些宽容，多一些沟通和互相理解，这是这些印度女工们教会我的事。
 
-&nbsp;
-
-<span style="color: #000000;">作者简介：吴小凡，从18岁开始独立背包旅行，曾在拉美留学一年，去过16个国家。提倡负责任的旅行，去的每个国家都会尽量寻找义工机会，以寻求不一样的人生体验。她在云南梅里雪山的青旅当过前台，在越南的孤儿院教过英语，在泰北的农场干过农活，在印度特蕾莎修女之家服务过病人，在斯里兰卡的寺庙做过冥想。联系作者：</span>微信公共账号wuxiaofan426
-
-&nbsp;
+<span>作者简介：吴小凡，从18岁开始独立背包旅行，曾在拉美留学一年，去过16个国家。提倡负责任的旅行，去的每个国家都会尽量寻找义工机会，以寻求不一样的人生体验。她在云南梅里雪山的青旅当过前台，在越南的孤儿院教过英语，在泰北的农场干过农活，在印度特蕾莎修女之家服务过病人，在斯里兰卡的寺庙做过冥想。联系作者：</span>微信公共账号wuxiaofan426
 
 编辑：杨帆
-
-&nbsp;
 
  [1]: https://www.capechina.org/wp-content/uploads/2014/05/照片.jpg

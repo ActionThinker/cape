@@ -31,7 +31,7 @@ tags:
 
 为什么这么说？
 
-<h4 style="text-align: left;">
+<h4>
   “经济基础决定上层建筑”
 </h4>
 
@@ -45,7 +45,7 @@ tags:
 
 此外，从消费的分类上来看，拉美地区的消费意识和能力也属于新兴市场中比较高段位的。拉美家庭在温饱上的花费占家庭总消费的比例明显低于其他发展中国家，而会花费更多的钱在交通、健康、科技和其他上。
 
-[<img class="alignnone wp-image-10347" src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03-1024x302.png" alt="" width="634" height="187" srcset="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03-1024x302.png 1024w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03-300x88.png 300w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03-768x226.png 768w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03.png 1194w" sizes="(max-width: 634px) 100vw, 634px" />][1]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.03-1024x302.png" alt="" />][1]
 
 _摘自世界银行全球消费数据库_
 
@@ -67,8 +67,6 @@ _摘自世界银行全球消费数据库_
 
 举个栗子，近些年在哥伦比亚（拉美第三大国）快速崛起的一些新兴商业模式，正是看准了大众市场性价比的需求，通过供应链升级或互联网模式，大大降低了价格，达到了指数增长。具体的模式在以后的文章中会通过案例详细介绍。
 
-&nbsp;
-
 #### **数字经济或是增长新动力**
 
 前面提到，拉美的消费者在自身需求多样化但手中的可支配收入还有限的时候，亟需高性价比的服务和产品。长久以来，由于生产、生活用品大量依赖进口和多层经销商，拉美市场上不仅商品的品类有限，而且价格不菲，许多稀松平常的通用物品在拉美市场上价格甚至高于美国。稍有品质保障和口碑的产品，都被欧美的品牌长期霸占，一方面选择有限，另一方面服务质量差，因此消费者的转换成本在这个阶段还是比较低的。
@@ -81,7 +79,7 @@ _摘自世界银行全球消费数据库_
 
 我们可以看几个数字：拉美的互联网渗透率达到了57%，远远高于东南亚、南亚、非洲的发展中国家。70%的人口拥有手机通讯服务，移动互联网的普及率超过51%，预计以6.2%的增长率保持增长。智能手机渗透率达到55%，预计2020年将超过70%，移动互联网的数据使用量将以每年超过40%的水平增长。更有数据显示，拉美人平均每天花在移动互联网上的时间在全球处于领先地位，巴西、墨西哥、阿根廷等较大经济体每天平均移动互联网在线3.5小时。
 
-[<img class="alignnone wp-image-10348" src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.25.png" alt="" width="625" height="308" srcset="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.25.png 1010w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.25-300x148.png 300w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.25-768x379.png 768w" sizes="(max-width: 625px) 100vw, 625px" />][2]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.25.png" alt="" />][2]
 
 _全球互联网渗透率分布情况，摘自2017全球数字化报告_
 
@@ -89,11 +87,9 @@ _全球互联网渗透率分布情况，摘自2017全球数字化报告_
 
 除此以外，越来越多的互联网服务开始进入拉美人的生活。除了如火如荼的外卖平台，还有生鲜平台、互金平台、跨境电商、社交电商、移动出行、智能企服等模式，在逐步培养消费者的互联网交易习惯和建立信任。据拉美最大的电商平台Mercado Libre估计，拉美的电商将以每年19%的增长率发展，高于世界平均水平。移动端的发展更快，其中巴西、墨西哥的移动电商用户增长率分别达到42%和64%。
 
-[<img class="alignnone wp-image-10349" src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32-1024x488.png" alt="" width="592" height="282" srcset="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32-1024x488.png 1024w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32-300x143.png 300w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32-768x366.png 768w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32.png 1214w" sizes="(max-width: 592px) 100vw, 592px" />][3]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.32-1024x488.png" alt="" />][3]
 
 _拉美电商增长估计，摘自Mercado Libre投资者报告_
-
-&nbsp;
 
 #### **当下是进入拉美市场的好时机**
 
@@ -101,7 +97,7 @@ _拉美电商增长估计，摘自Mercado Libre投资者报告_
 
 除了市场本身的机遇期，资本的机遇期也掀起了一波小高潮。从2017年以来的近两年，科技/互联网风险投资基金在拉美的注资飞涨，2017年实现翻番，预计2018年的风投投资额将再次翻倍。同时，科技公司的单笔融资数额也在同一时间首次超过1亿美金。除了量变，资本的质量也显著提升，国际资本纷纷入局拉美，包括软银、红杉、Andreessen Horowitz、老虎基金、DST环球、Accel Partners等一批顶级投资机构，以及中国的腾讯、滴滴、复星等。
 
-[<img class="alignnone wp-image-10350" src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42-1024x475.png" alt="" width="604" height="280" srcset="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42-1024x475.png 1024w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42-300x139.png 300w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42-768x356.png 768w, https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42.png 1048w" sizes="(max-width: 604px) 100vw, 604px" />][4]
+[<img src="https://www.capechina.org/wp-content/uploads/2018/11/屏幕快照-2018-11-14-上午10.51.42-1024x475.png" alt="" />][4]
 
 _拉美逐年VC投资额趋势，摘自TechCrunch_
 
@@ -113,17 +109,15 @@ _拉美逐年VC投资额趋势，摘自TechCrunch_
 
 _数据来源与参考：_
 
-_&#8211; World Bank Open Data_  
-_&#8211; World Bank Global Consumption Database_  
-_&#8211; McKinsey Global Institute_  
-_&#8211; Deloitte Global Mobile Consumer Trends_  
-_&#8211; TechCrunch_  
-_&#8211; We are Social & Hootsuite Digital in 2017 Global Review_  
-_&#8211; GSMA The Mobile Economy Latin America and the Caribbean 2017_  
-_&#8211; CSIS China Power_  
+_&#8211; World Bank Open Data_
+_&#8211; World Bank Global Consumption Database_
+_&#8211; McKinsey Global Institute_
+_&#8211; Deloitte Global Mobile Consumer Trends_
+_&#8211; TechCrunch_
+_&#8211; We are Social & Hootsuite Digital in 2017 Global Review_
+_&#8211; GSMA The Mobile Economy Latin America and the Caribbean 2017_
+_&#8211; CSIS China Power_
 _&#8211; Mercado Libre Investor Report_
-
-&nbsp;
 
 **作者简介：**栗鹓，浪迹中国和拉丁美洲的互联网创投从业人员，全球创投集团Polymath Ventures创业设计师，前泛美开发银行基金管理顾问。中英西三语自由切换，拉美Culture和Nature的资深粉，中拉合作的践行者。南美洲、中美洲、加勒比跑了个遍，目前常驻拉美创新之都哥伦比亚。
 

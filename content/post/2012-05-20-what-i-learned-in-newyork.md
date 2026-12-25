@@ -25,11 +25,9 @@ tags:
   - 纽约
 
 ---
-<p style="text-align: center;">
+<p>
   文/李东
 </p>
-
-&nbsp;
 
 来纽约九个月，每一天都获得新知和新体悟。比起初来的时候，心智上已有一个飞跃。这两天进行一个大反思，把所有悟到的东西总结出来，作为心路历程和自我提醒。
 
@@ -51,7 +49,7 @@ tags:
 
 **Be professional.**“专业性”是美国学术和工作环境下的基本要求。所有的职业或学术活动都有设定好的标准和期望——对于做学问的严谨态度，领域知识的把握程度，实践操作的熟悉程度，行业术语和惯行。我是一个在任何领域都不够专业的人——钢琴、表演、剧本写作、体育运动项目、甚至是教学，经常感觉到以一个业余者的身份出现在专业者的场合所受到的“排挤”和“鄙视”。没有实力，是没有用的，两句话讲完，专业的人就知道你有几斤几两了。不过我也知道，一切都需要时间来积淀，只是美国社会对专业性的高要求逼迫着我以更快的方式让自己成为专业人士。一个人很难在很多领域都很专业，所以我现在只选择专注于幼儿教育领域的课程和教学。每个行业也有特定的职业规范，比如虽然小孩子很可爱总让我想狠狠地亲一口但是作为教师的绝对不能这样做。在什么场合说什么话做出什么行动也是专业性的要求，说话做事前一定要经过大脑思考，专业的人没有一句多余的话，而且是用逻辑和理性而不是情绪来指导自己的行动。
 
-**Everything comes with a price.** “一切都有代价”，这是老生常谈了。用金钱换时间，用时间换金钱，牺牲原则取得利益，牺牲健康获得成就……只是有时候，我们容易忽略隐性成本，拿人手短还觉得自己捡了便宜，其实现在没付出的，都变成了人情债。混迹纽约社交场合，学到重要的道理是无功不受禄，受禄必问“Is there anything I can do for you?”虽然人性当中总有那种一有机会就占人便宜的倾向，但是公平交易永远是最安全的。反过来说，No pains no gains.一份付出一份回报。美国社会是公平的，用心备课，认真教书，学生有进步，校长和其他老师都会看在眼里。过程合理，结果也会合理。
+**Everything comes with a price.** “一切都有代价”，这是老生常谈了。用金钱换时间，用时间换金钱，牺牲原则取得利益，牺牲健康获得成就……只是有时候，我们容易忽略隐性成本，拿人手短还觉得自己捡了便宜，其实现在没付出的，都变成了人情债。混迹纽约社交场合，学到重要的道理是无功不受禄，受禄必问“Is there anything I can do for you?”虽然人性当中总有那种一有机会就占人便宜的倾向，但是公平交易永远是最安全的。反过来说，No pains no gains.一份付出一份回报。美国社会是公平的，用心备课，认真教书，学生有进步，校长和其他老师都会看在眼里。过程合理，结果也会合理。
 
 **Be cool with praise.**外表美丽的人，容易浮躁，被这个世界夸奖一下，就飘飘然不知今夕几何年，更可恨地是，还会不停地期待更多的夸奖，渴望更多的关注，忘记自己的内在还是多么虚空。对能力和成就上的赞扬也需要小心。美国人喜欢赞扬别人，因为他们提倡以鼓励带动积极的进步，我的Mentor对我“纰漏百出”的教学满口表扬，我的教授给我的并不十分出彩的论文给很高的评价。人容易被这样的夸赞冲昏头脑，忘记自己到底是有几斤几两，忘记自己前路有多艰险，任务有多艰巨，所以我总是很小心，扪心自问自己的付出和实力，自己踏实，才是真的踏实。
 
@@ -75,7 +73,7 @@ Y**ou can be original and empowered at the same time.**这是我个人长期以�
 
 **Hold on to your bottom line.**这是一个“坏人”当道的世界，每一场相遇都是一场博弈，博弈的过程是不断试探对方的底线，你永远不能完全掌握你对手的全部，因此也不要开诚布公地让对手知道你的全部。坚守底线也许并不能让我立刻快乐起来，但却可以让我们获得尊严，而尊严才是最终的快乐。
 
-**Keep going, don’t settle. **每天都充满挑战，所以不能停止战斗。休息久了，后面地人会追上来。在没完成一件事情之前，不要去想鲜花、掌声和回报。淡化成就和光环，最好的作品是下一个。不断思考自己能给这个世界带来什么，目标不能不止于“表现良好”，而应该是“我真正被需要”。** **
+**Keep going, don’t settle. **每天都充满挑战，所以不能停止战斗。休息久了，后面地人会追上来。在没完成一件事情之前，不要去想鲜花、掌声和回报。淡化成就和光环，最好的作品是下一个。不断思考自己能给这个世界带来什么，目标不能不止于“表现良好”，而应该是“我真正被需要”。** **
 
 **Don’t repeat your mistakes.**错误是最好的老师的之一，但犯错误是有成本的。其实我们能犯的错误是有限的，大部分时候，我们只不过在犯同样的错误。不要说去做多少正确的事情，能不重复犯错已经很不容易。所以，总结很重要——在我们每天大量遗忘的过程中，不能遗忘的是那些不可以再犯的错误。
 
@@ -87,15 +85,11 @@ Y**ou can be original and empowered at the same time.**这是我个人长期以�
 
 附上新做的模型——人生就是trial-and-error。我无法在第一次尝试就顺利无误地使所有五边形各边颜色不同，或者所有五边形各边和相等，但trial-and-error可以让我完成最终作品。**If you don&#8217;t try, you can&#8217;t fail.**
 
-[<img class="alignnone size-full wp-image-3336" title="1" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/12.jpg" width="580" height="580" srcset="https://www.capechina.org/wp-content/uploads/2012/05/12.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/05/12-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2012/05/12-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/05/12-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][1]
+[][1]
 
-[<img class="alignnone size-full wp-image-3337" title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg" width="580" height="580" srcset="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg 580w, https://www.capechina.org/wp-content/uploads/2012/05/24-290x290.jpg 290w, https://www.capechina.org/wp-content/uploads/2012/05/24-300x300.jpg 300w, https://www.capechina.org/wp-content/uploads/2012/05/24-50x50.jpg 50w" sizes="(max-width: 580px) 100vw, 580px" />][2]
-
-&nbsp;
+[<img title="2" alt="" src="https://www.capechina.org/wp-content/uploads/2012/05/24.jpg" />][2]
 
 注：作者乃哥伦比亚大学教育学院在读研究生，大家可以关注其<a href="http://page.renren.com/601402771" target="_blank">人人公共主页</a>或微博关注[@纽约女教师][3]，获知更多分享。
-
-&nbsp;
 
  [1]: https://www.capechina.org/wp-content/uploads/2012/05/12.jpg
  [2]: https://www.capechina.org/wp-content/uploads/2012/05/24.jpg
