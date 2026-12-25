@@ -1,0 +1,97 @@
+{{- $name := .Params.byline -}}
+{{- $w := dict "posts" slice -}}
+{{- range hugo.Data.writers -}}{{ if eq .name $name }}{{ $w = . }}{{ end }}{{ end -}}
+{{- $posts := $w.posts -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $name }} · 作者 | CAPE 全球青年实践网络</title>
+<meta name="description" content="{{ $name }} 在 CAPE 全球青年实践网络写下的 {{ len $posts }} 篇文章。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/#timeline" | relURL }}">年代</a>
+      <a href="{{ "/#world" | relURL }}">足迹</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/#featured" | relURL }}">精选</a>
+      <a href="{{ "/writers/" | relURL }}" class="is-current">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">作者 · WRITER</p>
+    <h1 class="hero-title">{{ $name }}</h1>
+    <p class="cat-meta">共 {{ len $posts }} 篇文章 · <a href="{{ "/writers/" | relURL }}">全部作者 →</a></p>
+  </section>
+
+  <section class="wrap">
+    {{- if $posts }}
+    <div class="cat-pick-grid writer-few">
+      {{- range first 4 $posts }}
+      {{- $mm := index hugo.Data.posts_meta .u }}
+      <a class="cat-pick" href="{{ .u }}">
+        {{- if $mm }}{{- if $mm.cover }}<figure><img src="{{ $mm.cover }}" alt="" loading="lazy"></figure>{{ end }}{{- end }}
+        <p class="meta">{{ replace .d "-" "." }}</p>
+        <h3>{{ .t }}</h3>
+      </a>
+      {{- end }}
+    </div>
+
+    <ul class="rel-list writer-list">
+      {{- range $posts }}
+      <li class="rel-item"><span class="rel-date">{{ replace .d "-" "." }}</span><a class="rel-title" href="{{ .u }}">{{ .t }}</a></li>
+      {{- end }}
+    </ul>
+    {{- else }}
+    <p class="mp-note">这位作者还没有文章。</p>
+    {{- end }}
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+{{- $desc := "" -}}
+{{- range hugo.Data.archive_home.themes -}}{{ if eq .name $.Title }}{{ $desc = .desc }}{{ end }}{{ end -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} | CAPE 主题 | 全球青年实践网络</title>
+<meta name="description" content="CAPE 主题「{{ .Title }}」：{{ if $desc }}{{ $desc }}，{{ end }}共 {{ len .Pages }} 篇文章。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/#timeline" | relURL }}">年代</a>
+      <a href="{{ "/#world" | relURL }}">足迹</a>
+      <a href="{{ "/categories/" | relURL }}" class="is-current">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/#featured" | relURL }}">精选</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">主题 · THEME</p>
+    <h1 class="hero-title">{{ .Title }}</h1>
+    {{- if $desc }}<p class="lead">{{ $desc }}</p>{{ end }}
+    <p class="cat-meta">共 {{ len .Pages }} 篇文章 · <a href="{{ "/categories/" | relURL }}">全部主题 →</a></p>
+  </section>
+
+  {{- $picks := where .Pages "Params.categories" "intersect" (slice "编辑推荐") -}}
+  {{- if not $picks }}{{ $picks = first 6 .Pages }}{{ end -}}
+  <section class="cat-picks wrap">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>精选</h2>
+      <span class="sec-en">Picks</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    <div class="cat-pick-grid">
+      {{- range first 6 $picks }}
+      <a class="cat-pick" href="{{ .RelPermalink }}">
+        {{- if .Params.featured_image }}<figure><img src="{{ .Params.featured_image }}" alt="" loading="lazy"></figure>{{ end }}
+        <p class="meta">{{ .Date.Format "2006.01.02" }}</p>
+        <h3>{{ .Title }}</h3>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="cat-all wrap">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>全部文章</h2>
+      <span class="sec-en">All</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
+    {{- range .Pages.GroupByDate "2006" }}
+    <div class="cat-yearblock">
+      <h3 class="cat-year">{{ .Key }} <span>{{ len .Pages }} 篇</span></h3>
+      <ul class="cat-ul">
+        {{- range .Pages }}
+        <li><span class="d">{{ .Date.Format "01.02" }}</span><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+    {{- end }}
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

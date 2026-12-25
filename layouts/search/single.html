@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜索 | CAPE 全球青年实践网络</title>
+<meta name="description" content="在 CAPE 全球青年实践网络的 716 篇文章里搜索：标题、摘要、作者、主题、国家。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}" class="is-current">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">搜索 · SEARCH</p>
+    <h1 class="hero-title">找一篇</h1>
+    <p class="lead">在 716 篇文章里，搜标题、摘要、作者、主题或国家。</p>
+  </section>
+
+  <section class="wrap">
+    <form class="search-form" onsubmit="return false;" role="search">
+      <input id="q" type="search" placeholder="试试：间隔年、社会创新、庄巧祎、肯尼亚…" autocomplete="off" aria-label="搜索关键词">
+    </form>
+    <div class="search-hot">
+      <span>试试</span>
+      <a href="{{ "/search/?q=" }}{{ "间隔年" | urlquery }}">间隔年</a>
+      <a href="{{ "/search/?q=" }}{{ "社会创新" | urlquery }}">社会创新</a>
+      <a href="{{ "/search/?q=" }}{{ "返乡青年" | urlquery }}">返乡青年</a>
+      <a href="{{ "/search/?q=" }}{{ "哈佛" | urlquery }}">哈佛</a>
+      <a href="{{ "/search/?q=" }}{{ "肯尼亚" | urlquery }}">肯尼亚</a>
+      <a href="{{ "/search/?q=" }}{{ "庄巧祎" | urlquery }}">庄巧祎</a>
+    </div>
+    <p id="status" class="search-status">载入索引中…</p>
+    <ol id="results" class="search-results"></ol>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="{{ "https://creativecommons.org/licenses/by-nc-nd/4.0/" }}" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var idx = null;
+  var qEl = document.getElementById('q');
+  var st = document.getElementById('status');
+  var rs = document.getElementById('results');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (m) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[m];
+    });
+  }
+
+  function render() {
+    if (!idx) return;
+    var query = (qEl.value || '').trim().toLowerCase();
+    if (!query) {
+      st.textContent = '共 ' + idx.length + ' 篇文章。输入关键词开始搜索。';
+      rs.innerHTML = '';
+      return;
+    }
+    var out = [];
+    for (var i = 0; i < idx.length; i++) {
+      var it = idx[i];
+      var hay = (it.t + ' ' + (it.e || '') + ' ' + (it.a || '') + ' ' + (it.c || []).join(' ') + ' ' + (it.co || []).join(' ')).toLowerCase();
+      if (hay.indexOf(query) >= 0) out.push(it);
+    }
+    st.textContent = '找到 ' + out.length + ' 篇' + (out.length > 100 ? '（显示前 100 条）' : '');
+    var html = '';
+    for (var j = 0; j < out.length && j < 100; j++) {
+      var x = out[j];
+      html += '<li class="sr"><a class="sr-t" href="' + x.u + '">' + esc(x.t) + '</a>' +
+        '<span class="sr-m">' + esc(x.d) + (x.a ? ' · ' + esc(x.a) : '') +
+        (x.c && x.c.length ? ' · ' + esc(x.c.join(' / ')) : '') + '</span>' +
+        (x.e ? '<p class="sr-e">' + esc(x.e) + '</p>' : '') + '</li>';
+    }
+    rs.innerHTML = html;
+  }
+
+  qEl.addEventListener('input', render);
+
+  var p = new URLSearchParams(location.search);
+  if (p.get('q')) qEl.value = p.get('q');
+
+  fetch('{{ "/search-index.json" | relURL }}')
+    .then(function (r) { return r.json(); })
+    .then(function (d) { idx = d; render(); })
+    .catch(function () { st.textContent = '索引载入失败，请刷新重试。'; });
+})();
+</script>
+
+</body>
+</html>

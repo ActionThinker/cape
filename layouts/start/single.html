@@ -1,0 +1,103 @@
+{{- $paths := hugo.Data.start -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从这里开始读 | CAPE 全球青年实践网络</title>
+<meta name="description" content="716 篇文章，从哪读起？CAPE 档案馆为你选了 8 条阅读路径：第一次来、走向世界、间隔年、返乡青年、社会创新、大学、她们、CAPE 的由来。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/start/" | relURL }}" class="is-current">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">从这里开始读 · START HERE</p>
+    <h1 class="hero-title">从这里开始读</h1>
+    <p class="lead">716 篇文章，从哪读起？我们替你选了 8 条路径——每条路，都是一群年轻人当年认真在过的现场。</p>
+  </section>
+
+  <nav class="sg-toc wrap" aria-label="阅读路径">
+    {{- range $paths }}
+    <a href="#{{ .id }}"><i>{{ .num }}</i>{{ .title }}</a>
+    {{- end }}
+  </nav>
+
+  {{- range $paths }}
+  <section class="sg-path wrap" id="{{ .id }}">
+    <header class="sg-head">
+      <span class="sg-num">{{ .num }}</span>
+      <div>
+        <h2>{{ .title }}</h2>
+        <span class="sg-en">{{ .en }}</span>
+      </div>
+    </header>
+    <p class="sg-intro">{{ .intro }}</p>
+    <ol class="sg-list">
+      {{- range $i, $it := .items }}
+      <li>
+        <span class="sg-idx">{{ printf "%02d" (add $i 1) }}</span>
+        <div class="sg-it">
+          <a class="sg-t" href="{{ $it.u }}">{{ $it.t }}</a>
+          <span class="sg-m">{{ $it.d }}{{ if $it.a }} · {{ $it.a }}{{ end }}</span>
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+  {{- end }}
+
+  <section class="wrap sg-more">
+    <p class="mp-note">还可以：<a href="{{ "/categories/" | relURL }}">按主题逛</a> · <a href="{{ "/writers/" | relURL }}">按作者逛</a> · <a href="{{ "/search/" | relURL }}">搜一搜</a> · <a href="{{ "/archives/" | relURL }}">按年份看</a></p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

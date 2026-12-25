@@ -222,6 +222,7 @@ data = {
     "years": [{"year": y, "count": years[y], "bar": max(6, round(years[y] / max(years.values()) * 150))} for y in sorted(years)],
     "themes": themes,
     "more_themes": more,
+    "categories_all": [{"name": k, "count": v, "url": cat_url(k)} for k, v in cats.most_common()],
     "authors": author_rows,
     "no_byline": no_byline,
     "featured": featured,

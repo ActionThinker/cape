@@ -1,0 +1,190 @@
+{{- $m := index hugo.Data.posts_meta .RelPermalink -}}
+{{- $byline := "" -}}{{- $read := 0 -}}{{- $cover := "" -}}
+{{- $images := slice -}}{{- $countries := slice -}}
+{{- if $m -}}
+  {{- $byline = $m.byline -}}
+  {{- $read = $m.read -}}
+  {{- $cover = $m.cover -}}
+  {{- $images = $m.images -}}
+  {{- $countries = $m.countries -}}
+{{- end -}}
+{{- if not $cover -}}{{- $cover = .Params.featured_image -}}{{- end -}}
+{{- $authorUrl := "" -}}
+{{- if $byline -}}{{- range hugo.Data.writers -}}{{ if eq .name $byline }}{{ $authorUrl = .url }}{{ end }}{{ end -}}{{- end -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} | CAPE 全球青年实践网络</title>
+<meta name="description" content="{{ with .Params.excerpt }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:type" content="article">
+<meta name="author" content="{{ if $byline }}{{ $byline }}{{ else }}CAPE{{ end }}">
+{{- if $cover }}
+<meta property="og:image" content="https://capechina.org{{ $cover }}">
+{{- end }}
+<link rel="canonical" href="https://capechina.org{{ .RelPermalink }}">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title | jsonify }},
+  "datePublished": "{{ .Date.Format "2006-01-02" }}",
+  "author": { "@type": "Person", "name": {{ if $byline }}{{ $byline | jsonify }}{{ else }}"CAPE"{{ end }} },
+  "publisher": { "@type": "Organization", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
+  "mainEntityOfPage": "https://capechina.org{{ .RelPermalink }}",
+  "inLanguage": "zh-CN"
+}
+</script>
+</head>
+<body class="post-page">
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}">缘起</a>
+      <a href="{{ "/#timeline" | relURL }}">年代</a>
+      <a href="{{ "/#world" | relURL }}">足迹</a>
+      <a href="{{ "/#themes" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/#featured" | relURL }}">精选</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="post">
+
+  <header class="post-head">
+    <p class="post-kicker">
+      {{- range $i, $c := .Params.categories -}}
+        {{- if $i }} · {{ end -}}
+        <a href="{{ "/categories/" | relURL }}{{ $c | urlize }}/">{{ $c }}</a>
+      {{- end -}}
+    </p>
+    <h1 class="post-title">{{ .Title }}</h1>
+    <p class="post-meta">
+      <span class="pm-date">{{ .Date.Format "2006年1月2日" }}</span>
+      {{- if $byline }}
+      <span class="pm-by">文 /
+        {{- if $authorUrl }} <a href="{{ $authorUrl }}">{{ $byline }}</a>{{ else }} {{ $byline }}{{ end -}}
+      </span>
+      {{- end }}
+      {{- if $read }}<span class="pm-read">约 {{ $read }} 分钟</span>{{ end }}
+      {{- with $countries }}<span class="pm-co">提到 {{ range $i, $c := . }}{{ if $i }} · {{ end }}{{ $c }}{{ end }}</span>{{ end }}
+    </p>
+  </header>
+
+  {{- if $cover }}
+  <figure class="post-cover">
+    <img src="{{ $cover }}" alt="{{ .Title }}">
+  </figure>
+  {{- end }}
+
+  <div class="post-body">
+    {{ .Content }}
+  </div>
+
+  <footer class="post-foot">
+
+    {{- $gal := slice -}}
+    {{- range $images -}}{{- if ne . $cover -}}{{- $gal = $gal | append . -}}{{- end -}}{{- end -}}
+    {{- if $gal }}
+    <section class="post-gallery">
+      <h2 class="pf-h">本文影像 <span>{{ len $gal }} 张</span></h2>
+      <div class="pg-grid">
+        {{- range $gal }}
+        <a href="{{ . }}" target="_blank" rel="noopener"><img src="{{ . }}" alt="" loading="lazy"></a>
+        {{- end }}
+      </div>
+    </section>
+    {{- end }}
+
+    <nav class="post-pn" aria-label="上下篇">
+      {{- with .PrevInSection }}
+      <a class="pn prev" href="{{ .RelPermalink }}"><span>← 上一篇</span><b>{{ .Title }}</b></a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a class="pn next" href="{{ .RelPermalink }}"><span>下一篇 →</span><b>{{ .Title }}</b></a>
+      {{- end }}
+    </nav>
+
+    {{- $sa := slice -}}{{- $rel := slice -}}
+    {{- if $m -}}{{- $sa = $m.same_author -}}{{- $rel = $m.related -}}{{- end -}}
+    {{- if $sa }}
+    <section class="post-block">
+      <h2 class="pf-h">同作者 · <a href="{{ $authorUrl }}">{{ $byline }}</a> <span>{{ len $sa }} 篇</span></h2>
+      <ul class="rel-list">
+        {{- range $sa }}
+        <li class="rel-item"><span class="rel-date">{{ replace .d "-" "." }}</span><a class="rel-title" href="{{ .u }}">{{ .t }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    {{- if $rel }}
+    <section class="post-block">
+      <h2 class="pf-h">同主题</h2>
+      <ul class="rel-list">
+        {{- range $rel }}
+        <li class="rel-item"><span class="rel-date">{{ replace .d "-" "." }}</span><a class="rel-title" href="{{ .u }}">{{ .t }}</a></li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    <div class="post-comments">
+      <h2 class="pf-h">留言</h2>
+      <script src="https://utteranc.es/client.js"
+              repo="ActionThinker/cape"
+              issue-term="pathname"
+              theme="github-light"
+              crossorigin="anonymous"
+              async>
+      </script>
+    </div>
+
+    <p class="post-back"><a href="{{ "/archives/" | relURL }}">← 全部文章</a> · <a href="{{ "/" | relURL }}">回到首页</a></p>
+  </footer>
+
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/why/" | relURL }}">缘起</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
