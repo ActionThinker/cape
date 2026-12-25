@@ -35,9 +35,9 @@ tags:
 
 【编者按：第一次关注炜乐，是因为跟他一起参加了“科技教育交流协会”(<a href="http://www.teccultures.org/main/" target="_blank">TECC</a>，Technology & Education: Connecting Cultures)的TPR支教项目。他是甘肃泾川的领队，我在安徽分队。无论我们承不承认，第一次支教，似乎都会把我们放在一个道德高地上，而对当地的需求不那么重视。当时在人人网上看到炜乐写的领队日志，听他讲述他们在甘肃遇到的问题和他的思考，我突然意识到“志愿者”这个身份本身就是一个很多人没有弄清楚的命题。今年寒假，准备去尼泊尔当志愿者的炜乐，在听到很多负面评价以后，决定换一种方式去实践，总结他接触NGO一年以来的思考。我们很高兴看到，他没有在失望之后停下脚步，而是又一次提出这个问题并去寻找答案。炜乐迈出了我们许多人想迈出的一步，我们也希望更多的人加入这场头脑风暴。】
 
-** **<img title="V" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/V1.jpg" />
+ <img title="V" alt="" src="https://www.capechina.org/wp-content/uploads/2012/02/V1.jpg" />
 
-**引言：**
+<strong>引言：</strong>
 
 <span>尼泊尔真的需要我们的帮助吗？</span>
 

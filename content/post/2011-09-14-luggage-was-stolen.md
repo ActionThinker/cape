@@ -36,7 +36,7 @@ By Rebecca Chen
 [<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/16-300x187.jpg" alt="" />][1]
 
 本文链接：[http://www.capechina.org/2011/09/luggage-was-stolen/][2] ‎
-欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][3] **。[
+欢迎大家关注Rebecca的微博<strong>[@海绵毛毛胖大星][3]</strong>。[
 ][4]
 
 阅读更多Rebecca的经历：[Incredible India — 行者无疆，梦开始的地方][5]

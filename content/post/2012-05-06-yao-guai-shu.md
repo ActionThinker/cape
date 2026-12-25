@@ -92,7 +92,7 @@ tags:
 
 <a href="http://www.youzhaopian.com/photo.do?method=view&photoId=2565445.360633283" target="_blank"><img src="http://link2.youzhaopian.com/pplink/JNJPX//tn3QOigPrAJp+nwWH0oK1I/nLOh8vqp07cJY=.jpg" alt="" /></a>
 
-**咬人荨麻 Urtica thunbergiana 荨麻科 荨麻属**
+<strong>咬人荨麻 Urtica thunbergiana 荨麻科 荨麻属</strong>
 
 那面包要从咬人猫说起。咬人猫，便是咬人荨麻，凶横的植物。我曾不慎落入其间来着，惨不忍睹。
 
@@ -116,6 +116,6 @@ tags:
 
 惟其如此，妖怪村这种存在，在台湾才能够绵延下去，而搬到大陆，怕终究变得怪模怪样，呜呼哀哉。
 
-**注：**本文作者王辰是一名科普作家，生态摄影师，<a href="http://youthtravel.tw/youthtrekker/" target="_blank">第四届青年壮游家大募集</a>的优胜者，他的旅行计划主题为《 奇異野花約會之旅》，本文乃其中的一篇，<a href="http://bian3jiao4.blogbus.com/logs/210176090.html" target="_blank">源地址</a>，更多可访问其<a href="http://bian3jiao4.blogbus.com/" target="_blank">博客</a>，对台湾生态保育方面感兴趣的同学可以关注他的微博@<a href="http://weibo.com/bian3jiao4" target="_blank">天冬</a>。
+<strong>注：</strong>本文作者王辰是一名科普作家，生态摄影师，<a href="http://youthtravel.tw/youthtrekker/" target="_blank">第四届青年壮游家大募集</a>的优胜者，他的旅行计划主题为《 奇異野花約會之旅》，本文乃其中的一篇，<a href="http://bian3jiao4.blogbus.com/logs/210176090.html" target="_blank">源地址</a>，更多可访问其<a href="http://bian3jiao4.blogbus.com/" target="_blank">博客</a>，对台湾生态保育方面感兴趣的同学可以关注他的微博@<a href="http://weibo.com/bian3jiao4" target="_blank">天冬</a>。
 
  

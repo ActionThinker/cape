@@ -38,13 +38,13 @@ tags:
 
 波士顿爆炸案一发生，就有许多私营公司高层给波士顿市长打电话，表示捐款意向，希望能够帮助在灾难中的受难者。波士顿市长万宁路<span>(Thomas M. Menino)</span><span>和麻州州长</span>帕特里克(Deval L. Patrick)快速宣布成立波士顿壹基金，并开始接受捐款。随后机构快速组建了管理队伍，并着手准备各类文书，随后向国税局<span>(IRS)</span><span>递交了</span><span>501</span><span>（</span><span>C) (3)</span><span>免税申请。在</span><span>4</span><span>月</span><span>24</span><span>日，基金捐款已经达到了</span><span>2</span><span>千万，</span><span>5</span><span>月</span><span>13</span><span>日，国税局正式通知波士顿壹基金符合</span><span>501</span><span>（</span><span>C) (3)</span><span>机构规定，授予它免税资格。截止</span><span>6</span><span>月</span><span>15</span><span>日，赔付申请截止日期之计，捐款已经超过了</span><span>4700</span><span>万，目前还在不断增长。壹基金此次收到了许多来自私营部门的捐款，包括金融界、医疗界在内的许多大公司都慷慨解囊。</span>律师范伯格接受了州长和市长的任命，担任基金的管理人，这次他仍旧是提供志愿服务（<span>Pro Bono</span><span>）</span>
 
-#### **一个调解人的成长**
+#### <strong>一个调解人的成长</strong>
 
 范伯格出生在马塞诸萨州，毕业于纽约大学法学院。毕业后，他在纽约司法部工作，后来又进入公职，成为马塞诸萨州的国会参议院肯尼迪办公室，成为首席幕僚。<span>80</span><span>年代，他在律所工作。作为著名调解人，他最常被人提起的就是为越战老兵赢得的对除草剂</span><span>Agent Orange</span><span>生产商们的集体诉讼案。诉讼案</span><span>Agent Orange</span><span>是美国军方在越战时期生化战中使用的除草剂。虽然没有直接的证据，但是在战争中接触此除草剂的老兵患病，甚至得癌症的比例很高。美国各级政府内的老兵事务管理部门都收到了救助申请，而且数目极大，估计大约有超过</span><span>1000</span><span>万越战老兵受到了影响。该案在</span><span>1984</span><span>年结案，赔偿总额达</span><span>1.8</span><span>亿美元。为此，联邦政府内的老兵事务部特别建立了新的赔款拨付项目。当时范伯格也参与其中。在制定赔付标准前，政府在国内举行了</span><span>6</span><span>场公平听证会，了解老兵的需求。后来联邦老兵事务部建立了两个项目，一直是直接服务老兵。只要符合规定条件的老兵可以递交申请，说明自己的资金需要，材料审核过之后，按需拨付。这个项目一直运营了</span><span>6</span><span>年半，采取的滚动申请。另外一个拨款项目是针对为老兵提供服务的非营利组织。许多在社区内为老兵提供社会服务的草根组织、为老兵健康做倡导的机构、为老兵提供心理咨询、医疗服务的许多非营利组织都拿到了资助。</span>
 
 这是他首个调解成功的案子，随后许多<span>500</span><span>强企业都聘请他担任调解人，</span><span>10</span><span>多年里，他也积攒了许多的实践经验，发明了属于自己的“公式”，通过不同的变量，来计算损失，包括财产损失、生命损失等等。</span><span>1993</span><span>年，范伯格开了自己的律所。他仍旧贡献了许多时间和精力在志愿服务中。范伯格几乎参与了过去</span><span>10</span><span>年内美国的最严重的灾难的赔付进程：</span><span>911</span><span>事件、弗吉尼亚理工枪案、</span><span>BP</span><span>漏油事件、科州影院枪案、桑迪胡克小学枪案。相较于此次在波士顿壹基金管理中得到的关注和赞美，他在负责</span><span>911</span><span>基金和</span><span>BP</span><span>赔偿基金时，遭受到的更多是批评、质疑。</span>
 
-#### **911<span>受害者赔偿基金</span>**
+#### <strong>911<span>受害者赔偿基金</span></strong>
 
 911<span>受害者赔付基金（</span>The September 11th Victim Compensation Fund，<span>VCF</span><span>）是国会规定成立、由航空公司出资的一个基金。当时国会劝说美联航建立赔偿基金，因为航空公司在</span><span>911</span><span>事件发生后，就向政府求助，如果真正彻查</span><span>911</span><span>事件的话，美联航可能面临着巨额赔偿的集体诉讼。而美国的航空业可能会遭受连锁反应，因此而一蹶不振。国会先是通过了《航空运输安全与系统稳定法》（</span><span>Air Transportation Safety and System Stabilization Act</span><span>），与受害者们达成协议：航空公司提供资金，联邦政府负责分配资金补偿受害者，而受害者们签署协议不会上诉状告航空公司。</span>
 
@@ -54,7 +54,7 @@ tags:
 
 在这期间，<span>VCF</span><span>总共举行了</span><span>1600</span><span>场的听证，范伯格亲身参加了</span><span>900</span><span>场。</span><span>97%</span><span>的受害者家属总共得到</span><span>70</span><span>亿美元的补偿。</span>
 
-#### **BP<span>赔偿基金</span>**
+#### <strong>BP<span>赔偿基金</span></strong>
 
 而在<span>BP</span><span>漏油事件中，他面临的问题更加棘手。</span>
 
@@ -68,7 +68,7 @@ tags:
 
 在<span>2012</span><span>年的</span><span>6</span><span>月</span><span>4</span><span>日，继德克萨斯州成立的赔偿中心，阿拉巴马州、路易斯安那州、密西西比州、佛罗里达州又新增了</span><span>8</span><span>个理赔中心。</span><span>GCCF</span><span>的工作由法院接替，这个机构也就正式关闭。</span>
 
-#### **未完的故事**
+#### <strong>未完的故事</strong>
 
 波士顿壹基金的赔偿申请在<span>6</span><span>月</span><span>15</span><span>日截止。近</span><span>200</span><span>份的申请在前一天寄达。范伯格从基金成立以来，就是各档节目的常客。他呼吁捐款，他呼吁幸存者和罹难者家属们尽快提交材料，他也不断被问及此前管理不同赔偿基金的经历。可以预见，随着赔付工作的展开，范伯格将会继续被放置在聚光灯下，接受公众的监督。</span>
 

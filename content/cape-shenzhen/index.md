@@ -11,7 +11,7 @@ duoshuo_thread_id:
   - "1167873763232973657"
 
 ---
-#### **CAPE深圳****团队介绍**
+#### <strong>CAPE深圳</strong><strong>团队介绍</strong>
 
 ![arlu][1]
 HI！我是卢智明，大家都喊我 阿lu，广告策划出身，CAPE深圳站长，现从事商业地产CRM管理策划工作。O型射手爱自由，从小不喜欢被约束，对各种新鲜事物感到好奇，so希望找到小伙伴一起创业。2013年机缘巧合认识社会创新概念，加入CAPE大家庭，认识一群志同道合的小伙伴。希望集结大家力量策划更多活动，让深圳社区更有活力，更加有趣，带来更多正能量。Wehcat：Kenicelu    / Weibo：weibo.com/kenicelu
@@ -25,13 +25,13 @@ HI！我是卢智明，大家都喊我 阿lu，广告策划出身，CAPE深圳�
 ![xiaozhu][4]
 大家好，我是幸凌，但是朋友们都叫我@杏小主，90后，深圳长大北京读书，目前工作两年，是CAPE 深圳成员之一，用三个形容词形容我：书虫，行者，生活体验师，我想这也是CAPER的三种面向之一，所以让我遇到了CAPE，一帮有意思的 伙伴。 未来，希望CAPE深圳能够发展出更多的面向， 让CAPE 深圳真正成为一个活跃在本地青年中有意思、正能量、传递星火的社区团体。Wehcat：xingbao0827 ／Weibo：@杏小主
 
-**CAPE****深圳愿景**
+<strong>CAPE</strong><strong>深圳愿景</strong>
 
   * 成为深圳本地青年共同创造出无限可能的正能量平台；
   * 打造成为一个交流分享平台、一个资源整合平台、一个主题聚会社区！
 
 ![shenzhen style][5]
-**CAPE深圳团队策划组织过的活动系列：**
+<strong>CAPE深圳团队策划组织过的活动系列：</strong>
 
   * 2013-4   <a href="https://www.capechina.org/2013/05/shenzhen-meetup-review-1/" target="_blank"><strong>朝九晚六后的LIFESTYLE</strong></a>
   * 2013-5   <a href="https://www.capechina.org/2013/06/shenzhen-meetup-review-2/" target="_blank">多元青年平台的可持续发展</a>
@@ -48,7 +48,7 @@ HI！我是卢智明，大家都喊我 阿lu，广告策划出身，CAPE深圳�
   * ……
 
 ![huodong list][6]
-**深圳地区合作组织：**
+<strong>深圳地区合作组织：</strong>
 
   * TEDx深南大道
   * DFC深圳
@@ -57,7 +57,7 @@ HI！我是卢智明，大家都喊我 阿lu，广告策划出身，CAPE深圳�
   * 校园艺穗
   * 方脑壳工作室
 
-**CAPE****深圳近期目标**
+<strong>CAPE</strong><strong>深圳近期目标</strong>
 
   * 重新定义“青年节”
   * 深港双城CAPE TOUR
@@ -68,8 +68,8 @@ HI！我是卢智明，大家都喊我 阿lu，广告策划出身，CAPE深圳�
 我们正在招募一起折腾组织本地青年文化活动的小伙伴及合作机构；
 如果你也想成为其中一起推动深圳本地青年社区发展的一员，请不要犹豫联系我们！
 
-**合作联系邮箱**：￼￼99677826@qq.com （CAPE 深圳负责人  卢智明）
-**过往部分活动合影，萌萌哒，有木有！绝对有爱，就等你来！ **
+<strong>合作联系邮箱</strong>：￼￼99677826@qq.com （CAPE 深圳负责人  卢智明）
+<strong>过往部分活动合影，萌萌哒，有木有！绝对有爱，就等你来！</strong>
 
 ![1][7]
 2014年2月 青年自组织Meetup

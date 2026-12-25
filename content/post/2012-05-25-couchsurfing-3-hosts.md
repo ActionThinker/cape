@@ -45,7 +45,7 @@ tags:
 
 我问他毕业以后想做什么，他说他不知道，我说我也不知道。那他会迷茫吗？他说的是C&#8217;est La Vie。
 
-### **［Remi，37岁，男，法国波尔多法语老师］**
+### <strong>［Remi，37岁，男，法国波尔多法语老师］</strong>
 <img src="https://lh3.googleusercontent.com/jZGce3T02gRW4ZRtFP7TCDp6Yx56jl3HUqQzq9ek3lEb_XhOgLvDSX8Xep_dVbg_sSIsuQrMeJcxFc6YBtoa5a7VFyGWrDx-aqDCz2H6dYJEi9DFLFU" alt="" />
 
 12 月4日清晨7点，踏上TGV，离开“极端”、“矛盾”的巴黎，奔向波尔多。当车窗外的丘陵变成成片的葡萄庄园时，我知道波尔多不远了。大概由于天气的阴郁 和对前方路途的不确定，情绪并不是很高涨。但是在波尔多火车站5号站台，看到特意来接我、一脸真诚的Remi的一瞬间，我知道，我没有选错人。
@@ -56,7 +56,7 @@ Remi 的家离火车站不远，他借了市内的公共自行车，然后就把
 
 在他家的3天里，有两天因为他要早起上班，怕影响我，所以他把卧室让给了我，他睡在客厅的沙发床里。他的朋友说，这个身体里流淌着红酒的男人总是给旁人无限的正能量。
 
-### **［Jon，21岁，柏林自由职业］**
+### <strong>［Jon，21岁，柏林自由职业］</strong>
 <img src="https://lh5.googleusercontent.com/bMh8I45AEsdgV12NQZAPDbjkrSJvXBkhTVg-U0lvE3zLClK3-nxVSIdEktnYaMdjStUOymD1AkNSItOxsEm_DDxZN0y6WEtjCRzvH-G3dLNtxgiBOMk" alt="" />
 
 12月20日，旅行接近尾声，从阳光满地的威尼斯飞到寒风瑟瑟的柏林，果断宅在青旅。睡前不抱希望的在CouchSurfing柏林小组里发了emergent request。第二天早上，就这么意外的收到了回复，然后见到了Jon。

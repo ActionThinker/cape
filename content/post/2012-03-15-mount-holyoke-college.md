@@ -26,13 +26,13 @@ tags:
   - 马萨诸塞州
 
 ---
-**作者：张涔**
+<strong>作者：张涔</strong>
 
-**公立/****私立：私立**
+<strong>公立/</strong><strong>私立：私立</strong>
 
-**地理位置：马萨诸塞州**
+<strong>地理位置：马萨诸塞州</strong>
 
-**校园环境：郊区**
+<strong>校园环境：郊区</strong>
 
 <p>
 <p>

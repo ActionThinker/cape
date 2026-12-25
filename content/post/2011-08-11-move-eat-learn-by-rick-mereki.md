@@ -21,10 +21,10 @@ categories:
 
 = a trip of a lifetime.
 
-**move, eat, learn**
-**Move**
-**Eat**
-**Learn**
+<strong>move, eat, learn</strong>
+<strong>Move</strong>
+<strong>Eat</strong>
+<strong>Learn</strong>
 
 Rick Mereki : Director, producer, additional camera and editing
 Tim White : DOP, producer, primary editing, sound

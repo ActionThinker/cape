@@ -28,7 +28,7 @@ tags:
   文/庄巧祎
 </p>
 
-#### **DUMBO复兴**
+#### <strong>DUMBO复兴</strong>
 
 平静的东河让布鲁克林与曼哈顿隔河相望。纽约漫长的冬天终于过去。与好友坐地铁到DUMBO区，在阳光下，远远望去能看到线条优美的布鲁克林达大桥。在布鲁克林大桥公园（Brooklyn Bridge Park）的草坪坐下，躺在草坪聊天看书，不少人在野餐，有的好友三两成群，也有不少家庭带着孩子出来晒太阳。
 
@@ -40,7 +40,7 @@ DUMBO区是Down Under the Manhattan Bridge Overpass的缩写，就是在曼哈�
 
 <img src="http://pic.yupoo.com/chenluaihr_v/DZZdc85u/medium.jpg" alt="jeanacosta_bbp" />
 
-#### **工厂货栈区的转型**
+#### <strong>工厂货栈区的转型</strong>
 
 自1883年布鲁克林大桥开始动工，随后威廉斯堡大桥、曼哈顿大桥相继建立。当年在东河沿岸，尤其是布鲁克林沿河区迅速发展起了众多的工厂、货栈、公司。从19世界末起，布鲁克林河岸边的工厂区就开始欣欣向荣，也形成了自己的建筑特色，但到了20世纪中期，产业转移的大潮导致布鲁克林多个原来属于重工业、制造业中心的区域迅速没落，留下了大片的闲置空间。
 
@@ -56,9 +56,9 @@ DUMBO区是Down Under the Manhattan Bridge Overpass的缩写，就是在曼哈�
 
 可以说，正是DUMBO 让纽约人，甚至是来自全球各地的人重新见到了这片土地的价值。DUMBO的第一次转型也逐渐开始。今年第18届DUMBO艺术节将在9月26号开始，持续三天。去年夏天，我第一次到DUMBO, 和朋友们一起参加DUMBO艺术节。大型的装置艺术、允许顾客互动参与的行为艺术作品就在街头，还有现场表演，在桥洞下的短片和声光电展示。我们每个人可以拿一张地图，上面标志着各个在艺术展期间免费开放的艺术工作室，我们可以与艺术家交流，了解他们的创作，当然也可以购买他们的作品。这里还有很多画廊，艺廊，平时也都会免费开放参观。一个充满艺术气息的地方，正是我对DUMBO的第一印象。
 
-#### **<img src="http://pic.yupoo.com/chenluaihr_v/DZZdkTeN/medium.jpg" alt="places_to_go_in_DUMBO-650x353" />**
+#### <strong><img src="http://pic.yupoo.com/chenluaihr_v/DZZdkTeN/medium.jpg" alt="places_to_go_in_DUMBO-650x353" /></strong>
 
-#### **平衡商业利益**
+#### <strong>平衡商业利益</strong>
 
 在DUMBO发展历史上，开发商David Walentas是一个绕不开的名字。1979年，他的公司Two Tree Management Company花120万美金买下了200万平方英尺的地，他是DUMBO区最大的业主之一。David Walentas一直都希望从纽约市申请到将DUMBO废旧工厂改建的准许证。中间他还经历了不少政治斗争，他曾公开威胁不让制造厂和工厂的租户续约，市长害怕工作流失影响政绩，最后答应将原来在世贸中心的州劳工部办公室迁到了DUMBO。他花了17年，直到1998年，当时的市长换成了朱利安尼，他才拿到批准。而同一年，布鲁克林区的区长也开始规划，希望在DUMBO建一个公园。1999年，David Walentas提出了希望在DUMBO新建酒店、商场，电影院、咖啡馆、高档餐厅，让这个地方成为一个新的娱乐休闲中心。
 
@@ -74,7 +74,7 @@ DUMBO的开发计划随即遭到当地住户的强烈反对。DUMBO的开发项�
 
 <img src="http://pic.yupoo.com/chenluaihr_v/DZZdkWhI/medium.jpg" alt="flickr_lowerManhattan_eight_double" />
 
-#### **科技创业新枢纽**
+#### <strong>科技创业新枢纽</strong>
 
 08年经济危机之后，新市长彭博就和纽约大学POLLY学院进行商议，如何为纽约创造更多的工作。隶属于市政府，负责与私营部门、公司进行谈判、筹款的非盈利组织纽约市经济发展组织（New York City Economic Development Corporation）联合了纽约大学POLY理工学院和David Walentas的开发公司Two Trees Management Company开展了一个名叫“ DUMBO孵化器项目“（DUMBO Incubator）。这个项目让DUMBO开始了新一轮的转型。
 

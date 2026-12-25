@@ -79,7 +79,7 @@ tags:
 
 一次记忆深刻的旅行，一定是带着一颗谦逊敞开的心去观察体悟，而不会是享乐生活的单纯复制，不会是一次封闭之狱。
 
-**注**：作者系Semaster At Sea 2013年学员，后面将会和大家分享系列SAS环球游学经历和见闻，[阅读系列文章点击][1]。
+<strong>注</strong>：作者系Semaster At Sea 2013年学员，后面将会和大家分享系列SAS环球游学经历和见闻，[阅读系列文章点击][1]。
 
  [1]: https://www.capechina.org/category/column/zhengqingzhi/
 

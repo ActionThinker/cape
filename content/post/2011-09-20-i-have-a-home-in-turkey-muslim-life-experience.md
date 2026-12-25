@@ -20,7 +20,7 @@ tags:
   - 海外实习
 
 ---
-**Host family****基本情况：**
+<strong>Host family</strong><strong>基本情况：</strong>
 
 来土耳其之后如愿被分配住在当地家庭里。很幸运，感谢安拉，感谢Kocaeli分会！!
 

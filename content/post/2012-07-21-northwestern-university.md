@@ -26,12 +26,12 @@ tags:
   - 西北大学
 
 ---
-**作者：林怡惠**
- **公立/私立：私立**
- **地理位置：伊利诺伊州**
- **校园环境：郊区**
+<strong>作者：林怡惠</strong>
+ <strong>公立/私立：私立</strong>
+ <strong>地理位置：伊利诺伊州</strong>
+ <strong>校园环境：郊区</strong>
 
-<a href="http://www.northwestern.edu/" target="_blank">西北大学</a>（Northwestern University）的学生常常自嘲地把学校名字解释为“Nerdwestern（书虫聚集的西北）”或者“Northwasted（纸醉金迷的北方）”。这两个与Northwestern形似的单词生动地形容了学校的两个方面。你可以选择利用学校丰富的教育资源，静心钻研学术；你也可以选择参加学校各类独特活动，在一年一度的舞蹈马拉松（Dance Marathon）里为慈善募捐疯狂跳舞30个小时，或是在学校组织的音乐地罗日（Dillo Day）那一天，在密西根湖（Michigan Lake）旁边尽情享受阳光与音乐。可以说，**西北大学为学生提供了形形色色的选择和充分的自由**。
+<a href="http://www.northwestern.edu/" target="_blank">西北大学</a>（Northwestern University）的学生常常自嘲地把学校名字解释为“Nerdwestern（书虫聚集的西北）”或者“Northwasted（纸醉金迷的北方）”。这两个与Northwestern形似的单词生动地形容了学校的两个方面。你可以选择利用学校丰富的教育资源，静心钻研学术；你也可以选择参加学校各类独特活动，在一年一度的舞蹈马拉松（Dance Marathon）里为慈善募捐疯狂跳舞30个小时，或是在学校组织的音乐地罗日（Dillo Day）那一天，在密西根湖（Michigan Lake）旁边尽情享受阳光与音乐。可以说，<strong>西北大学为学生提供了形形色色的选择和充分的自由</strong>。
 
 <p>
   很难说一个典型的西北大学学生是怎样的。或许他是Bienen音乐学院 (Bienen School of Music) 的学生，他会邀请你参加他下周的表演音乐会（Performance Concert）；或许他是McCormick的学生，他会向你展示他的设计作品和西北大学巨大的工程设计中心；或许他是Medil的学生，在全美最好的新闻学院之一研读的他，或许随身带着录音笔，正忙碌地冲向下一个采访地点；或许他是教育和社会政策（School of Education & Social Policy，简称SESP) 的学生，关心教育和社会政策的他或许会和你讨论最新的社会热点；或许他是传媒学院（School of Communication）的歌剧学生，他大概会一边手不停歇地设计仲夏夜之梦的纱裙，一边激动地向你介绍他们马上要在学校最古老的表演厅Cahn Hall上演的作品，当你聚精会神地听的时候，Tom Hanks的儿子可能就会经过和你说声：“What’s up（嘿，你好）”；或许他是韦Weinberg的学生，他可能已经目标清晰地决定成为一个医生，或许他依然迷茫而不知道自己的梦想，但这没有关系，因为在西北，你可以选择任何一种生活方式。<strong>除了你自己，没有人可以定义一个西北大学学生，没有人可以定义你的选择和梦想。</strong>

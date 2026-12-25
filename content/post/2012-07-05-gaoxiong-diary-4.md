@@ -47,7 +47,7 @@ tags:
 <div>
 </div>
 
-#### ** ****<span><span>“这城市有雨，但适合走路”</span></span>**
+####  <span><span>“这城市有雨，但适合走路”</span></span>
 
 <p>
 <span><span>台北给我的第一印象，就像我在梅雨季节在广州搭地铁，雨水和密集的人群，是接踵而来的吞噬感。</span><span>在台北车站好不容易避开人群坐上捷运，心中刚生怨念，抬头看见捷运广告位置上刊登了一首得了台北文学奖的诗：</span></span>
@@ -130,7 +130,7 @@ tags:
 <div>
 </div>
 
-#### **<span><span>高雄彩虹眷村：自助新村</span></span>**
+#### <strong><span><span>高雄彩虹眷村：自助新村</span></span></strong>
 
 <div>
 <span><span>有别于台中彩虹眷村的缤纷亮眼，位于高雄左营的自助新村虽然一样以充满童趣的色彩涂鸦为特色，却有着截然不同的的文化风格。</span><span>涂鸦起源来自于两位大学生由老荣民口中得知眷村即将拆除，便在村中挥洒象征青春的涂鸦，更申请圆梦基金让色彩大笔挥毫，周边围墙也放满了复合媒材的摆设，将充满历史痕迹的自助新村换上不同的新面貌..</span></span>
@@ -157,7 +157,7 @@ tags:
 
 [![][15]][16]
 
-<span><span>“ </span></span>**<span><span><span>眷村</span></span></span>**<span><span>通常是指</span></span>[<span><span>台湾</span></span>][17]<span><span>自</span></span>[<span><span>1949 </span></span><span><span>年</span></span>][18]<span><span>起至</span></span>[<span><span>1960 </span></span><span><span>年代</span></span>][19]<span><span>，</span></span>[<span><span>中国大陆</span></span>][20]<span><span>各省的</span></span>[<span><span>中华民国</span></span>][21][<span><span>国军</span></span>][22]<span><span>及其眷属，因</span></span>[<span><span>国共内战</span></span>][23]<span><span>失利而随</span></span>[<span><span>中华民国政府</span></span>][24]<span><span>迁徙至台湾后，政府机关为其兴建或者配置的</span></span>[<span><span>村落</span></span>][25]<span><span>。” </span></span><span><span>&#8211; </span></span><span><span>维基百科</span></span>
+<span><span>“ </span></span><strong><span><span><span>眷村</span></span></span></strong><span><span>通常是指</span></span>[<span><span>台湾</span></span>][17]<span><span>自</span></span>[<span><span>1949 </span></span><span><span>年</span></span>][18]<span><span>起至</span></span>[<span><span>1960 </span></span><span><span>年代</span></span>][19]<span><span>，</span></span>[<span><span>中国大陆</span></span>][20]<span><span>各省的</span></span>[<span><span>中华民国</span></span>][21][<span><span>国军</span></span>][22]<span><span>及其眷属，因</span></span>[<span><span>国共内战</span></span>][23]<span><span>失利而随</span></span>[<span><span>中华民国政府</span></span>][24]<span><span>迁徙至台湾后，政府机关为其兴建或者配置的</span></span>[<span><span>村落</span></span>][25]<span><span>。” </span></span><span><span>&#8211; </span></span><span><span>维基百科</span></span>
 
 <p>
 <span><span>知道眷村的定义之后，就很好解释了为什么这条布满涂鸦的小村落，有超过</span></span><span><span>1/2 </span></span><span><span>的涂鸦是反gong的内容，但不要以为这些内容都是义正辞严的说教，这些收复大陆的内容是以一种结合流行趋势（比如台湾的</span></span><span><span>OPEN </span></span><span><span>酱）的彩绘表达出来，甚至出现了小马哥和</span></span><span><span>President WHO </span></span><span><span>的亲密合照。</span></span>

@@ -55,7 +55,7 @@ tags:
 
 本次Meetup部分照片分享
 
-**【关于CAPE Meetup】**
+<strong>【关于CAPE Meetup】</strong>
 
 [CAPE Meetup][3]是一个服务于CAPE社区分布在世界各地Caper们的聚会召集方式和开放社交工具，CAPE Meetup遵循Meetup with Purpose的聚会理念，旨在帮助Caper们能够快速的在一个城市召集和组织一场主题式的聚会和沙龙，并通过主题聚会的方式，结交和认识本地关心该话题且分布在跨界领域志同道合的朋友，通过聚会活动彼此分享各自的故事和经历，同时发表自己基于主题聚会话题的见解，以达到相互启发和推动跨界合作的目的。
 

@@ -36,29 +36,29 @@ CAPE是一群不安分，总是希望尽自己所能推动社会变革的青年�
 
 CAPE Google Group是一个充满活力、尊重知识分享、提倡相互启发学习的社区。分布在世界各地的CAPEr们在社区内分享所见所闻，发起讨论，分享各地实习、学习、旅行的相关资讯。如果你也希望能够加入这个社区的话，请花一点时间填写我们的申请，并且仔细阅读下我们的社区指南。
 
-****加入Googlegroups之后，请遵守以下礼仪，同时在Googlegroups的讨论内容，我们将采用CC协议进行整理发布。****
+<strong>加入Googlegroups之后，请遵守以下礼仪，同时在Googlegroups的讨论内容，我们将采用CC协议进行整理发布。</strong>
 
 下面是我们在网络上建立的各类交流活动据点，请根据你的喜好自由加入。
 
-**1.新浪微博**
+<strong>1.新浪微博</strong>
 
 [<span><span>http://weibo.com/capechina</span></span>][1]（官方ID）
 
-**2.优酷视频 **
+<strong>2.优酷视频</strong>
 
 [<span>http://u.youku.com/user_show/uid_capechina</span>][2]（官方ID）
 
-**3.Flickr小组**
+<strong>3.Flickr小组</strong>
 
 [<span>http://www.flickr.com</span>/photos/capechina][3]
 
 Flickr专属标签<span><strong>#CAPEChina</strong></span> （上传你在海外实践过程所拍摄的照片，汇总各国图文资料，便于大家顺着标签去探索世界之美）
 
-**4.人人主页**
+<strong>4.人人主页</strong>
 
 <span><a href="http://page.renren.com/699149900"><span>http://page.renren.com/699149900</span></a></span>（公共主页）
 
-**5.豆瓣主页**
+<strong>5.豆瓣主页</strong>
 
 <span><a href="http://site.douban.com/124936/"><span>http://site.douban.com/124936/</span></a></span>  （豆瓣小站）
 
@@ -66,9 +66,9 @@ Flickr专属标签<span><strong>#CAPEChina</strong></span> （上传你在海外
 
 <span><a href="http://www.douban.com/group/capechina/"><span><br /> </span></a></span>
 
-**![][4]**
+<strong>![][4]</strong>
 
-**微信扫描上图订阅CAPE，精华文章推送，还可以和我们微信互动哦。  **
+<strong>微信扫描上图订阅CAPE，精华文章推送，还可以和我们微信互动哦。</strong>
 
  [1]: http://weibo.com/capechina
  [2]: http://u.youku.com/user_show/uid_全球青年实践网络

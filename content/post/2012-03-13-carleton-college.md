@@ -30,11 +30,11 @@ tags:
 <strong>作者：管琯</strong>
 </p>
 
-**公立/****私立：私立**
+<strong>公立/</strong><strong>私立：私立</strong>
 
-**地理位置：明尼苏达州**
+<strong>地理位置：明尼苏达州</strong>
 
-**校园环境：乡村**
+<strong>校园环境：乡村</strong>
 
 <p>
 <p>

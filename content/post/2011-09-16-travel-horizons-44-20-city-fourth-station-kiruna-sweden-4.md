@@ -25,7 +25,7 @@ tags:
 
 ---
 
-**<img src="http://t2.gstatic.com/images?q=tbn:ANd9GcRHQtADHxCL_-La3e0svGRJvmLzWx56_tOUH6eERSe1Ulx69S0sEA" alt="" />**
+<strong><img src="http://t2.gstatic.com/images?q=tbn:ANd9GcRHQtADHxCL_-La3e0svGRJvmLzWx56_tOUH6eERSe1Ulx69S0sEA" alt="" /></strong>
 
 阔别了罗马，这个旅游的饕餮大城市。我回到了瑞典，并且这次，也是仅有的一次，和朋友们一起去了kiruna。那里有美丽的极光。世界自然奇观之一。 由于我本身就住在halmstad，所以没有将其计算为旅游城市。
 

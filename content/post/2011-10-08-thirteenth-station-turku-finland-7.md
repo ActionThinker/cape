@@ -24,7 +24,7 @@ tags:
 
 ---
 
-**<img src="http://t3.gstatic.com/images?q=tbn:ANd9GcSqRf9f6jbv5mjM7RLNV18dw3thphPQnk9L4y-pHJZMGqtGxvG_" alt="" />**
+<strong><img src="http://t3.gstatic.com/images?q=tbn:ANd9GcSqRf9f6jbv5mjM7RLNV18dw3thphPQnk9L4y-pHJZMGqtGxvG_" alt="" /></strong>
 
 一夜的火车旅行，我抵达了图尔库，芬兰港口城市，一个干净到变态的城市。当天晚上到了赫尔辛基才知道。什么叫做城市卫生，干净到：无与伦比啊！
 

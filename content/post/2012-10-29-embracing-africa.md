@@ -204,7 +204,7 @@ tags:
 
 [![][31]][32]
 
-**13.****利比里亚****(Republic of Liberia)**
+<strong>13.</strong><strong>利比里亚</strong><strong>(Republic of Liberia)</strong>
 
 [![][33]][34]
 

@@ -41,7 +41,7 @@ tags:
 
 #### 二、嘉宾分享，拓展视野
 
-**嘉宾分享一：韩雨筱**
+<strong>嘉宾分享一：韩雨筱</strong>
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6ryRYoN/vvgkj.png" data-pinit="registered" />
 
@@ -51,7 +51,7 @@ tags:
 
 一个“返乡行动”的念头就这样应运而生了。他们重新定义视野这个词，鼓励更多的青年，不论是港澳台还是海外，甚至大陆一线二线城市的青年们，趁着放假返乡的时机，把视野带回到自己的家乡去，让大家彼此分享，激发无限的创意与灵感。
 
-**嘉宾分享二：陈瑞茼**
+<strong>嘉宾分享二：陈瑞茼</strong>
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzfSDl/OwGh6.png" data-pinit="registered" />
 
@@ -62,7 +62,7 @@ tags:
 
 土耳其之旅，则是一次随心旅程的开启，瑞茼向我们分享了她在土耳其徒步时的照片，热情的当地人们，以及美不胜收的风景图片。徒步旅行中，她感受到了前所未有的，与大自然死磕的乐趣；土耳其广场的平和示威，让她了解到事实的真相，也对媒体在新闻报道的失实感到遗憾；“keep cool & Calm down”，沉下来用心的生活，就如她在土耳其的海边与渔民做手语交流，接受渔民的好意一样，感悟到“人与人之间就算语言不同也是可以交流的”，在沉静中感受人生的力量，对世界有新的一番观察。
 
-**嘉宾分享三：黄凯鹏**
+<strong>嘉宾分享三：黄凯鹏</strong>
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/D6rzg10U/5rXex.png" data-pinit="registered" />
 

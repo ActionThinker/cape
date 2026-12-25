@@ -22,7 +22,7 @@ tags:
   - 鲍方
 
 ---
-**<img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQVB56b6V8QxRw-wzLMz7Tf86fF7WEbx1pVhk_bv7M1RI6YyElg" alt="" />**
+<strong><img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQVB56b6V8QxRw-wzLMz7Tf86fF7WEbx1pVhk_bv7M1RI6YyElg" alt="" /></strong>
 
 第二次旅行的起点，其实严格的说，哥德堡我没有花整块的时间玩过。但是经过了太多次，在这里累积的时间也最少有3天了。哥德堡作为瑞典的第二大城市，和斯德哥尔摩区别甚大。斯德哥尔摩的街道建筑和人们都有南欧的感觉，再加上老城和新城之间的各种河流截断。有点意大利威尼斯的感觉。也被称为“北方威尼斯”。 扯远了，哥德堡没有这些特征，城市建设，建筑配色，非常北欧。是典型的瑞典大都市。如果要评比一个最典型的瑞典城市，我首推哥德堡。
 

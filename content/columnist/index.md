@@ -11,7 +11,7 @@ views:
   - "541"
 
 ---
-**不靠谱仔**
+<strong>不靠谱仔</strong>
 
 Syracuse University国际关系研究生。现在是在DC的Young poor professional。结束UN日内瓦总部实习后，阴差阳错进入美国保守派智库，得以用特殊视角观察美国政治和美国公民社会。热爱NGO事业，相信公民社会的力量。从暑假开始在博客连载“我在美国学NGO管理”系列日志，并为云信公益周刊撰写美国公民社会观察文章。近期写作计划还有《我们吃饭，我们聊政治》系列。会慢慢在CAPE平台上发布已经完成的文章。
 
@@ -23,7 +23,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 [<img title="2" src="https://www.capechina.org/wp-content/uploads/2011/10/21.jpg" alt="" />][1]
 
-**赵轩**
+<strong>赵轩</strong>
 
 <div>
   美国布朗大学社会心理学/认知科学博士生，2011年本科毕业于浙江大学竺可桢学院，同时被哈佛大学教育学院录取。2011年春季，赵轩通过个人申请，在高额奖学金的支持下参加了弗吉尼亚大学的环球游学项目<a href="http://www.semesteratsea.org/" target="_blank">Semester At Sea</a>，在104天中一路环游地球，接受全球公民教育。
@@ -41,7 +41,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>
 
-[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1111.jpg" alt="" />][2]**叶芊林**
+[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1111.jpg" alt="" />][2]<strong>叶芊林</strong>
 
 中国人民大学国民经济管理专业学生，在台湾当交换生至明年1月。从九月开始在博客连载台湾纪事，记录一个大陆人眼里的台湾社会，而之后会有一些专访及青年实践的经验之谈与CAPE的读者分享。她热爱公益，每到一个地方，都要加入当地的NGO当志愿者，了解它的运行机制和现状。她希望有一天能和她的朋友们在中国建立一个真正的NGO，成为民间力量的代表。
 
@@ -53,7 +53,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-**黄泓翔**
+<strong>黄泓翔</strong>
 
 复旦大学新闻学院广播电视新闻学毕业的他，已经体验了记者、演员等丰富的生活，拥有十余份在媒体、政府、NGO、企业的工作经历，走过了西藏、印尼的火山、马来的原始森林、南美的亚马逊雨林，也发表过了大量的文章。而现在他正在美国纽约的哥伦比亚大学读着MPA in Development Practice专业，以发展问题的解决和传播策划作为自己的专攻，为了在中国打造能带来根本变化的绿色力量而努力。
 
@@ -63,7 +63,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-**[<img title="Rick" src="https://www.capechina.org/wp-content/uploads/2011/10/Rick-e1330754244582.jpg" alt="" />][3]吴孟霖**
+<strong>[<img title="Rick" src="https://www.capechina.org/wp-content/uploads/2011/10/Rick-e1330754244582.jpg" alt="" />][3]吴孟霖</strong>
 
 台湾大学电信研究所毕业/新加坡南洋理工大学交换学生，2003年前往韩国首尔参加AIESEC亚洲区年度大会，从此展开十年的旅行生活，2006年前往土耳其志工服务，写了一百多篇文章，并整理成《土耳其进行曲》一书。喜欢旅行，视旅行为生活的一部份，喜欢摄影及写作，希望用亲身经历，让更多人看到生命的故事。理工出身的他，有着文人气质的热情，至今已完成七百多篇文章，内容涵盖旅行、文化、管理、艺术以及当今社会成功人士的经验谈。
 
@@ -77,7 +77,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>
 
-**[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1113-e1332781034989.jpg" alt="" />][4]Antonio在路上**
+<strong>[<img title="111" src="https://www.capechina.org/wp-content/uploads/2011/10/1113-e1332781034989.jpg" alt="" />][4]Antonio在路上</strong>
 
 香港中文大学硕士，Na+<span>创办者，环球航海，旅居游学</span><span>17</span><span>国。</span>
 
@@ -93,7 +93,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 [<img title="11" src="https://www.capechina.org/wp-content/uploads/2011/10/1114.jpg" alt="" />][5]
 
-**董弈**
+<strong>董弈</strong>
 
 现就读于浙江大学信息管理与信息系统专业。
 
@@ -109,7 +109,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 >>>>>
 
-**[<img title="p_large_H5MX_577f00000d2b1262" src="https://www.capechina.org/wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg" alt="" />][6]La Isla Bonita**
+<strong>[<img title="p_large_H5MX_577f00000d2b1262" src="https://www.capechina.org/wp-content/uploads/2011/10/p_large_H5MX_577f00000d2b12621.jpg" alt="" />][6]La Isla Bonita</strong>
 
 现为美国卡内基梅隆大学公共政策与管理专业的研究生。热衷于国际发展（International Development )事业，相信技术与知识能够改变世界上很多人的命运。希望在有生之年能够创办自己的NGO，并拥有自己的国际发展基金会。
 
@@ -125,7 +125,7 @@ Syracuse University国际关系研究生。现在是在DC的Young poor professio
 
 [<img title="wenying" src="https://www.capechina.org/wp-content/uploads/2011/10/wenying.jpg" alt="" />][7]
 
-**潘文颖**
+<strong>潘文颖</strong>
 
 美国斯坦福大学生物工程系博士生。本科毕业于清华大学化学系。将探索世界和体验生命视为最重要的事。一直拥有“在路上”的心，而旅途才刚刚开始。将写作、摄影和旅行视为一种观察世界和认识自己的方式。喜欢和不同文化背景和思考方式的人聊天。2010年到美国后，开始持续的将自己对美国社会、文化、生活方式的感受写成日志与朋友们分享。
 

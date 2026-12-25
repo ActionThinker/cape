@@ -21,11 +21,11 @@ tags:
   - 鲍方
 
 ---
-**<img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQRa1zDdRWe_lANhmH5N9KDHc0R07a_VHW01j-Wq6Hxf4NQiDKv9w" alt="" />**
+<strong><img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQRa1zDdRWe_lANhmH5N9KDHc0R07a_VHW01j-Wq6Hxf4NQiDKv9w" alt="" /></strong>
 
 哥哈的确是我准确来讲第一个旅游的城市，以前是因为全球气候会议听说的这里。来了才知道，哥哈是欧洲多大的交通枢纽。难忘在这里度过的3天，虽然后来又来来往往途径了10多次，但是每次都会在花一些时间看看这里。地理位置太特殊了。可以说是欧盟国们的地理中心。
 
-<img src="http://fmn.rrimg.com/fmn049/20110904/0805/b_large_FLfA_3e1600011bf45c3f.jpg" alt="" /> **P1**
+<img src="http://fmn.rrimg.com/fmn049/20110904/0805/b_large_FLfA_3e1600011bf45c3f.jpg" alt="" /> <strong>P1</strong>
 
 说道哥本哈根，what else come to your mind? 当然是小美人鱼了。世博会的时候听说是层层包裹的不能摸的。但是这个雕像在丹麦是可远观也可亵玩焉。 谁都可以靠过去抱着合个影。第一下午抵达的，由于天一直阴。看不出个所以然。
 

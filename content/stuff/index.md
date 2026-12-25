@@ -9,13 +9,13 @@ views:
   - "5"
 
 ---
-**@小石**  CAPE顾问
+<strong>@小石</strong>  CAPE顾问
 
 [新阅读实验室][1]负责人
 
 99年大庆石油学院计算机本科毕业，02年北师大环境科学研究所硕士肄业。先后从事投资顾问、管理顾问，04年开始从事教育工作，参与多个公益类或商业类教育项目。致力于网络教育研究和开放教育运动。
 
-**@Oliver Ding** CAPE顾问
+<strong>@Oliver Ding</strong> CAPE顾问
 
 Founder of  [Swordi Studio][2]
 
@@ -23,19 +23,19 @@ Founder of  [Swordi Studio][2]
 
 \___\___\___\___\___\___\___\___
 
-**@ActionThinker ，**CAPE联合创始人
+<strong>@ActionThinker ，</strong>CAPE联合创始人
 
 现居无锡，80后，Blogger，终身学习者。曾经的高考滑档生，北漂一族，现今的创业者。他业余时间给多个公益组织担任顾问，推崇分享主义，愿自己成为一座“桥”。
 
 [阅读故事][3]
 
-**@MisterUnknown**，CAPE联合创始人
+<strong>@MisterUnknown</strong>，CAPE联合创始人
 
 现留学于加拿大，曾在广州某大学读本科两年，后退学出国重读本科，期间到英国交换，即将再次踏上去香港中文大学的交换历程。他坚信——旅行本身，已是意义。
 
 [阅读故事][4]
 
-**@Sizzy**，CAPE核心成员
+<strong>@Sizzy</strong>，CAPE核心成员
 
 现留学于加拿大上研究生，本科毕业于中山大学，曾在WFUNA日内瓦总部实习，勤工俭学游学欧美列国。
 

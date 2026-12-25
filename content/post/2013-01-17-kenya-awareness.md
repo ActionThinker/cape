@@ -46,7 +46,7 @@ tags:
 
 [<img title="kenya_volunteer" alt="kenya volunteer ［八十後環遊世界］阿牛在肯亞做義工的覺悟" src="http://www.travelqna.org/travel/wp-content/uploads/2012/11/kenya_volunteer.jpg" />][1]
 
-**关于Voltra义游**
+<strong>关于Voltra义游</strong>
 
 义游成立于2009年4月16日 ，是一个非政府志愿组织，并已於香港注册为慈善机构，旨在透过全球性的国际工作营组织网络，与香港推广国际义工服务。
 

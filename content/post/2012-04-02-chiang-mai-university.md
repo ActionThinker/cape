@@ -34,7 +34,7 @@ tags:
 
 <span> </span><img src="http://link2.youzhaopian.com/pplink/3hOnOpzDj3wPHf+0frLvtcGjvlxprlHNFhB82L+GZHA=.jpg" alt="" />
 
-**用一种颜色来定义泰国的清迈大学（Chiang Mai University，CMU），注定是“失败”的。**
+<strong>用一种颜色来定义泰国的清迈大学（Chiang Mai University，CMU），注定是“失败”的。</strong>
 
 <span> </span>
 
@@ -44,7 +44,7 @@ tags:
 
 <span>紫色，是被融入在校园的每一处细节里的！校方网站，路标指示牌，学生领带，校内电瓶车和建筑的局部色彩等等。甚至，校内最大最显眼的银行都是紫色的，尽管是巧合，但我宁愿相信，紫色的大学优先选择了紫色的银行（SCB暹罗商业银行）作为学校的开户银行。</span>
 
-**清迈大学在泰国高等教育里名列前三位，是泰国北部第一所，也是最大的一所综合性公立大学**。学校占地615亩，学生数万，由现任国王于1964年创建。学校共有4个校区，主校区Suan Sak位于古城西边约5公里处。
+<strong>清迈大学在泰国高等教育里名列前三位，是泰国北部第一所，也是最大的一所综合性公立大学</strong>。学校占地615亩，学生数万，由现任国王于1964年创建。学校共有4个校区，主校区Suan Sak位于古城西边约5公里处。
 
 <span> </span>
 

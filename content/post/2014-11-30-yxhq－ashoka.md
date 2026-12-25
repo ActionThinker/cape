@@ -36,7 +36,7 @@ Ashoka是1980年在美国华盛顿成立的社会企业家培育组织，
 这些社会企业家被称为益创家（Ashoka Fellow），
 他们致力于为当今世界最紧迫的社会问题提供解决方案。
 
-**· 关于Ashoka，你需要知道的5件事**
+<strong>· 关于Ashoka，你需要知道的5件事</strong>
 
 1、Ashoka的创始人是Bill Drayton，他曾说过：“社会企业家不会满足于授人以鱼或授人以渔。他们除非把捕鱼业革命化,否则不会罢休。”
 2、除了益创家项目，Ashoka还开发了针对小学少儿阶段的同理心项目，中学年龄段的“青年创益”（Youth Venture），“Ashoka U”则是Ashoka的大学项目
@@ -44,8 +44,8 @@ Ashoka是1980年在美国华盛顿成立的社会企业家培育组织，
 4、《who cares》是Ashoka拍摄的社会企业家纪录片，其中采访了诺贝尔奖获得者尤努斯，Ashoka创始人Bill Drayton和多位益创家，感兴趣的小伙伴可以登录whocaresthefilm.com购买观看。
 5、Ashoka已将目光指向中国，计划在中国寻找到100位优秀的社会企业家。
 
-**·  印象•Ashoka**
-**_1. Ashoka的理念：发现创变者并加速其成长_**
+<strong>·  印象•Ashoka</strong>
+<strong>_1. Ashoka的理念：发现创变者并加速其成长_</strong>
 
 [<img src="http://pic.yupoo.com/chenluaihr/EdE4nz0q/medish.jpg" alt="" />][3]
 
@@ -53,7 +53,7 @@ Ashoka是1980年在美国华盛顿成立的社会企业家培育组织，
 Ashoka在全球各地发现创变者，是一个社会企业家培育组织。它的愿景是希望这种改变可以影响全世界。
 Ashoka认为，人才天生具备创变者的能力，后天可以进行加速，但不可以从无至有地培养。创变者是被发现的，不是被培养的，机构能实现的是加速创变者的成长。在年轻的时候就开始培养，或是成熟有社会经验了再培养的例子都有。
 
-**_2.Ashoka：30多年孕育出3000多名社会企业家_**
+<strong>_2.Ashoka：30多年孕育出3000多名社会企业家_</strong>
 
 [<img src="http://pic.yupoo.com/chenluaihr/EdE4btxN/medish.jpg" alt="" />][4]
 
@@ -62,7 +62,7 @@ Ashoka每年投入三千多万美元从资金以及专业技术上支持社会�
 他们加速过的社会创新者，80%以上在5-10年间影响了国家层面的决策。
 Ashoka的CEO Diana跟我们做了分享，Ashoka除了招牌的Fellowship外，还有Youth Venture，开始把目光投向青少年的成长，其中最小的19岁。
 
-**_3. Ashoka Fellow的甄选_**
+<strong>_3. Ashoka Fellow的甄选_</strong>
 
 Ashoka最核心的竞争力是人才和选拔和培养网络。选择最主要的标准：一是要与众不同，找出创新点 ；二是要坚持 ；三十要有良好的品质，比较正能量。
 
@@ -73,7 +73,7 @@ Ashoka最核心的竞争力是人才和选拔和培养网络。选择最主要�
 3、Ashoka面试，工作人员对候选人的实际情况进行严苛且翔实的考察
 4、候选人接受来自顾问团的压力面试
 
-_**4. Ashoka Fellow 举例**_
+_<strong>4. Ashoka Fellow 举例</strong>_
 
 [<img src="http://pic.yupoo.com/chenluaihr/EdE4kYoZ/medish.jpg" alt="" />][5]
 
@@ -85,14 +85,14 @@ _**4. Ashoka Fellow 举例**_
 
 这些做法使入学率提高一半，辍学率减少一半，四年内被7000所学校采用。
 
-**5. Ashoka与中国**
+<strong>5. Ashoka与中国</strong>
 
 [<img src="http://pic.yupoo.com/chenluaihr/EdE4K0uc/medish.jpg" alt="CEO" />][6]
 AshokaCEO：Diana女士
 
 Ashoka已将目光指向中国，计划在中国寻找到100位优秀的社会企业家。Ashoka认为中国的一个潜在的大市场，但是还没有开发，因为还在行基础网络的建设。探访中CEO表示愿意与腾迅合作，共同开发，已经约定了下次到中国拜访。
 
-**6. 低调而高效，鼓励碰撞产生火花**
+<strong>6. 低调而高效，鼓励碰撞产生火花</strong>
 
 Ashoka作为全球最大的社会创新者联盟，办公室却非常低调且不太好找。没有招牌，我们因为迷路而迟到了15分钟。
 
@@ -100,11 +100,11 @@ Ashoka作为全球最大的社会创新者联盟，办公室却非常低调且�
 
 Ashoka有一间会议室，只允许不同部门的人跨部门合作使用，鼓励碰撞产生火花。 鼓励不同背景的人才碰撞。
 
-> **发起方&主办方**
+> <strong>发起方&主办方</strong>
 > “腾讯益行家”，由腾讯公益慈善基金会发起的大型户外公益活动品牌，为中国优秀青年群体提供磨砺自我、突破潜能、探索世界的机会，激励他们改变自己，改变世界！
 >
-> **支持机构**
-> **无二之旅，****BottleDream，****Airbnb**
+> <strong>支持机构</strong>
+> <strong>无二之旅，</strong><strong>BottleDream，</strong><strong>Airbnb</strong>
 
  [1]: http://www.yupoo.com/photos/chenluaihr/93813446/ ""
  [2]: http://www.yupoo.com/photos/chenluaihr/93813461/ "logo"

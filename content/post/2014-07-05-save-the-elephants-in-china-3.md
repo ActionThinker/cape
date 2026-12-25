@@ -53,4 +53,4 @@ He gave his advice on the approach that was been followed. Thinking about it, he
 
 For people to stop buying ivory, they have to understand the reason why. The reason has to be something the people connect with. China is a country focused on economic growth. Anything that would ruin a country’s economy would obviously matter to the Chinese people. Therefore, the economic effect on African economies which heavily rely on tourism to build their economy would appeal to the Chinese. This could easily make the government more committed. Do you agree?
 
-**注：Christopher Kiarie** 是环保机构WildlifeDirect的项目翻译，是该机构Hands Off Our Elephants倡导项目的中文翻译。他同时也一直在追踪肯尼亚的野生动物盗猎的犯罪案件。他在肯尼亚莫伊大学（Moi University）学习旅游业和野生动物管理专业，主修法律与政策、基于社区的保护、野生动物管理利用方向。他也曾在重庆师范大学学习中文，拥有高级中文证书（Advanced Certificate in Mandarin）。
+<strong>注：Christopher Kiarie</strong> 是环保机构WildlifeDirect的项目翻译，是该机构Hands Off Our Elephants倡导项目的中文翻译。他同时也一直在追踪肯尼亚的野生动物盗猎的犯罪案件。他在肯尼亚莫伊大学（Moi University）学习旅游业和野生动物管理专业，主修法律与政策、基于社区的保护、野生动物管理利用方向。他也曾在重庆师范大学学习中文，拥有高级中文证书（Advanced Certificate in Mandarin）。

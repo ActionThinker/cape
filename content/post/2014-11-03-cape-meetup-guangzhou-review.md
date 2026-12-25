@@ -42,7 +42,7 @@ tags:
 
 <img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RKLD/medium.jpg" alt="2" />
 
-**Part2：小组讨论分享环节**
+<strong>Part2：小组讨论分享环节</strong>
 
 我们根据当天参加人数，随机分成了两个8人小组，然后组内围绕“我最深刻的一次经历”这一主题进行分享讨论。最后每组推举出一位大家觉得最有意思的小伙伴与大家分享自己的经历。这样做主要是想给每位参与者足够的时间去阐述和反思自己在过去的大学时光里经历过的事情。由于内容较多，下面主要摘录五位参加者的经历和反思。
 
@@ -58,7 +58,7 @@ tags:
 
 <img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RBh2/medium.jpg" alt="3" />
 
- **Part3：小圆桌讨论**
+ <strong>Part3：小圆桌讨论</strong>
 
 由于人数和时间的关系，原定的第二次小组讨论临时改成了小圆桌讨论。大家围坐在桌子旁讨论在这次meet up听到别人的经历后自己对自己的前路有了怎样的看法。
 
@@ -66,7 +66,7 @@ tags:
 
 <img src="http://pic.yupoo.com/chenluaihr_v/Ebc9RvxQ/medium.jpg" alt="4" />
 
- **Part4：总结，反馈收集**
+ <strong>Part4：总结，反馈收集</strong>
 
 不知不觉天色已暗，经过了三个多小时的讨论后我们这次的meet up也到了尾声。在工作人员的帮助下参加的小伙伴都填写了这次的反馈表，而大合照因为召集人忘记带自拍神棍之后也忘记了…
 

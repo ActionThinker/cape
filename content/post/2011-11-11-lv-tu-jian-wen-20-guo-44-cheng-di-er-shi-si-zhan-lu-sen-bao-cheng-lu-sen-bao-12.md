@@ -22,7 +22,7 @@ tags:
 
 ---
 
-**<img src="http://t2.gstatic.com/images?q=tbn:ANd9GcRgVpr06bdyFwiCzv9sBP3JFIs4ydXWtA7aWoVP8IRl-OW5PVhI4A" alt="" />**
+<strong><img src="http://t2.gstatic.com/images?q=tbn:ANd9GcRgVpr06bdyFwiCzv9sBP3JFIs4ydXWtA7aWoVP8IRl-OW5PVhI4A" alt="" /></strong>
 
 从比利时前往卢森堡的火车只需要不到3个小时，就这样，我就到了卢森堡。最开始，我不了解这个国家，我只知道，苹果首批发送产品的时候欧洲只有5个国家可以收到。之中就有卢森堡，我觉得奇怪，这么小的一个国家为什么有真么高的地位？后来得到了答案，简单说两个比较特殊的吧：
 

@@ -23,7 +23,7 @@ tags:
 
 ---
 
-**<img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQVB56b6V8QxRw-wzLMz7Tf86fF7WEbx1pVhk_bv7M1RI6YyElg" alt="" />**
+<strong><img src="http://t3.gstatic.com/images?q=tbn:ANd9GcQVB56b6V8QxRw-wzLMz7Tf86fF7WEbx1pVhk_bv7M1RI6YyElg" alt="" /></strong>
 
 终于到了瑞典首都，来了半年我都没去过，汗颜啊。终于相见，果然出乎意料，斯德哥尔摩在北欧给了我南欧的感觉，斯德哥尔摩是北欧几个国家里面除了赫尔辛基以外拥有小岛最多的。（其实根本就都是两个“千岛之都”）很炫。
 
@@ -71,7 +71,7 @@ tags:
 
 瑞典王宫，我没有选择进去看了。看过丹麦的，西班牙的。我已经知道里面大概会是什么了。而且北欧皇宫奢华不如南欧不仅仅是外在。内在也是的，所以对于瑞典的王宫，看看外表就好~
 
-**<img src="http://fmn.xnpic.com/fmn050/20110907/0925/b_large_4R70_5c66000022ca5c70.jpg" alt="" />P61**
+<strong><img src="http://fmn.xnpic.com/fmn050/20110907/0925/b_large_4R70_5c66000022ca5c70.jpg" alt="" />P61</strong>
 
 瑞典王宫2
 
@@ -135,7 +135,7 @@ xiao波儿获奖了啊！ 2010诺贝尔peace奖！ 里面还写了没有来领�
 
 小广场很温馨，很南欧！
 
-**<img src="http://fmn.rrimg.com/fmn049/20110908/0035/b_large_nj9A_2931000044485c41.jpg" alt="" />P75**
+<strong><img src="http://fmn.rrimg.com/fmn049/20110908/0035/b_large_nj9A_2931000044485c41.jpg" alt="" />P75</strong>
 
 速楼间距在市中心是这样的。还搭了架子。色彩什么的都极度意大利的感觉
 

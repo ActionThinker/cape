@@ -37,7 +37,7 @@ By Rebecca Chen
 [<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/12-300x188.jpg" alt="" />][1]
 
 本文链接： <http://www.capechina.org/railway-station-meet-by-chance/>
-欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][2] **。
+欢迎大家关注Rebecca的微博<strong>[@海绵毛毛胖大星][2]</strong>。
 
 阅读更多Rebecca的经历：[Incredible India &#8212; 行者无疆，梦开始的地方][3]
 

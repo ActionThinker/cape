@@ -108,7 +108,7 @@ tags:
 <em id="__mceDel"> </em>
 </div>
 
-**<span> 目前报名通道已关闭，谢谢你的支持。</span>**
+<strong><span> 目前报名通道已关闭，谢谢你的支持。</span></strong>
 
 <div>
 </div>

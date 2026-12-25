@@ -101,7 +101,7 @@ tags:
 
 最后一眼和平号，停在横滨港口的&#8217;OCEANIC&#8221;
 
-**作者介绍：**
+<strong>作者介绍：</strong>
 
 曹诗嘉，中国海洋大学学生。在结束<a href="http://www.peaceboat.org/english/" target="_blank">Peace Boat</a>航程后，收到了CAPE成员<a href="http://www.capechina.org/category/column/zhaoxuan/" target="_blank">赵轩</a>的邮件推荐后，随后加入CAPE，将在CAPE平台上分享Peace Boat系列文章，与大家交流分享她在环球旅行中的所思所想、人生感悟。
 

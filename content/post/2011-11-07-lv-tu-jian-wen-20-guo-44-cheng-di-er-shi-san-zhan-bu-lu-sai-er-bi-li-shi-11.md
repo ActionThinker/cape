@@ -23,7 +23,7 @@ tags:
 
 ---
 
-**<img src="http://t3.gstatic.com/images?q=tbn:ANd9GcStX9RArVJfhe8Dw-ThSG8-0HfobEETlo3peLGlBhPQFezMzSHO" alt="" />**
+<strong><img src="http://t3.gstatic.com/images?q=tbn:ANd9GcStX9RArVJfhe8Dw-ThSG8-0HfobEETlo3peLGlBhPQFezMzSHO" alt="" /></strong>
 
 比利时是挺逗的地方，被强大的邻居（德国，法国，荷兰，卢森堡）包围这的一个相对贫穷的国家。然而同时又是欧盟的总部所在地。地位特殊，然而这里的人却很友善，他的邻国，德国，卢森堡。都是很骄傲的国家，而比利时没有，他们做到的就是认真做甜点和对待生活。
 

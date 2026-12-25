@@ -175,8 +175,8 @@ Erasmus Hall Academy 维修前的状况。（照片出自纽约时报摄影师Pi
 <a href="http://www.hdc.org/">www.hdc.org</a>
 </p>
 
-**
-**
+
+
 
  [1]: http://pic.yupoo.com/chenluaihr_v/CYd6Gigw/medium.jpg
  [2]: http://pic.yupoo.com/chenluaihr_v/CYd6U1uK/medium.jpg

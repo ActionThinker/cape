@@ -29,7 +29,7 @@ tags:
 
 [<img title="8a842e04jw1dvlvmee111j" alt="" src="http://www.capechina.org/wp-content/uploads/2012/08/8a842e04jw1dvlvmee111j.jpg" />][2]
 
-关于这次聚会，参与者之一董弈同学在会后和我们分享了她在这次聚会后的收获和思考<a href="http://page.renren.com/699149900/note/864683239" target="_blank"><</a>**<a href="http://page.renren.com/699149900/note/864683239" target="_blank">写在Meetup with purpose之后> </a>：**
+关于这次聚会，参与者之一董弈同学在会后和我们分享了她在这次聚会后的收获和思考<a href="http://page.renren.com/699149900/note/864683239" target="_blank"><</a><strong><a href="http://page.renren.com/699149900/note/864683239" target="_blank">写在Meetup with purpose之后> </a>：</strong>
 
 > 从三个小时满满当当的Meetup with Purpose归来，收获颇丰。不仅认识了各种各样从事社会创新与开放教育的人，第一次见到了露总和小昱，也真正在张铭音乐图书馆的小角落里分享到了大家创业与启动一个项目的思考与激情。
 >
@@ -49,7 +49,7 @@ tags:
 
 <a href="http://blog.sina.com.cn/s/blog_5db859e10102e3gi.html" target="_blank">【写在中文网志CAPE营后（三）】浅谈博客媒体与二三线城市青年突围</a>
 
-#### **还有来自其他参与者的一些收获和心声的分享：**
+#### <strong>还有来自其他参与者的一些收获和心声的分享：</strong>
 
 <div>
 <p>

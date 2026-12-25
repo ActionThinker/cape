@@ -17,7 +17,7 @@ views:
 
 我们采访过的Changemaker
 
-**阅读他们的故事：**
+<strong>阅读他们的故事：</strong>
 
 <a href="https://www.capechina.org/2012/11/cape-talk-anyang/" target="_blank">CAPE Talk：安扬</a>
 

@@ -41,7 +41,7 @@ tags:
 </div>
 </div>
 
-**在这里有一些数据想要和各位分享：**
+<strong>在这里有一些数据想要和各位分享：</strong>
 
 截止到2011年8月24日，一共有1,446 人访问过GYPN的网站；截止到目前为止，一共有596成为了GYPN的微博粉丝，有关GYPN的微博标签到687条；206人关注了我们的公共主页，264人加入了GYPN人人小组；42人加入了GYPN豆瓣小组；1,522次对GYPN优酷视频的访问和浏览。
 
@@ -183,17 +183,17 @@ tags:
 
 注：正文中图片采用CC协议授权使用，源图片地址如下
 
-C: **By <a href="http://www.flickr.com/photos/xav/" target="_blank">Xavier Donat</a>**
+C: <strong>By <a href="http://www.flickr.com/photos/xav/" target="_blank">Xavier Donat</a></strong>
 <a href="http://www.flickr.com/photos/xav/1490948808/" target="_blank">http://www.flickr.com/photos/xav/1490948808/</a>
 
-A:** By <a href="http://www.flickr.com/photos/webb-zahn/" target="_blank">Webb Zahn</a>**
+A:<strong>By <a href="http://www.flickr.com/photos/webb-zahn/" target="_blank">Webb Zahn</a></strong>
 <a href="http://www.flickr.com/photos/webb-zahn/4317213114/" target="_blank">http://www.flickr.com/photos/webb-zahn/4317213114/</a>
 
-P: **By <a href="http://www.flickr.com/photos/thales/" target="_blank">Thales</a>**
+P: <strong>By <a href="http://www.flickr.com/photos/thales/" target="_blank">Thales</a></strong>
 <a href="http://www.flickr.com/photos/thales/3520587396/" target="_blank">http://www.flickr.com/photos/thales/3520587396/</a>
 
-E:** By <a href="http://www.flickr.com/photos/mistybushell/" target="_blank">sub_lime79</a>**
+E:<strong>By <a href="http://www.flickr.com/photos/mistybushell/" target="_blank">sub_lime79</a></strong>
 <a href="http://www.flickr.com/photos/mistybushell/2161285578/" target="_blank">http://www.flickr.com/photos/mistybushell/2161285578/</a>
 
-cape: **By <a href="http://www.flickr.com/photos/lukepeterson/" target="_blank">Luke Peterson Photography</a>**
+cape: <strong>By <a href="http://www.flickr.com/photos/lukepeterson/" target="_blank">Luke Peterson Photography</a></strong>
 <a href="http://www.flickr.com/photos/lukepeterson/5292603439/" target="_blank">http://www.flickr.com/photos/lukepeterson/5292603439/</a>

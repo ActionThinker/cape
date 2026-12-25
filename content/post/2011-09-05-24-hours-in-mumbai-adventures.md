@@ -40,7 +40,7 @@ By Rebecca Chen
 [<img title="1" src="http://www.capechina.org/wp-content/uploads/2011/09/11-300x185.jpg" alt="" />][1]
 
 本文链接： <http://www.capechina.org/2011/09/24-hours-in-mumbai-adventures/>
-欢迎大家关注Rebecca的微博**[@海绵毛毛胖大星][2] **。
+欢迎大家关注Rebecca的微博<strong>[@海绵毛毛胖大星][2]</strong>。
 
 阅读更多Rebecca的经历：[Incredible India &#8212; 行者无疆，梦开始的地方][3]
 

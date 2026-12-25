@@ -75,7 +75,7 @@ views:
 
 </div>
 
-****加入Googlegroups之后，请遵守以下礼仪，同时在Googlegroups的讨论内容，我们将采用CC协议进行整理发布。****
+<strong>加入Googlegroups之后，请遵守以下礼仪，同时在Googlegroups的讨论内容，我们将采用CC协议进行整理发布。</strong>
 
 <h4>
 <strong>2. </strong><strong>订阅我们的网站，及时了解我们的内容更新情况；</strong>

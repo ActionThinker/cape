@@ -29,7 +29,7 @@ tags:
 
 我在船上最喜爱的一门课是可持续的社会企业精神，由斯坦福D.School联合创始人George Kemble和Unreasonable Institute创始人Daniel Epstein共同教授。整门门课只有一个知识点，即设计式思考（Design Thinking），其余则是我们轮番和不同公司合作，以做咨询的视角来感受如何应用。创造力没有规则，而这个设计式思考（Design Thinking）的大体运用原则，可以指导我们对生活和工作中不同事物的理解和创新。下面我将对设计式思考（Design Thinking）的原理做出简要介绍。
 
-**[<img src="https://www.capechina.org/wp-content/uploads/2017/06/图片-1.png" alt="" />][1]       **
+<strong>[<img src="https://www.capechina.org/wp-content/uploads/2017/06/图片-1.png" alt="" />][1]</strong>
 
 #### 第一，同理心（Empathy）
 
@@ -47,7 +47,7 @@ tags:
 
 <img src="https://www.capechina.org/wp-content/uploads/2017/06/3.png" alt="" />
 
-比如，在我做这个练习的时候，我的目的是给我的搭档重新设计一次送礼物的经历。我发现她希望能送给她的继父一个有用的礼物（needs），但是她的继父是一个非常循规蹈矩的人，很不接受新鲜事物，而Janette却觉得太常规的东西没有节日气氛（insights）。所以我Define我的statement为：Janette **(user)** needs a way to send her stepfather a gift，making her stepfather and herself happy**(needs)**, because her stepfather doesn’t accept anything out of his routine while Janette likes her gift to be creative and special **(insights).**
+比如，在我做这个练习的时候，我的目的是给我的搭档重新设计一次送礼物的经历。我发现她希望能送给她的继父一个有用的礼物（needs），但是她的继父是一个非常循规蹈矩的人，很不接受新鲜事物，而Janette却觉得太常规的东西没有节日气氛（insights）。所以我Define我的statement为：Janette <strong>(user)</strong> needs a way to send her stepfather a gift，making her stepfather and herself happy<strong>(needs)</strong>, because her stepfather doesn’t accept anything out of his routine while Janette likes her gift to be creative and special <strong>(insights).</strong>
 
 有了这样一个定义描述, 我们才能找准对方的需求并且平衡其中的影响因素以找到一个有创造力的解决办法。
 

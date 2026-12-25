@@ -23,13 +23,13 @@ tags:
   - 谢昱
 
 ---
-### **Tony Yet**
+### <strong>Tony Yet</strong>
 
-**开发****&****参与的项目：**<a title="TEDtoChina" href="http://www.tedtochina.com/" target="_blank">TEDtoChina</a>， <a title="TEDxGuangzhou" href="http://tedxguangzhou.com/" target="_blank">TEDxGuangzhou</a>，<a title="猫头鹰工作室" href="http://maotouying.net/" target="_blank">猫头鹰工作室</a>
+<strong>开发</strong><strong>&</strong><strong>参与的项目：</strong><a title="TEDtoChina" href="http://www.tedtochina.com/" target="_blank">TEDtoChina</a>， <a title="TEDxGuangzhou" href="http://tedxguangzhou.com/" target="_blank">TEDxGuangzhou</a>，<a title="猫头鹰工作室" href="http://maotouying.net/" target="_blank">猫头鹰工作室</a>
 
 [<img alt="7093993813_2a4d626e68-300x199" src="https://www.capechina.org/wp-content/uploads/2012/10/7093993813_2a4d626e68-300x1991.jpg" />][1]
 
-#### **印象中的****Tony****：**
+#### <strong>印象中的</strong><strong>Tony</strong><strong>：</strong>
 
 从知晓名字算起，知道Tony已有两年，但真正认识并且有过一些交流的话，是从去年夏天开始的。许是因为同院师兄的关系，再加上都是TED的粉丝，因此第一次交流并不觉得陌生，也没有太大的距离感。印象中的Tony很普通，衬衫、卡基裤、大背包——标准的学生打扮，在人海中极其容易被淹没。唯独不能淹没的是眼镜下那双犀利的眼睛。
 
@@ -39,7 +39,7 @@ tags:
                                                                                                                                                                                                                                                                                                                                                  采访人/<a href="http://weibo.com/emiliaxie">小昱</a>
 </p>
 
-#### **打开世界的那些钥匙**
+#### <strong>打开世界的那些钥匙</strong>
 
 乔布斯在斯坦福大学毕业典礼上分享的第一个故事便是connecting the dots（即人生中的点点滴滴是如何连接在一起的）。偶然中存在一定的必然，当许多偶然事件连接在一起便成就了今天的一切。
 
@@ -81,7 +81,7 @@ Linux为Tony开启了另一扇大门，一扇自由大门。
 
 大学里最难得的不是年年拿奖学金，也不是在社团里的丰功伟绩，而是在毕业时找寻到自己所爱所喜欢所追求的；更难得的是在发现追求后有勇气走出第一步；最难得的是走出第一步以后，不管再大的困难，始终坚持到底。
 
-#### **TEDtoChina**
+#### <strong>TEDtoChina</strong>
 
 我相信，大多数认识Tony的人多半是因为<a title="tedtochina" href="http://tedtochina.com/" target="_blank">TEDtoChina</a>。
 
@@ -101,7 +101,7 @@ TEDtoChina社区构建让Tony继接触Linux之后又一次体会到改变与创�
 
 Tony认为，无论是创业还是做别的事情，需要的是耐心。面对琐屑之事能够耐心去做，这不失为一种能力和本领。不要总是期望做惊天动地的大事，要知道大事都是由无数的琐屑的小事所造就。
 
-#### **关于选择**
+#### <strong>关于选择</strong>
 
 大学毕业是人生的重要转折。有人读研，有人工作，有人出国。
 
@@ -115,7 +115,7 @@ Tony认为，无论是创业还是做别的事情，需要的是耐心。面对�
 
 百事孝为先。自由职业者的选择对于自己而言是容易接受的，但是对于父母却并不容易。天下哪里有父母不希望自己的孩子有一个安安稳稳的工作，然后安安分分地按部就班地走完人生？再开明的父母面对自由职业者的选择也会有些许担心。“要让父母放心，那就想办法证明你有能力，你可以独立生活”。在个人坚持和父母意愿之间，Tony选择了坚持个人的意愿，与此同时，他努力与父母沟通，努力证明自己的实力，让父母放心。坚持自己的选择没有错，但请不要让爱你的人担心。
 
-#### **开放自己，积极参与**
+#### <strong>开放自己，积极参与</strong>
 
 阅读Tony的<a title="博客" href="www.tonyyet.com" target="_blank">博客</a>，会发现他参加过许许多多形形色色的活动。费时费力很多时候也很费金钱，很多人都不愿意去参加。但是在Tony眼里，这些都是机会。这些活动让他认识到自己的无知，也让他了解到许多不一样的生活状态和方式。
 
@@ -123,7 +123,7 @@ Tony认为，无论是创业还是做别的事情，需要的是耐心。面对�
 
 确实，很多时候我们公益人很可能在做公益的时候，不知不觉成了要被帮助的对象。这不是公益，这是愚善。公益要在力所能及的范围内进行，公益要在可持续发展的道路上前行。
 
-#### **三个词，定位自我**
+#### <strong>三个词，定位自我</strong>
 
 访谈的最后，我请Tony用三个词定位自己。他说首先，我是一个“Lifelong learner”，我一直保持着好奇心，以积极地心态和身姿参与到这个世界中。
 
@@ -131,7 +131,7 @@ Tony认为，无论是创业还是做别的事情，需要的是耐心。面对�
 
 最后是“serendipity curator”。通过发掘以及过滤信息，找到对自己的学习/成长/事业可以带来方法、启发、帮助和机遇的人和事，因为有了互联网以及社交网络，原本很困难的很多事情现在都变得有可能了，只要你乐意去尝试。
 
-#### **关于CAPE Talk**
+#### <strong>关于CAPE Talk</strong>
 
 <a href="https://www.capechina.org/cape-talk/" target="_blank">CAPE Talk</a>是一个开放的协作平台，每一个人都可以成为这本故事书的撰写者，我们欢迎所有人都参与到这一份志愿活动中，将身边不平凡的故事传递出去。CAPE Talk倡导以第三方角度，根据挖掘身边不平凡的故事，通过采访等合法途径获得一手资料，撰写他人故事。
 

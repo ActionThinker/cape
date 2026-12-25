@@ -100,7 +100,7 @@ tags:
 
 下一站，巴黎圣母院。也是我一直向往的地方，小时候看过《巴黎圣母院》所以这里在我心中的地位很高。
 
-**<img src="http://fmn.rrfmn.com/fmn048/20110904/1835/b_large_w1JG_5c59000113f25c71.jpg" alt="" />**P103
+<strong><img src="http://fmn.rrfmn.com/fmn048/20110904/1835/b_large_w1JG_5c59000113f25c71.jpg" alt="" /></strong>P103
 
 抵达圣母院的途中，看到了塞纳河的上的黄昏。很美
 

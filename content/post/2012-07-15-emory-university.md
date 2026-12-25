@@ -25,10 +25,10 @@ tags:
   - 美国大学透视
 
 ---
-**作者：王熹**
- **公立/私立：私立**
- **地理位置：佐治亚州**
- **校园环境：郊区**
+<strong>作者：王熹</strong>
+ <strong>公立/私立：私立</strong>
+ <strong>地理位置：佐治亚州</strong>
+ <strong>校园环境：郊区</strong>
 
 <p>
 <a href="https://www.capechina.org/wp-content/uploads/2012/07/12.jpg"></a>

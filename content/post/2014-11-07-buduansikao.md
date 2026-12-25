@@ -65,11 +65,11 @@ Steve Jobs曾经说过一句话：「If you do something and it turns out pretty
 
 你相信现在做的是一件伟大的工作吗？用一点创新、加一些创意，每个人都可能改变世界。
 
-[][4]**作者介绍**
+[][4]<strong>作者介绍</strong>
 
 吴孟霖，台湾大学电信研究所毕业/新加坡南洋理工大学交换学生，《土耳其进行曲》作者。喜欢旅行，视旅行为生活的一部份，喜欢摄影及写作，希望用亲身经历，让更多人看到生命的故事。近几年来写作重心转往在地故事，2009年前往莞尔小岛──马祖，和在地人互动、纪录，并在2011年出版第二本书《原来，我们都忘了马祖》。他相信，透过分享、反省、思考，能够沉淀心灵，亦能感动人心。他将以台湾年轻人的视角在CAPE为我们分享他的所观所感。
 
-了解更多，可以关注**<https://www.facebook.com/travelrick>**
+了解更多，可以关注<strong><https://www.facebook.com/travelrick></strong>
 
  [1]: https://www.capechina.org/wp-content/uploads/2014/11/20141031144554_5463.jpg
  [2]: https://www.capechina.org/wp-content/uploads/2014/11/20141031142006_1644.jpg

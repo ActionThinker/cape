@@ -144,7 +144,7 @@ tags:
 <a href="http://www.capechina.org/wp-content/uploads/2012/03/3.jpg"><img title="3" src="http://www.capechina.org/wp-content/uploads/2012/03/3-e1331029593417.jpg" alt="" /></a>
 </p>
 
-**成长中的大家庭**
+<strong>成长中的大家庭</strong>
 
 今年，HWH项目已经进行到第十个年头。令人惊叹的是，HWH团队保持着极强的稳定性，十年间从未流失过一名“员工”。
 

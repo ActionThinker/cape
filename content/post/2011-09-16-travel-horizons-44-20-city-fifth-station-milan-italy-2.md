@@ -22,7 +22,7 @@ tags:
   - 鲍方
 
 ---
-**<img src="http://t2.gstatic.com/images?q=tbn:ANd9GcQbUUN_yn7zza9uLPtDJq6TU-2wsAuWoIPGIZnLYrXhIjNGu62B-Q" alt="" />**
+<strong><img src="http://t2.gstatic.com/images?q=tbn:ANd9GcQbUUN_yn7zza9uLPtDJq6TU-2wsAuWoIPGIZnLYrXhIjNGu62B-Q" alt="" /></strong>
 
 然后就是再访意大利了，说来够诡异，我才走了没有3个国家就第二次去了意大利，实在是抵挡不了那里的诱惑。意大利给我的感觉，除了罗马，一定还有很多优秀的地方未被发觉！所以这次，我来到了米兰。
 

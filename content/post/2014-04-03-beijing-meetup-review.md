@@ -46,7 +46,7 @@ tags:
 
 特别的地方也不少呢：工作不同；性别不同；专业不同；有个姑娘明天要离开北京；有个姑娘今年要结婚！
 
-#### **<span>分享者Alex Sun 关于背单词</span>**
+#### <strong><span>分享者Alex Sun 关于背单词</span></strong>
 
 分享者：Alex Sun
 
@@ -124,7 +124,7 @@ Work
 
 GJ提醒其实英语母语的人们每天日常用语的词汇基本5-6千就足够了，在有了一定词汇量后，可以在词汇的质上多下功夫。（如Alex所说，把尽可能多的词，变成你的积极词汇）
 
-#### **<span>发起人之Jonathan 分享</span>**
+#### <strong><span>发起人之Jonathan 分享</span></strong>
 
 分享者：Jonathan Mao
 

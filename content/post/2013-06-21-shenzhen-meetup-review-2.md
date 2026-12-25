@@ -37,12 +37,12 @@ tags:
 
 5<span>月</span><span>26</span><span>日下午，在深圳安联大厦</span><span>26</span><span>楼的一间办公室，聚集了一群对青年交流平台感兴趣的朋友，共同探讨如何推动深圳多元青年交流平台的建设及可持续发展。</span>
 
-#### **活动回顾：**
+#### <strong>活动回顾：</strong>
 
 这一次的活动以所有参与者席地而坐的方式展开，拉近了彼此的距离。
 ![图片1][1]
 
-#### **Part 1<span>：自我介绍</span>**
+#### <strong>Part 1<span>：自我介绍</span></strong>
 
 ####![图片2][2]
 
@@ -52,7 +52,7 @@ tags:
 
 最后受惩罚的<span>4</span><span>位男生为大家带来了火爆的钢管舞，顿时将全场气氛推至高潮，</span><span>high</span><span>爆全场。</span>
 
-#### **Part 2<span>：多元青年交流平台简介</span>**
+#### <strong>Part 2<span>：多元青年交流平台简介</span></strong>
 
 ![图片3][3]
 
@@ -70,7 +70,7 @@ CAPE<span>（</span><span>https://www.capechina.org</span><span>）：CAPE是一
 
 这些平台的共同特点，都是整合各界的青年资源，让他们在交流中碰撞出思想的火花，从而推动各界的合作，帮助和实现青年、企业甚至是社会自身问题的解决。
 
-#### **Part 3<span>：纸上关键词，如何整合资源</span>**
+#### <strong>Part 3<span>：纸上关键词，如何整合资源</span></strong>
 
 ####![图片4][4]
 
@@ -84,7 +84,7 @@ CAPE<span>（</span><span>https://www.capechina.org</span><span>）：CAPE是一
 
 这些组织作为独立的个体，给青年人提供了很好的交流平台。而这些组织之间，也可以通过各种交流和合作，产生出更多不一样的思想和火花，带来更多不一样的创新活动。
 
-#### **Part 4<span>：小组讨论，可持续发展</span>**
+#### <strong>Part 4<span>：小组讨论，可持续发展</span></strong>
 
 ![图片6][6]
 
@@ -119,7 +119,7 @@ CAPE<span>（</span><span>https://www.capechina.org</span><span>）：CAPE是一
 
 由此引申出的结果是，<span>co-working space</span><span>不仅可以是一个工作的园地，更可以发展成为一个集吃喝玩乐、工作生活休闲于一体的大社区。全方位满足参与者的各种需求。</span>
 
-#### **Part 5<span>：自由讨论，阐述各自需求</span>**
+#### <strong>Part 5<span>：自由讨论，阐述各自需求</span></strong>
 
 经过上一环节的总结讨论，引申出来一个需求和解决的话题。作为多元青年交流平台之一的<span>CAPE</span><span>，正好借这次</span><span>Meetup</span><span>的机会来满足大家的需求。于是，最后一个环节，所有参与者依次讲述自己目前正在做的事所面临的需求，希望通过分享和传播，来帮助和实现大家的愿望。</span>
 
@@ -129,7 +129,7 @@ CAPE<span>（</span><span>https://www.capechina.org</span><span>）：CAPE是一
 [][10]
 期待深圳的<span>co-working space</span><span>早日建成，期待下次的</span><span>Meetup</span><span>更加精彩！</span>
 
-#### **互动交流：**
+#### <strong>互动交流：</strong>
 
 最后我们也欢迎大家和我们来一起互动，在微博发送内容：我在做<span>_______</span><span>，我期望在</span><span>_____</span><span>方面获得帮助。加话题标签</span><span>#</span><span>多元青年交流平台</span><span>#</span><span>并</span><span>@CAPEChina</span><span>和我们分享。</span>
 

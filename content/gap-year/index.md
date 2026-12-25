@@ -11,7 +11,7 @@ views:
   - "840"
 
 ---
-**责任编辑：小昱**
+<strong>责任编辑：小昱</strong>
 
 【编者按】谈起「<a href="http://baike.baidu.com/view/1637881.htm" target="_blank">间隔年</a>（gap year)]，你想到的是什么？文艺青年？环球旅行？高富帅专属活动？还是？
 

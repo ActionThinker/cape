@@ -33,7 +33,7 @@ tags:
 
 下面是我们的回顾啦~~
 
-**Part 1 开场和破冰**
+<strong>Part 1 开场和破冰</strong>
 
 下午两点二十分，随着参与者的陆续到场，贵港的第一场meetup也正式开始。签到时收集大家“近期想提高的方向”，并给每位参与成员都发了现场分享内容、参与者资料以及五张便签纸，方便后续活动的进行，先到的伙伴们则可先进行预热交流。
 
@@ -43,7 +43,7 @@ tags:
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYGoihx/sKT1a.png" data-pinit="registered" />
 
-**Part 2 视野分享**
+<strong>Part 2 视野分享</strong>
 
 第一位分享者是林肯，一个爱思考爱生活的人。
 
@@ -143,7 +143,7 @@ tags:
 
 拓展阅读：<a href="  http://mindhacks.cn/2009/02/15/why-you-should-start-blogging-now/" target="_blank">《为什么你应该（从现在开始就）写博客》</a>
 
-**Part 3 workshop——探索个人push to pull路径**
+<strong>Part 3 workshop——探索个人push to pull路径</strong>
 
 15分钟茶歇和自由勾搭之后，我们进入了工作坊环节~
 
@@ -163,7 +163,7 @@ tags:
 
 <span> </span>
 
-**第一组**讨论的是如何提高时间利用效率
+<strong>第一组</strong>讨论的是如何提高时间利用效率
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDxr7g/KdRvE.jpg" data-pinit="registered" />
 
@@ -199,7 +199,7 @@ tags:
 
 月底→时间管理书的体会分享（线上）
 
-**第二组**讨论的是如何提高应用英语能力
+<strong>第二组</strong>讨论的是如何提高应用英语能力
 
 <img alt="" src="http://pic.yupoo.com/chenluaihr_v/DxYDtBFi/N3NSw.jpg" data-pinit="registered" />
 
@@ -229,7 +229,7 @@ III. W：writing/week
 
 <span> </span>
 
-**第三组**讨论的是如何坚持锻炼
+<strong>第三组</strong>讨论的是如何坚持锻炼
 
 <img alt="DSC_0625_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDveqo/y9sEB.jpg" data-pinit="registered" />
 
@@ -257,7 +257,7 @@ III. W：writing/week
 
 5、记录
 
-**第四组**讨论的是如何早起
+<strong>第四组</strong>讨论的是如何早起
 
 <img alt="DSC_0614_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDrZB5/yxgJC.jpg" data-pinit="registered" />
 
@@ -287,7 +287,7 @@ Day22~30为过了这一段你就赢了期（A）：以养成习惯为目标，�
 
 失败        惩罚（找个让自己痛苦的事情，比如今天不能吃肉或公示自己失败的经历）              转回Day1从头再来
 
-**Part 4 总结，反馈收集，合影**
+<strong>Part 4 总结，反馈收集，合影</strong>
 
 <img alt="DSC_0649_副本" src="http://pic.yupoo.com/chenluaihr_v/DxYDzHbW/tRECg.jpg" data-pinit="registered" />
 
