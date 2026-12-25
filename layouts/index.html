@@ -154,19 +154,27 @@
         <a class="sec-more" href="{{ "/timeline/" | relURL }}">完整编年史 <span aria-hidden="true">→</span></a>
       </header>
       <p class="sec-lead">从 2011 年 6 月 13 日的一句话，到 31 城 102 场 Meetup、{{ $d.stats.posts }} 篇文章——十五年，一条线。</p>
-      <div class="hp-tl">
-        {{ range hugo.Data.timeline.highlights }}
-        <div class="hp-y">
-          <p class="hp-yy">{{ .year }}</p>
-          {{ range .events }}
-          <div class="hp-ev">
-            <span class="hp-d">{{ .date }}</span>
-            {{ if .url }}<a class="hp-t" href="{{ .url }}">{{ .title }}</a>{{ else }}<span class="hp-t">{{ .title }}</span>{{ end }}
-            <span class="hp-x">{{ .text }}</span>
-          </div>
-          {{ end }}
+      {{- $flat := slice -}}
+      {{- range hugo.Data.timeline.highlights }}{{ $yr := .year }}{{ range .events }}{{ $flat = $flat | append (merge . (dict "y" $yr)) }}{{ end }}{{ end -}}
+      {{- $total := len $flat -}}
+      <div class="story" aria-label="CAPE 大事记时间线">
+        <div class="story-in">
+          <div class="story-axis" aria-hidden="true"><span class="story-arrow"></span></div>
+          <ol class="story-nodes">
+            {{- range $i, $e := $flat }}
+            {{- $x := div (mul (float $i) 100) (float (sub $total 1)) -}}
+            <li class="story-node{{ if eq (mod $i 2) 0 }} is-up{{ else }} is-down{{ end }}{{ if eq $i 0 }} is-first{{ end }}{{ if eq $i (sub $total 1) }} is-last{{ end }}" style="--x:{{ printf "%.2f" $x }}%">
+              <span class="sn-dot" aria-hidden="true"></span>
+              <span class="sn-stem" aria-hidden="true"></span>
+              <div class="sn-card">
+                <p class="sn-k"><b class="sn-year">{{ $e.y }}</b><span class="sn-date">{{ $e.date }}</span></p>
+                {{ if $e.url }}<a class="sn-t" href="{{ $e.url }}">{{ $e.title }}</a>{{ else }}<span class="sn-t">{{ $e.title }}</span>{{ end }}
+                <p class="sn-x">{{ $e.text }}</p>
+              </div>
+            </li>
+            {{- end }}
+          </ol>
         </div>
-        {{ end }}
       </div>
     </div>
   </section>

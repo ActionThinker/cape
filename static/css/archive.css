@@ -653,18 +653,43 @@ section{padding:92px 0;border-top:1px solid var(--rule)}
 .xp-band-item:hover{color:var(--accent)}
 @media (max-width:720px){.xp-band-grid{grid-template-columns:1fr}}
 
-/* 首页 02 · 故事线（大事件） */
-.hp-tl{display:grid;grid-template-columns:repeat(7,1fr);gap:0 22px;margin-top:22px;border-top:1px solid var(--ink)}
-.hp-y{position:relative;padding-top:24px}
-.hp-y::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--accent)}
-.hp-yy{font-family:var(--latin);font-size:30px;line-height:1;margin:0 0 12px;letter-spacing:.01em}
-.hp-ev{margin:0 0 14px}
-.hp-d{display:block;font-family:var(--latin);font-size:11px;letter-spacing:.08em;color:var(--accent);margin-bottom:2px}
-.hp-t{display:block;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:.01em}
-a.hp-t:hover{color:var(--accent)}
-.hp-x{display:block;margin-top:3px;font-size:12px;line-height:1.65;color:var(--muted);font-family:var(--sans);letter-spacing:.01em}
-@media (max-width:960px){
-  .hp-tl{grid-template-columns:repeat(4,1fr);gap:26px 20px;border-top:none}
-  .hp-y{border-top:1px solid var(--ink);padding-top:22px}
+/* 首页 02 · 十五年故事线（横向时间轴，上下交错） */
+.story{padding:2px 0 10px}
+.story-in{position:relative;margin:0 76px;height:360px}
+.story-axis{position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,var(--rule),var(--accent));border-radius:2px}
+.story-axis::after{content:"";position:absolute;left:0;right:0;top:-6px;height:14px;background:repeating-linear-gradient(90deg,var(--rule) 0 1px,transparent 1px 12.5%);opacity:.5}
+.story-arrow{position:absolute;right:-18px;top:50%;transform:translateY(-50%);width:0;height:0;border-left:15px solid var(--accent);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.story-nodes{list-style:none;margin:0;padding:0}
+.story-node{position:absolute;top:50%;left:var(--x);transform:translate(-50%,-50%);width:13px;height:13px}
+.sn-dot{position:relative;z-index:2;display:block;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--accent);box-shadow:0 0 0 4px var(--paper);transition:transform .25s}
+.story-node:hover .sn-dot{transform:scale(1.4)}
+.story-node.is-last .sn-dot{background:var(--accent)}
+.story-node.is-first .sn-dot{background:var(--accent)}
+.sn-stem{position:absolute;left:50%;width:1px;height:30px;background:var(--rule);transform:translateX(-50%)}
+.story-node.is-up .sn-stem{bottom:18px}
+.story-node.is-down .sn-stem{top:18px}
+.sn-card{position:absolute;left:50%;width:186px;transform:translateX(-50%);text-align:center}
+.story-node.is-up .sn-card{bottom:44px}
+.story-node.is-down .sn-card{top:44px}
+.story-node.is-first .sn-card{transform:translateX(-16%)}
+.story-node.is-last .sn-card{transform:translateX(-84%)}
+.sn-k{margin:0 0 3px;display:flex;align-items:baseline;justify-content:center;gap:8px}
+.sn-year{font-family:var(--latin);font-size:26px;font-weight:400;line-height:1;letter-spacing:.02em}
+.sn-date{font-family:var(--latin);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.sn-t{display:block;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:.01em}
+.sn-t:hover{color:var(--accent)}
+.sn-x{margin:4px 0 0;font-family:var(--sans);font-size:11.5px;line-height:1.6;color:var(--muted)}
+@media (max-width:1100px){.story-in{margin:0 40px}.sn-card{width:166px}.sn-x{display:none}}
+@media (max-width:860px){
+  .story{padding:0}
+  .story-in{margin:0;height:auto}
+  .story-axis{display:none}
+  .story-nodes{border-left:2px solid var(--rule);margin-left:7px;padding:2px 0}
+  .story-node{position:relative;left:auto;top:auto;transform:none;width:auto;height:auto;padding:0 0 22px 26px}
+  .sn-dot{position:absolute;left:-8px;top:6px;width:11px;height:11px;box-shadow:none}
+  .sn-stem{display:none}
+  .sn-card,.story-node.is-first .sn-card,.story-node.is-last .sn-card{position:static;left:auto;width:auto;transform:none;text-align:left}
+  .sn-k{justify-content:flex-start}
+  .sn-year{font-size:22px}
+  .sn-x{display:block}
 }
-@media (max-width:720px){.hp-tl{grid-template-columns:repeat(2,1fr)}}
