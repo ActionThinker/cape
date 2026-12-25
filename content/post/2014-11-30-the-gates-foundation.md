@@ -28,10 +28,9 @@ tags:
 
 <strong>三句话·了解盖茨基金会</strong>
 
- <strong><img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" /></strong>
+<strong><img loading="lazy" decoding="async" src="/wp-content/uploads/2014/11/理念墙-300x225.jpg" alt="理念墙" /></strong>
 
 1.15年捐款超过300亿美元
-
 
 比尔及梅琳达·盖茨基金会总部设在西雅图，是由比尔·盖茨夫妇于2000年创办的家族慈善机构，资金构成主要是盖茨夫妇的大部分家产和沃伦·巴菲特捐赠的超过300亿美元资产。目前慈善基金信托资产大约400亿。过去近15年已经赠款超过300亿美元。
 

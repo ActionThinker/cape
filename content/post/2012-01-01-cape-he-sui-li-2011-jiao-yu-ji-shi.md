@@ -296,7 +296,7 @@ tags:
 <a href="http://bit.ly/rMGope" target="_blank">http://bit.ly/rMGope</a>
 
 <strong>腾讯：2011年度教育关键词</strong>
- <a href="http://bit.ly/vcqYlf" target="_blank">http://bit.ly/vcqYlf</a>
+<a href="http://bit.ly/vcqYlf" target="_blank">http://bit.ly/vcqYlf</a>
 
 <p>
 <strong>中国网：2011教育年终盘点</strong>

@@ -24,8 +24,8 @@ tags:
 
 ---
 <strong>作者：陆瑒</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：纽约州</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：纽约州</strong>
 <strong>校园环境：城市</strong>
 
 <div>

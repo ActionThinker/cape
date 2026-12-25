@@ -41,8 +41,6 @@ tags:
   ——丹麦哲学家Søren Aabye Kierkegaard 索伦·奥贝·祁克果
 </p>
 
- 
-
 <p dir="ltr">
   我对change making概念的建立，大概要数回很多年前。偶尔之间朋友在播放Clay Shirky 2005年在TEDGlobal 2005对<a href="http://www.ted.com/talks/clay_shirky_on_institutions_versus_collaboration" target="_blank">Institutions vs Collaboration</a>的分享。Claly Shirky是研究互联网技术的社会经济影响的学者、作家。 他在演讲中提到了网络中的80-20法则的现象和各种利用科技进行协同合作的应用和现象。仔细看过影片后，我才发现世界有不同人做不同有趣事，尝试着改变世界。<b><b> </b></b>
 </p>
@@ -96,8 +94,6 @@ tags:
 <p dir="ltr">
   3. 不害怕，踏出第一步虽为最难，但change maker的路不一定往往好走，实行途中的未知之数，他们也准备好面对。
 </p>
-
- 
 
 Change maker的路不易走，但就是这份理想之火，让他们继续前行。
 

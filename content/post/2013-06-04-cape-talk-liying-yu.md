@@ -38,8 +38,6 @@ tags:
 <a href="http://e.weibo.com/zjueagleclub" target="_blank">浙大求是强鹰俱乐部</a>
 </p>
 
- 
-
 [][2]
 
 #### <strong>我是谁？</strong>

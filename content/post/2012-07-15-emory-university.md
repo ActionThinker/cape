@@ -26,9 +26,9 @@ tags:
 
 ---
 <strong>作者：王熹</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：佐治亚州</strong>
- <strong>校园环境：郊区</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：佐治亚州</strong>
+<strong>校园环境：郊区</strong>
 
 <p>
 <a href="/img/opt/o-f2a3e788fe.webp"></a>

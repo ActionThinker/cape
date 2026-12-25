@@ -27,9 +27,9 @@ tags:
 
 ---
 <strong>作者：林怡惠</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：伊利诺伊州</strong>
- <strong>校园环境：郊区</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：伊利诺伊州</strong>
+<strong>校园环境：郊区</strong>
 
 <a href="http://www.northwestern.edu/" target="_blank">西北大学</a>（Northwestern University）的学生常常自嘲地把学校名字解释为“Nerdwestern（书虫聚集的西北）”或者“Northwasted（纸醉金迷的北方）”。这两个与Northwestern形似的单词生动地形容了学校的两个方面。你可以选择利用学校丰富的教育资源，静心钻研学术；你也可以选择参加学校各类独特活动，在一年一度的舞蹈马拉松（Dance Marathon）里为慈善募捐疯狂跳舞30个小时，或是在学校组织的音乐地罗日（Dillo Day）那一天，在密西根湖（Michigan Lake）旁边尽情享受阳光与音乐。可以说，<strong>西北大学为学生提供了形形色色的选择和充分的自由</strong>。
 

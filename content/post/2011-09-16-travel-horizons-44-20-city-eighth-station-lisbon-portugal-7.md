@@ -26,8 +26,6 @@ tags:
 
 ---
 
-
-
 <strong><img loading="lazy" decoding="async" src="http://t1.gstatic.com/images?q=tbn:ANd9GcRAla8uXia3WOJ8w18su2c1xnnn3IEOSFV9mclaXQJvpMSq_YUo" alt="" /></strong>
 
 离开西班牙抵达了葡萄牙。

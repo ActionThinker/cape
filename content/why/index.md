@@ -38,11 +38,11 @@ posturl_add_url:
 </h2>
 
 <ul>
-  <li>2011 年 9 月 · TEDxNanjing 九月沙龙 Black —— 陈露首次对外公开创办 CAPE 的缘起故事《世界之美，触手可及》</li>
-  <li>2012 年 10 月 · Beijing Today 专访：<a href="https://beijingtoday.com.cn/2012/11/young-global-network-helps-students-broaden-horizons/" target="_blank" rel="noopener noreferrer">Young global network helps students broaden horizons</a></li>
-  <li>2013 年 2 月 · 香港《南华早报》专访：<a href="http://www.scmp.com/news/china/article/1151911/chen-lu-founded-online-community-help-students-go-abroad" target="_blank" rel="noopener noreferrer">Chen Lu founded online community to help students go abroad</a></li>
-  <li>2013 年 10 月 · TEDxNanjing 年度大会 —— 陈露第二次站在同一个 TEDx 舞台，分享 CAPE 两年的行动故事和思考《分享传递价值，行动创造改变》</li>
-  <li>2014 年 12 月 · TEDxNingbo 年度大会 —— 陈露首次提出《让“青年发展”成为社会议题》</li>
+<li>2011 年 9 月 · TEDxNanjing 九月沙龙 Black —— 陈露首次对外公开创办 CAPE 的缘起故事《世界之美，触手可及》</li>
+<li>2012 年 10 月 · Beijing Today 专访：<a href="https://beijingtoday.com.cn/2012/11/young-global-network-helps-students-broaden-horizons/" target="_blank" rel="noopener noreferrer">Young global network helps students broaden horizons</a></li>
+<li>2013 年 2 月 · 香港《南华早报》专访：<a href="http://www.scmp.com/news/china/article/1151911/chen-lu-founded-online-community-help-students-go-abroad" target="_blank" rel="noopener noreferrer">Chen Lu founded online community to help students go abroad</a></li>
+<li>2013 年 10 月 · TEDxNanjing 年度大会 —— 陈露第二次站在同一个 TEDx 舞台，分享 CAPE 两年的行动故事和思考《分享传递价值，行动创造改变》</li>
+<li>2014 年 12 月 · TEDxNingbo 年度大会 —— 陈露首次提出《让“青年发展”成为社会议题》</li>
 </ul>
 
 <blockquote>以上演讲与专访的早期视频嵌入已随 Flash 播放器下线，文字记录保留在此。</blockquote>

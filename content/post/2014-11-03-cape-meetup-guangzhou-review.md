@@ -58,7 +58,7 @@ tags:
 
 <img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RBh2/medium.jpg" alt="3" />
 
- <strong>Part3：小圆桌讨论</strong>
+<strong>Part3：小圆桌讨论</strong>
 
 由于人数和时间的关系，原定的第二次小组讨论临时改成了小圆桌讨论。大家围坐在桌子旁讨论在这次meet up听到别人的经历后自己对自己的前路有了怎样的看法。
 
@@ -66,7 +66,7 @@ tags:
 
 <img loading="lazy" decoding="async" src="http://pic.yupoo.com/chenluaihr_v/Ebc9RvxQ/medium.jpg" alt="4" />
 
- <strong>Part4：总结，反馈收集</strong>
+<strong>Part4：总结，反馈收集</strong>
 
 不知不觉天色已暗，经过了三个多小时的讨论后我们这次的meet up也到了尾声。在工作人员的帮助下参加的小伙伴都填写了这次的反馈表，而大合照因为召集人忘记带自拍神棍之后也忘记了…
 

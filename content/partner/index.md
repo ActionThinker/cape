@@ -15,7 +15,6 @@ views:
 ---
 #### <strong>内容合作伙伴</strong>
 
-
 <strong>中南对话</strong>（<a href="http://www.chinagoingout.org/" target="_blank">http://www.chinagoingout.org/</a>），《中南对话》由美国哥伦比亚大学的中国毕业生在2013年创立，是首个关注中国在非洲、南美投资的非官方、客观中英文信息平台，也是首份专门呈现非洲、南美等发展中国家现状的非官方、专业化中文电子杂志。我们希望能够让国人更了解非洲、南美以及中国在那里的足迹，也希望让世界听到更多中国人关于中国“走出去”的思考和声音。
 
 <strong>TravelQnA</strong>（<a href="http://www.travelqna.org" target="_blank">http://www.travelqna.org</a>），创立于2010年，是一本崭新的网上旅游杂志，推广各地旅游、分享旅游人生活。主栏分别为1. 八十后环游世界 2. 人物专访系列 3. 旅游专辑 4. 旅游情报。
@@ -27,8 +26,6 @@ views:
 创思客 (<a href="http://thinker360.com/" target="_blank">thinker360.com</a>) 是一个有趣又有用的公益资讯平台，在这个平台上，写手们关注到底是哪些人在用什么方式解决社会问题 (who&#8217;s solving what and how)，并用有趣的方式把自己的发现传播出去。
 
 <!--more-->
-
-####  
 
 #### <strong>品牌咨询合作伙伴</strong>
 

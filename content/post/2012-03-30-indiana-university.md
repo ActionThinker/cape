@@ -24,9 +24,9 @@ tags:
 
 ---
 <strong>作者：杜玉俊</strong>
- <strong>公立/私立：公立</strong>
- <strong>地理位置：印第安纳州</strong>
- <strong>校园环境：城市</strong>
+<strong>公立/私立：公立</strong>
+<strong>地理位置：印第安纳州</strong>
+<strong>校园环境：城市</strong>
 
 [][1]
 

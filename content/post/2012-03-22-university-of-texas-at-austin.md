@@ -24,9 +24,9 @@ tags:
 
 ---
 <strong>作者：黄艺翰</strong>
- <strong>公立/私立：公立</strong>
- <strong>地理位置：德克萨斯州</strong>
- <strong>校园环境：城市</strong>
+<strong>公立/私立：公立</strong>
+<strong>地理位置：德克萨斯州</strong>
+<strong>校园环境：城市</strong>
 
 [][1]
 

@@ -53,10 +53,10 @@ tags:
 
 #### 相关参考：
 
-1. 以色列经济部 <http://www.economy.gov.il/NR/exeres/2F9931BD-7695-4FAD-9A54-950A1E99B3F8.htm> 
+1. 以色列经济部 <http://www.economy.gov.il/NR/exeres/2F9931BD-7695-4FAD-9A54-950A1E99B3F8.htm>
 </p>
 
-2. Chief Scientist Officer</strong> <http://www.moit.gov.il/NR/rdonlyres/CD3AF19B-2619-415B-B2F4-B747101C5202/0/TheIntellectualCapital3550.pdf> 
+2. Chief Scientist Officer</strong> <http://www.moit.gov.il/NR/rdonlyres/CD3AF19B-2619-415B-B2F4-B747101C5202/0/TheIntellectualCapital3550.pdf>
 </p>
 
 3. Matimop</strong> <http://www.matimop.org.il/ocs.html>

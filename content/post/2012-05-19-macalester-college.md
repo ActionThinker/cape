@@ -29,9 +29,9 @@ tags:
 
 ---
 <strong>作者：胡丹璐</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：明尼苏达州</strong>
- <strong>校园环境：城市</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：明尼苏达州</strong>
+<strong>校园环境：城市</strong>
 
 <a href="http://www.macalester.edu/" target="_blank">麦考莱斯特学院</a>(Macalester College，简称Mac)建成于1874年，坐落于明州双城之间，到双城（圣保罗(St. Paul) 和明尼阿波利斯(Minneapolis)）都很方便。最著名的校友莫属前联合国秘书长安南大人了。前两天愚人节学校还骗我们说安南回母校演讲，害的我们空欢喜一场。也部分因为他的关系，我们学校的国际关系（International studies ）特别的强。
 

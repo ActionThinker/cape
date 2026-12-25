@@ -26,9 +26,9 @@ tags:
 
 ---
 <strong>作者：戎欣彤</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：马萨诸塞州</strong>
- <strong>校园环境：郊区</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：马萨诸塞州</strong>
+<strong>校园环境：郊区</strong>
 
 在中国，<a href="http://new.wellesley.edu/" target="_blank">韦尔斯利学院</a>（Wellesley College）对大多数人来说还是一个陌生的字眼。她甚至还没有一个统一的译名，有威尔斯利、韦尔斯里、卫斯理等等。但是在美国，这却是一个响亮的名字，短短的几个音节里蕴含着传统的贵族式教育的理念和百年来枝繁叶茂的独立女性之精神。
 

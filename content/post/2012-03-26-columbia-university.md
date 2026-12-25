@@ -24,9 +24,9 @@ tags:
 
 ---
 <strong>作者：肖愚</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：纽约州</strong>
- <strong>校园环境：城市</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：纽约州</strong>
+<strong>校园环境：城市</strong>
 
 [][1]
 

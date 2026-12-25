@@ -26,9 +26,9 @@ tags:
 
 ---
 <strong>作者：杨瀚</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：马萨诸塞州</strong>
- <strong>校园环境：城市</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：马萨诸塞州</strong>
+<strong>校园环境：城市</strong>
 
 <a href="http://www.wpi.edu/" target="_blank">伍斯特理工学院</a>（Worcester Polytechnic Institute，简称WPI）位于美国马萨诸塞州伍斯特市。始建于1865年的WPI是一所历史悠久，极度偏重于理工科的小规模综合性大学，在校学生总数只有不到五千人但产出的科研成果却每每令人刮目相看：电子工程（Electrical & Computer Engineering），机械工程（Mechanical Engineering），计算机科学（Computer Science）等专业都是WPI的传统强项。
 

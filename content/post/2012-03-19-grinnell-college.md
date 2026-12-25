@@ -25,9 +25,9 @@ tags:
 
 ---
 <strong>作者：魏季峰</strong>
- <strong>公立/私立：私立</strong>
- <strong>地理位置：爱荷华州</strong>
- <strong>校园环境：乡村</strong>
+<strong>公立/私立：私立</strong>
+<strong>地理位置：爱荷华州</strong>
+<strong>校园环境：乡村</strong>
 [][1]
 
 纵观全美无数的院校，最能给人一种家的感觉的，就是那些身处偏僻（in the middle of  nowhere）的学校了。格林奈尔学院（<a href="http://www.grinnell.edu/" target="_blank">Grinnell College</a>）就是其中具有代表性的一个。首先，不要问我格林奈尔的玉米多不多，不要问我格林奈尔的玉米甜不甜，我对这些都不感兴趣，因为那都是给猪吃的。

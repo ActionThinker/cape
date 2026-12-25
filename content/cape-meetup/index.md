@@ -29,8 +29,6 @@ views:
   CAPE Meetup 关注青年交流和行动创造，坚持平等、互动、联结的聚会理念，以行动为导向，强调“每个参加者即是分享者和行动者”，发起人着重考虑聚会中call to action的环节设计，让更多青年成为<span><a href="http://swordi.com/2013/01/09/local_changemaker/" target="_blank"><span>Local Changemaker</span></a></span>。
 </p>
 
-####  
-
 <p dir="ltr">
 <strong>【CAPE Meetup 概况 】</strong>
 </p>
@@ -46,8 +44,6 @@ views:
 <p dir="ltr">
   查看之前CAPE Meetup的活动回顾，<span><a href="/category/cape-meetup/" target="_blank"><span>点击此处</span></a></span>。
 </p>
-
-####  
 
 <p dir="ltr">
 <strong>【如何发起CAPE Meetup 】</strong>
@@ -80,8 +76,6 @@ views:
 <p dir="ltr">
   5、特别地，我们希望每一个申请获得CAPE支持的朋友能够为你所发起的这次聚会撰写一篇回顾，比如<span><a href="/2013/10/resource-mapping/" target="_blank"><span>【香港播报】8.25 深港公益伙伴，一起构建资源地图</span></a></span>，同时提交现场活动清晰合照及现场花絮照片，记录下你与他们的友谊，还有你们聚会的收获，待下一次聚会的时候，我们一起重温当时的场景。
 </p>
-
-####  
 
 <p dir="ltr">
 <strong>【常见问答】</strong>
@@ -151,8 +145,6 @@ views:
 <span>违规处罚：</span>若经发现发起人在活动组织过程违反了CAPE相关注意事项，将受到警告，未来将不再允许其发起CAPE Meetup。
 </p>
 
-####  
-
 #### <strong>世界各地Caper们组织的CAPE Meetup的一些照片分享</strong>
 
- [1]: http://pic.yupoo.com/chenluaihr_v/CQT95irJ/custom.jpg
+ [1]: /wp-content/uploads/2012/09/meetup.jpg
