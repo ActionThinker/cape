@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>搜索 | CAPE 全球青年实践网络</title>
-<meta name="description" content="在 CAPE 全球青年实践网络的 {{ len hugo.Data.posts_meta }} 篇文章里搜索：标题、摘要、作者、主题、国家。">
+<title>搜索 · 关键词探索 | CAPE 全球青年实践网络</title>
+<meta name="description" content="在 CAPE 全球青年实践网络的 {{ len hugo.Data.posts_meta }} 篇文章里，按主题关键词探索，或搜索标题、摘要、作者、主题、国家。">
 <link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
 </head>
 <body>
@@ -17,22 +17,50 @@
   <section class="cat-head wrap">
     <p class="kicker">搜索 · SEARCH</p>
     <h1 class="hero-title">找一篇</h1>
-    <p class="lead">在 {{ len hugo.Data.posts_meta }} 篇文章里，搜标题、摘要、作者、主题或国家。</p>
+    <p class="lead">在 {{ len hugo.Data.posts_meta }} 篇文章里，按关键词探索，或直接搜标题、摘要、作者、主题、国家。</p>
   </section>
 
-  <section class="wrap">
+  <section class="wrap kw-explore" id="kw">
+    <header class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>关键词探索</h2>
+      <span class="sec-en">Explore by Keyword</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+      <button type="button" class="kw-shuffle" id="kw-shuffle">随便看看 <span aria-hidden="true">↻</span></button>
+    </header>
+    <p class="sec-lead">从档案的 {{ hugo.Data.keywords.total_tags }} 个标签里挑出 {{ hugo.Data.keywords.total_keywords }} 个关键词——按主题、目的地、项目三个方向，点一个，看看它连接了哪些故事。</p>
+    <div class="kw-groups">
+      {{ range hugo.Data.keywords.groups }}
+      <div class="kw-group">
+        <p class="kw-gt">{{ .title }}<span>{{ .en }}</span></p>
+        <div class="kw-chips">
+          {{ range .items }}
+          <button type="button" class="kw-chip" data-kw="{{ .name }}">{{ .name }}<i>{{ .count }}</i></button>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+    <div class="kw-panel" id="kw-panel" hidden>
+      <div class="kw-panel-head">
+        <h3>「<span id="kw-name"></span>」<span class="kw-n" id="kw-count"></span></h3>
+        <div class="kw-related" id="kw-related" hidden></div>
+      </div>
+      <div class="kw-cards" id="kw-cards"></div>
+      <div class="kw-actions"><button type="button" class="kw-more" id="kw-more" hidden></button></div>
+    </div>
+  </section>
+
+  <section class="wrap search-block" id="search">
+    <header class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>全文搜索</h2>
+      <span class="sec-en">Search the Archive</span>
+      <span class="sec-rule" aria-hidden="true"></span>
+    </header>
     <form class="search-form" onsubmit="return false;" role="search">
       <input id="q" type="search" placeholder="试试：间隔年、社会创新、庄巧祎、肯尼亚…" autocomplete="off" aria-label="搜索关键词">
     </form>
-    <div class="search-hot">
-      <span>试试</span>
-      <a href="{{ "/search/?q=" }}{{ "间隔年" | urlquery }}">间隔年</a>
-      <a href="{{ "/search/?q=" }}{{ "社会创新" | urlquery }}">社会创新</a>
-      <a href="{{ "/search/?q=" }}{{ "返乡青年" | urlquery }}">返乡青年</a>
-      <a href="{{ "/search/?q=" }}{{ "哈佛" | urlquery }}">哈佛</a>
-      <a href="{{ "/search/?q=" }}{{ "肯尼亚" | urlquery }}">肯尼亚</a>
-      <a href="{{ "/search/?q=" }}{{ "庄巧祎" | urlquery }}">庄巧祎</a>
-    </div>
     <p id="status" class="search-status">载入索引中…</p>
     <ol id="results" class="search-results"></ol>
   </section>
@@ -44,12 +72,28 @@
 <script>
 (function () {
   var idx = null;
+  var KW = {{ hugo.Data.keywords | jsonify | safeJS }};
   var qEl = document.getElementById('q');
   var st = document.getElementById('status');
   var rs = document.getElementById('results');
+  var panel = document.getElementById('kw-panel');
+  var kwName = document.getElementById('kw-name');
+  var kwCount = document.getElementById('kw-count');
+  var kwCards = document.getElementById('kw-cards');
+  var kwMore = document.getElementById('kw-more');
+  var kwRelated = document.getElementById('kw-related');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.kw-chip'));
+  var kwMap = {};
+  KW.groups.forEach(function (g) { g.items.forEach(function (it) { kwMap[it.name] = it; }); });
+  var activeKw = '';
+  var kwItems = [];
+  var shown = 0;
+  var FIRST = 9;
+  var STEP = 12;
+  var pendingKw = '';
 
   function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (m) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) {
       return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[m];
     });
   }
@@ -58,21 +102,21 @@
     if (!idx) return;
     var query = (qEl.value || '').trim().toLowerCase();
     if (!query) {
-      st.textContent = '共 ' + idx.length + ' 篇文章。输入关键词开始搜索。';
+      st.textContent = '共 ' + idx.length + ' 篇文章。输入关键词开始搜索，或从上面的关键词开始探索。';
       rs.innerHTML = '';
       return;
     }
     var out = [];
     for (var i = 0; i < idx.length; i++) {
       var it = idx[i];
-      var hay = (it.t + ' ' + (it.e || '') + ' ' + (it.a || '') + ' ' + (it.c || []).join(' ') + ' ' + (it.co || []).join(' ')).toLowerCase();
+      var hay = (it.t + ' ' + (it.e || '') + ' ' + (it.a || '') + ' ' + (it.c || []).join(' ') + ' ' + (it.co || []).join(' ') + ' ' + (it.g || []).join(' ')).toLowerCase();
       if (hay.indexOf(query) >= 0) out.push(it);
     }
     st.textContent = '找到 ' + out.length + ' 篇' + (out.length > 100 ? '（显示前 100 条）' : '');
     var html = '';
     for (var j = 0; j < out.length && j < 100; j++) {
       var x = out[j];
-      html += '<li class="sr"><a class="sr-t" href="' + x.u + '">' + esc(x.t) + '</a>' +
+      html += '<li class="sr"><a class="sr-t" href="' + esc(x.u) + '">' + esc(x.t) + '</a>' +
         '<span class="sr-m">' + esc(x.d) + (x.a ? ' · ' + esc(x.a) : '') +
         (x.c && x.c.length ? ' · ' + esc(x.c.join(' / ')) : '') + '</span>' +
         (x.e ? '<p class="sr-e">' + esc(x.e) + '</p>' : '') + '</li>';
@@ -80,14 +124,145 @@
     rs.innerHTML = html;
   }
 
-  qEl.addEventListener('input', render);
+  function syncUrl() {
+    var s = '';
+    if (qEl.value.trim()) s = '?q=' + encodeURIComponent(qEl.value.trim());
+    else if (activeKw) s = '?kw=' + encodeURIComponent(activeKw);
+    try { history.replaceState(null, '', location.pathname + s); } catch (e) {}
+  }
+
+  function matchKw(it, tags) {
+    var g = it.g || [];
+    for (var i = 0; i < g.length; i++) if (tags.indexOf(g[i]) >= 0) return true;
+    return false;
+  }
+
+  function rankList(list) {
+    return list.sort(function (a, b) {
+      var pa = (a.c || []).indexOf('编辑推荐') >= 0 ? 1 : 0;
+      var pb = (b.c || []).indexOf('编辑推荐') >= 0 ? 1 : 0;
+      if (pa !== pb) return pb - pa;
+      if (a.d !== b.d) return (b.d || '').localeCompare(a.d || '');
+      return (a.u || '').localeCompare(b.u || '');
+    });
+  }
+
+  function diversifyByAuthor(list) {
+    var order = [], map = {}, out = [];
+    list.forEach(function (x) {
+      var a = x.a || '—';
+      if (!map[a]) { map[a] = []; order.push(a); }
+      map[a].push(x);
+    });
+    var left = list.length;
+    while (left > 0) {
+      for (var k = 0; k < order.length; k++) {
+        var b = map[order[k]];
+        if (b.length) { out.push(b.shift()); left--; }
+      }
+    }
+    return out;
+  }
+
+  function cardHtml(x) {
+    var img = x.im ? '<figure><img src="' + esc(x.im) + '" alt="" loading="lazy" decoding="async"></figure>' : '';
+    return '<a class="kw-card" href="' + esc(x.u) + '">' + img +
+      '<div class="kw-c-body"><p class="kw-c-meta">' + esc(x.d || '') + (x.a ? ' · ' + esc(x.a) : '') + '</p>' +
+      '<h4>' + esc(x.t) + '</h4>' + (x.e ? '<p class="kw-c-e">' + esc(x.e) + '</p>' : '') + '</div></a>';
+  }
+
+  function drawCards() {
+    kwCards.innerHTML = kwItems.slice(0, shown).map(cardHtml).join('');
+    if (kwItems.length > shown) {
+      kwMore.hidden = false;
+      kwMore.textContent = '再看 ' + Math.min(STEP, kwItems.length - shown) + ' 篇（还有 ' + (kwItems.length - shown) + ' 篇）';
+    } else {
+      kwMore.hidden = true;
+    }
+  }
+
+  function showKw(name, scroll, updateUrl) {
+    var it = kwMap[name];
+    if (!it) return;
+    if (!idx) { pendingKw = name; return; }
+    activeKw = name;
+    kwItems = diversifyByAuthor(rankList(idx.filter(function (x) { return matchKw(x, it.tags); })));
+    shown = FIRST;
+    kwName.textContent = name;
+    kwCount.textContent = kwItems.length + ' 篇';
+    chips.forEach(function (c) { c.classList.toggle('is-active', c.getAttribute('data-kw') === name); });
+    var rel = (it.related || []).filter(function (n) { return kwMap[n]; });
+    if (rel.length) {
+      kwRelated.hidden = false;
+      kwRelated.innerHTML = '<span>相关关键词</span>' + rel.map(function (n) {
+        return '<button type="button" class="kw-rel" data-kw="' + esc(n) + '">' + esc(n) + '</button>';
+      }).join('');
+    } else {
+      kwRelated.hidden = true;
+    }
+    panel.hidden = false;
+    drawCards();
+    if (updateUrl !== false) syncUrl();
+    if (scroll) {
+      var r = panel.getBoundingClientRect();
+      if (r.top < 70 || r.top > window.innerHeight * 0.65) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function closeKw() {
+    activeKw = '';
+    panel.hidden = true;
+    chips.forEach(function (c) { c.classList.remove('is-active'); });
+    syncUrl();
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var name = c.getAttribute('data-kw');
+      if (activeKw === name) { closeKw(); return; }
+      showKw(name, true, true);
+    });
+  });
+
+  kwRelated.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.kw-rel') : null;
+    if (b) showKw(b.getAttribute('data-kw'), false, true);
+  });
+
+  kwMore.addEventListener('click', function () {
+    shown += STEP;
+    drawCards();
+  });
+
+  document.getElementById('kw-shuffle').addEventListener('click', function () {
+    var all = [];
+    KW.groups.forEach(function (g) { g.items.forEach(function (it) { if (it.name !== activeKw) all.push(it.name); }); });
+    if (!all.length) return;
+    showKw(all[Math.floor(Math.random() * all.length)], true, true);
+  });
+
+  qEl.addEventListener('input', function () {
+    if (activeKw) {
+      activeKw = '';
+      panel.hidden = true;
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+    }
+    syncUrl();
+    render();
+  });
 
   var p = new URLSearchParams(location.search);
   if (p.get('q')) qEl.value = p.get('q');
 
   fetch('{{ "/search-index.json" | relURL }}')
     .then(function (r) { return r.json(); })
-    .then(function (d) { idx = d; render(); })
+    .then(function (d) {
+      idx = d;
+      render();
+      var kw = p.get('kw');
+      if (kw && kwMap[kw] && !qEl.value.trim()) showKw(kw, false, false);
+      if (pendingKw) { var pk = pendingKw; pendingKw = ''; showKw(pk, true, true); }
+    })
     .catch(function () { st.textContent = '索引载入失败，请刷新重试。'; });
 })();
 </script>

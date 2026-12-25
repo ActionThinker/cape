@@ -21,9 +21,11 @@ import build_world_map as wm  # COMPILED 国家正则
 
 # /img/opt/<hash>.webp → /wp-content/uploads/... 反查（optimize_images.py 瘦身后的正文图仍能认出原图）
 _OPT_REV = {}
+_OPT = {}
 try:
     _o = json.load(io.open(os.path.join(DATA, "img_opt.json"), encoding="utf-8"))
     _OPT_REV = {v: k for k, v in _o.items()}
+    _OPT = _o
 except Exception:
     pass
 
@@ -138,6 +140,7 @@ def main():
         date = field(head, "date")[:10]
         excerpt = field(head, "excerpt")
         cats = list_field(head, "categories")
+        tags = list_field(head, "tags")
         byline = extract_byline(body)
         cover = field(head, "featured_image")
 
@@ -188,6 +191,7 @@ def main():
         search.append({
             "t": title, "u": url, "d": date, "y": date[:4],
             "a": byline, "c": cats, "e": excerpt[:110], "co": countries[:3],
+            "g": tags, "im": _OPT.get(cover, cover) if cover else "",
         })
 
     # ---- 预计算 related / same_author（免得 Hugo 模板 O(n²) 拖慢构建）----
