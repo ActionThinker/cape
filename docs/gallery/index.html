@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影像档案 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 全球青年实践网络影像档案：1069 张文章封面与正文照片，按年份、主题筛选。">
+<link rel="stylesheet" href="/css/archive.css">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="/">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/why/">缘起</a>
+      <a href="/start/">开始读</a>
+      <a href="/categories/">主题</a>
+      <a href="/meetup/">Meetup</a>
+      <a href="/writers/">作者</a>
+      <a href="/gallery/" class="is-current">影像</a>
+      <a href="/search/">搜索</a>
+      <a href="/archives/">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">影像档案 · GALLERY</p>
+    <h1 class="hero-title">影像</h1>
+    <p class="lead">从 2011 到 2018，1,069 张照片——文章的封面与正文图。按年份或主题筛，点开看大图。</p>
+  </section>
+
+  <section class="wrap">
+    <div class="gx-filters">
+      <div class="gx-row" id="gx-years"></div>
+      <div class="gx-row"><select id="gx-cat" aria-label="按主题筛选"></select></div>
+    </div>
+    <p class="gx-status" id="gx-status">载入中…</p>
+    <div class="gx-grid" id="gx-grid"></div>
+  </section>
+
+</main>
+
+<div class="gx-lb" id="gx-lb" hidden>
+  <button class="gx-lb-close" id="gx-lb-close" aria-label="关闭">×</button>
+  <figure>
+    <img id="gx-lb-img" alt="">
+    <figcaption><a id="gx-lb-link" href="#"></a> <span id="gx-lb-meta"></span></figcaption>
+  </figure>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="/why/">缘起</a>
+        <a href="/meetup/">Meetup</a>
+        <a href="/writers/">作者</a>
+        <a href="/archives/">归档</a>
+        <a href="https://actionthinker.com/" target="_blank" rel="noopener">ActionThinker</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var all = [], curY = '', curC = '', LIMIT = 240;
+  var yEl = document.getElementById('gx-years');
+  var cEl = document.getElementById('gx-cat');
+  var gEl = document.getElementById('gx-grid');
+  var sEl = document.getElementById('gx-status');
+  var lb = document.getElementById('gx-lb');
+  var lbImg = document.getElementById('gx-lb-img');
+  var lbLink = document.getElementById('gx-lb-link');
+  var lbMeta = document.getElementById('gx-lb-meta');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (m) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[m];
+    });
+  }
+
+  function filtered() {
+    return all.filter(function (x) {
+      return (!curY || x.y === curY) && (!curC || x.c === curC);
+    });
+  }
+
+  function render() {
+    var f = filtered();
+    sEl.textContent = '共 ' + f.length + ' 张' + (f.length > LIMIT ? ' · 显示前 ' + LIMIT + ' 张（可再缩小筛选）' : '');
+    var html = '';
+    for (var i = 0; i < f.length && i < LIMIT; i++) {
+      var x = f[i];
+      html += '<button class="gx-item" data-i="' + all.indexOf(x) + '"><img src="/img/gallery/' + x.i +
+        '" width="' + x.w + '" height="' + x.h + '" loading="lazy" alt="' + esc(x.t) +
+        '"><span class="gx-cap">' + esc(x.y) + (x.c ? ' · ' + esc(x.c) : '') + '</span></button>';
+    }
+    gEl.innerHTML = html;
+  }
+
+  function buildFilters() {
+    var yrs = {}, cats = {};
+    all.forEach(function (x) {
+      yrs[x.y] = (yrs[x.y] || 0) + 1;
+      if (x.c) cats[x.c] = (cats[x.c] || 0) + 1;
+    });
+    var html = '<button class="gx-chip on" data-y="">全部 <i>' + all.length + '</i></button>';
+    Object.keys(yrs).sort().forEach(function (y) {
+      html += '<button class="gx-chip" data-y="' + y + '">' + y + ' <i>' + yrs[y] + '</i></button>';
+    });
+    yEl.innerHTML = html;
+    yEl.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      curY = b.getAttribute('data-y');
+      Array.prototype.forEach.call(yEl.querySelectorAll('.gx-chip'), function (x) {
+        x.classList.toggle('on', x === b);
+      });
+      render();
+    });
+    var opts = '<option value="">全部主题</option>';
+    Object.keys(cats).sort(function (a, b) { return cats[b] - cats[a]; }).forEach(function (c) {
+      opts += '<option value="' + esc(c) + '">' + esc(c) + '（' + cats[c] + '）</option>';
+    });
+    cEl.innerHTML = opts;
+    cEl.addEventListener('change', function () { curC = cEl.value; render(); });
+  }
+
+  gEl.addEventListener('click', function (e) {
+    var b = e.target.closest('.gx-item');
+    if (!b) return;
+    var x = all[+b.getAttribute('data-i')];
+    if (!x) return;
+    lbImg.src = x.o;
+    lbImg.alt = x.t;
+    lbLink.textContent = x.t;
+    lbLink.href = x.u;
+    lbMeta.textContent = ' · ' + x.y + (x.c ? ' · ' + x.c : '');
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+  });
+  function closeLb() { lb.hidden = true; lbImg.src = ''; document.body.style.overflow = ''; }
+  document.getElementById('gx-lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+
+  fetch('\/gallery.json')
+    .then(function (r) { return r.json(); })
+    .then(function (d) { all = d; buildFilters(); render(); })
+    .catch(function () { sEl.textContent = '影像数据载入失败，请刷新重试。'; });
+})();
+</script>
+
+</body>
+</html>
