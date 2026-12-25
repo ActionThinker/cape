@@ -1,0 +1,49 @@
+{{- $p := .RelPermalink -}}
+{{- $t := .Type -}}
+{{- $isWhy := or (hasPrefix $p "/why/") (hasPrefix $p "/about/") -}}
+{{- $isTheme := or (hasPrefix $p "/categories/") (hasPrefix $p "/specials/") -}}
+{{- $isExplore := hasPrefix $p "/explore/" -}}
+{{- $isMeetup := or (hasPrefix $p "/meetup/") (hasPrefix $p "/cape-meetup/") -}}
+{{- $isArchive := or (hasPrefix $p "/archives/") (hasPrefix $p "/timeline/") (hasPrefix $p "/writers/") (hasPrefix $p "/gallery/") (eq $t "post") -}}
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <div class="nav-item has-sub">
+        <a href="{{ "/why/" | relURL }}"{{ if $isWhy }} class="is-active"{{ end }}>缘起<span class="nav-caret" aria-hidden="true"></span></a>
+        <div class="nav-sub">
+          <a href="{{ "/why/" | relURL }}"{{ if eq $p "/why/" }} class="is-current"{{ end }}>创办初衷</a>
+          <a href="{{ "/about/" | relURL }}"{{ if eq $p "/about/" }} class="is-current"{{ end }}>关于档案馆</a>
+        </div>
+      </div>
+      <div class="nav-item"><a href="{{ "/start/" | relURL }}"{{ if eq $p "/start/" }} class="is-current"{{ end }}>开始读</a></div>
+      <div class="nav-item has-sub">
+        <a href="{{ "/categories/" | relURL }}"{{ if $isTheme }} class="is-active"{{ end }}>主题<span class="nav-caret" aria-hidden="true"></span></a>
+        <div class="nav-sub">
+          <a href="{{ "/categories/" | relURL }}"{{ if eq $p "/categories/" }} class="is-current"{{ end }}>全部主题</a>
+          <a href="{{ "/specials/" | relURL }}"{{ if eq $p "/specials/" }} class="is-current"{{ end }}>CAPE 专题</a>
+        </div>
+      </div>
+      <div class="nav-item"><a href="{{ "/explore/" | relURL }}"{{ if $isExplore }} class="is-current"{{ end }}>找答案</a></div>
+      <div class="nav-item"><a href="{{ "/meetup/" | relURL }}"{{ if $isMeetup }} class="is-current"{{ end }}>Meetup</a></div>
+      <div class="nav-item has-sub">
+        <a href="{{ "/archives/" | relURL }}"{{ if $isArchive }} class="is-active"{{ end }}>档案<span class="nav-caret" aria-hidden="true"></span></a>
+        <div class="nav-sub">
+          <a href="{{ "/archives/" | relURL }}"{{ if or (eq $p "/archives/") (eq $t "post") }} class="is-current"{{ end }}>全部文章</a>
+          <a href="{{ "/timeline/" | relURL }}"{{ if eq $p "/timeline/" }} class="is-current"{{ end }}>编年史</a>
+          <a href="{{ "/writers/" | relURL }}"{{ if hasPrefix $p "/writers/" }} class="is-current"{{ end }}>作者</a>
+          <a href="{{ "/gallery/" | relURL }}"{{ if hasPrefix $p "/gallery/" }} class="is-current"{{ end }}>影像</a>
+        </div>
+      </div>
+      <div class="nav-item"><a href="{{ "/search/" | relURL }}"{{ if eq $p "/search/" }} class="is-current"{{ end }}>搜索</a></div>
+    </nav>
+  </div>
+</header>

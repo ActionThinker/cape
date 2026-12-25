@@ -1,0 +1,7 @@
+<nav class="crumb wrap" aria-label="面包屑">
+  <a href="{{ "/" | relURL }}">首页</a>
+  {{- range .items }}
+  <span class="cr-sep" aria-hidden="true">/</span>
+  {{- if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}<span aria-current="page">{{ .name }}</span>{{ end }}
+  {{- end }}
+</nav>

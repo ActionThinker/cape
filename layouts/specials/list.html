@@ -1,0 +1,66 @@
+{{- $d := hugo.Data.archive_home -}}
+{{- $opt := hugo.Data.img_opt -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAPE 专题 · 六期主题征文合集 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 专题：六期主题征文合集——中国走出去、间隔年、返乡青年、支教、环保青年、创意空间。每一期由征稿启事发起，收录在对应的主题合集里。">
+<link rel="canonical" href="https://capechina.org/specials/">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "CAPE 专题",
+  "description": "六期主题征文合集：中国走出去、间隔年、返乡青年、支教、环保青年、创意空间。",
+  "url": "https://capechina.org/specials/",
+  "isPartOf": { "@type": "WebSite", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ len $d.specials }},
+    "itemListElement": {{ $items := slice }}{{ range $i, $s := $d.specials }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $s.name "url" (printf "https://capechina.org%s/" $s.url)) }}{{ end }}{{ $items | jsonify | safeJS }}
+  }
+}
+</script>
+</head>
+<body>
+
+{{ partial "site-header.html" . }}
+
+<main id="main">
+{{ partial "crumb.html" (dict "items" (slice (dict "name" "主题" "url" "/categories/") (dict "name" "CAPE 专题"))) }}
+
+  <section class="cat-head wrap">
+    <p class="kicker">主题 · SPECIAL ISSUES</p>
+    <h1 class="hero-title">CAPE 专题</h1>
+    <p class="lead">六期主题征文——编辑部与读者一起，把一个话题写成了一份合集。点击封面进入对应的主题合集。</p>
+    <p class="cat-meta">共 {{ len $d.specials }} 个专题合集 · <a href="{{ "/categories/" | relURL }}">全部主题 →</a> · <a href="{{ "/explore/" | relURL }}">按问题找答案 →</a></p>
+  </section>
+
+  <section class="wrap specials-page">
+    <div class="sp-grid">
+      {{ range $d.specials }}
+      {{ $img := or (index $opt .cover) .cover }}
+      <article class="sp-card">
+        <a class="sp-cover" href="{{ .url }}/"><img src="{{ $img }}" alt="{{ .name }}专题封面" loading="lazy" decoding="async"></a>
+        <div class="sp-body">
+          <p class="sp-k"><span>{{ .issue_date }} 征稿</span><span>{{ .count }} 篇</span></p>
+          <h3><a href="{{ .url }}/">{{ .name }}</a></h3>
+          <p class="sp-x">{{ .desc }}</p>
+          <div class="sp-foot">
+            <a class="sp-go" href="{{ .url }}/">进入合集 <span aria-hidden="true">→</span></a>
+            <a class="sp-issue" href="{{ .issue }}">看征稿启事</a>
+          </div>
+        </div>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+</main>
+
+{{ partial "site-footer.html" . }}
+
+</body>
+</html>

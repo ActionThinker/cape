@@ -726,3 +726,74 @@ section[id]{scroll-margin-top:84px}
   .specials .sec-en{white-space:nowrap}
   .specials .sec-more{margin-left:auto}
 }
+
+/* ============================================================
+   统一导航 / 面包屑 / 页脚 / 首页目录（2026-12-25）
+   ============================================================ */
+/* 主导航 + 二级下拉 */
+.nav-item{position:relative}
+.nav-item>a{display:inline-flex;align-items:center;gap:5px}
+.nav-caret{display:inline-block;width:0;height:0;border-left:3.5px solid transparent;border-right:3.5px solid transparent;border-top:4px solid currentColor;opacity:.5;transition:transform .2s,opacity .2s}
+.nav-item:hover .nav-caret,.nav-item:focus-within .nav-caret{transform:rotate(180deg);opacity:1}
+.nav-sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:136px;padding:6px 0;background:var(--paper);border:1px solid var(--ink);border-top:2px solid var(--accent);box-shadow:0 14px 28px rgba(27,24,19,.14);display:none;z-index:80}
+.nav-item:hover>.nav-sub,.nav-item:focus-within>.nav-sub{display:block}
+.nav-sub a{display:block;padding:7px 18px;font-size:13px;letter-spacing:.08em;white-space:nowrap;border-bottom:0;color:var(--ink-2)}
+.nav-sub a:hover{color:var(--accent);background:var(--paper-2)}
+.nav-sub a.is-current{color:var(--accent)}
+.nav-item:hover>a,.nav-item:focus-within>a{color:var(--accent);border-color:var(--accent)}
+.nav a.is-active{color:var(--accent);border-color:var(--accent)}
+.nav-item:nth-last-child(2)>.nav-sub{left:auto;right:0;transform:none}
+
+/* 面包屑 */
+.crumb{font-family:var(--sans);font-size:12px;letter-spacing:.05em;color:var(--muted);padding:20px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:7px;line-height:1.6}
+.crumb a:hover{color:var(--accent)}
+.crumb .cr-sep{color:var(--rule)}
+.crumb [aria-current="page"]{color:var(--ink-2)}
+.crumb + .cat-head{padding-top:26px}
+.crumb + .mp-hero{padding-top:26px}
+.crumb + .post-head{padding-top:26px}
+.post .crumb{width:min(860px,calc(100% - 80px));margin:0 auto;padding-top:34px}
+
+/* 页脚三栏 */
+.foot-cols{display:flex;gap:56px}
+.foot-col{display:flex;flex-direction:column;gap:8px;font-family:var(--sans);font-size:13px;letter-spacing:.06em}
+.foot-h{margin:0 0 4px;font-size:11px;letter-spacing:.2em;color:#9f947f}
+.foot-col a{color:#d9cfba;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-brand .foot-sub + .foot-sub{margin-top:6px}
+
+/* 首页本页目录 */
+.issue-toc{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper)}
+.issue-toc-in{display:flex;align-items:center;gap:28px;padding:15px 0}
+.it-label{margin:0;font-family:var(--sans);font-size:11px;letter-spacing:.18em;color:var(--accent);white-space:nowrap;line-height:1.5}
+.it-label span{display:block;font-size:9px;letter-spacing:.24em;color:var(--muted)}
+.it-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;flex:1}
+.it-list li{display:flex;align-items:center}
+.it-list li+li::before{content:"";width:1px;height:11px;background:var(--rule);margin:0 11px}
+.it-list a{display:inline-flex;align-items:baseline;gap:4px;font-family:var(--sans);font-size:12.5px;letter-spacing:.05em;color:var(--ink-2);white-space:nowrap}
+.it-list a:hover{color:var(--accent)}
+.it-list i{font-style:normal;font-family:var(--latin);font-size:10px;color:var(--accent)}
+
+/* /specials/ 专题页 */
+.specials-page{padding-top:26px;padding-bottom:40px}
+.sp-body h3 a:hover{color:var(--accent)}
+.sp-foot{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:auto}
+.sp-issue{font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:var(--muted);border-bottom:1px solid var(--rule)}
+.sp-issue:hover{color:var(--accent);border-color:var(--accent)}
+
+@media (max-width:900px){
+  .masthead-in{flex-wrap:wrap;gap:8px}
+  .nav{width:100%;flex-wrap:nowrap;overflow-x:auto;gap:14px;font-size:12.5px;padding:2px 0 4px;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch}
+  .nav::-webkit-scrollbar{display:none}
+  .nav-item{flex:0 0 auto}
+  .nav-caret,.nav-sub{display:none!important}
+  section[id]{scroll-margin-top:108px}
+}
+@media (max-width:720px){
+  .issue-toc-in{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 0}
+  .it-list{gap:2px 0}
+  .it-list li+li::before{margin:0 8px}
+  .foot-cols{flex-wrap:wrap;gap:22px 36px}
+  .post .crumb{width:calc(100% - 36px)}
+  section[id]{scroll-margin-top:118px}
+}
