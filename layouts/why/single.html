@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创办初衷 · 缘起 | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 是怎么开始的：从孤岛，到开放，再到连接。2011 年 6 月，一群年轻人从各自的孤岛出发，决定为彼此搭一座桥——这是 CAPE 的缘起与创办初衷。">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap topline-in">
+    <span>CAPE · 全球青年实践网络</span>
+    <span class="topline-mid">2011 — 2019 · 青年实践数字档案</span>
+    <span>十五周年 · 2026</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <a class="wordmark" href="{{ "/" | relURL }}">CAPE<span>全球青年实践网络</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="{{ "/why/" | relURL }}" class="is-current">缘起</a>
+      <a href="{{ "/about/" | relURL }}">关于</a>
+      <a href="{{ "/timeline/" | relURL }}">编年史</a>
+      <a href="{{ "/start/" | relURL }}">开始读</a>
+      <a href="{{ "/categories/" | relURL }}">主题</a>
+      <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+      <a href="{{ "/writers/" | relURL }}">作者</a>
+      <a href="{{ "/search/" | relURL }}">搜索</a>
+      <a href="{{ "/archives/" | relURL }}">归档</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cat-head wrap">
+    <p class="kicker">缘起 · WHY WE STARTED</p>
+    <h1 class="hero-title">创办初衷</h1>
+    <p class="lead">从孤岛，到开放，再到连接。2011 年，一群大学生决定为彼此搭一座桥——这是 CAPE 的起点。</p>
+    {{- if not .Date.IsZero }}
+    <p class="mp-note why-date">写于 {{ .Date.Format "2006 年 1 月" }}</p>
+    {{- end }}
+  </section>
+
+  <article class="post-body why-body">
+    {{ .Content }}
+  </article>
+
+  <section class="wrap why-more">
+    <p class="mp-note">继续了解：<a href="{{ "/about/" | relURL }}">关于 CAPE</a> · <a href="{{ "/timeline/" | relURL }}">编年史</a> · <a href="{{ "/start/" | relURL }}">从这里开始读</a> · <a href="{{ "/meetup/" | relURL }}">CAPE Meetup</a></p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p class="foot-word">CAPE</p>
+        <p class="foot-sub">全球青年实践网络 · 让青年发展成为社会议题</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="{{ "/about/" | relURL }}">关于</a>
+        <a href="{{ "/timeline/" | relURL }}">编年史</a>
+        <a href="{{ "/meetup/" | relURL }}">Meetup</a>
+        <a href="{{ "/writers/" | relURL }}">作者</a>
+        <a href="{{ "/archives/" | relURL }}">归档</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>2011 — 2019 · 十五周年数字档案 · 2026</p>
+      <p>内容采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> 许可 · 由 CAPE 社区共同书写</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
