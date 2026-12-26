@@ -79,16 +79,42 @@
         <div class="stat"><span class="n">{{ $d.stats.years }}</span><span class="l">个年份</span></div>
       </div>
     </div>
-    <div class="collage" aria-hidden="true">
+    <div class="collage" id="hero-collage" aria-label="每日文章封面">
       {{ range $i, $p := first 3 $d.gallery }}
       {{ $img := or (index $opt $p.image) $p.image }}
       <figure class="polaroid p{{ add $i 1 }}">
-        <img src="{{ $img }}" alt=""{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
-        <figcaption>{{ $p.title }}</figcaption>
+        <a href="{{ $p.url }}">
+          <img src="{{ $img }}" alt="{{ $p.title }}"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
+          <figcaption>{{ $p.title }}</figcaption>
+        </a>
       </figure>
       {{ end }}
     </div>
   </section>
+  <script>
+  (function () {
+    var POOL = {{ hugo.Data.hero_covers | jsonify | safeJS }};
+    if (!POOL || POOL.length < 3) return;
+    var d = new Date(Date.now() + 8 * 3600 * 1000); // 北京时间，每天 0 点换
+    var seed = d.getUTCFullYear() * 10000 + (d.getUTCMonth() + 1) * 100 + d.getUTCDate();
+    function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+    var picks = [], used = {};
+    while (picks.length < 3) {
+      var k = Math.floor(rnd() * POOL.length);
+      if (!used[k]) { used[k] = 1; picks.push(POOL[k]); }
+    }
+    var figs = document.querySelectorAll('#hero-collage .polaroid');
+    for (var i = 0; i < figs.length && i < 3; i++) {
+      var c = picks[i], fig = figs[i];
+      var img = fig.querySelector('img');
+      var cap = fig.querySelector('figcaption');
+      var a = fig.querySelector('a');
+      if (img) { img.src = c[2]; img.alt = c[1]; }
+      if (cap) cap.textContent = c[1];
+      if (a) a.href = c[0];
+    }
+  })();
+  </script>
 
   <nav class="issue-toc" aria-label="本页目录">
     <div class="wrap issue-toc-in">
