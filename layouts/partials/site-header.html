@@ -3,6 +3,7 @@
 {{- $isWhy := or (hasPrefix $p "/why/") (hasPrefix $p "/about/") -}}
 {{- $isTheme := or (hasPrefix $p "/categories/") (hasPrefix $p "/specials/") -}}
 {{- $isExplore := hasPrefix $p "/explore/" -}}
+{{- $isRevisit := hasPrefix $p "/revisit/" -}}
 {{- $isMeetup := or (hasPrefix $p "/meetup/") (hasPrefix $p "/cape-meetup/") -}}
 {{- $isArchive := or (hasPrefix $p "/archives/") (hasPrefix $p "/timeline/") (hasPrefix $p "/writers/") (hasPrefix $p "/gallery/") (eq $t "post") -}}
 <div class="topline">
@@ -33,6 +34,7 @@
         </div>
       </div>
       <div class="nav-item"><a href="{{ "/explore/" | relURL }}"{{ if $isExplore }} class="is-current"{{ end }}>找答案</a></div>
+      <div class="nav-item"><a href="{{ "/revisit/" | relURL }}"{{ if $isRevisit }} class="is-current"{{ end }}>回访</a></div>
       <div class="nav-item"><a href="{{ "/meetup/" | relURL }}"{{ if $isMeetup }} class="is-current"{{ end }}>Meetup</a></div>
       <div class="nav-item has-sub">
         <a href="{{ "/archives/" | relURL }}"{{ if $isArchive }} class="is-active"{{ end }}>档案<span class="nav-caret" aria-hidden="true"></span></a>

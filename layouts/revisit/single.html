@@ -1,0 +1,76 @@
+{{- $rv := hugo.Data.revisits -}}
+{{- $cur := .RelPermalink -}}
+{{- $item := dict -}}
+{{- range $rv.items -}}{{ if eq .url $cur }}{{ $item = . }}{{ end }}{{ end -}}
+{{- $author := .Params.author -}}
+{{- $authorUrl := index $item "author_url" -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} · 回访 | CAPE 全球青年实践网络</title>
+<meta name="description" content="{{ with .Params.excerpt }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}">
+<link rel="canonical" href="https://capechina.org{{ .RelPermalink }}">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title | jsonify }},
+  "datePublished": "{{ .Date.Format "2006-01-02" }}",
+  "author": { "@type": "Person", "name": {{ $author | jsonify }} },
+  "publisher": { "@type": "Organization", "name": "CAPE 全球青年实践网络", "url": "https://capechina.org/" },
+  "mainEntityOfPage": "https://capechina.org{{ .RelPermalink }}",
+  "inLanguage": "zh-CN"
+}
+</script>
+</head>
+<body>
+
+{{ partial "site-header.html" . }}
+
+<main id="main">
+{{ partial "crumb.html" (dict "items" (slice (dict "name" "回访" "url" "/revisit/") (dict "name" (.Title | truncate 26)))) }}
+
+<article class="rv-page">
+  <header class="post-head rv-head">
+    <p class="post-kicker"><a href="{{ "/revisit/" | relURL }}">回访 · REVISIT</a>{{ if not .Date.IsZero }} · {{ .Date.Format "2006" }}{{ end }}</p>
+    <h1 class="post-title">{{ .Title }}</h1>
+    <p class="post-meta">
+      <span class="pm-by">回访 /
+        {{- if $authorUrl }} <a href="{{ $authorUrl }}">{{ $author }}</a>{{ else }} {{ $author }}{{ end -}}
+      </span>
+      {{- if not .Date.IsZero }}<span class="pm-date">{{ .Date.Format "2006年1月2日" }}</span>{{ end }}
+      {{- with $item }}{{ if .original_date }}<span class="pm-read">原文写于 {{ substr .original_date 0 4 }} 年</span>{{ end }}{{ end }}
+    </p>
+  </header>
+
+  {{ with $item }}{{ if .original_url }}
+  <a class="rv-origin" href="{{ .original_url }}">
+    {{ if .original_cover }}<figure><img src="{{ .original_cover }}" alt="" loading="lazy" decoding="async"></figure>{{ end }}
+    <div class="rv-origin-t">
+      <p class="rv-origin-k">当年原文{{ if .original_date }} · {{ substr .original_date 0 4 }}{{ end }}</p>
+      <h2>{{ .original_title }}</h2>
+      <p class="rv-origin-m">{{ .original_date }}{{ if .original_byline }} · {{ .original_byline }}{{ end }}</p>
+      <span class="rv-origin-go">重读原文 <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  {{ end }}{{ end }}
+
+  <div class="post-body rv-body">
+    {{ .Content }}
+  </div>
+
+  <footer class="rv-foot">
+    {{ with $item }}{{ if .image }}<figure class="rv-photo"><img src="{{ .image }}" alt="" loading="lazy" decoding="async"></figure>{{ end }}{{ end }}
+    <p class="rv-sign">—— {{ $author }}{{ if not .Date.IsZero }}，{{ .Date.Format "2006 年 1 月" }}{{ end }}</p>
+    <p class="post-back"><a href="{{ "/revisit/" | relURL }}">← 全部回访</a>{{ with $item }}{{ if .original_url }} · <a href="{{ .original_url }}">重读原文</a>{{ end }}{{ end }} · <a href="{{ "/" | relURL }}">回到首页</a></p>
+  </footer>
+</article>
+</main>
+
+{{ partial "site-footer.html" . }}
+
+</body>
+</html>

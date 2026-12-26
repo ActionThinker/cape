@@ -1,0 +1,66 @@
+{{- $rv := hugo.Data.revisits -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>回访 · Revisit | CAPE 全球青年实践网络</title>
+<meta name="description" content="回访 Revisit：把 2011–2019 年 CAPE 的文章重新送回作者手里，邀请他们写一段今天的话。原文不改，回访单独成篇。">
+<link rel="canonical" href="https://capechina.org/revisit/">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+{{ partial "site-header.html" . }}
+
+<main id="main">
+{{ partial "crumb.html" (dict "items" (slice (dict "name" "回访"))) }}
+
+  <section class="cat-head wrap">
+    <p class="kicker">回访 · REVISIT</p>
+    <h1 class="hero-title">回到当年写下那句话的地方</h1>
+    <p class="lead">2011–2019 年，很多人在 CAPE 写下自己的探索。十年后，我们把这些文章重新送回作者手里，邀请他们写一段今天的话——不是总结，是回访。</p>
+    <p class="cat-meta">{{ if gt $rv.count 0 }}已回访 {{ $rv.count }} 篇{{ else }}第一批回访正在路上{{ end }} · <a href="{{ "/timeline/" | relURL }}">看看这些年</a></p>
+  </section>
+
+  <section class="wrap rv-main">
+    <blockquote class="rv-quote">
+      <p>过去不是一个等待查阅的档案库，而是一片仍然可以继续探索的深层空间。</p>
+      <cite>Oliver Ding · CAPE 顾问 ·「回访与重建」</cite>
+    </blockquote>
+
+    {{ if gt $rv.count 0 }}
+    <div class="rv-cards">
+      {{ range $rv.items }}
+      <a class="rv-card" href="{{ .url }}">
+        {{ if .original_cover }}<figure class="rv-card-img"><img src="{{ .original_cover }}" alt="" loading="lazy" decoding="async"></figure>{{ end }}
+        <div class="rv-card-b">
+          <p class="rv-card-m"><span class="rv-tag">回访</span>{{ .date }} · {{ .author }}</p>
+          <h2>{{ .title }}</h2>
+          <p class="rv-card-e">{{ .excerpt }}</p>
+          {{ if .original_title }}<p class="rv-card-o">原文《{{ .original_title }}》</p>{{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+    {{ else }}
+    <div class="rv-empty">
+      <p class="rv-empty-k">回访正在进行中</p>
+      <p>2011–2019 年的文章，正在一篇一篇送回作者手里。<br>等他们写下今天的话，会陆续出现在这里。</p>
+    </div>
+    {{ end }}
+
+    <div class="rv-principles">
+      <div class="rv-p"><span>01</span><h3>原文不改</h3><p>当年的文章一字不改，回访单独成篇。</p></div>
+      <div class="rv-p"><span>02</span><h3>只写真话</h3><p>今天想说什么就写什么——不设命题，不代笔。</p></div>
+      <div class="rv-p"><span>03</span><h3>慢慢来</h3><p>不是每篇都要回访。等作者准备好了，再回来。</p></div>
+    </div>
+
+    <p class="rv-note">如果你是当年在 CAPE 写下文章的作者——欢迎回来。编辑部会陆续把文章送回你们手里。</p>
+  </section>
+</main>
+
+{{ partial "site-footer.html" . }}
+
+</body>
+</html>

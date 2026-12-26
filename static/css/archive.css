@@ -848,3 +848,92 @@ section[id]{scroll-margin-top:84px}
   .kw-chip{font-size:14px;padding:5px 10px}
   .kw-shuffle{padding:5px 10px}
 }
+
+/* ============================================================
+   回访 /revisit/（2026-12-26）
+   ============================================================ */
+.rv-main{padding-top:26px;padding-bottom:50px}
+.rv-quote{margin:6px 0 40px;padding-left:30px;border-left:3px solid var(--accent)}
+.rv-quote p{margin:0;font-size:clamp(22px,2.5vw,32px);line-height:1.75;letter-spacing:.01em}
+.rv-quote cite{display:block;margin-top:16px;font-style:normal;font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--muted)}
+.rv-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.rv-card{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper-2);transition:border-color .2s,transform .2s}
+.rv-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.rv-card-img{margin:0;overflow:hidden;background:var(--paper-3)}
+.rv-card-img img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.rv-card-b{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.rv-card-m{margin:0 0 8px;font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.rv-tag{display:inline-block;margin-right:8px;padding:1px 7px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em}
+.rv-card h2{margin:0 0 8px;font-size:21px;line-height:1.45;letter-spacing:.02em}
+.rv-card:hover h2{color:var(--accent)}
+.rv-card-e{margin:0 0 12px;font-size:14px;line-height:1.8;color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rv-card-o{margin:auto 0 0;font-family:var(--sans);font-size:11px;letter-spacing:.04em;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px}
+.rv-empty{border:1px solid var(--rule);background:var(--paper-2);padding:54px 30px;text-align:center;margin:0 0 8px}
+.rv-empty-k{margin:0 0 10px;font-size:26px;letter-spacing:.08em;color:var(--ink)}
+.rv-empty p{margin:0;font-size:15px;line-height:1.9;color:var(--ink-2)}
+.rv-principles{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:50px 0 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+.rv-p{padding:22px 26px 24px 0}
+.rv-p+.rv-p{padding-left:26px;border-left:1px solid var(--rule)}
+.rv-p span{font-family:var(--latin);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.rv-p h3{margin:8px 0 6px;font-size:21px;letter-spacing:.05em}
+.rv-p p{margin:0;font-size:14px;line-height:1.8;color:var(--muted)}
+.rv-note{margin:30px 0 0;font-size:15px;color:var(--ink-2);text-align:center}
+
+.rv-head{padding-bottom:22px}
+.rv-origin{display:grid;grid-template-columns:190px 1fr;width:min(860px,calc(100% - 80px));margin:0 auto 38px;border:1px solid var(--rule);background:var(--paper-2);transition:border-color .2s}
+.rv-origin:hover{border-color:var(--accent)}
+.rv-origin figure{margin:0;overflow:hidden;background:var(--paper-3)}
+.rv-origin figure img{width:100%;height:100%;min-height:130px;object-fit:cover;display:block}
+.rv-origin-t{padding:16px 20px;display:flex;flex-direction:column;justify-content:center}
+.rv-origin-k{margin:0 0 4px;font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--accent)}
+.rv-origin-t h2{margin:0 0 4px;font-size:19px;line-height:1.45}
+.rv-origin:hover h2{color:var(--accent)}
+.rv-origin-m{margin:0 0 8px;font-family:var(--sans);font-size:12px;color:var(--muted)}
+.rv-origin-go{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--ink-2)}
+.rv-body > p:first-of-type::first-letter{float:left;font-size:3.15em;line-height:.92;padding:4px 8px 0 0;color:var(--accent);font-weight:700}
+.rv-foot{width:min(760px,calc(100% - 80px));margin:0 auto;padding:0 0 80px}
+.rv-photo{margin:26px 0 0}
+.rv-photo img{max-width:100%;height:auto}
+.rv-sign{margin:26px 0 0;text-align:right;font-size:17px;color:var(--ink-2)}
+
+.post-revisit{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;width:min(860px,calc(100% - 80px));margin:0 auto 26px;padding:12px 16px;border:1px solid var(--ink);border-left:3px solid var(--accent);background:var(--paper-2);font-family:var(--sans);transition:background .2s}
+.post-revisit:hover{background:var(--paper-3)}
+.pr-k{font-size:11px;letter-spacing:.14em;color:var(--accent)}
+.pr-t{font-size:13.5px;letter-spacing:.02em;color:var(--ink)}
+.pr-go{margin-left:auto;font-size:12px;letter-spacing:.08em;color:var(--ink-2);white-space:nowrap}
+.post-revisit:hover .pr-go{color:var(--accent)}
+.writer-rv{margin-top:6px}
+
+.revisit-band{background:var(--paper-2);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:76px 0 80px}
+.rb-in{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start;margin-top:8px}
+.rb-q{margin:0;font-size:clamp(22px,2.4vw,31px);line-height:1.75;letter-spacing:.01em}
+.rb-cite{margin:14px 0 0;font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--muted)}
+.rb-x{margin:24px 0 0;font-size:15.5px;line-height:1.95;color:var(--ink-2)}
+.rb-wait{border-left:1px solid var(--rule);padding-left:26px}
+.rb-wait-k{margin:0 0 8px;font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:var(--accent)}
+.rb-wait p{margin:0 0 8px;font-size:15px;line-height:1.9;color:var(--ink-2)}
+.rb-wait .link-arrow{margin-top:12px}
+.rb-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.rb-list li{border-bottom:1px solid var(--rule)}
+.rb-list a{display:block;padding:12px 0}
+.rb-list span{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
+.rb-list b{font-size:16px;font-weight:500;line-height:1.55}
+.rb-list a:hover b{color:var(--accent)}
+.rb-side .link-arrow{margin-top:18px}
+@media (max-width:900px){
+  .rv-cards{grid-template-columns:1fr 1fr}
+  .rb-in{grid-template-columns:1fr;gap:30px}
+  .rb-wait{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:18px}
+}
+@media (max-width:720px){
+  .rv-cards{grid-template-columns:1fr}
+  .rv-principles{grid-template-columns:1fr}
+  .rv-p{padding:16px 0}
+  .rv-p+.rv-p{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .rv-origin{grid-template-columns:1fr}
+  .rv-origin figure img{max-height:200px}
+  .post-revisit{width:calc(100% - 36px)}
+  .rv-foot{width:calc(100% - 36px)}
+  .rv-body{width:calc(100% - 36px)}
+  .revisit-band{padding:54px 0 60px}
+}

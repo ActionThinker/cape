@@ -3,6 +3,8 @@
 {{- range hugo.Data.writers -}}{{ if eq .name $name }}{{ $w = . }}{{ end }}{{ end -}}
 {{- $posts := $w.posts -}}
 {{- $opt := hugo.Data.img_opt -}}
+{{- $revs := slice -}}
+{{- range hugo.Data.revisits.items -}}{{ if eq .author $name }}{{ $revs = $revs | append . }}{{ end }}{{ end -}}
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -23,6 +25,9 @@
     <p class="kicker">作者 · WRITER</p>
     <h1 class="hero-title">{{ $name }}</h1>
     <p class="cat-meta">共 {{ len $posts }} 篇文章 · <a href="{{ "/writers/" | relURL }}">全部作者 →</a></p>
+    {{- if $revs }}
+    <p class="cat-meta writer-rv">TA 的回访：{{ range $i, $r := $revs }}{{ if $i }} · {{ end }}<a href="{{ $r.url }}">{{ $r.title }}</a>{{ end }}</p>
+    {{- end }}
   </section>
 
   <section class="wrap">

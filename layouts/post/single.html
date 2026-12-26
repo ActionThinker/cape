@@ -95,6 +95,17 @@
     </p>
   </header>
 
+  {{- $rvs := slice -}}
+  {{- $curUrl := .RelPermalink -}}
+  {{- range hugo.Data.revisits.items -}}{{ if eq .original_url $curUrl }}{{ $rvs = $rvs | append . }}{{ end }}{{ end -}}
+  {{- range $rvs }}
+  <a class="post-revisit" href="{{ .url }}">
+    <span class="pr-k">回访 · {{ substr .date 0 4 }}</span>
+    <span class="pr-t">{{ .author }} 回来写了今天的话：{{ .title }}</span>
+    <span class="pr-go">读回访 <span aria-hidden="true">→</span></span>
+  </a>
+  {{- end }}
+
   {{- if $cover }}
   <figure class="post-cover">
     <img src="{{ $coverSrc }}" alt="{{ .Title }}" fetchpriority="high">

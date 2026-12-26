@@ -13,6 +13,7 @@
 - [搜索](https://capechina.org/search/) — 站内搜索（标题 / 摘要 / 作者 / 主题 / 国家）
 - [归档](https://capechina.org/archives/) — 全部文章按年归档（2011–2019）
 - [缘起](https://capechina.org/why/) — 创办初衷
+- [回访](https://capechina.org/revisit/) — Revisit：把当年文章送回作者手里，邀请他们写一段今天的话（原文不改，回访单独成篇）
 - [CAPE 视角](https://capechina.org/categories/cape%E8%A7%86%E8%A7%92/) — 最初的几位作者与运营团队的思考和故事记录
 - [世界足迹](https://capechina.org/#world) — 文章提到的 119 个国家的地图可视化
 
