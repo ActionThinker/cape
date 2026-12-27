@@ -1,0 +1,53 @@
+{{- $posts := where site.RegularPages "Section" "now" -}}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新声 · NOW | CAPE 全球青年实践网络</title>
+<meta name="description" content="CAPE 新声：继续记录中国青年走向世界的实践故事——来自现场的记录与感受。">
+<link rel="canonical" href="https://capechina.org/now/">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+</head>
+<body>
+
+{{ partial "site-header.html" . }}
+
+<main id="main">
+{{ partial "crumb.html" (dict "items" (slice (dict "name" "新声"))) }}
+
+  <section class="cat-head wrap">
+    <p class="kicker">新声 · NOW</p>
+    <h1 class="hero-title">此刻，仍在路上的人</h1>
+    <p class="lead">继续记录中国青年走向世界的实践故事。来自现场的记录与感受，不是 AI 生成的答案。</p>
+    <p class="cat-meta">共 {{ len $posts }} 篇 · <a href="{{ "/write/" | relURL }}">投稿窗口 →</a></p>
+  </section>
+
+  <section class="wrap now-main">
+    {{ if gt (len $posts) 0 }}
+    <div class="rv-cards">
+      {{ range $posts }}
+      <a class="rv-card" href="{{ .RelPermalink }}">
+        {{ with .Params.featured_image }}<figure class="rv-card-img"><img src="{{ . }}" alt="" loading="lazy" decoding="async"></figure>{{ end }}
+        <div class="rv-card-b">
+          <p class="rv-card-m"><span class="rv-tag">新声</span>{{ .Date.Format "2006.01" }}{{ with .Params.author }} · {{ . }}{{ end }}</p>
+          <h2>{{ .Title }}</h2>
+          {{ with .Params.excerpt }}<p class="rv-card-e">{{ . }}</p>{{ end }}
+        </div>
+      </a>
+      {{ end }}
+    </div>
+    {{ else }}
+    <div class="rv-empty">
+      <p class="rv-empty-k">新声正在路上</p>
+      <p>第一批投稿正在编辑中。<br>如果你也有现场的故事，欢迎写下它。</p>
+      <p class="now-cta"><a class="btn" href="{{ "/write/" | relURL }}">打开投稿窗口 <span aria-hidden="true">→</span></a></p>
+    </div>
+    {{ end }}
+  </section>
+</main>
+
+{{ partial "site-footer.html" . }}
+
+</body>
+</html>

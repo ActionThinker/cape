@@ -937,3 +937,68 @@ section[id]{scroll-margin-top:84px}
   .rv-body{width:calc(100% - 36px)}
   .revisit-band{padding:54px 0 60px}
 }
+
+/* ============================================================
+   留言墙 /revisit/#voices + 投稿 /write/ + 新声 /now/
+   ============================================================ */
+.vw-section{padding-top:50px;padding-bottom:60px}
+.vw-write{font-family:var(--sans);font-size:12.5px;letter-spacing:.08em;color:var(--paper);background:var(--ink);padding:8px 16px;display:inline-block;transition:background .2s}
+.vw-write:hover{background:var(--accent)}
+.vw-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.vw-f{font-family:var(--sans);font-size:12.5px;letter-spacing:.04em;color:var(--ink-2);background:var(--paper-2);border:1px solid var(--rule);padding:5px 12px;cursor:pointer}
+.vw-f i{font-style:normal;font-family:var(--latin);font-size:11px;color:var(--muted);margin-left:3px}
+.vw-f:hover{border-color:var(--accent);color:var(--accent)}
+.vw-f.is-active{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.vw-f.is-active i{color:#e8c7a8}
+.vw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vw-card{border:1px solid var(--rule);background:var(--paper-2);padding:18px 18px 14px;display:flex;flex-direction:column}
+.vw-card-k{margin:0 0 10px;display:flex;flex-wrap:wrap;gap:5px}
+.vw-badge{font-family:var(--sans);font-size:10px;letter-spacing:.08em;color:var(--accent);border:1px solid var(--rule);padding:1px 7px;background:var(--paper)}
+.vw-card-x{margin:0 0 14px;font-size:16px;line-height:1.85;white-space:pre-line}
+.vw-card-m{margin:auto 0 0;font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--muted)}
+.vw-card-m b{font-weight:500;color:var(--ink-2)}
+.vw-empty{border:1px solid var(--rule);background:var(--paper-2);padding:44px 30px;text-align:center}
+.vw-empty-k{margin:0 0 8px;font-size:24px;letter-spacing:.06em}
+.vw-empty p{margin:0 0 14px;font-size:15px;line-height:1.9;color:var(--ink-2)}
+.vw-btn{margin-top:6px}
+.vw-card[hidden]{display:none}
+.vw-section .rv-note{margin-top:34px}
+
+.wr-main{padding-top:26px;padding-bottom:70px}
+.wr-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin:0 0 42px}
+.wr-h{font-size:23px;letter-spacing:.05em;margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.wr-list{margin:0 0 16px;padding-left:1.2em}
+.wr-list li{margin:0 0 12px;font-size:15.5px;line-height:1.9;color:var(--ink-2)}
+.wr-list b{color:var(--ink)}
+.wr-note{margin:0;padding:14px 16px;border-left:3px solid var(--accent);background:var(--paper-2);font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.wr-prompts{margin:0;padding-left:1.4em}
+.wr-prompts li{margin:0 0 10px;font-size:15.5px;line-height:1.9;color:var(--ink-2)}
+.wr-rules{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin:0 0 40px}
+.wr-rule{padding:20px 24px 22px 0}
+.wr-rule+.wr-rule{padding-left:24px;border-left:1px solid var(--rule)}
+.wr-rule span{font-family:var(--latin);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.wr-rule h3{margin:8px 0 6px;font-size:20px;letter-spacing:.04em}
+.wr-rule p{margin:0;font-size:14px;line-height:1.8;color:var(--muted)}
+.wr-cta{display:flex;align-items:center;justify-content:space-between;gap:32px;border:1px solid var(--ink);border-top:2px solid var(--accent);background:var(--paper-2);padding:28px 30px}
+.wr-cta-k{margin:0 0 4px;font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:var(--accent)}
+.wr-cta h2{margin:0 0 8px;font-size:26px;letter-spacing:.04em}
+.wr-cta-copy p:last-child{margin:0;font-size:14px;line-height:1.8;color:var(--muted);max-width:46em}
+.wr-btn{flex:0 0 auto;font-size:15px;padding:15px 28px}
+.wr-invite{margin:26px 0 0;font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:var(--muted);text-align:center}
+.wr-invite a{border-bottom:1px solid var(--rule);color:var(--ink-2)}
+.wr-invite a:hover{color:var(--accent);border-color:var(--accent)}
+.now-main{padding-top:26px;padding-bottom:60px}
+.now-cta{margin-top:20px!important}
+@media (max-width:900px){
+  .vw-grid{grid-template-columns:1fr 1fr}
+  .wr-grid{grid-template-columns:1fr;gap:30px}
+  .wr-cta{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:720px){
+  .vw-grid{grid-template-columns:1fr}
+  .wr-rules{grid-template-columns:1fr}
+  .wr-rule{padding:16px 0}
+  .wr-rule+.wr-rule{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .wr-cta{padding:22px 18px}
+  .wr-cta h2{font-size:22px}
+}

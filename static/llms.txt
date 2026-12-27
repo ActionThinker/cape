@@ -13,7 +13,9 @@
 - [搜索](https://capechina.org/search/) — 站内搜索（标题 / 摘要 / 作者 / 主题 / 国家）
 - [归档](https://capechina.org/archives/) — 全部文章按年归档（2011–2019）
 - [缘起](https://capechina.org/why/) — 创办初衷
-- [回访](https://capechina.org/revisit/) — Revisit：把当年文章送回作者手里，邀请他们写一段今天的话（原文不改，回访单独成篇）
+- [回访](https://capechina.org/revisit/) — Revisit：把当年文章送回作者手里，邀请他们写一段今天的话（原文不改，回访单独成篇）；页面含留言墙
+- [投稿](https://capechina.org/write/) — 在线投稿窗口：继续记录中国青年走向全球的海外实践故事（海外实习、留学、间隔年、义工旅行、海外工作、中国企业出海等）
+- [新声](https://capechina.org/now/) — 新声 NOW：新投稿发表的新故事（来自现场的记录与感受）
 - [CAPE 视角](https://capechina.org/categories/cape%E8%A7%86%E8%A7%92/) — 最初的几位作者与运营团队的思考和故事记录
 - [世界足迹](https://capechina.org/#world) — 文章提到的 119 个国家的地图可视化
 
