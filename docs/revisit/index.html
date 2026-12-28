@@ -99,16 +99,41 @@
       <a class="vw-write" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnn5ctxiJxgnRPltPfCjmYEh" target="_blank" rel="noopener">写一句 <span aria-hidden="true">→</span></a>
     </header>
     <p class="sec-lead">曾经在 CAPE 写过、读过、发起或参与过 Meetup 的人，都欢迎留一句话。不用约稿，不用长文，真情实感就好。留言经编辑确认后展示在这里。</p>
-    <div class="vw-empty">
-      <p class="vw-empty-k">还没有人留言</p>
-      <p>来写第一句吧——一句话、一个回忆，都算。</p>
-      <a class="btn vw-btn" href="https://ccn55aj1tkxl.feishu.cn/share/base/shrcnn5ctxiJxgnRPltPfCjmYEh" target="_blank" rel="noopener">写一句 <span aria-hidden="true">→</span></a>
+    <div class="vw-filters" role="group" aria-label="按身份筛选">
+      <button type="button" class="vw-f is-active" data-vw="all">全部 <i>1</i></button>
+      <button type="button" class="vw-f" data-vw="作者">作者 <i>1</i></button>
+      <button type="button" class="vw-f" data-vw="读者">读者 <i>1</i></button>
+      <button type="button" class="vw-f" data-vw="好朋友">好朋友 <i>1</i></button>
+    </div>
+    <div class="vw-grid">
+      <article class="vw-card" data-identities="作者|读者|好朋友">
+        <p class="vw-card-k"><span class="vw-badge">作者</span><span class="vw-badge">读者</span><span class="vw-badge">好朋友</span></p>
+        <p class="vw-card-x">致敬 CAPE！十五周年档案馆记录了前 AI 时代中国青年的全球化实践，珍贵至极。那是一个因传播方式的变革而滚烫的时代。我们生于其中，作为 CAPEer，一路创造、见证、破冰、搭桥，在承前启后、有时也翻天覆地的变革中，留下一瞬微光。我也很幸运，能通过 CAPE 发挥自己的一点「Ying 响力」。无论未来怎样，愿这束光、这艘船、这座桥，依然能给更多人带来希望！</p>
+        <p class="vw-card-m"><b>李莹莹</b> · 2026-12-28</p>
+      </article>
     </div>
 
     <p class="rv-note">想写下今天的故事？<a href="/write/">打开投稿窗口 →</a></p>
   </section>
 </main>
 
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.vw-f');
+  var cards = document.querySelectorAll('.vw-card');
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('click', function () {
+      var g = b.getAttribute('data-vw');
+      Array.prototype.forEach.call(btns, function (x) { x.classList.toggle('is-active', x === b); });
+      Array.prototype.forEach.call(cards, function (c) {
+        var ids = (c.getAttribute('data-identities') || '').split('|');
+        c.hidden = !(g === 'all' || ids.indexOf(g) >= 0);
+      });
+    });
+  });
+})();
+</script>
 
 
 <footer class="footer">
