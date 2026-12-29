@@ -15,7 +15,7 @@
 <meta property="og:description" content="2011–2019，{{ $d.stats.posts }} 篇文章，{{ $d.stats.images_fmt }} 张照片。一个全球青年实践网络的九年记录。">
 <meta property="og:type" content="website">
 <meta name="author" content="CAPE">
-<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/archive.css" | relURL }}?v=20261229c">
 <link rel="alternate" type="application/rss+xml" title="CAPE 全球青年实践网络" href="https://capechina.org/index.xml">
 {{- with $d.gallery }}{{- $h := index . 0 }}{{- $hu := or (index $opt $h.image) $h.image }}
 <link rel="preload" as="image" href="{{ $hu }}" fetchpriority="high">
