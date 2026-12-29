@@ -1038,3 +1038,101 @@ section[id]{scroll-margin-top:84px}
   .ab-orig-grid div+div{border-top:1px solid var(--rule)}
   .ab-links{grid-template-columns:1fr}
 }
+
+/* ============================================================
+   2026 年度主题 /theme/2026/「再契 · 共生」
+   ============================================================ */
+.th-head{padding-bottom:10px}
+.th-title{letter-spacing:.05em}
+.th-dot{color:var(--accent);margin:0 .12em;font-weight:400}
+.th-en{margin:16px 0 0;font-family:var(--sans);font-size:12px;letter-spacing:.32em;color:var(--muted)}
+.th-head .lead{max-width:36em}
+.th-jump{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 0}
+.th-jump a{font-family:var(--sans);font-size:12.5px;letter-spacing:.06em;color:var(--ink-2);border:1px solid var(--rule);background:var(--paper-2);padding:6px 13px;transition:border-color .2s,color .2s}
+.th-jump a:hover{border-color:var(--accent);color:var(--accent)}
+
+.th-main{padding-bottom:20px}
+.th-sec{padding:66px 0 74px}
+.th-sec .sec-lead{margin-bottom:34px}
+.th-intro{margin:6px 0 28px;font-size:16.5px;line-height:1.95;color:var(--ink-2);max-width:46em}
+
+/* 01 三体 */
+.th-ent-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink);background:var(--paper)}
+.th-ent{display:flex;flex-direction:column;padding:24px 24px 22px;border-left:1px solid var(--ink);background:var(--paper)}
+.th-ent:first-child{border-left:0}
+.th-ent:nth-child(2){background:var(--paper-2)}
+.th-ent:nth-child(3){background:var(--ink);color:var(--paper)}
+.th-ent-top{display:flex;align-items:baseline;gap:12px;margin:0 0 10px}
+.th-ent-top span{font-family:var(--latin);font-size:13px;letter-spacing:.1em;color:var(--accent)}
+.th-ent-top em{font-style:normal;font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.th-ent:nth-child(3) .th-ent-top em{color:#c9b79a}
+.th-ent h3{margin:0 0 14px;font-size:34px;line-height:1.2;letter-spacing:.1em;font-weight:700}
+.th-ent-d{margin:0 0 24px;font-size:16px;line-height:1.95;color:var(--ink-2)}
+.th-ent:nth-child(3) .th-ent-d{color:#e6dcc8}
+.th-ent-e{margin:auto 0 0;padding-top:14px;border-top:1px solid var(--rule);font-size:14px;line-height:1.85;color:var(--muted)}
+.th-ent-e b{display:block;margin-bottom:4px;font-family:var(--sans);font-size:10.5px;font-weight:400;letter-spacing:.18em;color:var(--accent)}
+.th-ent:nth-child(3) .th-ent-e{border-top-color:#4a4438;color:#cfc3ac}
+.th-ent:nth-child(3) .th-ent-e b{color:#d98a75}
+
+/* 02 再契 */
+.th-quote{margin:0 0 30px;padding:28px 32px;border-left:3px solid var(--accent);background:var(--paper-2)}
+.th-quote p{margin:0;font-size:clamp(20px,2.1vw,28px);line-height:1.8;letter-spacing:.01em}
+.th-quote cite{display:block;margin-top:14px;font-style:normal;font-family:var(--sans);font-size:12px;letter-spacing:.1em;color:var(--muted)}
+.th-entries{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.th-entry{display:flex;flex-direction:column;padding:20px 20px 18px;border:1px solid var(--rule);background:var(--paper-2);transition:border-color .2s,transform .2s}
+.th-entry:hover{border-color:var(--accent);transform:translateY(-2px)}
+.th-entry-k{margin:0 0 6px;font-family:var(--sans);font-size:10.5px;letter-spacing:.14em;color:var(--accent)}
+.th-entry h3{margin:0 0 8px;font-size:25px;letter-spacing:.05em}
+.th-entry-x{margin:0 0 18px;font-size:14.5px;line-height:1.85;color:var(--ink-2)}
+.th-entry-go{margin-top:auto;align-self:flex-start;font-family:var(--sans);font-size:12.5px;letter-spacing:.08em;padding-bottom:2px;border-bottom:1px solid var(--ink)}
+.th-entry:hover .th-entry-go{color:var(--accent);border-color:var(--accent)}
+
+/* 03 经典 */
+.th-classics{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.th-classic{display:flex;flex-direction:column;border:1px solid var(--rule);background:var(--paper-2);transition:border-color .2s,transform .2s}
+.th-classic:hover{border-color:var(--accent);transform:translateY(-2px)}
+.th-classic-img{margin:0;display:block;overflow:hidden;background:var(--paper-3);aspect-ratio:16/10}
+.th-classic-img img{width:100%;height:100%;object-fit:cover}
+.th-classic-b{padding:16px 18px 16px;display:flex;flex-direction:column;flex:1}
+.th-classic-k{margin:0 0 6px;font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.th-classic h3{margin:0 0 8px;font-size:23px;letter-spacing:.04em}
+.th-classic:hover h3{color:var(--accent)}
+.th-classic-x{margin:0 0 14px;font-size:14px;line-height:1.8;color:var(--ink-2)}
+.th-classic-foot{margin:auto 0 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--rule);padding-top:10px;font-family:var(--sans);font-size:12px}
+.th-classic-go{letter-spacing:.06em}
+.th-classic-go:hover{color:var(--accent)}
+.th-classic-issue{color:var(--muted);border-bottom:1px solid var(--rule)}
+.th-classic-issue:hover{color:var(--accent);border-color:var(--accent)}
+
+/* 04 共生 */
+.th-steps{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 30px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+.th-step{padding:20px 26px 22px 0}
+.th-step+.th-step{padding-left:26px;border-left:1px solid var(--rule)}
+.th-step span{font-family:var(--latin);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.th-step h3{margin:8px 0 6px;font-size:21px;letter-spacing:.04em}
+.th-step p{margin:0;font-size:14px;line-height:1.8;color:var(--muted)}
+.th-cta{display:flex;align-items:center;justify-content:space-between;gap:32px;border:1px solid var(--ink);border-top:2px solid var(--accent);background:var(--paper-2);padding:26px 30px}
+.th-cta-k{margin:0 0 4px;font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:var(--accent)}
+.th-cta h2{margin:0 0 8px;font-size:26px;letter-spacing:.04em}
+.th-cta-copy p:last-child{margin:0;font-size:14px;line-height:1.8;color:var(--muted)}
+.th-cta-btns{display:flex;align-items:center;gap:22px;flex:0 0 auto}
+.th-cta-btns .link-under{font-size:13.5px}
+.th-src{margin:26px 0 0;font-family:var(--sans);font-size:12px;letter-spacing:.04em;color:var(--muted);text-align:center}
+
+@media (max-width:900px){
+  .th-ent-grid{grid-template-columns:1fr}
+  .th-ent{border-left:0;border-top:1px solid var(--ink)}
+  .th-ent:first-child{border-top:0}
+  .th-entries{grid-template-columns:1fr}
+  .th-classics{grid-template-columns:1fr 1fr}
+  .th-steps{grid-template-columns:1fr}
+  .th-step+.th-step{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+}
+@media (max-width:720px){
+  .th-sec{padding:48px 0 54px}
+  .th-classics{grid-template-columns:1fr}
+  .th-quote{padding:20px 18px}
+  .th-cta{flex-direction:column;align-items:flex-start;padding:22px 18px}
+  .th-cta-btns{flex-wrap:wrap}
+  .th-ent h3{font-size:28px}
+}
